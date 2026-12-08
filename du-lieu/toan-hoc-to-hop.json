@@ -1,7 +1,7 @@
 {
   "mon": "Toán học tổ hợp",
   "ma_mon": "toan-hoc-to-hop",
-  "phien_ban": 2,
+  "phien_ban": 3,
   "chuong": [
     {
       "id": "c1",
@@ -2057,6 +2057,1002 @@
           "giai_thich": "2-break gồm phép đảo ngược (một đoạn), phép cắt (chọn 2 điểm nối phân biệt) và phép nối (2 vòng, mỗi vòng một điểm nối). Khoảng cách $d_{2}$-break là số phép ít nhất để biến vòng này thành vòng kia.",
           "kho": false,
           "nguon": "TT Tuần 6, mục 4 (2-break); slide slide 57"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "nhom": "Bài giảng",
+      "ten": "Tuần 7 - Biểu diễn đồ thị bằng ma trận kề, định lý Ore",
+      "cau": [
+        {
+          "id": "c7-01",
+          "hoi": "Đồ thị đơn là đồ thị như thế nào?",
+          "dap_an": [
+            "Không có khuyên và không có cạnh song song",
+            "Không có chu trình và luôn liên thông",
+            "Có hướng và không có cạnh nào là khuyên",
+            "Mọi đỉnh có cùng bậc và không có khuyên"
+          ],
+          "giai_thich": "Đồ thị đơn không có khuyên (cạnh nối một đỉnh với chính nó) và không có hai cạnh cùng nối một cặp đỉnh. Liên thông và không chu trình là định nghĩa cây.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 1; slide Mth50-Tuan 7, trang 1"
+        },
+        {
+          "id": "c7-02",
+          "hoi": "Với $V=\\{x_1,\\dots,x_n\\}$, danh sách kề $\\mathrm{adj}(x_i)$ được định nghĩa là gì?",
+          "dap_an": [
+            "$\\{x_j : (x_i,x_j)\\in E\\}$",
+            "$\\{x_j : (x_j,x_i)\\notin E\\}$",
+            "Số cạnh đi ra từ $x_i$",
+            "$\\{(x_i,x_j) : i<j\\}$"
+          ],
+          "giai_thich": "Danh sách kề của $x_i$ là tập các đỉnh $x_j$ mà $(x_i,x_j)$ là một cạnh. Số cạnh đi ra là bậc ra, không phải danh sách.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 1; slide Mth50-Tuan 7, trang 1"
+        },
+        {
+          "id": "c7-03",
+          "hoi": "Ma trận kề $M(G)$ của đồ thị đơn n đỉnh có phần tử $[M(G)]_{i,j}$ bằng bao nhiêu?",
+          "dap_an": [
+            "1 nếu $(x_i,x_j)\\in E$, 0 nếu ngược lại",
+            "Trọng số của cạnh $(x_i,x_j)$",
+            "Bậc của $x_i$ nếu $i=j$",
+            "Số đường đi từ $x_i$ đến $x_j$"
+          ],
+          "giai_thich": "Theo định nghĩa, $[M(G)]_{i,j}=1$ khi có cạnh $(x_i,x_j)$ và bằng 0 khi không có. Số cách đi độ dài k là phần tử của $M^k$.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 1; slide Mth50-Tuan 7, trang 1"
+        },
+        {
+          "id": "c7-04",
+          "hoi": "Đồ thị vô hướng có các cạnh 1–2, 1–3, 1–4, 2–3. Danh sách kề của đỉnh 1 là gì?",
+          "dap_an": [
+            "$\\{2,3,4\\}$",
+            "$\\{2,3\\}$",
+            "$\\{1,2,3,4\\}$",
+            "$\\{4\\}$"
+          ],
+          "giai_thich": "Đỉnh 1 nối với 2, 3 và 4 nên $\\mathrm{adj}(1)=\\{2,3,4\\}$. Đồ thị đơn không có khuyên nên 1 không nằm trong danh sách của chính nó.",
+          "kho": false,
+          "nguon": "TT Tuần 7, Ví dụ 1; slide Mth50-Tuan 7, trang 1"
+        },
+        {
+          "id": "c7-05",
+          "hoi": "Với đồ thị vô hướng có cạnh 1–2, 1–3, 1–4, 2–3, hàng 3 của ma trận kề là gì?",
+          "dap_an": [
+            "(1 1 0 0)",
+            "(1 0 1 0)",
+            "(0 1 1 0)",
+            "(1 1 1 0)"
+          ],
+          "giai_thich": "Đỉnh 3 kề với 1 và 2, không kề 3 (không khuyên) và không kề 4, nên hàng 3 là (1 1 0 0).",
+          "kho": false,
+          "nguon": "TT Tuần 7, Ví dụ 1; slide Mth50-Tuan 7, trang 1"
+        },
+        {
+          "id": "c7-06",
+          "hoi": "Đồ thị có hướng gồm các cung 1→2, 1→4, 2→3, 3→1. Danh sách kề của đỉnh 4 là gì?",
+          "dap_an": [
+            "$\\varnothing$",
+            "$\\{1\\}$",
+            "$\\{1,2\\}$",
+            "$\\{3\\}$"
+          ],
+          "giai_thich": "Danh sách kề đồ thị có hướng chỉ lấy các cung đi ra. Đỉnh 4 chỉ có cung đi vào (từ 1) nên $\\mathrm{adj}(4)=\\varnothing$.",
+          "kho": false,
+          "nguon": "TT Tuần 7, Ví dụ 2; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-07",
+          "hoi": "Bộ nhớ cần để lưu đồ thị bằng danh sách kề và bằng ma trận kề lần lượt là bao nhiêu?",
+          "dap_an": [
+            "$O(V+E)$ và $O(V^2)$",
+            "$O(V^2)$ và $O(V+E)$",
+            "$O(E)$ và $O(V)$",
+            "$O(V\\log V)$ và $O(V^2)$"
+          ],
+          "giai_thich": "Danh sách kề có $|V|$ danh sách với tổng độ dài theo số cạnh nên tốn $O(V+E)$; ma trận kề là mảng $|V|\\times|V|$ nên tốn $O(V^2)$.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 2; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-08",
+          "hoi": "Kiểm tra có cạnh $(A,B)$ hay không tốn bao nhiêu thời gian với ma trận kề?",
+          "dap_an": [
+            "$O(1)$",
+            "$O(\\deg A)$",
+            "$O(V)$",
+            "$O(V+E)$"
+          ],
+          "giai_thich": "Với ma trận kề chỉ cần đọc ô $[M]_{A,B}$ nên mất $O(1)$. Danh sách kề mới phải dò danh sách của A, tốn $O(\\deg A)$.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 2; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-09",
+          "hoi": "Duyệt tất cả đỉnh kề với A tốn bao nhiêu thời gian khi dùng ma trận kề?",
+          "dap_an": [
+            "$O(V)$",
+            "$O(1)$",
+            "$O(\\deg A)$",
+            "$O(V^2)$"
+          ],
+          "giai_thich": "Phải quét cả hàng A của ma trận, có $|V|$ ô, nên tốn $O(V)$ dù A có ít đỉnh kề. Danh sách kề chỉ tốn $O(\\deg A)$.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 2; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-10",
+          "hoi": "Đồ thị thưa (rất ít cạnh so với $V^2$) nên lưu bằng cách nào để tiết kiệm bộ nhớ?",
+          "dap_an": [
+            "Danh sách kề",
+            "Ma trận kề",
+            "Hai cách tốn bộ nhớ như nhau",
+            "Ma trận kề của đồ thị bù"
+          ],
+          "giai_thich": "Danh sách kề tốn $O(V+E)$, với E nhỏ thì ít hơn nhiều so với $O(V^2)$ của ma trận kề.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 2; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-11",
+          "hoi": "Tính chất nào luôn đúng với ma trận kề M của đồ thị vô hướng?",
+          "dap_an": [
+            "M đối xứng: $[M]_{i,j}=[M]_{j,i}$",
+            "Mọi phần tử trên đường chéo bằng 1",
+            "Tổng mỗi hàng bằng số đỉnh",
+            "M khả nghịch"
+          ],
+          "giai_thich": "Cạnh vô hướng $x_ix_j$ cho cả $(x_i,x_j)$ và $(x_j,x_i)$ nên M đối xứng. Đồ thị đơn không có khuyên nên đường chéo bằng 0.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 3; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-12",
+          "hoi": "Với đồ thị vô hướng có ma trận kề M, phần tử $[M^2]_{i,i}$ bằng gì?",
+          "dap_an": [
+            "Bậc của đỉnh $x_i$",
+            "Số tam giác chứa $x_i$",
+            "Số đỉnh không kề $x_i$",
+            "Luôn bằng 0"
+          ],
+          "giai_thich": "$[M^2]_{i,i}$ đếm số cách đi độ dài 2 từ $x_i$ về $x_i$, mỗi cách là đi sang một đỉnh kề rồi quay lại, nên bằng $\\deg(x_i)$.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 3; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-13",
+          "hoi": "Ý nghĩa của phần tử $[M^k]_{i,j}$ (M là ma trận kề, $k\\ge1$) là gì?",
+          "dap_an": [
+            "Số cách đi có độ dài k từ $x_i$ đến $x_j$",
+            "Độ dài đường đi ngắn nhất từ $x_i$ đến $x_j$",
+            "Số đường đi không lặp đỉnh dài k",
+            "Bằng 1 nếu khoảng cách giữa hai đỉnh là k"
+          ],
+          "giai_thich": "Mệnh đề ở slide: $[M^k]_{i,j}$ là số cách đi độ dài k, cho phép lặp đỉnh và lặp cạnh, nên không phải số đường đi không lặp đỉnh.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 3; slide Mth50-Tuan 7, trang 2–3"
+        },
+        {
+          "id": "c7-14",
+          "hoi": "Mệnh đề về $[M^k]_{i,j}$ được chứng minh bằng phương pháp nào trong slide?",
+          "dap_an": [
+            "Quy nạp theo k, dùng quy tắc cộng và nhân",
+            "Phản chứng với đồ thị G' thêm cạnh cực đại",
+            "Nguyên lý Dirichlet cho các cách đi độ dài k",
+            "Đếm bằng hai cách tổng bậc của các đỉnh"
+          ],
+          "giai_thich": "Bước cơ sở k = 1, bước quy nạp tách cách đi độ dài k+1 thành cách đi độ dài k đến $x_\\ell$ rồi thêm cạnh $x_\\ell x_j$, cộng lại thành $[M^{k+1}]_{i,j}$.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 3; slide Mth50-Tuan 7, trang 3"
+        },
+        {
+          "id": "c7-15",
+          "hoi": "Định lý Ore phát biểu điều kiện gì cho đồ thị đơn vô hướng $G=(V,E)$ để có chu trình Hamilton?",
+          "dap_an": [
+            "Mọi cặp đỉnh không kề nhau có $\\deg X+\\deg Y\\ge|V|$",
+            "Mọi cặp đỉnh kề nhau có $\\deg X+\\deg Y\\ge|V|$",
+            "Mọi đỉnh có bậc chẵn và đồ thị liên thông",
+            "Mọi cặp đỉnh có $\\deg X+\\deg Y\\ge|V|-1$"
+          ],
+          "giai_thich": "Ore chỉ đòi điều kiện cho cặp đỉnh không kề nhau và so với số đỉnh $|V|$. Mọi đỉnh bậc chẵn là điều kiện chu trình Euler.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 4; slide Mth50-Tuan 7, trang 3"
+        },
+        {
+          "id": "c7-16",
+          "hoi": "Định lý Ore là loại điều kiện gì đối với chu trình Hamilton?",
+          "dap_an": [
+            "Điều kiện đủ",
+            "Điều kiện cần",
+            "Điều kiện cần và đủ",
+            "Không liên quan đến chu trình Hamilton"
+          ],
+          "giai_thich": "Thỏa điều kiện Ore thì có chu trình Hamilton, nhưng có đồ thị Hamilton không thỏa Ore (như $C_5$). Điều kiện cần và đủ là định lý Euler cho chu trình Euler.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 4; slide Mth50-Tuan 7, trang 3"
+        },
+        {
+          "id": "c7-17",
+          "hoi": "Chứng minh định lý Ore trong slide dùng ý tưởng nào?",
+          "dap_an": [
+            "Phản chứng với đồ thị G' đã thêm cạnh tối đa",
+            "Quy nạp theo số đỉnh, bỏ dần từng đỉnh bậc 1",
+            "Đếm số chu trình Hamilton bằng ma trận kề",
+            "Dùng thuật toán DFS để dựng chu trình từng bước"
+          ],
+          "giai_thich": "Giả sử không có chu trình Hamilton, thêm cạnh đến G' cực đại, lấy hai đỉnh A, B không kề có đường đi Hamilton từ A đến B rồi tìm ra chu trình, mâu thuẫn.",
+          "kho": false,
+          "nguon": "TT Tuần 7, mục 4; slide Mth50-Tuan 7, trang 3–4"
+        },
+        {
+          "id": "c7-18",
+          "hoi": "Ma trận kề của đồ thị vô hướng đơn có 7 cạnh chứa bao nhiêu số 1?",
+          "dap_an": [
+            "14",
+            "7",
+            "49",
+            "21"
+          ],
+          "giai_thich": "Mỗi cạnh $x_ix_j$ cho hai số 1 ở ô (i, j) và (j, i), nên có $2\\cdot7=14$ số 1. Con số 7 là kết quả của đồ thị có hướng.",
+          "kho": true,
+          "nguon": "TT Tuần 7, mục 3 và ôn tập; slide Mth50-Tuan 7, trang 1–2"
+        },
+        {
+          "id": "c7-19",
+          "hoi": "Đồ thị có cạnh 1–2, 1–3, 1–4, 2–3 có ma trận kề M. Tính $[M^2]_{1,2}$.",
+          "dap_an": [
+            "1",
+            "0",
+            "2",
+            "3"
+          ],
+          "giai_thich": "Đếm cách đi độ dài 2 từ 1 đến 2: chỉ có 1 → 3 → 2 (vì 1 không kề chính nó và 4 không kề 2). Tính bằng code cũng được $[M^2]_{1,2}=1$.",
+          "kho": true,
+          "nguon": "TT Tuần 7, Ví dụ 3; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-20",
+          "hoi": "Đồ thị có cạnh 1–2, 1–3, 1–4, 2–3 có ma trận kề M. Tính $[M^3]_{1,1}$.",
+          "dap_an": [
+            "2",
+            "3",
+            "1",
+            "0"
+          ],
+          "giai_thich": "Cách đi khép kín độ dài 3 từ 1 phải đi vòng tam giác 1–2–3: 1→2→3→1 và 1→3→2→1, nên bằng 2. Con số 3 là bậc của đỉnh 1, tức $[M^2]_{1,1}$.",
+          "kho": true,
+          "nguon": "TT Tuần 7, Ví dụ 3; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-21",
+          "hoi": "Với đồ thị vô hướng có m cạnh, tổng các phần tử trên đường chéo của $M^2$ bằng bao nhiêu?",
+          "dap_an": [
+            "2m",
+            "m",
+            "$m^2$",
+            "Số đỉnh của đồ thị"
+          ],
+          "giai_thich": "Đường chéo $M^2$ là các bậc, tổng các bậc bằng 2m theo định lý bắt tay. Ví dụ đồ thị 4 cạnh của slide có tổng $3+2+2+1=8$.",
+          "kho": true,
+          "nguon": "TT Tuần 7, mục 3, Ví dụ 3; slide Mth50-Tuan 7, trang 2"
+        },
+        {
+          "id": "c7-22",
+          "hoi": "Đồ thị đơn 6 đỉnh, mọi đỉnh có bậc 3. Dùng định lý Ore ta kết luận gì?",
+          "dap_an": [
+            "Có chu trình Hamilton vì $3+3=6\\ge6$",
+            "Không có chu trình Hamilton vì $3+3<7$",
+            "Chưa kết luận được vì $3<6$",
+            "Có chu trình Euler vì mọi đỉnh bậc lẻ"
+          ],
+          "giai_thich": "Mọi cặp không kề có tổng bậc $3+3=6=|V|$, thỏa Ore nên có chu trình Hamilton. Chu trình Euler cần mọi đỉnh bậc chẵn, ở đây bậc lẻ.",
+          "kho": true,
+          "nguon": "TT Tuần 7, Ví dụ 4; slide Mth50-Tuan 7, trang 3"
+        },
+        {
+          "id": "c7-23",
+          "hoi": "Đồ thị đơn 8 đỉnh, mọi đỉnh có bậc 3. Định lý Ore cho kết luận gì?",
+          "dap_an": [
+            "Không kết luận được, vì Ore chỉ là điều kiện đủ",
+            "Đồ thị chắc chắn không có chu trình Hamilton",
+            "Đồ thị chắc chắn có chu trình Hamilton",
+            "Đồ thị không liên thông nên không xét được"
+          ],
+          "giai_thich": "Tổng bậc $3+3=6<8$ nên không thỏa Ore. Ore là điều kiện đủ nên không thỏa thì chưa nói được gì (hình lập phương có 8 đỉnh bậc 3 vẫn có chu trình Hamilton).",
+          "kho": true,
+          "nguon": "TT Tuần 7, Ví dụ 4; slide Mth50-Tuan 7, trang 3"
+        },
+        {
+          "id": "c7-24",
+          "hoi": "Trong chứng minh định lý Ore, với $|S_A|=\\deg A-1$, $|S_B|=\\deg B-1$ và $|S_A\\cup S_B|\\le n-3$, suy ra điều gì?",
+          "dap_an": [
+            "$|S_A\\cap S_B|\\ge1$: có i với $X_i$ kề B, $X_{i+1}$ kề A",
+            "$|S_A\\cap S_B|=0$, nên A và B phải kề nhau",
+            "$|S_A\\cup S_B|\\ge n$, mâu thuẫn ngay với giả thiết",
+            "$\\deg A+\\deg B\\le n-2$, trái với điều kiện Ore"
+          ],
+          "giai_thich": "$|S_A\\cap S_B|=|S_A|+|S_B|-|S_A\\cup S_B|\\ge\\deg A+\\deg B-2-(n-3)\\ge n-2-(n-3)=1$. Chỉ số i đó cho chu trình $X_1\\dots X_iX_nX_{n-1}\\dots X_{i+1}X_1$.",
+          "kho": true,
+          "nguon": "TT Tuần 7, mục 4; slide Mth50-Tuan 7, trang 4"
+        },
+        {
+          "id": "c7-25",
+          "hoi": "Chu trình $C_5$ (5 đỉnh, mỗi đỉnh bậc 2) cho thấy điều gì về định lý Ore?",
+          "dap_an": [
+            "Đồ thị Hamilton vẫn có thể không thỏa Ore",
+            "Định lý Ore sai với đồ thị có số đỉnh lẻ",
+            "$C_5$ thỏa điều kiện Ore vì $2+2\\ge4$",
+            "$C_5$ không có chu trình Hamilton nào"
+          ],
+          "giai_thich": "Hai đỉnh không kề trong $C_5$ có tổng bậc $2+2=4<5$ nên không thỏa Ore, nhưng $C_5$ chính là một chu trình Hamilton. Vậy Ore không phải điều kiện cần.",
+          "kho": true,
+          "nguon": "TT Tuần 7, Ví dụ 4; slide Mth50-Tuan 7, trang 3"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "nhom": "Bài giảng",
+      "ten": "Tuần 8 - Cây, BFS, DFS và thuật toán Dijkstra",
+      "cau": [
+        {
+          "id": "c8-01",
+          "hoi": "Cây là gì?",
+          "dap_an": [
+            "Đồ thị vô hướng, liên thông và không có chu trình",
+            "Đồ thị có hướng không có chu trình",
+            "Đồ thị vô hướng mà mọi đỉnh có bậc 1 hoặc 2",
+            "Đồ thị liên thông có đúng một chu trình"
+          ],
+          "giai_thich": "Theo định nghĩa ở slide, cây là đồ thị vô hướng, liên thông và không có chu trình, ký hiệu $T=(V,E)$.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 1; slide Mth50-Tuan 8, trang 1"
+        },
+        {
+          "id": "c8-02",
+          "hoi": "Một cây có 12 đỉnh thì có bao nhiêu cạnh?",
+          "dap_an": [
+            "11",
+            "12",
+            "13",
+            "24"
+          ],
+          "giai_thich": "Theo định lý 1, cây n đỉnh có $n-1$ cạnh, nên 12 đỉnh có 11 cạnh.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 1; slide Mth50-Tuan 8, trang 1"
+        },
+        {
+          "id": "c8-03",
+          "hoi": "Đồ thị vô hướng liên thông có 7 đỉnh và 7 cạnh có phải là cây không?",
+          "dap_an": [
+            "Không, vì cây 7 đỉnh phải có đúng 6 cạnh",
+            "Có, vì liên thông",
+            "Có, vì số cạnh bằng số đỉnh",
+            "Chưa đủ dữ kiện để kết luận"
+          ],
+          "giai_thich": "Liên thông và có $n-1$ cạnh mới là cây (khẳng định vi). 7 cạnh nhiều hơn 6 nên đồ thị chắc chắn có chu trình.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 1; slide Mth50-Tuan 8, trang 1"
+        },
+        {
+          "id": "c8-04",
+          "hoi": "Khẳng định nào tương đương với \"T là cây\" theo định lý 1?",
+          "dap_an": [
+            "Giữa hai đỉnh bất kỳ có đúng một đường đi",
+            "T có đúng n cạnh và T liên thông",
+            "Mọi đỉnh của T đều có bậc nhỏ hơn 3",
+            "T có ít nhất một chu trình đơn bên trong"
+          ],
+          "giai_thich": "Khẳng định (iv): giữa hai đỉnh bất kỳ tồn tại đường đi duy nhất. Cây có $n-1$ cạnh chứ không phải n.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 1; slide Mth50-Tuan 8, trang 1"
+        },
+        {
+          "id": "c8-05",
+          "hoi": "Trong cây có gốc, chiều cao của cây là gì?",
+          "dap_an": [
+            "Mức lớn nhất của các đỉnh",
+            "Số lá của cây",
+            "Số đỉnh trong",
+            "Số con của gốc"
+          ],
+          "giai_thich": "Mức của đỉnh là khoảng cách từ gốc; mức lớn nhất gọi là chiều cao.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 2; slide Mth50-Tuan 8, trang 2"
+        },
+        {
+          "id": "c8-06",
+          "hoi": "Cây có gốc được gọi là cân bằng khi nào?",
+          "dap_an": [
+            "Chiều cao h, mọi lá ở mức h hoặc h − 1",
+            "Mọi đỉnh trong có cùng số con",
+            "Mọi lá nằm ở cùng một mức h",
+            "Gốc có đúng hai con, mỗi con là lá"
+          ],
+          "giai_thich": "Đó là định nghĩa cây cân bằng. Mọi đỉnh trong có cùng số con là định nghĩa cây đầy đủ.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 2; slide Mth50-Tuan 8, trang 2"
+        },
+        {
+          "id": "c8-07",
+          "hoi": "Trong cây có gốc, lá là đỉnh như thế nào?",
+          "dap_an": [
+            "Đỉnh không có con",
+            "Đỉnh có bậc lớn nhất",
+            "Đỉnh ở mức 1",
+            "Đỉnh không có cha"
+          ],
+          "giai_thich": "Lá là đỉnh không có con. Đỉnh không có cha là gốc. Với đồ thị thông thường, đỉnh bậc 1 cũng gọi là lá.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 2; slide Mth50-Tuan 8, trang 2"
+        },
+        {
+          "id": "c8-08",
+          "hoi": "Cây bao trùm của đồ thị G là gì?",
+          "dap_an": [
+            "Đồ thị con là một cây và chứa mọi đỉnh của G",
+            "Cây có số cạnh bằng đúng số cạnh của G",
+            "Cây gồm các cạnh có trọng số nhỏ nhất của G",
+            "Đồ thị con liên thông bất kỳ của G"
+          ],
+          "giai_thich": "Cây bao trùm phải vừa là cây, vừa chứa hết các đỉnh của G. Nó có $n-1$ cạnh, thường ít hơn số cạnh của G.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 3; slide Mth50-Tuan 8, trang 3"
+        },
+        {
+          "id": "c8-09",
+          "hoi": "Theo định lý 2, đồ thị đơn vô hướng G có cây bao trùm khi và chỉ khi nào?",
+          "dap_an": [
+            "G liên thông",
+            "G không có chu trình",
+            "G có số cạnh bằng số đỉnh trừ 1",
+            "G có chu trình Hamilton"
+          ],
+          "giai_thich": "G có cây bao trùm khi và chỉ khi G liên thông: còn chu trình thì xóa bớt cạnh trên chu trình mà vẫn giữ liên thông.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 3; slide Mth50-Tuan 8, trang 3"
+        },
+        {
+          "id": "c8-10",
+          "hoi": "Ở bước 3 của thuật toán DFS, cạnh $(B,C)$ với $B\\in T$, $C\\notin T$ được chọn theo tiêu chí nào?",
+          "dap_an": [
+            "Mức của C trong T là lớn nhất",
+            "Mức của C trong T là nhỏ nhất",
+            "Cạnh có trọng số nhỏ nhất",
+            "Chọn tùy ý"
+          ],
+          "giai_thich": "DFS ưu tiên đi sâu nên chọn C có mức lớn nhất. Chọn mức nhỏ nhất là BFS, chọn tùy ý là thuật toán 1.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 4; slide Mth50-Tuan 8, trang 4"
+        },
+        {
+          "id": "c8-11",
+          "hoi": "Chạy DFS và BFS từ A trên ngũ giác A–B–C–D–E–A. Chiều cao hai cây lần lượt là bao nhiêu?",
+          "dap_an": [
+            "4 và 2",
+            "2 và 4",
+            "4 và 4",
+            "2 và 2"
+          ],
+          "giai_thich": "DFS đi sâu cho cây là đường A–B–C–D–E (chiều cao 4); BFS lấy cả B và E ở mức 1 rồi C, D ở mức 2 (chiều cao 2).",
+          "kho": false,
+          "nguon": "TT Tuần 8, Ví dụ 2; slide Mth50-Tuan 8, trang 5"
+        },
+        {
+          "id": "c8-12",
+          "hoi": "Thuật toán Dijkstra giải bài toán gì?",
+          "dap_an": [
+            "Đường đi ngắn nhất từ một nguồn đến mọi đỉnh",
+            "Cây bao trùm có tổng trọng số nhỏ nhất",
+            "Chu trình Hamilton có độ dài nhỏ nhất",
+            "Luồng cực đại từ đỉnh nguồn đến đỉnh thu"
+          ],
+          "giai_thich": "Dijkstra tìm đường đi ngắn nhất từ một đỉnh cố định đến mọi đỉnh còn lại của đồ thị có trọng số.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 6; slide Tuan 8-Dijkstra, slide 38"
+        },
+        {
+          "id": "c8-13",
+          "hoi": "Trong đồ thị có trọng số, độ dài của một đường đi là gì?",
+          "dap_an": [
+            "Tổng trọng số các cạnh trên đường đi",
+            "Số cạnh trên đường đi",
+            "Trọng số lớn nhất trên đường đi",
+            "Số đỉnh trên đường đi"
+          ],
+          "giai_thich": "Không có trọng số thì độ dài là số cạnh; có trọng số thì là tổng trọng số. Ví dụ slide: A, D, B, C dài $4+2+1=7$.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 5; slide Tuan 8-Dijkstra, slide 23–25"
+        },
+        {
+          "id": "c8-14",
+          "hoi": "Ở mỗi vòng lặp, Dijkstra chọn đỉnh U nào để thăm?",
+          "dap_an": [
+            "Đỉnh chưa thăm có Distance nhỏ nhất",
+            "Đỉnh chưa thăm có nhiều đỉnh kề nhất",
+            "Đỉnh chưa thăm có nhãn nhỏ nhất",
+            "Đỉnh vừa được cập nhật Distance gần nhất"
+          ],
+          "giai_thich": "Mã giả: U là đỉnh thuộc Unvisited có Distance nhỏ nhất. Vì vậy Dijkstra là thuật toán tham lam.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 6; slide Tuan 8-Dijkstra, slide 66"
+        },
+        {
+          "id": "c8-15",
+          "hoi": "Dijkstra chỉ chắc chắn cho kết quả đúng khi nào?",
+          "dap_an": [
+            "Mọi trọng số không âm",
+            "Đồ thị không có chu trình",
+            "Đồ thị là cây",
+            "Mọi trọng số là số nguyên"
+          ],
+          "giai_thich": "Slide nêu Dijkstra là thuật toán tham lam và chỉ đúng khi trọng số không âm; có trọng số âm thì đỉnh đã thăm có thể chưa tối ưu.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 7; slide Tuan 8-Dijkstra, slide 68"
+        },
+        {
+          "id": "c8-16",
+          "hoi": "Độ phức tạp thời gian của Dijkstra theo slide là bao nhiêu?",
+          "dap_an": [
+            "$O(|E|+|V|\\log|V|)$",
+            "$O(|V|!)$",
+            "$O(|E|\\cdot|V|)$",
+            "$O(\\log|V|)$"
+          ],
+          "giai_thich": "Slide ghi thời gian $O(|E|+|V|\\log|V|)$ và bộ nhớ $O(|V|)$. $(N-1)!$ là số đường đi khi vét cạn.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 7; slide Tuan 8-Dijkstra, slide 74"
+        },
+        {
+          "id": "c8-17",
+          "hoi": "Cột Previous trong bảng của Dijkstra dùng để làm gì?",
+          "dap_an": [
+            "Truy vết ngược để dựng lại đường đi ngắn nhất",
+            "Lưu độ dài đường đi ngắn nhất tới mỗi đỉnh",
+            "Đánh dấu những đỉnh đã được thăm",
+            "Lưu số đỉnh kề còn chưa được thăm"
+          ],
+          "giai_thich": "Previous(P) là đỉnh đứng trước P trên đường tốt nhất. Đi ngược Previous từ đích về nguồn sẽ ra đường đi. Độ dài nằm ở cột Distance.",
+          "kho": false,
+          "nguon": "TT Tuần 8, Ví dụ 3; slide Tuan 8-Dijkstra, slide 61–65"
+        },
+        {
+          "id": "c8-18",
+          "hoi": "Đồ thị vô hướng: A–B = 3, A–D = 1, B–D = 1, B–C = 2, D–C = 4. Dijkstra từ A thăm các đỉnh theo thứ tự nào?",
+          "dap_an": [
+            "A, D, B, C",
+            "A, B, D, C",
+            "A, B, C, D",
+            "A, D, C, B"
+          ],
+          "giai_thich": "Sau A: Distance(B) = 3, Distance(D) = 1 nên thăm D. Qua D: B giảm còn 2, C = 5 nên thăm B. Qua B: C giảm còn 4, thăm C cuối.",
+          "kho": true,
+          "nguon": "TT Tuần 8, Ví dụ 3; slide Tuan 8-Dijkstra, slide 41–61"
+        },
+        {
+          "id": "c8-19",
+          "hoi": "Cùng đồ thị A–B = 3, A–D = 1, B–D = 1, B–C = 2, D–C = 4: đường đi ngắn nhất từ A đến C dài bao nhiêu?",
+          "dap_an": [
+            "4",
+            "5",
+            "7",
+            "8"
+          ],
+          "giai_thich": "Đường A, D, B, C dài $1+1+2=4$. Các đường A, B, C và A, D, C cùng dài 5; A, B, D, C dài 8.",
+          "kho": true,
+          "nguon": "TT Tuần 8, Ví dụ 3; slide Tuan 8-Dijkstra, slide 36"
+        },
+        {
+          "id": "c8-20",
+          "hoi": "Cạnh có hướng A→B = 2, A→C = 5, C→B = −4. Chạy Dijkstra từ A thì kết quả cho B thế nào?",
+          "dap_an": [
+            "Ra 2, nhưng đường A, C, B chỉ dài 1",
+            "Ra 1, đúng với đường A, C, B",
+            "Ra 5, đi theo đường A, C rồi dừng",
+            "Thuật toán lặp mãi, không dừng"
+          ],
+          "giai_thich": "Dijkstra thăm B ngay vì Distance(B) = 2 nhỏ nhất, B không được cập nhật nữa. Thực tế A, C, B dài $5-4=1$, nên trọng số âm làm sai.",
+          "kho": true,
+          "nguon": "TT Tuần 8, mục 7; slide Tuan 8-Dijkstra, slide 69"
+        },
+        {
+          "id": "c8-21",
+          "hoi": "Đồ thị vô hướng: S–A = 4, S–B = 1, B–A = 2, A–C = 1, B–C = 5, C–D = 3, B–D = 8. Đường đi ngắn nhất từ S đến D dài bao nhiêu?",
+          "dap_an": [
+            "7",
+            "9",
+            "8",
+            "11"
+          ],
+          "giai_thich": "Dijkstra: B = 1, A = 3 (qua B), C = 4 (qua A), D = 7 (qua C). Số 9 là S–B–D hoặc S–B–C–D; số 8 là S–A–C–D đi thẳng $4+1+3$. Đã chạy lại bằng code.",
+          "kho": true,
+          "nguon": "TT Tuần 8, mục 6; slide Tuan 8-Dijkstra, slide 66"
+        },
+        {
+          "id": "c8-22",
+          "hoi": "Một cây nhị phân đầy đủ có 15 lá. Cây có bao nhiêu đỉnh?",
+          "dap_an": [
+            "29",
+            "30",
+            "31",
+            "16"
+          ],
+          "giai_thich": "Đặt i là số đỉnh trong: $n=i+15$ và $n-1=2i$, suy ra $i=14$, $n=29$. Số 31 là nhầm thành $2\\cdot15+1$.",
+          "kho": true,
+          "nguon": "TT Tuần 8, mục 2, bài tập 10 lá; slide Mth50-Tuan 8, trang 3"
+        },
+        {
+          "id": "c8-23",
+          "hoi": "Chu trình $C_5$ (ngũ giác 5 đỉnh, 5 cạnh) có bao nhiêu cây bao trùm?",
+          "dap_an": [
+            "5",
+            "4",
+            "10",
+            "1"
+          ],
+          "giai_thich": "Cây bao trùm cần $5-1=4$ cạnh, nên bỏ đúng 1 trong 5 cạnh của chu trình, được 5 cây khác nhau. Hình vuông của slide tương tự cho 4. Đã đếm lại bằng code.",
+          "kho": true,
+          "nguon": "TT Tuần 8, mục 3, bài tập hình vuông; slide Mth50-Tuan 8, trang 3"
+        },
+        {
+          "id": "c8-24",
+          "hoi": "Đồ thị 8 đỉnh có cạnh 1–2, 2–3, 2–4, 2–5, 3–5, 4–7, 5–7, 5–8, 6–7, 7–8. Cây BFS gốc 1 có chiều cao bao nhiêu?",
+          "dap_an": [
+            "4",
+            "3",
+            "5",
+            "7"
+          ],
+          "giai_thich": "Mức trong cây BFS bằng khoảng cách ngắn nhất từ 1. Xa nhất là đỉnh 6: 1–2–4–7–6, dài 4. Chiều cao 5 là của cây DFS.",
+          "kho": true,
+          "nguon": "TT Tuần 8, bài tập 8 đỉnh; slide Mth50-Tuan 8, trang 6"
+        },
+        {
+          "id": "c8-25",
+          "hoi": "Cùng đồ thị S–A = 4, S–B = 1, B–A = 2, A–C = 1, B–C = 5, C–D = 3, B–D = 8, Dijkstra từ S: đỉnh thứ ba được thăm (tính cả S) là đỉnh nào?",
+          "dap_an": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "giai_thich": "Thứ tự thăm là S (0), B (1), A (3), C (4), D (7). Đỉnh thứ ba là A vì Distance(A) = 3 nhỏ nhất sau khi thăm S và B.",
+          "kho": true,
+          "nguon": "TT Tuần 8, mục 6; slide Tuan 8-Dijkstra, slide 66"
+        },
+        {
+          "id": "c8-26",
+          "hoi": "Vì sao vét cạn mọi đường đi không phù hợp với bài toán đường đi ngắn nhất?",
+          "dap_an": [
+            "Có thể có tới $(N-1)!$ đường đi giữa hai đỉnh",
+            "Vét cạn cho kết quả sai khi trọng số dương",
+            "Vét cạn không xử lý được đồ thị vô hướng",
+            "Số đường đi luôn đúng bằng $2^N$ với N đỉnh"
+          ],
+          "giai_thich": "Slide: số đường đi có thể lên tới $(N-1)!$, ví dụ $13!\\approx6$ tỉ với N = 14, quá lớn để duyệt hết.",
+          "kho": false,
+          "nguon": "TT Tuần 8, mục 5; slide Tuan 8-Dijkstra, slide 37"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "nhom": "Bài giảng",
+      "ten": "Tuần 9 - Mạng, luồng và thuật toán Ford-Fulkerson",
+      "cau": [
+        {
+          "id": "c9-01",
+          "hoi": "Mạng là một đồ thị như thế nào?",
+          "dap_an": [
+            "Có hướng, trọng số không âm, một nguồn và một thu",
+            "Vô hướng, liên thông, không có chu trình",
+            "Có hướng, mọi đỉnh có bậc vào bằng bậc ra",
+            "Có trọng số, có thể có nhiều đỉnh nguồn"
+          ],
+          "giai_thich": "Theo định nghĩa: đồ thị có hướng có trọng số, duy nhất một nguồn S với $d^-(S)=0$, duy nhất một thu T với $d^+(T)=0$, trọng số $c:E\\to\\mathbb{R}_{\\ge0}$.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 1; slide Mth50-Tuan 9, trang 1"
+        },
+        {
+          "id": "c9-02",
+          "hoi": "Trong mạng, đỉnh nguồn S thỏa điều kiện gì?",
+          "dap_an": [
+            "$d^-(S)=0$: không có cung đi vào",
+            "$d^+(S)=0$: không có cung đi ra",
+            "S kề với mọi đỉnh",
+            "S có bậc lớn nhất"
+          ],
+          "giai_thich": "Nguồn không có cung đi vào, $d^-(S)=0$. Không có cung đi ra ($d^+=0$) là đỉnh thu T.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 1; slide Mth50-Tuan 9, trang 1"
+        },
+        {
+          "id": "c9-03",
+          "hoi": "Ký hiệu $\\mathrm{In}(A)$ trong bài là tập nào?",
+          "dap_an": [
+            "$\\{B\\in V:(B,A)\\in E\\}$",
+            "$\\{B\\in V:(A,B)\\in E\\}$",
+            "Tập cạnh đi ra từ A",
+            "Tập đỉnh không kề A"
+          ],
+          "giai_thich": "$\\mathrm{In}(A)$ gồm các đỉnh có cung đi vào A. Tập $\\{B:(A,B)\\in E\\}$ là $\\mathrm{Out}(A)$.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 1; slide Mth50-Tuan 9, trang 1"
+        },
+        {
+          "id": "c9-04",
+          "hoi": "Hàm $f:E\\to\\mathbb{R}_{\\ge0}$ là một luồng khi thỏa những điều kiện nào?",
+          "dap_an": [
+            "$f\\le c$ mọi cạnh; vào bằng ra ở đỉnh khác S, T",
+            "$f(e)=c(e)$ trên mọi cạnh của mạng đã cho",
+            "Vào bằng ra tại mọi đỉnh, kể cả hai đỉnh S và T",
+            "$f(e)\\ge c(e)$ trên mọi cạnh của mạng đã cho"
+          ],
+          "giai_thich": "Hai điều kiện của luồng: không vượt thông lượng và bảo toàn tại các đỉnh trung gian. Tại S và T không cần vào bằng ra.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 2; slide Mth50-Tuan 9, trang 2"
+        },
+        {
+          "id": "c9-05",
+          "hoi": "Hàm hằng $f(e)=0$ với mọi cạnh có phải là một luồng không?",
+          "dap_an": [
+            "Có, vì $0\\le c(e)$ và mọi đỉnh vào = ra = 0",
+            "Không, vì giá trị luồng phải dương",
+            "Không, vì luồng không đi tới đỉnh thu",
+            "Chỉ là luồng khi mạng không có chu trình"
+          ],
+          "giai_thich": "Thông lượng không âm nên $0\\le c(e)$, và tại mọi đỉnh tổng vào bằng tổng ra bằng 0. Đây cũng là luồng khởi tạo thường dùng cho Ford–Fulkerson.",
+          "kho": false,
+          "nguon": "TT Tuần 9, Ví dụ 2; slide Mth50-Tuan 9, trang 2"
+        },
+        {
+          "id": "c9-06",
+          "hoi": "Giá trị của luồng $\\mathrm{val}(f)$ được định nghĩa là gì?",
+          "dap_an": [
+            "Tổng luồng đi ra từ nguồn S",
+            "Tổng luồng trên mọi cạnh của mạng",
+            "Luồng lớn nhất trên một cạnh",
+            "Tổng thông lượng các cạnh ra từ S"
+          ],
+          "giai_thich": "Mệnh đề: tổng luồng ra khỏi S bằng tổng luồng vào T; giá trị chung đó là $\\mathrm{val}(f)$. Tổng thông lượng ra từ S là giá trị lát cắt $\\{S\\}$.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 2; slide Mth50-Tuan 9, trang 2"
+        },
+        {
+          "id": "c9-07",
+          "hoi": "Với lát cắt $P|\\bar P$, tập $E(P|\\bar P)$ gồm những cạnh nào?",
+          "dap_an": [
+            "Các cung đi từ P sang $\\bar P$",
+            "Các cung nối P và $\\bar P$ theo cả hai chiều",
+            "Các cung có cả hai đầu nằm trong P",
+            "Các cung đi từ $\\bar P$ sang P"
+          ],
+          "giai_thich": "Định nghĩa chỉ lấy $(A,B)$ với $A\\in P$, $B\\in\\bar P$; cung ngược chiều không tính vào giá trị lát cắt.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 3; slide Mth50-Tuan 9, trang 3"
+        },
+        {
+          "id": "c9-08",
+          "hoi": "Lát cắt $P|\\bar P$ được gọi là lát cắt S-T khi nào?",
+          "dap_an": [
+            "$S\\in P$ và $T\\in\\bar P$",
+            "$S\\in\\bar P$ và $T\\in P$",
+            "P chỉ gồm đúng S",
+            "$|P|=|\\bar P|$"
+          ],
+          "giai_thich": "Lát cắt S-T là lát cắt có nguồn ở phía P và thu ở phía $\\bar P$.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 3; slide Mth50-Tuan 9, trang 4"
+        },
+        {
+          "id": "c9-09",
+          "hoi": "Định lý 1 nói gì về luồng f và lát cắt S-T $P|\\bar P$?",
+          "dap_an": [
+            "$\\mathrm{val}(f)\\le\\mathrm{val}(P|\\bar P)$",
+            "$\\mathrm{val}(f)\\ge\\mathrm{val}(P|\\bar P)$",
+            "$\\mathrm{val}(f)=\\mathrm{val}(P|\\bar P)$ với mọi f",
+            "Không có quan hệ giữa hai giá trị"
+          ],
+          "giai_thich": "Mọi lát cắt S-T là một chặn trên của giá trị mọi luồng. Dấu bằng chỉ xảy ra ở luồng cực đại và lát cắt nhỏ nhất.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 3; slide Mth50-Tuan 9, trang 4"
+        },
+        {
+          "id": "c9-10",
+          "hoi": "Nếu có luồng $f_0$ và lát cắt S-T $P_0|\\bar P_0$ với $\\mathrm{val}(f_0)=\\mathrm{val}(P_0|\\bar P_0)$ thì sao?",
+          "dap_an": [
+            "$f_0$ cực đại, $P_0|\\bar P_0$ nhỏ nhất",
+            "$f_0$ bằng 0 trên mọi cạnh của mạng",
+            "Mạng không có đường đi nào từ S đến T",
+            "$P_0|\\bar P_0$ là lát cắt S-T lớn nhất"
+          ],
+          "giai_thich": "Đây là hệ quả của định lý 1: giá trị luồng không vượt giá trị lát cắt, nên khi bằng nhau thì cả hai đạt cực trị.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 3; slide Mth50-Tuan 9, trang 4–5"
+        },
+        {
+          "id": "c9-11",
+          "hoi": "Trong đồ thị thặng dư $G_f$, cạnh $e=(A,B)$ của mạng sinh ra những cạnh nào?",
+          "dap_an": [
+            "Thuận (A,B) nặng $c-f$, nghịch (B,A) nặng $f$",
+            "Thuận (A,B) nặng $f$, nghịch (B,A) nặng $c-f$",
+            "Chỉ có cạnh thuận (A,B) nặng $c(e)$",
+            "Thuận và nghịch cùng nặng $c(e)$"
+          ],
+          "giai_thich": "Cạnh thuận là phần còn dư có thể đẩy thêm, cạnh nghịch là phần luồng có thể thu hồi. Cạnh trọng số 0 bị xóa.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 4; slide Mth50-Tuan 9, trang 6"
+        },
+        {
+          "id": "c9-12",
+          "hoi": "Giá trị của đường tăng luồng p trong $G_f$ là gì?",
+          "dap_an": [
+            "Trọng số nhỏ nhất của một cạnh trên p",
+            "Tổng trọng số các cạnh trên p",
+            "Trọng số lớn nhất trên p",
+            "Số cạnh của p"
+          ],
+          "giai_thich": "p chỉ đẩy được lượng mà cạnh hẹp nhất cho phép, nên giá trị p là trọng số nhỏ nhất trên p.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 5; slide Mth50-Tuan 9, trang 7"
+        },
+        {
+          "id": "c9-13",
+          "hoi": "Thuật toán Ford–Fulkerson dừng khi nào?",
+          "dap_an": [
+            "Khi $G_f$ không còn đường đi từ S đến T",
+            "Khi mọi cạnh có $f(e)=c(e)$",
+            "Sau đúng $|E|$ lần lặp",
+            "Khi luồng ra khỏi S bằng tổng thông lượng"
+          ],
+          "giai_thich": "Trường hợp 1 của thuật toán: không tồn tại p thì trả về f, lúc đó f là luồng cực đại. Không cần mọi cạnh đều đầy.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 5; slide Mth50-Tuan 9, trang 7"
+        },
+        {
+          "id": "c9-14",
+          "hoi": "Độ phức tạp thời gian của Ford–Fulkerson theo slide là bao nhiêu?",
+          "dap_an": [
+            "$O(|E|\\cdot\\max_f\\mathrm{val}(f))$",
+            "$O(|E|+|V|\\log|V|)$",
+            "$O(|V|^2)$",
+            "$O(2^{|E|})$"
+          ],
+          "giai_thich": "Mỗi lần tăng luồng thêm ít nhất 1 (thông lượng nguyên) và mỗi lần tốn $O(|E|)$, nên tổng $O(|E|\\cdot\\max\\mathrm{val}(f))$. $O(|E|+|V|\\log|V|)$ là của Dijkstra.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 5; slide Mth50-Tuan 9, trang 7"
+        },
+        {
+          "id": "c9-15",
+          "hoi": "Ford–Fulkerson chắc chắn dừng sau hữu hạn bước khi nào?",
+          "dap_an": [
+            "Thông lượng nguyên dương, luồng khởi tạo nguyên",
+            "Mạng không có chu trình có hướng nào",
+            "Mạng có ít hơn 100 cạnh và 100 đỉnh",
+            "Luôn dừng với mọi thông lượng là số thực"
+          ],
+          "giai_thich": "Định lý ở slide: thông lượng nguyên dương và luồng khởi tạo nguyên thì mỗi lần tăng ít nhất 1, giá trị bị chặn trên nên dừng.",
+          "kho": false,
+          "nguon": "TT Tuần 9, mục 5; slide Mth50-Tuan 9, trang 7"
+        },
+        {
+          "id": "c9-16",
+          "hoi": "Với lát cắt $P=\\{A,C\\}$ của mạng ví dụ 1 (A→B 5, A→C 5, B→D 6, B→E 3, C→D 3, C→E 1, D→Z 6, E→Z 6; nguồn A, thu Z), giá trị lát cắt là bao nhiêu?",
+          "dap_an": [
+            "9",
+            "7",
+            "10",
+            "14"
+          ],
+          "giai_thich": "Cung từ P sang ngoài: A→B (5), C→D (3), C→E (1), tổng 9. Cung A→C nằm trong P nên không tính.",
+          "kho": true,
+          "nguon": "TT Tuần 9, Ví dụ 3; slide Mth50-Tuan 9, trang 3"
+        },
+        {
+          "id": "c9-17",
+          "hoi": "Với lát cắt $P=\\{A,B\\}$ của mạng ví dụ 1 (A→B 5, A→C 5, B→D 6, B→E 3, C→D 3, C→E 1, D→Z 6, E→Z 6; nguồn A, thu Z), giá trị lát cắt là bao nhiêu?",
+          "dap_an": [
+            "14",
+            "9",
+            "11",
+            "17"
+          ],
+          "giai_thich": "Cung từ P sang ngoài: A→C (5), B→D (6), B→E (3), tổng 14. Số 11 là quên cung A→C; số 17 là cộng thêm cung A→B nằm trong P. Đã tính lại bằng code.",
+          "kho": true,
+          "nguon": "TT Tuần 9, mục 3; slide Mth50-Tuan 9, trang 3"
+        },
+        {
+          "id": "c9-18",
+          "hoi": "Luồng cực đại của mạng ví dụ 1 (A→B 5, A→C 5, B→D 6, B→E 3, C→D 3, C→E 1, D→Z 6, E→Z 6; nguồn A, thu Z) có giá trị bao nhiêu?",
+          "dap_an": [
+            "9",
+            "10",
+            "12",
+            "7"
+          ],
+          "giai_thich": "Lát cắt $\\{A,C\\}$ có giá trị 9 và Ford–Fulkerson tìm được luồng giá trị 9, nên cực đại là 9. Số 10 là tổng ra từ A nhưng C chỉ chuyển tiếp được 4; số 7 là luồng ban đầu.",
+          "kho": true,
+          "nguon": "TT Tuần 9, Ví dụ 4; slide Mth50-Tuan 9, trang 5–6"
+        },
+        {
+          "id": "c9-19",
+          "hoi": "Cạnh B→D có thông lượng 6 và đang có luồng 5. Trong đồ thị thặng dư, cạnh thuận B→D và cạnh nghịch D→B có trọng số bao nhiêu?",
+          "dap_an": [
+            "1 và 5",
+            "5 và 1",
+            "6 và 5",
+            "1 và 6"
+          ],
+          "giai_thich": "Cạnh thuận có $c-f=6-5=1$, cạnh nghịch có $f=5$. Đảo ngược hai số là nhầm vai trò cạnh thuận và nghịch.",
+          "kho": true,
+          "nguon": "TT Tuần 9, mục 4; slide Mth50-Tuan 9, trang 5–6"
+        },
+        {
+          "id": "c9-20",
+          "hoi": "Ở ví dụ 4, đường tăng luồng A→C→D→B→E→Z có giá trị 2 và đi qua cạnh nghịch D→B. Luồng trên cạnh B→D thay đổi thế nào (ban đầu bằng 5)?",
+          "dap_an": [
+            "Giảm từ 5 xuống 3",
+            "Tăng từ 5 lên 7",
+            "Giữ nguyên 5",
+            "Giảm từ 5 xuống 0"
+          ],
+          "giai_thich": "Đi qua cạnh nghịch thì $f'(e)=f(e)-p(\\bar e)=5-2=3$. Tăng lên 7 là nhầm thành cạnh thuận và còn vượt thông lượng 6.",
+          "kho": true,
+          "nguon": "TT Tuần 9, Ví dụ 4; slide Mth50-Tuan 9, trang 6"
+        },
+        {
+          "id": "c9-21",
+          "hoi": "Ví dụ 3 có $P'=\\{C,D\\}$ với $\\mathrm{val}(P'|\\bar P')=7$. Vì sao không dùng lát cắt này để chặn trên giá trị luồng?",
+          "dap_an": [
+            "A không thuộc P' nên không phải lát cắt S-T",
+            "Giá trị 7 nhỏ hơn giá trị của mọi luồng",
+            "P' có ít hơn ba đỉnh nên không hợp lệ",
+            "Cung C→E đang có luồng bằng 0 nên bị bỏ"
+          ],
+          "giai_thich": "Định lý 1 chỉ áp dụng cho lát cắt S-T, cần $S\\in P$ và $T\\in\\bar P$. Ở đây $A\\notin P'$.",
+          "kho": true,
+          "nguon": "TT Tuần 9, Ví dụ 3; slide Mth50-Tuan 9, trang 3–4"
+        },
+        {
+          "id": "c9-22",
+          "hoi": "Mạng nhỏ: S→A 3, S→B 2, A→B 1, A→T 2, B→T 3. Luồng cực đại từ S đến T là bao nhiêu?",
+          "dap_an": [
+            "5",
+            "4",
+            "6",
+            "3"
+          ],
+          "giai_thich": "Đẩy S→A→T 2, S→A→B→T 1, S→B→T 2, tổng 5. Lát cắt $\\{S\\}$ có giá trị $3+2=5$ nên không thể hơn. Đã chạy lại bằng code.",
+          "kho": true,
+          "nguon": "TT Tuần 9, mục 5 (bài tự soạn); slide Mth50-Tuan 9, trang 7"
+        },
+        {
+          "id": "c9-23",
+          "hoi": "Luồng ví dụ 2 trên mạng ví dụ 1 có f(A,B) = 5, f(A,C) = 2. Giá trị luồng là bao nhiêu?",
+          "dap_an": [
+            "7",
+            "10",
+            "5",
+            "12"
+          ],
+          "giai_thich": "$\\mathrm{val}(f)=f(A,B)+f(A,C)=5+2=7$, bằng tổng vào Z là $6+1=7$. Số 10 là tổng thông lượng ra từ A.",
+          "kho": false,
+          "nguon": "TT Tuần 9, Ví dụ 2; slide Mth50-Tuan 9, trang 2"
+        },
+        {
+          "id": "c9-24",
+          "hoi": "Khi Ford–Fulkerson dừng, lấy P gồm S và mọi đỉnh đi được từ S trong $G_f$. Khi đó điều gì đúng?",
+          "dap_an": [
+            "Giá trị lát cắt bằng $\\mathrm{val}(f)$, nhỏ nhất",
+            "Giá trị lát cắt bằng 0 vì hết đường tăng",
+            "P chứa cả T và mọi đỉnh của mạng",
+            "Giá trị lát cắt lớn hơn mọi lát cắt khác"
+          ],
+          "giai_thich": "Ghi chú của slide: khi không còn đường tăng, lát cắt tạo bởi các đỉnh đi được từ S có giá trị đúng bằng giá trị luồng, tức là lát cắt nhỏ nhất. T không đi được nên không thuộc P.",
+          "kho": true,
+          "nguon": "TT Tuần 9, mục 5; slide Mth50-Tuan 9, trang 7"
         }
       ]
     }

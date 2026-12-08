@@ -196,6 +196,24 @@
           "loai": "Tóm tắt",
           "chuong": "c6",
           "file": "tai-lieu/toan-hoc-to-hop/tt-tuan-06-gioi-thieu-ve-do-thi.pdf"
+        },
+        {
+          "ten": "Tuần 7 - Biểu diễn đồ thị bằng ma trận kề, định lý Ore",
+          "loai": "Tóm tắt",
+          "chuong": "c7",
+          "file": "tai-lieu/toan-hoc-to-hop/tt-tuan-07-bieu-dien-do-thi-bang-ma-tran-ke-dinh-ly-ore.pdf"
+        },
+        {
+          "ten": "Tuần 8 - Cây, BFS, DFS và thuật toán Dijkstra",
+          "loai": "Tóm tắt",
+          "chuong": "c8",
+          "file": "tai-lieu/toan-hoc-to-hop/tt-tuan-08-cay-bfs-dfs-va-thuat-toan-dijkstra.pdf"
+        },
+        {
+          "ten": "Tuần 9 - Mạng, luồng và thuật toán Ford-Fulkerson",
+          "loai": "Tóm tắt",
+          "chuong": "c9",
+          "file": "tai-lieu/toan-hoc-to-hop/tt-tuan-09-mang-luong-va-thuat-toan-ford-fulkerson.pdf"
         }
       ]
     },

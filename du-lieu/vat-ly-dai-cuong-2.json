@@ -1,7 +1,7 @@
 {
   "mon": "Vật lý đại cương 2",
   "ma_mon": "vat-ly-dai-cuong-2",
-  "phien_ban": 2,
+  "phien_ban": 3,
   "chuong": [
     {
       "id": "c1",
@@ -1516,6 +1516,403 @@
           "giai_thich": "$p_m = IS = 2 \\cdot 0{,}05 \\cdot 0{,}04 = 4 \\cdot 10^{-3}\\ \\mathrm{A \\cdot m^2}$; $M = p_m B\\sin\\alpha = 4 \\cdot 10^{-3} \\cdot 0{,}1 \\cdot 0{,}5 = 2 \\cdot 10^{-4}\\ \\mathrm{N \\cdot m}$. Dùng $\\cos$ cho $3{,}46 \\cdot 10^{-4}$; bỏ $\\sin\\alpha$ cho $4 \\cdot 10^{-4}$. (Ví dụ do bản tóm tắt tự đặt.)",
           "kho": false,
           "nguon": "TT Chương 3, mục 8; slide Chương 3 (file chương 4 – từ trường tĩnh), trang 45–47"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "nhom": "Bài giảng",
+      "ten": "Chương 4 - Cảm ứng điện từ",
+      "cau": [
+        {
+          "id": "c4-01",
+          "hoi": "Từ thông $\\Phi$ qua một mạch có đơn vị trong hệ SI là gì?",
+          "dap_an": [
+            "Weber ($\\mathrm{Wb}$), với $1\\ \\mathrm{Wb} = 1\\ \\mathrm{T \\cdot m^2}$",
+            "Tesla ($\\mathrm{T}$), với $1\\ \\mathrm{T} = 1\\ \\mathrm{Wb \\cdot m^2}$",
+            "Henry ($\\mathrm{H}$), với $1\\ \\mathrm{H} = 1\\ \\mathrm{T \\cdot m^2}$",
+            "Vôn ($\\mathrm{V}$), với $1\\ \\mathrm{V} = 1\\ \\mathrm{T \\cdot m^2}$"
+          ],
+          "giai_thich": "$\\Phi = BS\\cos\\alpha$ nên đơn vị là $\\mathrm{T \\cdot m^2}$, gọi là weber. Tesla là đơn vị của $B$, henry của hệ số tự cảm, vôn của suất điện động ($1\\ \\mathrm{V} = 1\\ \\mathrm{Wb/s}$).",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.1; slide Chương 4, trang 6"
+        },
+        {
+          "id": "c4-02",
+          "hoi": "Phát biểu nào đúng với định luật Lenz?",
+          "dap_an": [
+            "Dòng cảm ứng có chiều sao cho từ trường của nó chống lại sự biến thiên của từ thông sinh ra nó",
+            "Dòng cảm ứng có chiều sao cho từ trường của nó luôn ngược chiều với từ trường ngoài",
+            "Dòng cảm ứng có chiều sao cho từ trường của nó luôn cùng chiều với từ trường ngoài",
+            "Dòng cảm ứng có chiều sao cho từ thông qua mạch tăng nhanh hơn ban đầu"
+          ],
+          "giai_thich": "Lenz: từ trường cảm ứng $\\vec{B}_c$ chống lại sự biến thiên của $\\Phi$, không phải chống lại $\\vec{B}$. Vì vậy $\\vec{B}_c$ có thể ngược hoặc cùng chiều $\\vec{B}$ tùy $\\Phi$ tăng hay giảm. Đây là ý nghĩa dấu trừ trong $\\varepsilon_c = -N\\,d\\Phi/dt$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.1; slide Chương 4, trang 8"
+        },
+        {
+          "id": "c4-03",
+          "hoi": "Kéo nam châm ra xa một vòng dây kín. Từ trường cảm ứng $\\vec{B}_c$ trong vòng dây có chiều như thế nào so với $\\vec{B}$ của nam châm?",
+          "dap_an": [
+            "Cùng chiều $\\vec{B}$, vì từ thông qua vòng đang giảm",
+            "Ngược chiều $\\vec{B}$, vì từ thông qua vòng đang giảm",
+            "Ngược chiều $\\vec{B}$, vì từ thông qua vòng đang tăng",
+            "Vuông góc với $\\vec{B}$, vì từ thông không đổi"
+          ],
+          "giai_thich": "Nam châm ra xa thì $B$ qua vòng giảm, $\\Phi$ giảm. Theo Lenz, $\\vec{B}_c$ cùng chiều $\\vec{B}$ để bù lại phần từ thông bị giảm. Đưa nam châm lại gần thì ngược lại.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.1, ví dụ 4.1; slide Chương 4, trang 8–9"
+        },
+        {
+          "id": "c4-04",
+          "hoi": "Một khung dây phẳng diện tích $S$ đặt trong từ trường đều $B$ sao cho các đường sức song song với mặt phẳng khung. Từ thông qua khung bằng bao nhiêu?",
+          "dap_an": [
+            "$\\Phi = 0$",
+            "$\\Phi = BS$",
+            "$\\Phi = BS/2$",
+            "$\\Phi = -BS$"
+          ],
+          "giai_thich": "Trong $\\Phi = BS\\cos\\alpha$, $\\alpha$ là góc giữa $\\vec{B}$ và pháp tuyến $\\vec{n}$. $\\vec{B}$ song song mặt phẳng khung thì vuông góc với pháp tuyến, $\\alpha = 90^\\circ$, nên $\\Phi = 0$. $\\Phi = BS$ là khi $\\vec{B}$ vuông góc mặt khung.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.1 (chú ý góc); slide Chương 4, trang 6"
+        },
+        {
+          "id": "c4-05",
+          "hoi": "Khung tròn đường kính $20\\ \\mathrm{cm}$ gồm $200$ vòng, đặt trong từ trường đều vuông góc mặt phẳng khung, $B = 0{,}02t + 0{,}005t^2$ (SI). Độ lớn suất điện động cảm ứng lúc $t = 8\\ \\mathrm{s}$ là bao nhiêu?",
+          "dap_an": [
+            "$0{,}628\\ \\mathrm{V}$",
+            "$2{,}51\\ \\mathrm{V}$",
+            "$3{,}14 \\cdot 10^{-3}\\ \\mathrm{V}$",
+            "$0{,}377\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "$S = \\pi \\cdot 0{,}1^2 = 0{,}0314\\ \\mathrm{m^2}$, $dB/dt = 0{,}02 + 0{,}01t = 0{,}1\\ \\mathrm{T/s}$ tại $t = 8$. $|\\varepsilon| = NS\\,dB/dt = 200 \\cdot 0{,}0314 \\cdot 0{,}1 = 0{,}628\\ \\mathrm{V}$. Lấy $r = 20\\ \\mathrm{cm}$ ra $2{,}51\\ \\mathrm{V}$; quên $N$ ra $3{,}14 \\cdot 10^{-3}\\ \\mathrm{V}$; đạo hàm $0{,}005t^2$ thành $0{,}005t$ ra $0{,}377\\ \\mathrm{V}$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.1, ví dụ 4.2; slide Chương 4, trang 6–7; bài tập Chương 4, câu 7"
+        },
+        {
+          "id": "c4-06",
+          "hoi": "Dây đồng tiết diện $S_0 = 1\\ \\mathrm{mm^2}$ gấp thành hình vuông diện tích $25\\ \\mathrm{cm^2}$, mặt phẳng vuông góc đường sức, $B = 0{,}01\\sin(100\\pi t)$ (T), $\\rho = 1{,}6 \\cdot 10^{-8}\\ \\Omega\\cdot\\mathrm{m}$. Cường độ dòng cảm ứng cực đại là bao nhiêu?",
+          "dap_an": [
+            "$2{,}45\\ \\mathrm{A}$",
+            "$9{,}82\\ \\mathrm{A}$",
+            "$1{,}74\\ \\mathrm{A}$",
+            "$7{,}81 \\cdot 10^{-3}\\ \\mathrm{A}$"
+          ],
+          "giai_thich": "$\\varepsilon_0 = 0{,}01 \\cdot 25 \\cdot 10^{-4} \\cdot 100\\pi = 7{,}85 \\cdot 10^{-3}\\ \\mathrm{V}$. Chu vi $\\ell = 4 \\cdot 0{,}05 = 0{,}2\\ \\mathrm{m}$, $R = \\rho\\ell/S_0 = 3{,}2 \\cdot 10^{-3}\\ \\Omega$, $I_0 = \\varepsilon_0/R \\approx 2{,}45\\ \\mathrm{A}$. Lấy chiều dài bằng một cạnh ra $9{,}82\\ \\mathrm{A}$; chia $\\sqrt{2}$ là giá trị hiệu dụng $1{,}74\\ \\mathrm{A}$; quên nhân $100\\pi$ khi đạo hàm ra $7{,}81 \\cdot 10^{-3}\\ \\mathrm{A}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.1, ví dụ 4.3; slide Chương 4, trang 6–7; bài tập Chương 4, câu 12"
+        },
+        {
+          "id": "c4-07",
+          "hoi": "Cuộn dây $50$ vòng, diện tích mỗi vòng $0{,}01\\ \\mathrm{m^2}$, đặt trong từ trường đều có đường sức hợp với mặt phẳng vòng dây góc $30^\\circ$. $B$ tăng đều từ $0$ đến $0{,}5\\ \\mathrm{T}$ trong $0{,}1\\ \\mathrm{s}$. Độ lớn suất điện động cảm ứng là bao nhiêu?",
+          "dap_an": [
+            "$1{,}25\\ \\mathrm{V}$",
+            "$2{,}17\\ \\mathrm{V}$",
+            "$2{,}5\\ \\mathrm{V}$",
+            "$0{,}025\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "Góc với mặt phẳng $30^\\circ$ thì góc với pháp tuyến $\\alpha = 60^\\circ$: $|\\varepsilon| = NS\\cos 60^\\circ\\,\\Delta B/\\Delta t = 50 \\cdot 0{,}01 \\cdot 0{,}5 \\cdot 0{,}5/0{,}1 = 1{,}25\\ \\mathrm{V}$. Dùng $\\cos 30^\\circ$ ra $2{,}17\\ \\mathrm{V}$; bỏ qua góc ra $2{,}5\\ \\mathrm{V}$; quên $N$ ra $0{,}025\\ \\mathrm{V}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.1 (chú ý góc); slide Chương 4, trang 6–7"
+        },
+        {
+          "id": "c4-08",
+          "hoi": "Thanh $AB$ dài $50\\ \\mathrm{cm}$ chuyển động vuông góc đường sức của từ trường đều $B = 1\\ \\mathrm{T}$ với $v = 2\\ \\mathrm{m/s}$, luôn tiếp xúc khung dây có điện trở không đáng kể. Điện trở thanh $5\\ \\Omega$. Cường độ dòng cảm ứng là bao nhiêu?",
+          "dap_an": [
+            "$0{,}2\\ \\mathrm{A}$",
+            "$20\\ \\mathrm{A}$",
+            "$5\\ \\mathrm{A}$",
+            "$1\\ \\mathrm{A}$"
+          ],
+          "giai_thich": "$\\varepsilon = B\\ell v = 1 \\cdot 0{,}5 \\cdot 2 = 1\\ \\mathrm{V}$, $I = \\varepsilon/R = 0{,}2\\ \\mathrm{A}$. Để $\\ell = 50$ (cm) ra $20\\ \\mathrm{A}$; lấy $R/\\varepsilon$ ra $5\\ \\mathrm{A}$; $1\\ \\mathrm{A}$ là quên chia điện trở.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.4; slide Chương 4, trang 17; bài tập Chương 4, câu 10"
+        },
+        {
+          "id": "c4-09",
+          "hoi": "Thanh dẫn trượt trên hai ray nối với điện trở $R$ trong từ trường đều. Lực từ tác dụng lên thanh do dòng cảm ứng có đặc điểm gì?",
+          "dap_an": [
+            "Luôn cản chuyển động của thanh, độ lớn $B^2\\ell^2 v/R$",
+            "Luôn cùng chiều vận tốc, làm thanh chạy nhanh dần",
+            "Luôn vuông góc với vận tốc, không sinh công",
+            "Bằng không vì dòng cảm ứng chạy dọc theo thanh"
+          ],
+          "giai_thich": "Theo Lenz, lực $F = BI\\ell = B^2\\ell^2 v/R$ chống lại chuyển động. Muốn thanh chạy đều phải kéo bằng lực đúng bằng $F$, công suất kéo $Fv$ chuyển hết thành nhiệt $I^2R$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.2; slide Chương 4, trang 17"
+        },
+        {
+          "id": "c4-10",
+          "hoi": "Thanh dài $\\ell = 1{,}2\\ \\mathrm{m}$ trượt trên hai ray nối với $R = 6\\ \\Omega$, trong từ trường đều $B = 2{,}5\\ \\mathrm{T}$ vuông góc mặt phẳng ray. Lực kéo cần thiết để thanh chuyển động đều với $v = 2\\ \\mathrm{m/s}$ là bao nhiêu?",
+          "dap_an": [
+            "$3\\ \\mathrm{N}$",
+            "$18\\ \\mathrm{N}$",
+            "$1{,}5\\ \\mathrm{N}$",
+            "$6\\ \\mathrm{N}$"
+          ],
+          "giai_thich": "$\\varepsilon = B\\ell v = 6\\ \\mathrm{V}$, $I = 1\\ \\mathrm{A}$, $F = BI\\ell = 2{,}5 \\cdot 1 \\cdot 1{,}2 = 3\\ \\mathrm{N}$. Quên chia $R$ trong $B^2\\ell^2v/R$ ra $18\\ \\mathrm{N}$; dùng $I = 0{,}5\\ \\mathrm{A}$ của câu khác ra $1{,}5\\ \\mathrm{N}$; $6$ là giá trị suất điện động chứ không phải lực.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.5; slide Chương 4, trang 17; bài tập Chương 4, câu 15"
+        },
+        {
+          "id": "c4-11",
+          "hoi": "Cũng thanh trên ($\\ell = 1{,}2\\ \\mathrm{m}$, $R = 6\\ \\Omega$, $B = 2{,}5\\ \\mathrm{T}$, $v = 2\\ \\mathrm{m/s}$). Công suất tỏa nhiệt trên $R$ là bao nhiêu?",
+          "dap_an": [
+            "$6\\ \\mathrm{W}$",
+            "$36\\ \\mathrm{W}$",
+            "$1{,}5\\ \\mathrm{W}$",
+            "$3\\ \\mathrm{W}$"
+          ],
+          "giai_thich": "$I = 1\\ \\mathrm{A}$ nên $P = I^2R = 6\\ \\mathrm{W}$, khớp với $Fv = 3 \\cdot 2$. $36$ là $\\varepsilon^2$ quên chia $R$; $1{,}5\\ \\mathrm{W}$ dùng nhầm $I = 0{,}5\\ \\mathrm{A}$; $3\\ \\mathrm{W}$ là $F$ nhân $v = 1\\ \\mathrm{m/s}$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.5; slide Chương 4, trang 17; bài tập Chương 4, câu 15"
+        },
+        {
+          "id": "c4-12",
+          "hoi": "Thanh kim loại dài $1\\ \\mathrm{m}$ quay đều quanh một đầu với $2$ vòng/s trong từ trường đều $B = 0{,}1\\ \\mathrm{T}$ vuông góc mặt phẳng quay. Hiệu điện thế giữa hai đầu thanh là bao nhiêu?",
+          "dap_an": [
+            "$0{,}628\\ \\mathrm{V}$",
+            "$1{,}26\\ \\mathrm{V}$",
+            "$0{,}1\\ \\mathrm{V}$",
+            "$0{,}314\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "$\\omega = 2\\pi n = 4\\pi\\ \\mathrm{rad/s}$, $U = \\tfrac12 B\\omega\\ell^2 = 0{,}5 \\cdot 0{,}1 \\cdot 4\\pi \\approx 0{,}628\\ \\mathrm{V}$. Quên $\\tfrac12$ (dùng $B\\ell v$ với $v$ ở đầu thanh) ra $1{,}26\\ \\mathrm{V}$; lấy $\\omega = n$ ra $0{,}1\\ \\mathrm{V}$; quên nhân số vòng/s ra $0{,}314\\ \\mathrm{V}$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.6; slide Chương 4, trang 17–19; bài tập Chương 4, câu 4"
+        },
+        {
+          "id": "c4-13",
+          "hoi": "Vì sao với thanh quay quanh một đầu không dùng trực tiếp $\\varepsilon = B\\ell v$?",
+          "dap_an": [
+            "Mỗi điểm trên thanh có vận tốc $v = \\omega r$ khác nhau",
+            "Thanh quay thì từ thông qua thanh luôn bằng không nên $\\varepsilon = 0$",
+            "Lực Lorentz không tác dụng lên các electron khi thanh đang quay",
+            "Công thức $B\\ell v$ chỉ đúng khi thanh có điện trở bằng không"
+          ],
+          "giai_thich": "$v$ tăng tuyến tính theo khoảng cách tới trục, nên chia thanh thành đoạn $dr$: $d\\varepsilon = B\\omega r\\,dr$, tích phân từ $0$ đến $\\ell$ được $\\tfrac12 B\\omega\\ell^2$, tức bằng $B\\ell v$ với $v$ lấy ở trung điểm.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.2; slide Chương 4, trang 17–19"
+        },
+        {
+          "id": "c4-14",
+          "hoi": "Khung $100$ vòng, diện tích $300\\ \\mathrm{cm^2}$, quay đều trong từ trường $B = 0{,}2\\ \\mathrm{T}$ quanh trục vuông góc $\\vec{B}$; cứ $0{,}5\\ \\mathrm{s}$ pháp tuyến quét được góc $90^\\circ$. Suất điện động cực đại là bao nhiêu?",
+          "dap_an": [
+            "$1{,}88\\ \\mathrm{V}$",
+            "$1{,}2\\ \\mathrm{V}$",
+            "$7{,}54\\ \\mathrm{V}$",
+            "$1{,}88 \\cdot 10^{-2}\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "$\\omega = (\\pi/2)/0{,}5 = \\pi\\ \\mathrm{rad/s}$, $\\varepsilon_0 = NBS\\omega = 100 \\cdot 0{,}2 \\cdot 0{,}03 \\cdot \\pi \\approx 1{,}88\\ \\mathrm{V}$. $1{,}2\\ \\mathrm{V}$ là $\\Delta\\Phi/\\Delta t$ (giá trị trung bình, không phải cực đại); coi $0{,}5\\ \\mathrm{s}$ là chu kỳ ra $7{,}54\\ \\mathrm{V}$; quên $N$ ra $1{,}88 \\cdot 10^{-2}\\ \\mathrm{V}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.7; slide Chương 4, trang 13, 20; bài tập Chương 4, câu 9"
+        },
+        {
+          "id": "c4-15",
+          "hoi": "Khung dây quay đều trong từ trường đều (máy phát điện xoay chiều). Suất điện động cảm ứng đạt cực đại khi nào?",
+          "dap_an": [
+            "Khi mặt phẳng khung song song với $\\vec{B}$, lúc từ thông qua khung bằng không",
+            "Khi mặt phẳng khung vuông góc với $\\vec{B}$, lúc từ thông qua khung cực đại",
+            "Khi pháp tuyến khung hợp với $\\vec{B}$ góc $45^\\circ$",
+            "Suất điện động không đổi theo thời gian vì khung quay đều"
+          ],
+          "giai_thich": "$\\Phi = NBS\\cos\\omega t$ thì $\\varepsilon = NBS\\omega\\sin\\omega t$, lớn nhất khi $\\cos\\omega t = 0$: từ thông bằng không nhưng biến thiên nhanh nhất. Lúc từ thông cực đại thì $\\varepsilon = 0$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.2; slide Chương 4, trang 13, 20"
+        },
+        {
+          "id": "c4-16",
+          "hoi": "Ống dây dài $50\\ \\mathrm{cm}$, tiết diện $5\\ \\mathrm{cm^2}$, quấn $5000$ vòng, lõi không khí. Hệ số tự cảm của ống là bao nhiêu?",
+          "dap_an": [
+            "$3{,}14 \\cdot 10^{-2}\\ \\mathrm{H}$",
+            "$6{,}28 \\cdot 10^{-6}\\ \\mathrm{H}$",
+            "$314\\ \\mathrm{H}$",
+            "$3{,}14 \\cdot 10^{-4}\\ \\mathrm{H}$"
+          ],
+          "giai_thich": "$L = \\mu_0 N^2S/\\ell = 4\\pi \\cdot 10^{-7} \\cdot 5000^2 \\cdot 5 \\cdot 10^{-4}/0{,}5 \\approx 3{,}14 \\cdot 10^{-2}\\ \\mathrm{H}$. Dùng $N$ thay $N^2$ ra $6{,}28 \\cdot 10^{-6}\\ \\mathrm{H}$; để $S$ bằng $\\mathrm{cm^2}$ ra $314\\ \\mathrm{H}$; để $\\ell$ bằng cm ra $3{,}14 \\cdot 10^{-4}\\ \\mathrm{H}$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.3, ví dụ 4.8; slide Chương 4, trang 9–10; bài tập Chương 4, câu 6"
+        },
+        {
+          "id": "c4-17",
+          "hoi": "Ống dây có $N$ vòng, chiều dài $\\ell$ và tiết diện $S$ không đổi. Nếu quấn số vòng gấp đôi thì hệ số tự cảm thay đổi thế nào?",
+          "dap_an": [
+            "Tăng $4$ lần",
+            "Tăng $2$ lần",
+            "Không đổi",
+            "Giảm $2$ lần"
+          ],
+          "giai_thich": "$L = \\mu_0 N^2 S/\\ell$ tỉ lệ với $N^2$: $B$ trong ống tăng theo $N$ và từ thông tổng $N\\Phi$ lại nhân thêm $N$, nên gấp đôi $N$ thì $L$ tăng $4$ lần.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.3; slide Chương 4, trang 10"
+        },
+        {
+          "id": "c4-18",
+          "hoi": "Khi ngắt mạch chứa cuộn cảm, dòng điện tự cảm trong cuộn có chiều thế nào so với dòng điện chính trước khi ngắt?",
+          "dap_an": [
+            "Cùng chiều, để chống lại sự giảm của dòng điện",
+            "Ngược chiều, để chống lại sự giảm của dòng điện",
+            "Ngược chiều, vì suất điện động tự cảm luôn âm",
+            "Không có dòng tự cảm vì mạch đã hở"
+          ],
+          "giai_thich": "Ngắt mạch thì $I$ giảm, $\\varepsilon_{tc} = -L\\,dI/dt > 0$ nên dòng tự cảm cùng chiều dòng chính, cố duy trì dòng. Khi đóng mạch ($I$ tăng) thì dòng tự cảm ngược chiều.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.3; slide Chương 4, trang 9"
+        },
+        {
+          "id": "c4-19",
+          "hoi": "Ống dây $N_1 = 500$ vòng, dài $75\\ \\mathrm{cm}$, bán kính $3{,}10\\ \\mathrm{cm}$; quấn quanh nó cuộn $N_2 = 10$ vòng. Dòng trong ống thay đổi với tốc độ $200\\ \\mathrm{A/s}$. Độ lớn suất điện động hỗ cảm trong cuộn $N_2$ là bao nhiêu?",
+          "dap_an": [
+            "$5{,}06 \\cdot 10^{-3}\\ \\mathrm{V}$",
+            "$1{,}26 \\cdot 10^{-3}\\ \\mathrm{V}$",
+            "$5{,}06 \\cdot 10^{-4}\\ \\mathrm{V}$",
+            "$5{,}06 \\cdot 10^{-5}\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "$S_1 = \\pi \\cdot 0{,}031^2$, $M = \\mu_0 N_1N_2S_1/\\ell_1 \\approx 2{,}53 \\cdot 10^{-5}\\ \\mathrm{H}$, $|\\varepsilon| = M \\cdot 200 \\approx 5{,}06 \\cdot 10^{-3}\\ \\mathrm{V}$. Coi $3{,}10\\ \\mathrm{cm}$ là đường kính ra $1{,}26 \\cdot 10^{-3}\\ \\mathrm{V}$; quên $N_2$ ra $5{,}06 \\cdot 10^{-4}\\ \\mathrm{V}$; để $\\ell = 75$ (cm) ra $5{,}06 \\cdot 10^{-5}\\ \\mathrm{V}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.3, ví dụ 4.9 (OpenStax 14.1, ngoài slide); slide Chương 4, trang 11–12"
+        },
+        {
+          "id": "c4-20",
+          "hoi": "Hai mạch $C_1$, $C_2$ đặt gần nhau. Giữa hệ số hỗ cảm $M_{12}$ (từ thông qua $C_2$ do dòng $I_1$) và $M_{21}$ có quan hệ gì?",
+          "dap_an": [
+            "$M_{12} = M_{21}$, không phụ thuộc cường độ dòng điện",
+            "$M_{12} = M_{21}$ chỉ khi hai mạch có cùng số vòng",
+            "$M_{12} > M_{21}$ nếu dòng $I_1$ lớn hơn dòng $I_2$",
+            "$M_{12} = -M_{21}$ vì hai sđđ hỗ cảm ngược dấu"
+          ],
+          "giai_thich": "Hệ số hỗ cảm của hai mạch bằng nhau, $M_{12} = M_{21} = M$, và không phụ thuộc cường độ dòng điện; nó chỉ phụ thuộc hình dạng, kích thước, vị trí tương đối và môi trường.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.3; slide Chương 4, trang 11–12"
+        },
+        {
+          "id": "c4-21",
+          "hoi": "Mạch RL có $L = 8\\ \\mathrm{mH}$, $R = 4\\ \\Omega$, $\\varepsilon = 6\\ \\mathrm{V}$. Hằng số thời gian $\\tau$ của mạch là bao nhiêu?",
+          "dap_an": [
+            "$2\\ \\mathrm{ms}$",
+            "$500\\ \\mathrm{s}$",
+            "$32\\ \\mathrm{ms}$",
+            "$2\\ \\mathrm{s}$"
+          ],
+          "giai_thich": "$\\tau = L/R = 8 \\cdot 10^{-3}/4 = 2 \\cdot 10^{-3}\\ \\mathrm{s}$. $500\\ \\mathrm{s}$ là lấy nhầm $R/L$; $32\\ \\mathrm{ms}$ là $LR$; $2\\ \\mathrm{s}$ là quên đổi mH sang H.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.10; slide Chương 4, trang 25–26; bài tập Chương 4, câu 20"
+        },
+        {
+          "id": "c4-22",
+          "hoi": "Mạch RL: $L = 8\\ \\mathrm{mH}$, $R = 4\\ \\Omega$, $\\varepsilon = 6\\ \\mathrm{V}$. Cường độ dòng điện tại $t = 250\\ \\mu\\mathrm{s}$ sau khi đóng khóa là bao nhiêu?",
+          "dap_an": [
+            "$0{,}176\\ \\mathrm{A}$",
+            "$1{,}32\\ \\mathrm{A}$",
+            "$1{,}5\\ \\mathrm{A}$",
+            "$0{,}188\\ \\mathrm{A}$"
+          ],
+          "giai_thich": "$\\tau = 2\\ \\mathrm{ms}$, $t/\\tau = 0{,}125$, $i = 1{,}5(1 - e^{-0{,}125}) \\approx 0{,}176\\ \\mathrm{A}$. Dùng công thức ngắt mạch $1{,}5e^{-0{,}125}$ ra $1{,}32\\ \\mathrm{A}$; để $t$ theo μs và $\\tau$ theo ms ($t/\\tau = 125$) ra gần $1{,}5\\ \\mathrm{A}$; xấp xỉ tuyến tính $1{,}5 \\cdot 0{,}125$ ra $0{,}188\\ \\mathrm{A}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.10; slide Chương 4, trang 25–26; bài tập Chương 4, câu 20"
+        },
+        {
+          "id": "c4-23",
+          "hoi": "Mạch RL: $L = 8\\ \\mathrm{mH}$, $R = 4\\ \\Omega$, $\\varepsilon = 6\\ \\mathrm{V}$. Sau bao lâu kể từ lúc đóng khóa dòng điện đạt $80\\%$ giá trị cực đại?",
+          "dap_an": [
+            "$3{,}22\\ \\mathrm{ms}$",
+            "$0{,}446\\ \\mathrm{ms}$",
+            "$1{,}6\\ \\mathrm{ms}$",
+            "$2\\ \\mathrm{ms}$"
+          ],
+          "giai_thich": "$1 - e^{-t/\\tau} = 0{,}8$ nên $t = -\\tau\\ln 0{,}2 \\approx 3{,}22\\ \\mathrm{ms}$. Giải $e^{-t/\\tau} = 0{,}8$ ra $-\\tau\\ln 0{,}8 = 0{,}446\\ \\mathrm{ms}$; coi $i$ tăng tuyến tính ra $0{,}8\\tau = 1{,}6\\ \\mathrm{ms}$; sau $\\tau = 2\\ \\mathrm{ms}$ dòng mới đạt $63\\%$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.10; slide Chương 4, trang 25–26; bài tập Chương 4, câu 20"
+        },
+        {
+          "id": "c4-24",
+          "hoi": "Mạch RL: $L = 7\\ \\mathrm{H}$, $R = 9\\ \\Omega$, $\\varepsilon = 120\\ \\mathrm{V}$. Độ lớn suất điện động tự cảm tại $t = 0{,}2\\ \\mathrm{s}$ sau khi đóng khóa là bao nhiêu?",
+          "dap_an": [
+            "$92{,}8\\ \\mathrm{V}$",
+            "$27{,}2\\ \\mathrm{V}$",
+            "$102{,}7\\ \\mathrm{V}$",
+            "$120\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "$\\tau = 7/9 \\approx 0{,}778\\ \\mathrm{s}$, $|\\varepsilon_{tc}| = \\varepsilon e^{-t/\\tau} = 120e^{-0{,}257} \\approx 92{,}8\\ \\mathrm{V}$. $27{,}2\\ \\mathrm{V}$ là điện áp trên $R$; lấy $\\tau = R/L$ ra $102{,}7\\ \\mathrm{V}$; $120\\ \\mathrm{V}$ chỉ đúng tại $t = 0$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.11; slide Chương 4, trang 25–26; bài tập Chương 4, câu 19"
+        },
+        {
+          "id": "c4-25",
+          "hoi": "Pin $24\\ \\mathrm{V}$ nối tiếp $R = 8\\ \\Omega$ và cuộn cảm $L = 4\\ \\mathrm{H}$. Năng lượng từ trường trong cuộn cảm tại $t = \\tau$ sau khi đóng khóa là bao nhiêu?",
+          "dap_an": [
+            "$7{,}19\\ \\mathrm{J}$",
+            "$18\\ \\mathrm{J}$",
+            "$11{,}4\\ \\mathrm{J}$",
+            "$3{,}79\\ \\mathrm{J}$"
+          ],
+          "giai_thich": "$I_{max} = 3\\ \\mathrm{A}$, tại $t = \\tau$: $i = 3(1 - e^{-1}) \\approx 1{,}90\\ \\mathrm{A}$, $W = \\tfrac12 Li^2 \\approx 7{,}19\\ \\mathrm{J}$. $18\\ \\mathrm{J}$ là năng lượng khi dòng cực đại; lấy $63\\%$ của $18\\ \\mathrm{J}$ ra $11{,}4\\ \\mathrm{J}$ (quên năng lượng tỉ lệ $i^2$); quên bình phương $i$ ra $3{,}79\\ \\mathrm{J}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.12; slide Chương 4, trang 21–23; bài tập Chương 4, câu 23"
+        },
+        {
+          "id": "c4-26",
+          "hoi": "Solenoid có $B = 4{,}5\\ \\mathrm{T}$ trong lòng, đường kính trong $6{,}2\\ \\mathrm{cm}$, dài $26\\ \\mathrm{cm}$. Năng lượng từ trường trong lòng ống là bao nhiêu?",
+          "dap_an": [
+            "$6{,}32 \\cdot 10^{3}\\ \\mathrm{J}$",
+            "$2{,}53 \\cdot 10^{4}\\ \\mathrm{J}$",
+            "$1{,}26 \\cdot 10^{4}\\ \\mathrm{J}$",
+            "$8{,}06 \\cdot 10^{6}\\ \\mathrm{J}$"
+          ],
+          "giai_thich": "$w_m = B^2/(2\\mu_0) \\approx 8{,}06 \\cdot 10^6\\ \\mathrm{J/m^3}$, $V = \\pi \\cdot 0{,}031^2 \\cdot 0{,}26 \\approx 7{,}85 \\cdot 10^{-4}\\ \\mathrm{m^3}$, $W = w_mV \\approx 6{,}32 \\cdot 10^3\\ \\mathrm{J}$. Dùng đường kính làm bán kính ra $2{,}53 \\cdot 10^4\\ \\mathrm{J}$; quên số $2$ ở mẫu ra $1{,}26 \\cdot 10^4\\ \\mathrm{J}$; $8{,}06 \\cdot 10^6$ là mật độ năng lượng, chưa nhân thể tích.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.13; slide Chương 4, trang 24; bài tập Chương 4, câu 24"
+        },
+        {
+          "id": "c4-27",
+          "hoi": "Mạch gồm pin, điện trở và cuộn cảm thuần mắc nối tiếp, dòng điện đã đạt giá trị ổn định. Phát biểu nào đúng?",
+          "dap_an": [
+            "Cuộn cảm không tiêu thụ công suất, tích năng lượng $\\tfrac12 LI^2$",
+            "Cuộn cảm tiêu thụ công suất $I^2L$ và không tích năng lượng",
+            "Suất điện động tự cảm bằng suất điện động của pin và ngược dấu",
+            "Cuộn cảm tích năng lượng $LI^2$ và tỏa nhiệt bằng $I^2R$"
+          ],
+          "giai_thich": "Dòng không đổi thì $dI/dt = 0$, không có suất điện động tự cảm, cuộn cảm thuần như dây nối nên công suất bằng $0$; toàn bộ công suất pin tỏa trên $R$. Năng lượng từ trường đã tích là $\\tfrac12 LI^2$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.4, bài tập nhanh câu 22; slide Chương 4, trang 21–23"
+        },
+        {
+          "id": "c4-28",
+          "hoi": "Tụ điện đã tích điện phóng qua điện trở $R$ và cuộn cảm $L$ mắc nối tiếp. Mạch dao động tắt dần (giả tuần hoàn) khi nào?",
+          "dap_an": [
+            "$R^2 < 4L/C$",
+            "$R^2 > 4L/C$",
+            "$R^2 = 4L/C$",
+            "$R^2 < L/(4C)$"
+          ],
+          "giai_thich": "Phương trình $Lq'' + Rq' + q/C = 0$ có nghiệm phức khi $R^2 < 4L/C$: điện tích dao động với biên độ giảm dần. $R^2 > 4L/C$ là phi tuần hoàn, $R^2 = 4L/C$ là tới hạn.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.5; slide Chương 4, trang 27–32"
+        },
+        {
+          "id": "c4-29",
+          "hoi": "Vì sao lõi máy biến thế thường ghép từ nhiều lá thép mỏng cách điện với nhau thay vì một khối thép liền?",
+          "dap_an": [
+            "Để giảm dòng Foucault và nhiệt hao phí trong lõi",
+            "Để tăng dòng Foucault giúp lõi dẫn từ tốt hơn",
+            "Để giảm hệ số tự cảm của cuộn sơ cấp",
+            "Để tăng hiệu ứng da cho dòng điện trong lõi"
+          ],
+          "giai_thich": "Dòng Foucault trong khối thép liền rất lớn, làm nóng lõi và mất năng lượng. Ghép lá mỏng cách điện cắt nhỏ các vòng dòng xoáy, điện trở mỗi vòng lớn nên dòng và nhiệt hao phí nhỏ.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.5; slide Chương 4, trang 14"
+        },
+        {
+          "id": "c4-30",
+          "hoi": "Hiệu ứng da (hiệu ứng mặt ngoài) là hiện tượng gì?",
+          "dap_an": [
+            "Dòng xoay chiều tần số cao chỉ chạy ở lớp sát mặt ngoài dây",
+            "Dòng một chiều cường độ lớn chủ yếu chạy ở lõi giữa dây dẫn",
+            "Dòng Foucault chỉ xuất hiện ở lớp bề mặt của nam châm",
+            "Điện tích chỉ phân bố ở mặt ngoài vật dẫn tích điện"
+          ],
+          "giai_thich": "Ở tần số cao, dòng Foucault trong dây đẩy dòng điện ra lớp ngoài, phần lõi gần như không dẫn. Vì thế dây cao tần làm bằng ống rỗng hoặc nhiều sợi nhỏ. Điện tích nằm ở mặt ngoài vật dẫn là chuyện tĩnh điện (Chương 2).",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4.5; slide Chương 4, trang 19"
         }
       ]
     }

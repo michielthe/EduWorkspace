@@ -1,7 +1,7 @@
 {
   "mon": "Mạng máy tính",
   "ma_mon": "mang-may-tinh",
-  "phien_ban": 5,
+  "phien_ban": 6,
   "chuong": [
     {
       "id": "c1",
@@ -3961,7 +3961,7 @@
           ],
           "giai_thich": "Tầng mạng cung cấp kết nối logic giữa các host; tầng vận chuyển giữa các process, dựa trên và mở rộng dịch vụ tầng mạng. Kết nối giữa hai nút kề nhau là việc của tầng data link.",
           "kho": false,
-          "nguon": "Chương 7, mục 1 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 1; slide 07, trang 3"
         },
         {
           "id": "c7-02",
@@ -3974,7 +3974,7 @@
           ],
           "giai_thich": "Slide ghép: process = A, B; thông điệp = bức thư; host = nhà của A, nhà của B. Tầng mạng đưa thư đến đúng nhà, tầng vận chuyển đưa thư đến đúng người trong nhà.",
           "kho": false,
-          "nguon": "Chương 7, mục 1 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 1; slide 07, trang 3"
         },
         {
           "id": "c7-03",
@@ -3987,7 +3987,7 @@
           ],
           "giai_thich": "Router dựa vào địa chỉ đích để chuyển packet. Router chỉ xử lý tới tầng network nên không dựa vào port hay số thứ tự TCP.",
           "kho": false,
-          "nguon": "Chương 7, mục 1 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 1; slide 07, trang 6"
         },
         {
           "id": "c7-04",
@@ -4000,7 +4000,7 @@
           ],
           "giai_thich": "Tầng mạng có hai chức năng chính: định tuyến (quyết định gói đi đường nào) và chuyển tiếp (đưa gói từ interface nhận ra interface gửi). Dồn/phân kênh, điều khiển luồng là của tầng transport.",
           "kho": false,
-          "nguon": "Chương 7, mục 1 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 1 và 3; slide 07, trang 6"
         },
         {
           "id": "c7-05",
@@ -4013,7 +4013,7 @@
           ],
           "giai_thich": "Routing: vạch lộ trình từ nguồn tới đích, dùng thông tin toàn cục. Forwarding: di chuyển gói từ cổng vào ra cổng ra, dùng thông tin cục bộ. Đáp án nói \"định tuyến đưa gói từ cổng vào ra cổng ra, chuyển tiếp vạch lộ trình\" đã đảo hai khái niệm. Cả hai chức năng đều có ở mọi router, không phụ thuộc VC hay datagram, và không phải do host nguồn hay host đích thực hiện.",
           "kho": false,
-          "nguon": "Chương 7, mục 2 và lỗi thường gặp (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 3; slide 07, trang 14"
         },
         {
           "id": "c7-06",
@@ -4026,7 +4026,7 @@
           ],
           "giai_thich": "VC: call setup trước khi truyền, router duy trì trạng thái (bảng chuyển đổi VC), gói mang VC ID. Datagram: không setup, router không giữ trạng thái kết nối, dùng địa chỉ đích.",
           "kho": false,
-          "nguon": "Chương 7, mục 1, bảng VC và datagram (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 2; slide 07, trang 8"
         },
         {
           "id": "c7-07",
@@ -4039,7 +4039,7 @@
           ],
           "giai_thich": "Slide: ứng dụng của VC là ATM, X.25, Frame-Relay; Internet dùng datagram. Ethernet, WiFi, PPP là công nghệ tầng link.",
           "kho": false,
-          "nguon": "Chương 7, mục 1, bảng VC và datagram (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 2; slide 07, trang 8"
         },
         {
           "id": "c7-08",
@@ -4052,7 +4052,7 @@
           ],
           "giai_thich": "VC ID khác nhau trên mỗi link; router dùng bảng chuyển đổi VC (cổng vào, VC# vào, cổng ra, VC# ra) để thay VC ID khi gói đi qua.",
           "kho": true,
-          "nguon": "Chương 7, mục 1, bảng VC và datagram (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 2; slide 07, trang 8, 10"
         },
         {
           "id": "c7-09",
@@ -4065,7 +4065,7 @@
           ],
           "giai_thich": "Bảng VC: cổng vào, VC# vào, cổng ra, VC# ra. Mạng đích, mask, interface ra, next hop là các cột của bảng định tuyến trong mạng datagram.",
           "kho": false,
-          "nguon": "Chương 7, mục 1, bảng VC và datagram (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 2, ví dụ bảng VC; slide 07, trang 10"
         },
         {
           "id": "c7-10",
@@ -4078,7 +4078,7 @@
           ],
           "giai_thich": "Slide nêu: trong một kiến trúc mạng chỉ hỗ trợ một loại dịch vụ trong hai loại (VC hoặc datagram). Internet chọn datagram.",
           "kho": false,
-          "nguon": "Chương 7, mục 1 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 2; slide 07, trang 7"
         },
         {
           "id": "c7-11",
@@ -4091,7 +4091,7 @@
           ],
           "giai_thich": "Data plane quyết định gói đến input port đi ra output port nào (cục bộ). Control plane quyết định đường đi từ nguồn tới đích (toàn mạng), bằng thuật toán chạy ở từng router hoặc bằng SDN controller.",
           "kho": false,
-          "nguon": "Chương 7, data plane và control plane (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), data plane và control plane (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-12",
@@ -4104,7 +4104,7 @@
           ],
           "giai_thich": "Best effort không đảm bảo cả 4: băng thông, không mất gói, thứ tự, thời gian. ATM CBR đảm bảo cả 4; ATM ABR chỉ đảm bảo băng thông tối thiểu và thứ tự.",
           "kho": false,
-          "nguon": "Chương 7, service model (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), service model (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-13",
@@ -4117,7 +4117,7 @@
           ],
           "giai_thich": "ATM CBR đảm bảo cả 4; ATM ABR chỉ đảm bảo băng thông tối thiểu và thứ tự; Internet best effort không đảm bảo gì.",
           "kho": true,
-          "nguon": "Chương 7, service model (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), service model (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-14",
@@ -4130,7 +4130,7 @@
           ],
           "giai_thich": "Slide-en: cơ chế đơn giản nên triển khai rộng; cấp đủ băng thông giúp ứng dụng thời gian thực đủ tốt; dịch vụ phân tán (datacenter, CDN) đặt gần client.",
           "kho": false,
-          "nguon": "Chương 7, service model (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), service model (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-15",
@@ -4143,7 +4143,7 @@
           ],
           "giai_thich": "Bảng định tuyến gồm destination network/subnet mask, out interface, next hop và chi phí (hop count, delay, bandwidth...). Cột VC là của bảng chuyển đổi VC.",
           "kho": false,
-          "nguon": "Chương 7, mục 2 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 4; slide 07, trang 16"
         },
         {
           "id": "c7-16",
@@ -4156,7 +4156,7 @@
           ],
           "giai_thich": "Với mỗi record: net = địa chỉ đích AND mask của record; nếu bằng destination network thì record thỏa, gửi gói theo record đó. Dùng địa chỉ đích, không phải nguồn.",
           "kho": false,
-          "nguon": "Chương 7, mục 2 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 4; slide 07, trang 18"
         },
         {
           "id": "c7-17",
@@ -4169,7 +4169,7 @@
           ],
           "giai_thich": "210.245.10.5 AND 255.255.255.0 = 210.245.10.0, khớp destination network của record số 1, nên gói ra interface 3, next hop 192.168.3.2. 210.245.10.255 là broadcast, không phải kết quả phép AND.",
           "kho": false,
-          "nguon": "Chương 7, mục 2, ví dụ R1 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 4, ví dụ R1; slide 07, trang 17-18"
         },
         {
           "id": "c7-18",
@@ -4182,7 +4182,7 @@
           ],
           "giai_thich": "Octet thứ ba: 45 = 0010 1101, AND 1110 0000 = 0010 0000 = 32, nên net = 172.16.32.0, đúng bằng destination network: record thỏa. Chỉ so octet thứ ba thô (45 khác 32) là sai vì mask không phải /24.",
           "kho": true,
-          "nguon": "Chương 7, mục 2, cách chọn record (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 4; slide 07, trang 18"
         },
         {
           "id": "c7-19",
@@ -4195,7 +4195,7 @@
           ],
           "giai_thich": "Static: người quản trị tự cấu hình, phải biết sơ đồ mạng, khi mạng đổi phải sửa tay. Dynamic: dùng giao thức định tuyến để thu thập thông tin, tính đường tối ưu, tự phản ứng. Đáp án nói \"static dùng giao thức định tuyến, dynamic do con người thiết lập\" đã đảo ngược. Đáp án \"gửi định kỳ toàn bộ bảng, gửi tình trạng kết nối khi thay đổi\" là so sánh Distance Vector và Link State, không phải static và dynamic.",
           "kho": false,
-          "nguon": "Chương 7, mục 2 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 5; slide 07, trang 19-21"
         },
         {
           "id": "c7-20",
@@ -4208,7 +4208,7 @@
           ],
           "giai_thich": "Distance Vector (RIP, IGRP): gửi định kỳ, gửi cả bảng. Link State (OSPF, IS-IS): gửi khi có thay đổi, gửi tình trạng kết nối. Đáp án nói \"DV gửi khi thay đổi, LS gửi định kỳ cả bảng\" đã đảo hai loại. Đáp án \"DV gửi định kỳ tình trạng kết nối, LS gửi cả bảng\" ghép sai nội dung gửi của mỗi loại.",
           "kho": false,
-          "nguon": "Chương 7, mục 2 và lỗi thường gặp (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 5; slide 07, trang 19"
         },
         {
           "id": "c7-21",
@@ -4221,7 +4221,7 @@
           ],
           "giai_thich": "Slide: Distance Vector gồm RIP, IGRP; Link State gồm OSPF, IS-IS. Các phương án sai trộn lẫn hai nhóm.",
           "kho": false,
-          "nguon": "Chương 7, mục 2 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 5; slide 07, trang 19"
         },
         {
           "id": "c7-22",
@@ -4234,7 +4234,7 @@
           ],
           "giai_thich": "Ban đầu mỗi router chỉ biết mạng nối trực tiếp (0 hop); qua các lần trao đổi mới biết thêm mạng cách 1 hop, 2 hop. Ví dụ R1 biết N3, N4 = 0 hop, sau đó học N2, N1.",
           "kho": false,
-          "nguon": "Chương 7, mục 2, ví dụ dynamic route (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 5, ví dụ 3; slide 07, trang 25"
         },
         {
           "id": "c7-23",
@@ -4247,7 +4247,7 @@
           ],
           "giai_thich": "R1 nối trực tiếp LAN 192.168.7.0 nên chỉ cần khai báo mạng chưa nối trực tiếp là 192.168.8.0/24, next hop là R2 (172.29.50.8). Next hop phải là router kề trên đường đi, không phải gateway nằm phía bên kia R2.",
           "kho": true,
-          "nguon": "Chương 7, mục 2, ví dụ static route (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 5, ví dụ 1; slide 07, trang 22"
         },
         {
           "id": "c7-24",
@@ -4260,7 +4260,7 @@
           ],
           "giai_thich": "Slide: mỗi router khai báo đường tới từng mạng chưa nối trực tiếp, và dùng 0.0.0.0 (default route) cho hướng ra Internet, tức mọi đích không khớp record nào khác.",
           "kho": false,
-          "nguon": "Chương 7, mục 2, ví dụ static route (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 5, ví dụ 2; slide 07, trang 24"
         },
         {
           "id": "c7-25",
@@ -4273,7 +4273,7 @@
           ],
           "giai_thich": "Routed protocol (IPv4, IPv6, IPsec) quy định cách đóng gói dữ liệu tầng mạng, tức là thứ được định tuyến. Routing protocol (RIP, OSPF...) tạo bảng định tuyến. Đáp án nói \"routed protocol tạo bảng định tuyến, routing protocol (như IP) đóng gói dữ liệu\" đã đảo hai khái niệm. Hai khái niệm này không phân biệt theo nơi chạy (router hay host) hay theo static và dynamic route.",
           "kho": true,
-          "nguon": "Chương 7, mục 3 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6; slide 07, trang 32"
         },
         {
           "id": "c7-26",
@@ -4286,7 +4286,7 @@
           ],
           "giai_thich": "Total length (16 bit) là tổng chiều dài datagram kể cả header, tính bằng byte. Chiều dài header nằm ở trường Header length.",
           "kho": false,
-          "nguon": "Chương 7, mục 3, bảng IP header (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6; slide 07, trang 34"
         },
         {
           "id": "c7-27",
@@ -4299,7 +4299,7 @@
           ],
           "giai_thich": "Identifier (16 bit): các mảnh của cùng một gói mang cùng ID để bên nhận biết mảnh nào thuộc gói nào khi tái lắp ghép. Giao thức tầng trên nằm ở trường Protocol.",
           "kho": false,
-          "nguon": "Chương 7, mục 3, bảng IP header (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6; slide 07, trang 34"
         },
         {
           "id": "c7-28",
@@ -4312,7 +4312,7 @@
           ],
           "giai_thich": "MF = 1 nghĩa là còn mảnh phía sau, nên bật ở mọi mảnh trừ mảnh cuối (MF = 0). DF (don't fragment) là cờ cấm phân mảnh.",
           "kho": false,
-          "nguon": "Chương 7, mục 3 và lỗi thường gặp (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6; slide 07, trang 35"
         },
         {
           "id": "c7-29",
@@ -4325,7 +4325,7 @@
           ],
           "giai_thich": "TTL (8 bit) là hop count: mỗi router giảm 1; bằng 0 thì gói bị loại bỏ (và router gửi ICMP type 11). Nhờ đó gói không quay vòng mãi trong mạng.",
           "kho": false,
-          "nguon": "Chương 7, mục 3 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6; slide 07, trang 35"
         },
         {
           "id": "c7-30",
@@ -4338,7 +4338,7 @@
           ],
           "giai_thich": "R1: TTL 3 → 2; R2: 2 → 1; R3: 1 → 0, nên R3 loại gói và gửi ICMP type 11 code 0 (TTL expired). Gói không tới được đích. Đây cũng là nguyên lý của traceroute.",
           "kho": true,
-          "nguon": "Chương 7, mục 3 và mục 4 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6 và 7; slide 07, trang 35, 43"
         },
         {
           "id": "c7-31",
@@ -4351,7 +4351,7 @@
           ],
           "giai_thich": "Protocol: TCP = 6, UDP = 17; thông điệp ICMP đóng trong IP datagram với Protocol = 1. Số 8 là ICMP type của echo request, dễ nhầm.",
           "kho": false,
-          "nguon": "Chương 7, mục 3 và mục 4 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6 và 7; slide 07, trang 36, 39"
         },
         {
           "id": "c7-32",
@@ -4364,7 +4364,7 @@
           ],
           "giai_thich": "Header checksum (16 bit) kiểm tra tính đúng đắn của IP header, không kiểm tra phần dữ liệu. Dữ liệu tầng trên có checksum riêng (TCP, UDP).",
           "kho": false,
-          "nguon": "Chương 7, mục 3, bảng IP header (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6; slide 07, trang 36"
         },
         {
           "id": "c7-33",
@@ -4377,7 +4377,7 @@
           ],
           "giai_thich": "Options dài đến 40 byte, dùng cho tính năng mở rộng: source routing, security, record route... 20 byte là kích thước header IP cơ bản (không options).",
           "kho": true,
-          "nguon": "Chương 7, mục 3, bảng IP header (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6; slide 07, trang 36"
         },
         {
           "id": "c7-34",
@@ -4390,7 +4390,7 @@
           ],
           "giai_thich": "MTU là kích thước frame tối đa của link. Datagram lớn bị chia nhỏ trong mạng và chỉ được tái lắp ghép tại đích, không phải tại từng router.",
           "kho": false,
-          "nguon": "Chương 7, phân mảnh IP (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), phân mảnh IP (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-35",
@@ -4403,7 +4403,7 @@
           ],
           "giai_thich": "Fragment offset tính theo đơn vị 8 byte, không phải byte. Ví dụ mảnh thứ hai bắt đầu ở byte dữ liệu 1480 thì offset = 1480/8 = 185.",
           "kho": false,
-          "nguon": "Chương 7, phân mảnh IP và lỗi thường gặp (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), phân mảnh IP và lỗi thường gặp (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-36",
@@ -4416,7 +4416,7 @@
           ],
           "giai_thich": "Dữ liệu 3980 byte, mỗi mảnh chứa tối đa 1480 byte dữ liệu: 1480 + 1480 + 1020 → 3 mảnh. Offset theo đơn vị 8 byte: 0, 1480/8 = 185, 2960/8 = 370. 1480 và 2960 là quên chia 8. 187, 375 là lấy 1500/8 (tính cả header).",
           "kho": true,
-          "nguon": "Chương 7, phân mảnh IP (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), phân mảnh IP (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-37",
@@ -4429,7 +4429,7 @@
           ],
           "giai_thich": "Mảnh cuối chứa 3980 − 2 × 1480 = 1020 byte dữ liệu, cộng 20 byte header = 1040 byte; là mảnh cuối nên MF = 0. 1020 là quên cộng header.",
           "kho": true,
-          "nguon": "Chương 7, phân mảnh IP (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), phân mảnh IP (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-38",
@@ -4442,7 +4442,7 @@
           ],
           "giai_thich": "Dữ liệu 2980 byte = 1480 + 1480 + 20 → 3 mảnh. Mảnh cuối có 20 byte dữ liệu (tổng 40 byte kể cả header), offset 2960/8 = 370. 40 byte là nhầm tổng chiều dài với phần dữ liệu. Nghĩ chỉ cần 2 mảnh là quên rằng 2 × 1480 = 2960 < 2980.",
           "kho": true,
-          "nguon": "Chương 7, phân mảnh IP (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), phân mảnh IP (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-39",
@@ -4455,7 +4455,7 @@
           ],
           "giai_thich": "ICMP do host và router dùng để trao đổi thông tin tầng mạng: báo lỗi (mạng, host, protocol, port không đến được), báo tắc nghẽn, timeout, echo request/reply. Các phương án khác là DNS, giao thức định tuyến, DHCP.",
           "kho": false,
-          "nguon": "Chương 7, mục 4 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 7; slide 07, trang 38"
         },
         {
           "id": "c7-40",
@@ -4468,7 +4468,7 @@
           ],
           "giai_thich": "Thông điệp ICMP gồm Type, Code, Checksum và dữ liệu, được đóng gói trong IP datagram với Protocol = 1.",
           "kho": false,
-          "nguon": "Chương 7, mục 4 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 7; slide 07, trang 39-40"
         },
         {
           "id": "c7-41",
@@ -4481,7 +4481,7 @@
           ],
           "giai_thich": "Ping gửi echo request (type 8 code 0) và nhận echo reply (type 0 code 0). Đáp án \"type 0 là request, type 8 là reply\" đã đảo hai type. Type 3 là không đến được đích và type 11 là TTL expired, không phải thông điệp của ping.",
           "kho": false,
-          "nguon": "Chương 7, mục 4 và câu ôn tập 8 (bổ sung slide-en Chapter 5)"
+          "nguon": "TT Chương 7, mục 7; slide 07, trang 41; bổ sung slide-en Chapter 5"
         },
         {
           "id": "c7-42",
@@ -4494,7 +4494,7 @@
           ],
           "giai_thich": "Type 3 (không đến được đích): code 0 network, 1 host, 2 protocol, 3 port, 4 cần fragment nhưng bị cấm, 5 source route sai. TTL expired là type 11 code 0.",
           "kho": true,
-          "nguon": "Chương 7, mục 4 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 7; slide 07, trang 41-42"
         },
         {
           "id": "c7-43",
@@ -4507,7 +4507,7 @@
           ],
           "giai_thich": "Type 11 (quá hạn): code 0 là TTL = 0; code 1 là hết thời gian tái lắp ráp các fragment. IP header sai là type 12.",
           "kho": true,
-          "nguon": "Chương 7, mục 4 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 7; slide 07, trang 43"
         },
         {
           "id": "c7-44",
@@ -4520,7 +4520,7 @@
           ],
           "giai_thich": "Gửi ICMP khi: datagram không tới đích, timeout, lỗi header, router/host bị tắc nghẽn. Không gửi khi: bản thân ICMP bị lỗi, gói broadcast/multicast, các fragment khác mảnh đầu tiên (để tránh bùng nổ thông điệp lỗi).",
           "kho": true,
-          "nguon": "Chương 7, mục 4 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 7; slide 07, trang 44"
         },
         {
           "id": "c7-45",
@@ -4533,7 +4533,7 @@
           ],
           "giai_thich": "Traceroute gửi bộ 3 UDP segment với TTL tăng dần 1, 2, 3...; gói thứ n hết TTL ở router thứ n, router đó loại gói và gửi ICMP type 11 code 0; nguồn ghi RTT. Type 3 code 3 chỉ do đích gửi khi segment tới nơi.",
           "kho": false,
-          "nguon": "Chương 7, traceroute (bổ sung slide-en Chapter 5)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), traceroute (bổ sung slide-en Chapter 5)"
         },
         {
           "id": "c7-46",
@@ -4546,7 +4546,7 @@
           ],
           "giai_thich": "Traceroute gửi UDP tới một port không có ứng dụng nào nghe; khi segment tới đích, đích trả ICMP port unreachable (type 3 code 3) nên nguồn biết đã tới nơi và dừng. Echo reply là của ping.",
           "kho": true,
-          "nguon": "Chương 7, traceroute (bổ sung slide-en Chapter 5)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), traceroute (bổ sung slide-en Chapter 5)"
         },
         {
           "id": "c7-47",
@@ -4559,7 +4559,7 @@
           ],
           "giai_thich": "Không gian IPv4 32 bit không đủ cho số node khổng lồ: dùng private IP trong LAN, khi ra Internet thì NAT đổi sang public IP. Gộp mạng là route aggregation; chia gói là phân mảnh.",
           "kho": false,
-          "nguon": "Chương 7, mục 5 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 8; slide 07, trang 46"
         },
         {
           "id": "c7-48",
@@ -4572,7 +4572,7 @@
           ],
           "giai_thich": "Gói đi ra: NAT thay địa chỉ (và port) nguồn private bằng public. Gói trả về: NAT thay địa chỉ (và port) đích public bằng private ban đầu.",
           "kho": false,
-          "nguon": "Chương 7, mục 5 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 8; slide 07, trang 48"
         },
         {
           "id": "c7-49",
@@ -4585,7 +4585,7 @@
           ],
           "giai_thich": "Static: 1 local ↔ 1 global cố định, số máy ra ngoài bằng số IP global, bên ngoài chủ động kết nối vào được. Đáp án \"n local ↔ m global đang rảnh\" là Dynamic NAT. Đáp án \"n local ↔ 1 global kèm port\" là Overloading (PAT). Đáp án \"1 ↔ 1 cố định nhưng bên ngoài không thể chủ động kết nối vào\" sai vế sau, vì với ánh xạ cố định bên ngoài kết nối vào được.",
           "kho": false,
-          "nguon": "Chương 7, mục 5, bảng loại NAT (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 8; slide 07, trang 51, 53"
         },
         {
           "id": "c7-50",
@@ -4598,7 +4598,7 @@
           ],
           "giai_thich": "Dynamic NAT: n local ↔ m global (chọn IP global đang rảnh) nên chỉ có m kết nối đồng thời; bên ngoài không chủ động kết nối vào được. n kết nối đồng thời là đặc điểm của Overloading (dùng thêm port).",
           "kho": true,
-          "nguon": "Chương 7, mục 5, bảng loại NAT (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 8; slide 07, trang 51, 54"
         },
         {
           "id": "c7-51",
@@ -4611,7 +4611,7 @@
           ],
           "giai_thich": "Overloading (PAT): n local IP ↔ 1 global IP, phân biệt bằng (IP, port), nên có n kết nối đồng thời. Overlapping cố định (local IP, port) ↔ (global IP, port) để publish dịch vụ.",
           "kho": false,
-          "nguon": "Chương 7, mục 5 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 8; slide 07, trang 51, 55"
         },
         {
           "id": "c7-52",
@@ -4624,7 +4624,7 @@
           ],
           "giai_thich": "Overlapping cố định (local IP, port) ↔ (global IP, port), nên bên ngoài chủ động kết nối được tới dịch vụ bên trong. Overloading (PAT) và Dynamic không cho bên ngoài chủ động kết nối vào.",
           "kho": false,
-          "nguon": "Chương 7, mục 5, bảng loại NAT (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 8; slide 07, trang 56"
         },
         {
           "id": "c7-53",
@@ -4637,7 +4637,7 @@
           ],
           "giai_thich": "Chỉ Static và Overlapping có ánh xạ cố định nên bên ngoài biết địa chỉ để kết nối vào. Dynamic và Overloading tạo ánh xạ khi máy bên trong gửi ra, nên bên ngoài không chủ động vào được.",
           "kho": true,
-          "nguon": "Chương 7, lỗi thường gặp (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 8; slide 07, trang 53-56"
         },
         {
           "id": "c7-54",
@@ -4650,7 +4650,7 @@
           ],
           "giai_thich": "NAT thay cả IP và port nguồn: 10.0.0.1:3345 → 138.76.29.7:4590, ghi vào bảng. Gói trả về tới 138.76.29.7:4590 được đổi lại thành đích 10.0.0.1:3345. Port nguồn mới do NAT chọn nên không giữ nguyên 3345.",
           "kho": true,
-          "nguon": "Chương 7, mục 5, ví dụ overloading (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 8, ví dụ Overloading; slide 07, trang 55"
         },
         {
           "id": "c7-55",
@@ -4663,7 +4663,7 @@
           ],
           "giai_thich": "Ưu điểm: chỉ cần 1 IP từ ISP; đổi địa chỉ nội bộ hoặc đổi ISP không ảnh hưởng ra ngoài; thiết bị bên trong không bị định địa chỉ trực tiếp từ ngoài. Đáp án \"router chỉ xử lý tới tầng 3, giữ đúng end-to-end\" và đáp án \"client ngoài dễ kết nối tới server sau NAT\" nói ngược với nhược điểm của NAT (vi phạm end-to-end, khó NAT traversal). Đáp án \"mỗi thiết bị có một địa chỉ public riêng\" sai vì NAT cho nhiều thiết bị dùng chung địa chỉ public.",
           "kho": false,
-          "nguon": "Chương 7, ưu nhược điểm NAT (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), ưu nhược điểm NAT (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-56",
@@ -4676,7 +4676,7 @@
           ],
           "giai_thich": "Router chỉ nên xử lý tới tầng 3; NAT sửa cả port (tầng 4), vi phạm nguyên tắc end-to-end; ngoài ra còn khó cho client bên ngoài kết nối vào (NAT traversal). Dù vậy NAT vẫn dùng rộng rãi.",
           "kho": false,
-          "nguon": "Chương 7, ưu nhược điểm NAT (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), ưu nhược điểm NAT (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-57",
@@ -4689,7 +4689,7 @@
           ],
           "giai_thich": "Slide-en: dải private là 10/8, 172.16/12, 192.168/16. 127/8 là loopback (chương 2). Các phương án sai lệch độ dài tiền tố.",
           "kho": true,
-          "nguon": "Chương 7, ưu nhược điểm NAT (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 7 (không có trong bản tóm tắt mới), ưu nhược điểm NAT (bổ sung slide-en Chapter 4)"
         },
         {
           "id": "c7-58",
@@ -4702,7 +4702,7 @@
           ],
           "giai_thich": "Internet dùng mạng datagram: không thiết lập kết nối, router không giữ trạng thái kết nối, gói mang địa chỉ đích. VC dùng ở ATM, X.25, Frame-Relay.",
           "kho": false,
-          "nguon": "Chương 7, mục 1 và câu ôn tập 3 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 2; slide 07, trang 11"
         },
         {
           "id": "c7-59",
@@ -4715,7 +4715,7 @@
           ],
           "giai_thich": "Bên gửi: tầng mạng nhận segment từ tầng transport và đóng gói thành packet. Bên nhận: nhận packet từ tầng data link rồi chuyển segment lên transport.",
           "kho": false,
-          "nguon": "Chương 7, mục 1 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 1; slide 07, trang 6"
         },
         {
           "id": "c7-60",
@@ -4728,7 +4728,7 @@
           ],
           "giai_thich": "Flags (3 bit) gồm DF (don't fragment) và MF (more fragments). Gói đặt DF mà lớn hơn MTU thì không được chia, router gửi ICMP type 3 code 4 (cần fragment nhưng bị cấm).",
           "kho": false,
-          "nguon": "Chương 7, mục 3 và mục 4 (slide-vi 07)"
+          "nguon": "TT Chương 7, mục 6; slide 07, trang 35"
         }
       ]
     },

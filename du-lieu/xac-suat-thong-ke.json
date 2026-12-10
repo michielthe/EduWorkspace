@@ -1,7 +1,7 @@
 {
   "mon": "Xác suất thống kê",
   "ma_mon": "xac-suat-thong-ke",
-  "phien_ban": 2,
+  "phien_ban": 3,
   "chuong": [
     {
       "id": "c1",
@@ -1236,7 +1236,7 @@
           ],
           "giai_thich": "Biến liên tục gắn với đo đạc (cân nặng, chiều cao, nhiệt độ). Số con và số cuộc gọi gắn với đếm nên là biến rời rạc; nhóm máu là biến định tính (phân loại).",
           "kho": false,
-          "nguon": "TT Chương 4, mục 1 (Các khái niệm cơ bản); slide chuong4, trang 6–10"
+          "nguon": "TT Chương 4, mục 1 (Biến và dữ liệu); slide chuong4, trang 6–10"
         },
         {
           "id": "c4-02",
@@ -1249,7 +1249,7 @@
           ],
           "giai_thich": "Thống kê là đặc trưng tính từ mẫu ($\\bar{x}$, $s^2$, $\\hat{p}$). Các đại lượng $\\mu$, $\\sigma^2$, $p$ mô tả toàn bộ tổng thể nên là tham số.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 1 (Tham số / Thống kê); slide chuong4, trang 23"
+          "nguon": "TT Chương 4, mục 2 (Tổng thể, mẫu, tham số và thống kê); slide chuong4, trang 23–24"
         },
         {
           "id": "c4-03",
@@ -1262,7 +1262,7 @@
           ],
           "giai_thich": "Thống kê suy luận dựa vào mẫu để kết luận về tổng thể qua ước lượng và kiểm định giả thuyết. Thu thập, lập bảng, vẽ đồ thị và tính các số đặc trưng là việc của thống kê mô tả.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 1 (Thống kê mô tả, Thống kê suy luận); slide chuong4, trang 37"
+          "nguon": "TT Chương 4, mục 4 (Thống kê mô tả và suy luận); slide chuong4, trang 33–37"
         },
         {
           "id": "c4-04",
@@ -1275,7 +1275,7 @@
           ],
           "giai_thich": "Slide yêu cầu tối thiểu 5, không nhiều hơn 20 khoảng (thông thường 5–15), các khoảng không trùng nhau và cùng bề rộng. Việc chọn số khoảng tốt là quá trình thử và sai, không có con số cố định.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 2 (Lập bảng); slide chuong4, trang 54"
+          "nguon": "TT Chương 4, mục 5 (Các bước lập bảng); slide chuong4, trang 54–61"
         },
         {
           "id": "c4-05",
@@ -1288,7 +1288,7 @@
           ],
           "giai_thich": "Tần suất bằng tần số chia cho cỡ mẫu: $6/20 = 0{,}30$. Số $6$ là tần số chứ không phải tần suất; $0{,}25$ là tần suất của khoảng $[30, 40)$ (5 giá trị).",
           "kho": false,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 1; slide chuong4, trang 55"
+          "nguon": "TT Chương 4, mục 5, Ví dụ 1; slide chuong4, trang 55–64"
         },
         {
           "id": "c4-06",
@@ -1301,7 +1301,7 @@
           ],
           "giai_thich": "Histogram là đồ thị của bảng phân phối tần số với các khoảng liên tiếp, nên các cột liền nhau. Trục ngang biểu diễn các khoảng giá trị số, chiều cao cột là tần số của khoảng.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 2 (Phân phối tần số, histogram); slide chuong4, trang 43–46"
+          "nguon": "TT Chương 4, mục 5 (Ví dụ 1, histogram); slide chuong4, trang 64–65"
         },
         {
           "id": "c4-07",
@@ -1314,7 +1314,7 @@
           ],
           "giai_thich": "Với số ba chữ số, stem là hàng trăm (7) và leaf là chữ số hàng chục sau khi làm tròn: $776 \\approx 780$ nên leaf là 8. Ghi $7 \\mid 7$ là cắt bỏ mà không làm tròn; $77 \\mid 6$ dùng stem hàng chục.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 2 (Stem-and-leaf); slide chuong4, trang 75–79"
+          "nguon": "TT Chương 4, mục 7 (Stem-and-leaf, stem hàng trăm); slide chuong4, trang 75–80"
         },
         {
           "id": "c4-08",
@@ -1327,7 +1327,7 @@
           ],
           "giai_thich": "Các giá trị thuộc nhóm 70 là 70, 71, 71, 73, 75, 77, 78, 78, 79, tức 9 leaf. Stem 6 có 6 leaf, stem 8 có 7 leaf và stem 9 có 3 leaf, tổng cộng 25.",
           "kho": false,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 2; slide chuong4, trang 81"
+          "nguon": "TT Chương 4, mục 7, Ví dụ 2; slide chuong4, trang 81"
         },
         {
           "id": "c4-09",
@@ -1340,7 +1340,7 @@
           ],
           "giai_thich": "Trung bình mới là $20/5 = 4$, tăng lên vì bị outlier kéo. Trung vị vẫn là giá trị chính giữa $3$, nên không bị ảnh hưởng bởi outlier.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 3 (Trung bình, trung vị); slide chuong4, trang 88–92"
+          "nguon": "TT Chương 4, mục 9 (Trung bình bị ảnh hưởng bởi outliers); slide chuong4, trang 88–92"
         },
         {
           "id": "c4-10",
@@ -1353,7 +1353,7 @@
           ],
           "giai_thich": "Các giá trị lớn ở đuôi phải kéo trung bình lên, còn trung vị ít bị ảnh hưởng, nên trung vị nhỏ hơn trung bình. Trung bình nhỏ hơn trung vị là dấu hiệu lệch trái; bằng nhau ứng với phân phối đối xứng.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 3 (Vị trí trung bình – trung vị); slide chuong4, trang 103–105"
+          "nguon": "TT Chương 4, mục 9 (Chọn độ đo, vị trí theo hình dạng); slide chuong4, trang 105"
         },
         {
           "id": "c4-11",
@@ -1366,7 +1366,7 @@
           ],
           "giai_thich": "Mode là giá trị xảy ra nhiều nhất nên áp dụng được cho dữ liệu phân loại (ví dụ nhóm máu hay gặp nhất). Trung bình và trung vị cần dữ liệu số; độ lệch chuẩn là độ đo biến thiên.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 3 (Mode); slide chuong4, trang 98–100"
+          "nguon": "TT Chương 4, mục 9 (Mode); slide chuong4, trang 100"
         },
         {
           "id": "c4-12",
@@ -1379,7 +1379,7 @@
           ],
           "giai_thich": "Sắp tăng: 145, 155, 155, 158, 158, 160, 160, 162, … Vị trí trung vị là $(15 + 1)/2 = 8$, giá trị thứ 8 là 162. Số $162{,}27$ là trung bình mẫu chứ không phải trung vị.",
           "kho": false,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 3; slide chuong4, trang 143"
+          "nguon": "TT Chương 4, mục 11, Ví dụ 3; slide chuong4, trang 93 và 143"
         },
         {
           "id": "c4-13",
@@ -1392,7 +1392,7 @@
           ],
           "giai_thich": "Các giá trị 155, 158, 160, 165, 170 đều xuất hiện 2 lần, nhiều nhất trong mẫu, nên dữ liệu có nhiều mode. Slide nhấn mạnh mode có thể không duy nhất.",
           "kho": false,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 3; slide chuong4, trang 98–100 và 143"
+          "nguon": "TT Chương 4, mục 11, Ví dụ 3; slide chuong4, trang 100 và 143"
         },
         {
           "id": "c4-14",
@@ -1405,7 +1405,7 @@
           ],
           "giai_thich": "Vị trí $Q_1$ là $0{,}25 \\cdot 16 = 4$ nên $Q_1 = 158$; vị trí $Q_3$ là $12$ nên $Q_3 = 169$. $IQR = 169 - 158 = 11$. Số $30$ là miền giá trị $175 - 145$.",
           "kho": true,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 3; slide chuong4, trang 115 và 143"
+          "nguon": "TT Chương 4, mục 10 (Phân vị, IQR) và mục 11, Ví dụ 3; slide chuong4, trang 115–117 và 143"
         },
         {
           "id": "c4-15",
@@ -1418,7 +1418,7 @@
           ],
           "giai_thich": "$s = \\sqrt{58{,}21} \\approx 7{,}63$ nên $CV = 7{,}63/162{,}27 \\approx 4{,}70\\%$. Giá trị $35{,}9\\%$ là dùng $s^2$ thay cho $s$; $7{,}63\\%$ là nhầm $s$ thành phần trăm.",
           "kho": true,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 3; slide chuong4, trang 132–143"
+          "nguon": "TT Chương 4, mục 10 (Hệ số biến thiên) và mục 11, Ví dụ 3; slide chuong4, trang 132 và 143"
         },
         {
           "id": "c4-16",
@@ -1431,7 +1431,7 @@
           ],
           "giai_thich": "$IQR = 11$ nên rào dưới $= 158 - 16{,}5 = 141{,}5$; $145 > 141{,}5$ nên không phải outlier. Một giá trị nhỏ hơn $Q_1$ là bình thường (25% dữ liệu như vậy), chưa đủ để coi là outlier.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4 (IQR, boxplot); slide chuong4, trang 115–116"
+          "nguon": "TT Chương 4, mục 10 (Boxplot, rào outlier) và mục 11, Ví dụ 3; slide chuong4, trang 115–116"
         },
         {
           "id": "c4-17",
@@ -1444,7 +1444,7 @@
           ],
           "giai_thich": "$\\sum n_i x_i = 7 + 16 + 51 + 96 + 100 + 84 = 354$, chia cho $90$ được $3{,}933$ giờ. Giá trị $3{,}5$ là trung bình cộng các giá trị $x$ mà bỏ qua tần số; $15$ là trung bình các tần số.",
           "kho": false,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 4; slide chuong4, trang 143"
+          "nguon": "TT Chương 4, mục 11, Ví dụ 4; slide chuong4, trang 143"
         },
         {
           "id": "c4-18",
@@ -1457,7 +1457,7 @@
           ],
           "giai_thich": "Vị trí trung vị là $45{,}5$, nằm giữa quan trắc thứ 45 và 46. Tần số tích lũy là 7, 15, 32, 56 nên cả hai quan trắc này đều bằng 4, trung vị là 4. Số $3{,}5$ là giá trị giữa của dãy $1$ đến $6$, bỏ qua tần số.",
           "kho": true,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 4; slide chuong4, trang 90–93 và 143"
+          "nguon": "TT Chương 4, mục 11, Ví dụ 4; slide chuong4, trang 93 và 143"
         },
         {
           "id": "c4-19",
@@ -1470,20 +1470,20 @@
           ],
           "giai_thich": "$s^2 = \\frac{1580 - 90 \\cdot 3{,}933^2}{89} \\approx \\frac{187{,}6}{89} \\approx 2{,}108$. Chia cho $n = 90$ thay vì $n - 1$ cho $2{,}084$ (phương sai chệch); $1{,}452$ là độ lệch chuẩn $s$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4 (công thức tính nhanh) và Phần II, Ví dụ 4; slide chuong4, trang 121 và 143"
+          "nguon": "TT Chương 4, mục 10 (công thức tính nhanh) và mục 11, Ví dụ 4; slide chuong4, trang 121 và 143"
         },
         {
           "id": "c4-20",
-          "hoi": "Vì sao phương sai mẫu dùng mẫu số $n - 1$ thay vì $n$?",
+          "hoi": "Ba tập dữ liệu mẫu cùng trung bình $15{,}5$: A: 11 12 13 16 16 17 18 21; B: 14 15 15 15 16 16 16 17; C: 11 11 11 12 19 20 20 20. Tập nào có độ lệch chuẩn nhỏ nhất?",
           "dap_an": [
-            "Để $S^2$ là ước lượng không chệch của $\\sigma^2$",
-            "Để phương sai mẫu luôn lớn hơn phương sai tổng thể",
-            "Để độ lệch chuẩn có cùng đơn vị với dữ liệu",
-            "Vì mẫu ngẫu nhiên luôn có ít nhất hai phần tử"
+            "Tập B",
+            "Tập A",
+            "Tập C",
+            "Cả ba bằng nhau vì cùng trung bình"
           ],
-          "giai_thich": "Chia cho $n - 1$ cho $E(S^2) = \\sigma^2$, tức không chệch; chia cho $n$ thì trung bình hơi nhỏ hơn $\\sigma^2$. Việc cùng đơn vị là nhờ lấy căn bậc hai, không liên quan mẫu số.",
+          "giai_thich": "Tập B dồn sát quanh $15{,}5$ nên $s \\approx 0{,}926$, nhỏ nhất. Tập A có $s \\approx 3{,}338$; tập C dồn về hai đầu nên $s \\approx 4{,}567$, lớn nhất. Cùng trung bình không có nghĩa là cùng độ biến thiên.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4 (Phương sai) và mục 6; slide chuong4, trang 121 và 161"
+          "nguon": "TT Chương 4, mục 10 (Ví dụ cùng trung bình, khác độ lệch chuẩn); slide chuong4, trang 128"
         },
         {
           "id": "c4-21",
@@ -1496,7 +1496,7 @@
           ],
           "giai_thich": "Độ lệch chuẩn là căn bậc hai của phương sai nên trở về đơn vị gốc (cm, giờ…), dễ diễn giải. Nó vẫn chịu ảnh hưởng của outliers và chỉ dùng cho dữ liệu số.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4 (Độ lệch chuẩn); slide chuong4, trang 124–125"
+          "nguon": "TT Chương 4, mục 10 (Độ lệch chuẩn); slide chuong4, trang 125"
         },
         {
           "id": "c4-22",
@@ -1509,7 +1509,7 @@
           ],
           "giai_thich": "$CV = s/\\bar{x} \\cdot 100\\%$: A là $5/50 = 10\\%$, B là $5/100 = 5\\%$. Cùng độ lệch chuẩn nhưng so với mức giá của nó, B biến thiên ít hơn; đó là lý do dùng CV khi trung bình khác nhau.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4 (Hệ số biến thiên); slide chuong4, trang 132–141"
+          "nguon": "TT Chương 4, mục 10 (Ví dụ hệ số biến thiên); slide chuong4, trang 132–141"
         },
         {
           "id": "c4-23",
@@ -1522,7 +1522,7 @@
           ],
           "giai_thich": "Phân phối $\\chi^2(n)$ có $E = n$ và $\\mathrm{Var} = 2n$, nên $E(X) = 10$, $\\mathrm{Var}(X) = 20$. Kỳ vọng bằng 0 là đặc điểm của phân phối Student, không phải $\\chi^2$ (nhận giá trị dương).",
           "kho": false,
-          "nguon": "TT Chương 4, mục 5 (Chi bình phương); slide chuong4, trang 145–149"
+          "nguon": "TT Chương 4, mục 12 (Chi bình phương); slide chuong4, trang 145–149"
         },
         {
           "id": "c4-24",
@@ -1535,7 +1535,7 @@
           ],
           "giai_thich": "$\\mathrm{Var}(T) = \\frac{n}{n - 2} = \\frac{10}{8} = 1{,}25$, lớn hơn 1 của $N(0, 1)$ vì phân phối Student có đuôi cao hơn. Giá trị $0{,}8$ là nghịch đảo $\\frac{n-2}{n}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 5 (Student) và Phần II, Ví dụ 8; slide chuong4, trang 155"
+          "nguon": "TT Chương 4, mục 13 (Student) và ví dụ $\\chi^2(10)$, $t(10)$; slide chuong4, trang 155"
         },
         {
           "id": "c4-25",
@@ -1548,7 +1548,7 @@
           ],
           "giai_thich": "Student đối xứng quanh 0 như chuẩn nhưng đỉnh thấp hơn, đuôi dày hơn; khi $n$ lớn thì gần $N(0, 1)$. Lệch phải và chỉ nhận giá trị dương là đặc điểm của $\\chi^2$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 5 (Student); slide chuong4, trang 150–153"
+          "nguon": "TT Chương 4, mục 13 (Student); slide chuong4, trang 151–153"
         },
         {
           "id": "c4-26",
@@ -1561,7 +1561,7 @@
           ],
           "giai_thich": "Tổng hai biến $\\chi^2$ độc lập là $\\chi^2$ với bậc tự do cộng lại: $3 + 5 = 8$. Nhân bậc tự do ($15$) hay lấy trung bình ($4$) đều sai.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 5 (tính chất Chi bình phương); slide chuong4, trang 149"
+          "nguon": "TT Chương 4, mục 12 (tính chất Chi bình phương); slide chuong4, trang 149"
         },
         {
           "id": "c4-27",
@@ -1574,7 +1574,7 @@
           ],
           "giai_thich": "$\\sigma_{\\bar{X}} = \\sigma/\\sqrt{n} = 10/5 = 2$. Giá trị $10$ là $\\sigma$ của tổng thể (đúng khi $n = 1$); $0{,}4$ là chia cho $n$ thay vì $\\sqrt{n}$; $4$ là phương sai của $\\bar{X}$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 6 (Sai số chuẩn); slide chuong4, trang 170–172"
+          "nguon": "TT Chương 4, mục 14 (Sai số chuẩn); slide chuong4, trang 170–172"
         },
         {
           "id": "c4-28",
@@ -1587,7 +1587,7 @@
           ],
           "giai_thich": "$\\bar{X} \\approx N(50; 2^2)$ nên $P(\\bar{X} > 52) = 1 - \\Phi(1) \\approx 0{,}1587$. Dùng $\\sigma = 10$ thay cho sai số chuẩn cho $1 - \\Phi(0{,}2) \\approx 0{,}4207$; $0{,}8413$ là $\\Phi(1)$, quên lấy phần bù.",
           "kho": true,
-          "nguon": "TT Chương 4, Phần II, Ví dụ 6; slide chuong4, trang 170–172"
+          "nguon": "TT Chương 4, mục 14, ví dụ sai số chuẩn và xác suất cho $\\bar{X}$; slide chuong4, trang 167–172"
         },
         {
           "id": "c4-29",
@@ -1600,7 +1600,7 @@
           ],
           "giai_thich": "Với tổng thể chuẩn, $(n-1)S^2/\\sigma^2 \\sim \\chi^2(n - 1)$; mất một bậc tự do vì phải dùng $\\bar{X}$ thay cho $\\mu$. Thống kê $(\\bar{X} - \\mu)\\sqrt{n}/S$ mới có phân phối $t(n - 1)$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 6 (Phân phối mẫu); slide chuong4, trang 162–165"
+          "nguon": "TT Chương 4, mục 14 (Định lý 3); slide chuong4, trang 165"
         },
         {
           "id": "c4-30",
@@ -1613,7 +1613,7 @@
           ],
           "giai_thich": "$\\mathrm{Var}(\\hat{P}) = 0{,}4 \\cdot 0{,}6/100 = 0{,}0024$, độ lệch $\\approx 0{,}049$. $P(\\hat{P} > 0{,}45) = 1 - \\Phi(0{,}05/0{,}049) = 1 - \\Phi(1{,}02) \\approx 0{,}154$. $0{,}846$ là $\\Phi(1{,}02)$; $0{,}0024$ là phương sai.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 6 (Tỷ lệ mẫu) và Phần II, Ví dụ 7; slide chuong4, trang 175–177"
+          "nguon": "TT Chương 4, mục 14, ví dụ phân phối của tỷ lệ mẫu; slide chuong4, trang 175–177"
         }
       ]
     },

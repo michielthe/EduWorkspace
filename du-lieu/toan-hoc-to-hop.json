@@ -1,7 +1,7 @@
 {
   "mon": "Toán học tổ hợp",
   "ma_mon": "toan-hoc-to-hop",
-  "phien_ban": 5,
+  "phien_ban": 6,
   "chuong": [
     {
       "id": "c1",
@@ -1822,7 +1822,11 @@
           ],
           "giai_thich": "Muốn đi qua mỗi cầu đúng một lần cần 0 hoặc 2 đỉnh bậc lẻ; ở đây cả 4 đỉnh đều bậc lẻ nên không có đường đi Euler. Tổng bậc $14 = 2\\cdot7$ khớp bổ đề bắt tay.",
           "kho": false,
-          "nguon": "TT Tuần 6, Ví dụ 2; slide 23, 34"
+          "nguon": "TT Tuần 6, Ví dụ 2; slide 23, 34",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t6-konigsberg.svg",
+            "chu_thich": "Mỗi đỉnh là một vùng đất, mỗi cạnh là một cây cầu."
+          }
         },
         {
           "id": "c6-10",
@@ -1835,7 +1839,11 @@
           ],
           "giai_thich": "Đỉnh bắt đầu có bậc ra nhiều hơn bậc vào đúng 1 (A), đỉnh kết thúc có bậc vào nhiều hơn bậc ra đúng 1 (B); các đỉnh còn lại ra = vào.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 3 (định lý Euler, có hướng); slide 33"
+          "nguon": "TT Tuần 6, mục 3 (định lý Euler, có hướng); slide 33",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t6-euler-co-huong.svg",
+            "chu_thich": "Đồ thị có hướng ứng với các bậc trong đề."
+          }
         },
         {
           "id": "c6-11",
@@ -1900,7 +1908,11 @@
           ],
           "giai_thich": "Đỉnh CA có bậc ra 2 (CA $\\to$ AG, CA $\\to$ AT), bậc vào 1 nên bắt đầu ở CA; đỉnh AG có bậc vào 1, bậc ra 0 nên kết thúc ở AG.",
           "kho": false,
-          "nguon": "TT Tuần 6, Ví dụ 3; slide 35, 39"
+          "nguon": "TT Tuần 6, Ví dụ 3; slide 35, 39",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t6-de-bruijn-1.svg",
+            "chu_thich": "Đồ thị de Bruijn: đỉnh là 2-mer, nhãn trên cung là 3-mer."
+          }
         },
         {
           "id": "c6-16",
@@ -1913,7 +1925,11 @@
           ],
           "giai_thich": "Đường đi Euler CA $\\to$ AT $\\to$ TG $\\to$ GT $\\to$ TC $\\to$ CA $\\to$ AG đọc ra CATGTCAG. Các chuỗi còn lại tạo ra ít nhất một 3-mer không có trong tập (như AGT, TCG, TGC).",
           "kho": true,
-          "nguon": "TT Tuần 6, Ví dụ 3; slide 35, 39"
+          "nguon": "TT Tuần 6, Ví dụ 3; slide 35, 39",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t6-de-bruijn-1.svg",
+            "chu_thich": "Đồ thị de Bruijn: đỉnh là 2-mer, nhãn trên cung là 3-mer."
+          }
         },
         {
           "id": "c6-17",
@@ -2069,7 +2085,11 @@
           ],
           "giai_thich": "Duyệt mọi đường đi Euler trong đồ thị de Bruijn (bắt đầu ở TT, kết thúc ở CT) được 4 ứng viên; chỉ TTGCCTTAGCT chứa cả CCTT lẫn AGCT. TTAGCCTTGCT thiếu AGCT, TTAGCTTGCCT và TTGCTTAGCCT thiếu CCTT.",
           "kho": true,
-          "nguon": "TT Tuần 6, Ví dụ 9; BT-DoThi-P1, Bài 3"
+          "nguon": "TT Tuần 6, Ví dụ 9; BT-DoThi-P1, Bài 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t6-de-bruijn-2.svg",
+            "chu_thich": "Đồ thị de Bruijn: đỉnh là 2-mer, nhãn trên cung là 3-mer."
+          }
         },
         {
           "id": "c6-29",
@@ -2095,7 +2115,11 @@
           ],
           "giai_thich": "TT có 2 cạnh ra (TTA, TTG) và 1 cạnh vào (CTT) nên là đỉnh đầu; CT có 2 cạnh vào, 1 cạnh ra nên là đỉnh cuối. GC có 2 vào, 2 ra nên cân bằng.",
           "kho": false,
-          "nguon": "TT Tuần 6, Ví dụ 9; BT-DoThi-P1, Bài 3"
+          "nguon": "TT Tuần 6, Ví dụ 9; BT-DoThi-P1, Bài 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t6-de-bruijn-2.svg",
+            "chu_thich": "Đồ thị de Bruijn: đỉnh là 2-mer, nhãn trên cung là 3-mer."
+          }
         }
       ]
     },
@@ -2154,7 +2178,11 @@
           ],
           "giai_thich": "Đỉnh 1 nối với 2, 3 và 4 nên $\\mathrm{adj}(1)=\\{2,3,4\\}$. Đồ thị đơn không có khuyên nên 1 không nằm trong danh sách của chính nó.",
           "kho": false,
-          "nguon": "TT Tuần 7, Ví dụ 1; slide Mth50-Tuan 7, trang 1"
+          "nguon": "TT Tuần 7, Ví dụ 1; slide Mth50-Tuan 7, trang 1",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t7-vo-huong-4-dinh.svg",
+            "chu_thich": "Đồ thị vô hướng 4 đỉnh, 4 cạnh."
+          }
         },
         {
           "id": "c7-05",
@@ -2167,7 +2195,11 @@
           ],
           "giai_thich": "Đỉnh 3 kề với 1 và 2, không kề 3 (không khuyên) và không kề 4, nên hàng 3 là (1 1 0 0).",
           "kho": false,
-          "nguon": "TT Tuần 7, Ví dụ 1; slide Mth50-Tuan 7, trang 1"
+          "nguon": "TT Tuần 7, Ví dụ 1; slide Mth50-Tuan 7, trang 1",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t7-vo-huong-4-dinh.svg",
+            "chu_thich": "Đồ thị vô hướng 4 đỉnh, 4 cạnh."
+          }
         },
         {
           "id": "c7-06",
@@ -2180,7 +2212,11 @@
           ],
           "giai_thich": "Danh sách kề đồ thị có hướng chỉ lấy các cung đi ra. Đỉnh 4 chỉ có cung đi vào (từ 1) nên $\\mathrm{adj}(4)=\\varnothing$.",
           "kho": false,
-          "nguon": "TT Tuần 7, Ví dụ 2; slide Mth50-Tuan 7, trang 2"
+          "nguon": "TT Tuần 7, Ví dụ 2; slide Mth50-Tuan 7, trang 2",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t7-co-huong-4-dinh.svg",
+            "chu_thich": "Đồ thị có hướng 4 đỉnh, 4 cung."
+          }
         },
         {
           "id": "c7-07",
@@ -2349,7 +2385,11 @@
           ],
           "giai_thich": "Đếm cách đi độ dài 2 từ 1 đến 2: chỉ có 1 → 3 → 2 (vì 1 không kề chính nó và 4 không kề 2). Tính bằng code cũng được $[M^2]_{1,2}=1$.",
           "kho": true,
-          "nguon": "TT Tuần 7, Ví dụ 3; slide Mth50-Tuan 7, trang 2"
+          "nguon": "TT Tuần 7, Ví dụ 3; slide Mth50-Tuan 7, trang 2",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t7-vo-huong-4-dinh.svg",
+            "chu_thich": "Đồ thị vô hướng 4 đỉnh, 4 cạnh."
+          }
         },
         {
           "id": "c7-20",
@@ -2362,7 +2402,11 @@
           ],
           "giai_thich": "Cách đi khép kín độ dài 3 từ 1 phải đi vòng tam giác 1–2–3: 1→2→3→1 và 1→3→2→1, nên bằng 2. Con số 3 là bậc của đỉnh 1, tức $[M^2]_{1,1}$.",
           "kho": true,
-          "nguon": "TT Tuần 7, Ví dụ 3; slide Mth50-Tuan 7, trang 2"
+          "nguon": "TT Tuần 7, Ví dụ 3; slide Mth50-Tuan 7, trang 2",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t7-vo-huong-4-dinh.svg",
+            "chu_thich": "Đồ thị vô hướng 4 đỉnh, 4 cạnh."
+          }
         },
         {
           "id": "c7-21",
@@ -2577,7 +2621,11 @@
           ],
           "giai_thich": "DFS đi sâu cho cây là đường A–B–C–D–E (chiều cao 4); BFS lấy cả B và E ở mức 1 rồi C, D ở mức 2 (chiều cao 2).",
           "kho": false,
-          "nguon": "TT Tuần 8, Ví dụ 2; slide Mth50-Tuan 8, trang 5"
+          "nguon": "TT Tuần 8, Ví dụ 2; slide Mth50-Tuan 8, trang 5",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t8-ngu-giac.svg",
+            "chu_thich": "Ngũ giác A–B–C–D–E–A."
+          }
         },
         {
           "id": "c8-12",
@@ -2659,7 +2707,7 @@
         },
         {
           "id": "c8-18",
-          "hoi": "Đồ thị vô hướng: A–B = 3, A–D = 1, B–D = 1, B–C = 2, D–C = 4. Dijkstra từ A thăm các đỉnh theo thứ tự nào?",
+          "hoi": "Đồ thị vô hướng có trọng số trong hình. Dijkstra từ A thăm các đỉnh theo thứ tự nào?",
           "dap_an": [
             "A, D, B, C",
             "A, B, D, C",
@@ -2668,11 +2716,15 @@
           ],
           "giai_thich": "Sau A: Distance(B) = 3, Distance(D) = 1 nên thăm D. Qua D: B giảm còn 2, C = 5 nên thăm B. Qua B: C giảm còn 4, thăm C cuối.",
           "kho": true,
-          "nguon": "TT Tuần 8, Ví dụ 3; slide Tuan 8-Dijkstra, slide 41–61"
+          "nguon": "TT Tuần 8, Ví dụ 3; slide Tuan 8-Dijkstra, slide 41–61",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t8-dijkstra-4-dinh.svg",
+            "chu_thich": "Số trên cạnh là trọng số."
+          }
         },
         {
           "id": "c8-19",
-          "hoi": "Cùng đồ thị A–B = 3, A–D = 1, B–D = 1, B–C = 2, D–C = 4: đường đi ngắn nhất từ A đến C dài bao nhiêu?",
+          "hoi": "Cùng đồ thị trong hình: đường đi ngắn nhất từ A đến C dài bao nhiêu?",
           "dap_an": [
             "4",
             "5",
@@ -2681,7 +2733,11 @@
           ],
           "giai_thich": "Đường A, D, B, C dài $1+1+2=4$. Các đường A, B, C và A, D, C cùng dài 5; A, B, D, C dài 8.",
           "kho": true,
-          "nguon": "TT Tuần 8, Ví dụ 3; slide Tuan 8-Dijkstra, slide 36"
+          "nguon": "TT Tuần 8, Ví dụ 3; slide Tuan 8-Dijkstra, slide 36",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t8-dijkstra-4-dinh.svg",
+            "chu_thich": "Số trên cạnh là trọng số."
+          }
         },
         {
           "id": "c8-20",
@@ -2694,11 +2750,15 @@
           ],
           "giai_thich": "Dijkstra thăm B ngay vì Distance(B) = 2 nhỏ nhất, B không được cập nhật nữa. Thực tế A, C, B dài $5-4=1$, nên trọng số âm làm sai.",
           "kho": true,
-          "nguon": "TT Tuần 8, mục 7; slide Tuan 8-Dijkstra, slide 69"
+          "nguon": "TT Tuần 8, mục 7; slide Tuan 8-Dijkstra, slide 69",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t8-trong-so-am.svg",
+            "chu_thich": "Đồ thị có hướng, cung C→B có trọng số âm."
+          }
         },
         {
           "id": "c8-21",
-          "hoi": "Đồ thị vô hướng: S–A = 4, S–B = 1, B–A = 2, A–C = 1, B–C = 5, C–D = 3, B–D = 8. Đường đi ngắn nhất từ S đến D dài bao nhiêu?",
+          "hoi": "Đồ thị vô hướng có trọng số trong hình. Đường đi ngắn nhất từ S đến D dài bao nhiêu?",
           "dap_an": [
             "7",
             "9",
@@ -2707,7 +2767,11 @@
           ],
           "giai_thich": "Dijkstra: B = 1, A = 3 (qua B), C = 4 (qua A), D = 7 (qua C). Số 9 là S–B–D hoặc S–B–C–D; số 8 là S–A–C–D đi thẳng $4+1+3$. Đã chạy lại bằng code.",
           "kho": true,
-          "nguon": "TT Tuần 8, mục 6; slide Tuan 8-Dijkstra, slide 66"
+          "nguon": "TT Tuần 8, mục 6; slide Tuan 8-Dijkstra, slide 66",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t8-dijkstra-5-dinh.svg",
+            "chu_thich": "Số trên cạnh là trọng số."
+          }
         },
         {
           "id": "c8-22",
@@ -2733,11 +2797,15 @@
           ],
           "giai_thich": "Cây bao trùm cần $5-1=4$ cạnh, nên bỏ đúng 1 trong 5 cạnh của chu trình, được 5 cây khác nhau. Hình vuông của slide tương tự cho 4. Đã đếm lại bằng code.",
           "kho": true,
-          "nguon": "TT Tuần 8, mục 3, bài tập hình vuông; slide Mth50-Tuan 8, trang 3"
+          "nguon": "TT Tuần 8, mục 3, bài tập hình vuông; slide Mth50-Tuan 8, trang 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t8-ngu-giac.svg",
+            "chu_thich": "Chu trình $C_5$."
+          }
         },
         {
           "id": "c8-24",
-          "hoi": "Đồ thị 8 đỉnh có cạnh 1–2, 2–3, 2–4, 2–5, 3–5, 4–7, 5–7, 5–8, 6–7, 7–8. Cây BFS gốc 1 có chiều cao bao nhiêu?",
+          "hoi": "Đồ thị 8 đỉnh trong hình. Cây BFS gốc 1 có chiều cao bao nhiêu?",
           "dap_an": [
             "4",
             "3",
@@ -2746,11 +2814,15 @@
           ],
           "giai_thich": "Mức trong cây BFS bằng khoảng cách ngắn nhất từ 1. Xa nhất là đỉnh 6: 1–2–4–7–6, dài 4. Chiều cao 5 là của cây DFS.",
           "kho": true,
-          "nguon": "TT Tuần 8, bài tập 8 đỉnh; slide Mth50-Tuan 8, trang 6"
+          "nguon": "TT Tuần 8, bài tập 8 đỉnh; slide Mth50-Tuan 8, trang 6",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t8-bfs-8-dinh.svg",
+            "chu_thich": "Đồ thị vô hướng 8 đỉnh, 10 cạnh."
+          }
         },
         {
           "id": "c8-25",
-          "hoi": "Cùng đồ thị S–A = 4, S–B = 1, B–A = 2, A–C = 1, B–C = 5, C–D = 3, B–D = 8, Dijkstra từ S: đỉnh thứ ba được thăm (tính cả S) là đỉnh nào?",
+          "hoi": "Với đồ thị trong hình, chạy Dijkstra từ S: đỉnh thứ ba được thăm (tính cả S) là đỉnh nào?",
           "dap_an": [
             "A",
             "B",
@@ -2759,7 +2831,11 @@
           ],
           "giai_thich": "Thứ tự thăm là S (0), B (1), A (3), C (4), D (7). Đỉnh thứ ba là A vì Distance(A) = 3 nhỏ nhất sau khi thăm S và B.",
           "kho": true,
-          "nguon": "TT Tuần 8, mục 6; slide Tuan 8-Dijkstra, slide 66"
+          "nguon": "TT Tuần 8, mục 6; slide Tuan 8-Dijkstra, slide 66",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t8-dijkstra-5-dinh.svg",
+            "chu_thich": "Số trên cạnh là trọng số."
+          }
         },
         {
           "id": "c8-26",

@@ -1,7 +1,7 @@
 {
   "mon": "Mạng máy tính",
   "ma_mon": "mang-may-tinh",
-  "phien_ban": 6,
+  "phien_ban": 7,
   "chuong": [
     {
       "id": "c1",
@@ -3174,7 +3174,7 @@
           ],
           "giai_thich": "Transport cung cấp kênh logic giữa hai tiến trình (process-to-process). Kênh giữa hai máy là việc của tầng network (host-to-host); giữa hai nút kề nhau là tầng data link.",
           "kho": false,
-          "nguon": "Chương 6, mục 1 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 1; slide 06, trang 2"
         },
         {
           "id": "c6-02",
@@ -3187,7 +3187,7 @@
           ],
           "giai_thich": "Slide: tầng transport chỉ chạy ở end-system. Router chỉ xử lý đến tầng network, nên không đọc header TCP/UDP khi chuyển tiếp.",
           "kho": false,
-          "nguon": "Chương 6, mục 1 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 1; slide 06, trang 6"
         },
         {
           "id": "c6-03",
@@ -3200,7 +3200,7 @@
           ],
           "giai_thich": "Dồn kênh (bên gửi): gom dữ liệu từ nhiều socket, chia segment, dán header (source port, dest port), chuyển xuống network. Đáp án \"nhận segment từ tầng network, bóc header, chuyển lên đúng socket\" là phân kênh (bên nhận). Dồn kênh không gộp mọi thứ thành một gói lớn, và gắn MAC để tạo frame là việc của tầng link.",
           "kho": false,
-          "nguon": "Chương 6, mục 1 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 2; slide 06, trang 8"
         },
         {
           "id": "c6-04",
@@ -3213,7 +3213,7 @@
           ],
           "giai_thich": "Bên nhận bóc header và chuyển dữ liệu lên đúng socket dựa vào port. MAC dùng ở tầng link; số thứ tự để sắp xếp và phát hiện trùng; checksum để kiểm lỗi.",
           "kho": false,
-          "nguon": "Chương 6, mục 1 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 2; slide 06, trang 8"
         },
         {
           "id": "c6-05",
@@ -3226,7 +3226,7 @@
           ],
           "giai_thich": "Slide: transport hỗ trợ truyền tin cậy (điều khiển luồng, tắc nghẽn, kết nối) hoặc không tin cậy (nỗ lực tốt nhất), nhưng không đảm bảo độ trễ và băng thông.",
           "kho": false,
-          "nguon": "Chương 6, mục 1 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 1; slide 06, trang 7"
         },
         {
           "id": "c6-06",
@@ -3239,7 +3239,7 @@
           ],
           "giai_thich": "Stop-and-wait: gửi một gói kèm checksum/parity/CRC, chờ ACK rồi mới gửi tiếp; gửi lại khi lỗi bit hoặc mất gói. Gửi nhiều gói khi chưa ACK là pipeline.",
           "kho": false,
-          "nguon": "Chương 6, mục 2 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 17"
         },
         {
           "id": "c6-07",
@@ -3252,7 +3252,7 @@
           ],
           "giai_thich": "rdt 1.0: kênh lý tưởng, chỉ cần gửi và nhận trực tiếp. rdt 2.x xử lý lỗi bit. rdt 3.0 xử lý cả lỗi bit và mất gói.",
           "kho": false,
-          "nguon": "Chương 6, mục 2, bảng rdt (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 19"
         },
         {
           "id": "c6-08",
@@ -3265,7 +3265,7 @@
           ],
           "giai_thich": "rdt 2.0 thêm checksum, ACK/NAK, gửi lại khi nhận NAK; lỗ hổng là ACK/NAK cũng có thể sai. Số thứ tự là của rdt 2.1; timer là của rdt 3.0. rdt 2.0 phát hiện được lỗi bit nhờ checksum.",
           "kho": false,
-          "nguon": "Chương 6, mục 2, bảng rdt (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 20-21"
         },
         {
           "id": "c6-09",
@@ -3278,7 +3278,7 @@
           ],
           "giai_thich": "rdt 2.1: thêm số thứ tự 0/1; bên gửi gửi lại khi ACK/NAK lỗi; bên nhận so số thứ tự với trạng thái đang chờ để loại gói trùng. Bỏ NAK là rdt 2.2. Thêm timer là rdt 3.0.",
           "kho": true,
-          "nguon": "Chương 6, mục 2, bảng rdt (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 23-25"
         },
         {
           "id": "c6-10",
@@ -3291,7 +3291,7 @@
           ],
           "giai_thich": "rdt 2.2 giữ giả thiết như 2.1 nhưng bỏ NAK: bên nhận ACK gói đúng cuối cùng kèm số thứ tự; bên gửi nhận ACK trùng thì hiểu như NAK. Timer là cơ chế của rdt 3.0.",
           "kho": true,
-          "nguon": "Chương 6, mục 2, bảng rdt (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 27-28"
         },
         {
           "id": "c6-11",
@@ -3304,7 +3304,7 @@
           ],
           "giai_thich": "rdt 3.0 giả thiết có cả lỗi bit và mất gói, nên thêm timer: không có ACK trong thời gian hợp lý thì gửi lại. Gói/ACK trễ gây trùng đã được xử lý bằng số thứ tự sẵn có.",
           "kho": false,
-          "nguon": "Chương 6, mục 2, bảng rdt và câu ôn tập 2 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 29-30"
         },
         {
           "id": "c6-12",
@@ -3317,7 +3317,7 @@
           ],
           "giai_thich": "Với stop-and-wait trong RDT, chỉ cần phân biệt gói hiện tại và gói trước nên số thứ tự là 1 bit: 0 hoặc 1. 32 bit là số thứ tự của TCP.",
           "kho": false,
-          "nguon": "Chương 6, mục 2 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 26"
         },
         {
           "id": "c6-13",
@@ -3330,7 +3330,7 @@
           ],
           "giai_thich": "RTT (round-trip time) là thời gian đi và về: 2 × 15 ms = 30 ms. 15 ms chỉ là một chiều.",
           "kho": false,
-          "nguon": "Chương 6, mục 2, hiệu quả rdt 3.0 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 34"
         },
         {
           "id": "c6-14",
@@ -3343,7 +3343,7 @@
           ],
           "giai_thich": "U = (L/R) / (RTT + L/R) = 0,008 ms / 30,008 ms ≈ 0,00027. Dừng và chờ làm bên gửi rảnh gần như cả RTT. 0,00053 là chia nhầm cho 15 ms thay vì RTT 30 ms.",
           "kho": true,
-          "nguon": "Chương 6, mục 2, hiệu quả rdt 3.0 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3; slide 06, trang 34"
         },
         {
           "id": "c6-15",
@@ -3356,7 +3356,7 @@
           ],
           "giai_thich": "Slide: 3 gói liên tiếp thì hiệu quả tăng 3 lần: U = 3 × 0,008 / 30,008 ≈ 0,0008. Pipeline làm tăng chứ không giảm hiệu suất.",
           "kho": true,
-          "nguon": "Chương 6, mục 3 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 3 và 4; slide 06, trang 36"
         },
         {
           "id": "c6-16",
@@ -3369,7 +3369,7 @@
           ],
           "giai_thich": "Pipeline cho phép nhiều gói \"đang bay\" chưa ACK; số thứ tự tăng dần; cần buffer (sliding window) ở bên gửi và/hoặc bên nhận. Gửi từng gói là stop-and-wait.",
           "kho": false,
-          "nguon": "Chương 6, mục 3 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 4; slide 06, trang 35"
         },
         {
           "id": "c6-17",
@@ -3382,7 +3382,7 @@
           ],
           "giai_thich": "GBN dùng ACK tích lũy: ACK(n) nghĩa là đã nhận đúng đến n, chỉ ACK gói đúng thứ tự cao nhất. ACK riêng từng gói là Selective Repeat. Chỗ trống buffer là receive window của TCP.",
           "kho": false,
-          "nguon": "Chương 6, mục 3, bảng GBN và SR (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 4; slide 06, trang 37"
         },
         {
           "id": "c6-18",
@@ -3395,7 +3395,7 @@
           ],
           "giai_thich": "GBN: bên nhận không buffer gói sai thứ tự, loại bỏ và gửi lại ACK lớn nhất. Lưu buffer và ACK riêng là Selective Repeat.",
           "kho": false,
-          "nguon": "Chương 6, mục 3, bảng GBN và SR (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 4; slide 06, trang 38"
         },
         {
           "id": "c6-19",
@@ -3408,7 +3408,7 @@
           ],
           "giai_thich": "GBN có 1 timer cho gói cũ nhất (đầu cửa sổ); khi timeout gửi lại tất cả gói chưa ACK. SR có timer riêng cho từng gói, nên chỉ gửi lại gói hết giờ.",
           "kho": true,
-          "nguon": "Chương 6, mục 3, bảng GBN và SR (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 4; slide 06, trang 38 và 40"
         },
         {
           "id": "c6-20",
@@ -3421,7 +3421,7 @@
           ],
           "giai_thich": "Bên nhận GBN loại bỏ gói 3, 4 (sai thứ tự) và chỉ ACK đến 1. Khi timer của gói cũ nhất chưa ACK (gói 2) hết hạn, bên gửi gửi lại tất cả gói chưa ACK trong cửa sổ: 2, 3, 4. Chỉ gửi lại gói 2 là cách của Selective Repeat.",
           "kho": true,
-          "nguon": "Chương 6, mục 3, bảng GBN và SR (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 4; slide 06, trang 39"
         },
         {
           "id": "c6-21",
@@ -3434,7 +3434,7 @@
           ],
           "giai_thich": "SR: bên nhận lưu buffer gói 3, 4 và ACK riêng từng gói. Chỉ gói 2 không được ACK nên khi timer của nó hết hạn, bên gửi chỉ gửi lại gói 2. Sau đó bên nhận chuyển 2, 3, 4 lên theo thứ tự.",
           "kho": true,
-          "nguon": "Chương 6, mục 3, bảng GBN và SR (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 4; slide 06, trang 40-42"
         },
         {
           "id": "c6-22",
@@ -3447,7 +3447,7 @@
           ],
           "giai_thich": "TCP: point-to-point (1 gửi, 1 nhận), full-duplex, hướng kết nối (handshake trước khi gửi), stream-of-bytes không có ranh giới gói, tin cậy và theo thứ tự. UDP mới giữ ranh giới từng datagram.",
           "kho": false,
-          "nguon": "Chương 6, mục 4 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 5; slide 06, trang 46-47"
         },
         {
           "id": "c6-23",
@@ -3460,7 +3460,7 @@
           ],
           "giai_thich": "MSS (Maximum Segment Size) là kích thước segment tối đa. Trong kiểm soát tắc nghẽn, cwnd thường được tính theo đơn vị MSS.",
           "kho": false,
-          "nguon": "Chương 6, mục 4 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 5; slide 06, trang 46"
         },
         {
           "id": "c6-24",
@@ -3473,7 +3473,7 @@
           ],
           "giai_thich": "Seq là số thứ tự của byte đầu tiên trong vùng data (TCP đánh số theo byte, không theo segment). ACK là số thứ tự của byte đang mong nhận tiếp. Byte trống trong buffer là receive window.",
           "kho": false,
-          "nguon": "Chương 6, mục 4 và lỗi thường gặp (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 5; slide 06, trang 49"
         },
         {
           "id": "c6-25",
@@ -3486,7 +3486,7 @@
           ],
           "giai_thich": "Segment chứa byte 100 đến 149. ACK là số của byte đang mong nhận tiếp, tức 150. 149 là byte cuối đã nhận. 101 là nhầm TCP đánh số theo segment.",
           "kho": true,
-          "nguon": "Chương 6, mục 4, ý nghĩa seq và ACK (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 5; slide 06, trang 51"
         },
         {
           "id": "c6-26",
@@ -3499,7 +3499,7 @@
           ],
           "giai_thich": "SYN thiết lập, FIN đóng kết nối. RST dùng để reset kết nối (khác với đóng bình thường). ACK báo trường ack hợp lệ. PSH yêu cầu phân phối ngay.",
           "kho": false,
-          "nguon": "Chương 6, mục 4, các cờ TCP (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 5; slide 06, trang 50"
         },
         {
           "id": "c6-27",
@@ -3512,7 +3512,7 @@
           ],
           "giai_thich": "Receive window là số byte bên nhận sẵn sàng nhận, dùng cho điều khiển luồng. Cửa sổ tắc nghẽn (cwnd) do bên gửi tự tính, không nằm trong trường này.",
           "kho": false,
-          "nguon": "Chương 6, mục 4 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 5; slide 06, trang 49"
         },
         {
           "id": "c6-28",
@@ -3525,7 +3525,7 @@
           ],
           "giai_thich": "Khi nhận sai thứ tự (có gap), bên nhận TCP gửi ACK trùng, tức ACK lại số của byte đang mong nhận. TCP không dùng NAK.",
           "kho": false,
-          "nguon": "Chương 6, mục 4 và câu ôn tập 7 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 6; slide 06, trang 54"
         },
         {
           "id": "c6-29",
@@ -3538,7 +3538,7 @@
           ],
           "giai_thich": "Bên gửi: nhận ACK mới thì trượt cửa sổ và đặt lại đồng hồ. Gửi lại dữ liệu trong buffer là việc khi timeout.",
           "kho": false,
-          "nguon": "Chương 6, mục 4, truyền tin cậy trong TCP (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 6; slide 06, trang 53"
         },
         {
           "id": "c6-30",
@@ -3551,7 +3551,7 @@
           ],
           "giai_thich": "Timeout phải dài hơn RTT nhưng RTT thay đổi: quá ngắn gây timeout sớm và gửi lại không cần thiết; quá dài thì chậm phản ứng khi gói thật sự mất.",
           "kho": false,
-          "nguon": "Chương 6, RTT và timeout (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-31",
@@ -3564,7 +3564,7 @@
           ],
           "giai_thich": "EstimatedRTT là trung bình trượt EWMA: (1 − α)·EstimatedRTT + α·SampleRTT với α điển hình 0,125. Đáp án \"α·EstimatedRTT + (1 − α)·SampleRTT\" đã đảo trọng số, làm SampleRTT chiếm 87,5%. Đáp án α = 0,25 sai giá trị α điển hình theo slide. Đáp án \"EstimatedRTT + α·SampleRTT\" sai vì thiếu hệ số (1 − α) nên giá trị cứ tăng mãi.",
           "kho": false,
-          "nguon": "Chương 6, RTT và timeout (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-32",
@@ -3577,7 +3577,7 @@
           ],
           "giai_thich": "EstimatedRTT = 0,875 × 100 + 0,125 × 180 = 87,5 + 22,5 = 110 ms. 170 ms là đảo trọng số (0,125 × 100 + 0,875 × 180). 140 ms là lấy trung bình cộng.",
           "kho": true,
-          "nguon": "Chương 6, RTT và timeout (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-33",
@@ -3590,7 +3590,7 @@
           ],
           "giai_thich": "Segment đúng thứ tự đến, không có gì đang chờ ACK: delayed ACK, chờ tối đa 500 ms. Nếu đang có 1 segment chờ ACK mà segment kế đến thì gửi ngay ACK tích lũy cho cả hai.",
           "kho": true,
-          "nguon": "Chương 6, quy tắc ACK (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-34",
@@ -3603,7 +3603,7 @@
           ],
           "giai_thich": "Segment sai thứ tự có gap: gửi ngay ACK trùng (ACK số byte đang mong nhận). Khi segment lấp khoảng trống ở đầu gap đến thì ACK ngay.",
           "kho": false,
-          "nguon": "Chương 6, quy tắc ACK (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-35",
@@ -3616,7 +3616,7 @@
           ],
           "giai_thich": "Client gửi SYN, server trả SYN+ACK (vào trạng thái SYN_RCVD), client gửi ACK; hai bên vào ESTABLISHED.",
           "kho": false,
-          "nguon": "Chương 6, mục 4, quản lý kết nối (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 6; slide 06, trang 56"
         },
         {
           "id": "c6-36",
@@ -3629,7 +3629,7 @@
           ],
           "giai_thich": "Flow control bảo vệ bên nhận: bên nhận báo window size (chỗ trống trong buffer) để bên gửi không gửi quá. Tránh nghẽn router giữa đường là kiểm soát tắc nghẽn (bảo vệ mạng).",
           "kho": false,
-          "nguon": "Chương 6, mục 4 và lỗi thường gặp (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 7; slide 06, trang 61"
         },
         {
           "id": "c6-37",
@@ -3642,7 +3642,7 @@
           ],
           "giai_thich": "Buffer 4K đã chứa 2K nên còn trống 2K; bên nhận báo window = 2K, bên gửi chỉ được gửi tối đa 2K. Nếu buffer đầy (window = 0) thì bên gửi bị khóa cho đến khi ứng dụng đọc dữ liệu.",
           "kho": false,
-          "nguon": "Chương 6, mục 4, điều khiển luồng (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 7; slide 06, trang 62"
         },
         {
           "id": "c6-38",
@@ -3655,7 +3655,7 @@
           ],
           "giai_thich": "Window = 0 nghĩa là buffer bên nhận đầy: bên gửi bị khóa. Khi ứng dụng bên nhận đọc dữ liệu ra, chỗ trống xuất hiện và window mở lại. Đây là điều khiển luồng, không phải tắc nghẽn nên không đụng tới cwnd.",
           "kho": false,
-          "nguon": "Chương 6, mục 4, điều khiển luồng (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 7; slide 06, trang 62"
         },
         {
           "id": "c6-39",
@@ -3668,7 +3668,7 @@
           ],
           "giai_thich": "Tắc nghẽn: một node nhận từ nhiều nguồn, buffer có hạn, gói đến ồ ạt không xử lý kịp, dẫn đến mất gói, delay cao, dùng đường truyền kém hiệu quả. Tràn buffer máy nhận là vấn đề của điều khiển luồng.",
           "kho": false,
-          "nguon": "Chương 6, mục 5 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 7; slide 06, trang 63"
         },
         {
           "id": "c6-40",
@@ -3681,7 +3681,7 @@
           ],
           "giai_thich": "Hai hướng: end-end (mạng không phản hồi tường minh, bên gửi suy từ mất gói và delay) và network-assisted (router báo, ví dụ ECN). TCP truyền thống dùng end-end.",
           "kho": true,
-          "nguon": "Chương 6, congestion control (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-41",
@@ -3694,7 +3694,7 @@
           ],
           "giai_thich": "Slide-vi nêu 2 pha: Slow-Start và Congestion Avoidance. Flow control là cơ chế khác (bảo vệ bên nhận).",
           "kho": false,
-          "nguon": "Chương 6, mục 5 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 7; slide 06, trang 64"
         },
         {
           "id": "c6-42",
@@ -3707,7 +3707,7 @@
           ],
           "giai_thich": "Slow start: cwnd = 1 MSS, mỗi ACK cộng 1 MSS nên cwnd gấp đôi mỗi RTT (tăng hàm mũ). Tăng 1 MSS mỗi RTT là congestion avoidance. Gấp đôi mỗi ACK là hiểu sai cơ chế.",
           "kho": false,
-          "nguon": "Chương 6, slow start (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-43",
@@ -3720,7 +3720,7 @@
           ],
           "giai_thich": "Slow start: 1 → 2 → 4 → 8 (sau 3 RTT, chạm ssthresh). Từ đó chuyển sang congestion avoidance, tăng 1 MSS mỗi RTT: sau 4 RTT là 9, sau 5 RTT là 10. 32 MSS là quên chuyển pha. 8 MSS là tưởng dừng hẳn ở ssthresh.",
           "kho": true,
-          "nguon": "Chương 6, slow start và AIMD (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-44",
@@ -3733,7 +3733,7 @@
           ],
           "giai_thich": "AIMD: tăng cộng (1 MSS mỗi RTT) đến khi có mất gói, rồi giảm nhân (ví dụ cắt một nửa). Tăng gấp đôi là slow start. AIMD tác động lên cwnd, không phải receive window.",
           "kho": false,
-          "nguon": "Chương 6, AIMD (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-45",
@@ -3746,7 +3746,7 @@
           ],
           "giai_thich": "Khi mất gói, ssthresh = cwnd/2 = 10. Với 3 ACK trùng, Reno cắt cwnd một nửa còn 10 MSS. cwnd về 1 MSS là phản ứng khi timeout (Tahoe theo slide).",
           "kho": true,
-          "nguon": "Chương 6, AIMD và slow start (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-46",
@@ -3759,7 +3759,7 @@
           ],
           "giai_thich": "Bảng lỗi thường gặp: timeout → về 1 MSS (Tahoe); 3 ACK trùng → giảm một nửa (Reno). Timeout được coi là dấu hiệu nghẽn nặng hơn nên phản ứng mạnh hơn.",
           "kho": false,
-          "nguon": "Chương 6, AIMD (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-47",
@@ -3772,7 +3772,7 @@
           ],
           "giai_thich": "CUBIC: sau khi giảm, tăng nhanh về Wmax (mức lúc mất gói gần nhất) rồi chậm lại khi đến gần. cwnd/RTTmin là cách delay-based như BBR. Router đánh dấu bit là ECN.",
           "kho": true,
-          "nguon": "Chương 6, congestion control (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-48",
@@ -3785,7 +3785,7 @@
           ],
           "giai_thich": "ECN là kiểu network-assisted: router đánh dấu 2 bit trong IP header khi nghẽn; bên nhận báo lại bằng cờ ECE trong TCP. Tự suy từ RTT là cách end-end/delay-based.",
           "kho": true,
-          "nguon": "Chương 6, congestion control (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-49",
@@ -3798,7 +3798,7 @@
           ],
           "giai_thich": "Công bằng nghĩa là K phiên TCP chia đều dung lượng bottleneck: mỗi phiên R/K.",
           "kho": false,
-          "nguon": "Chương 6, công bằng (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-50",
@@ -3811,7 +3811,7 @@
           ],
           "giai_thich": "Tổng cộng 9 + 11 = 20 kết nối, mỗi kết nối được R/20, nên ứng dụng có 11 kết nối được 11R/20 ≈ R/2. Nếu chỉ mở 1 kết nối thì được R/10. Vì vậy mở nhiều kết nối song song là cách chiếm thêm băng thông.",
           "kho": true,
-          "nguon": "Chương 6, công bằng (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-51",
@@ -3824,7 +3824,7 @@
           ],
           "giai_thich": "Cửa sổ dao động kiểu răng cưa giữa W/2 và W nên trung bình khoảng 3W/4; throughput ≈ 3/4 · W / RTT. W/RTT là đỉnh, 1/2 · W/RTT là đáy.",
           "kho": false,
-          "nguon": "Chương 6, throughput TCP (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-52",
@@ -3837,7 +3837,7 @@
           ],
           "giai_thich": "W/RTT = 100 × 1500 × 8 bit / 0,1 s = 12 Mbps; nhân 3/4 được 9 Mbps. 12 Mbps là quên nhân 3/4. 1,125 Mbps là quên đổi byte ra bit. 90 Mbps là sai bậc khi chia cho RTT.",
           "kho": true,
-          "nguon": "Chương 6, throughput TCP (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-53",
@@ -3850,7 +3850,7 @@
           ],
           "giai_thich": "UDP [RFC 768]: best effort, không kết nối, không handshake, mỗi gói xử lý độc lập; gói có thể mất hoặc sai thứ tự.",
           "kho": false,
-          "nguon": "Chương 6, mục 6 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 8; slide 06, trang 66"
         },
         {
           "id": "c6-54",
@@ -3863,7 +3863,7 @@
           ],
           "giai_thich": "Header UDP chỉ có 4 trường: source port, dest port, length (tính cả header), checksum. Sequence number và receive window là trường của TCP. Địa chỉ IP nằm trong header IP.",
           "kho": false,
-          "nguon": "Chương 6, mục 6 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 8; slide 06, trang 67"
         },
         {
           "id": "c6-55",
@@ -3876,7 +3876,7 @@
           ],
           "giai_thich": "UDP được chọn vì không cần kết nối, đơn giản, không kiểm soát luồng, header nhỏ, nhanh. UDP không tự gửi lại gói; muốn tin cậy thì tầng ứng dụng tự làm (ví dụ QUIC).",
           "kho": false,
-          "nguon": "Chương 6, mục 6 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 8; slide 06, trang 69"
         },
         {
           "id": "c6-56",
@@ -3889,7 +3889,7 @@
           ],
           "giai_thich": "Slide: UDP thường dùng cho multimedia (chịu lỗi, cần tốc độ), DNS, SNMP, TFTP. Web, email, FTP, Telnet dùng TCP.",
           "kho": false,
-          "nguon": "Chương 6, mục 6 (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 8; slide 06, trang 70"
         },
         {
           "id": "c6-57",
@@ -3902,7 +3902,7 @@
           ],
           "giai_thich": "Cộng hai số được 1 1011101110111011 (tràn 1 bit). Cộng nhớ vòng (wraparound): 1011101110111100. Lấy bù: 0100010001000011. Đáp án 1011101110111100 là quên lấy bù. Đáp án 1011101110111011 là bỏ bit tràn mà không cộng vòng. Đáp án 0100010001000100 là lấy bù của tổng chưa cộng vòng.",
           "kho": true,
-          "nguon": "Chương 6, UDP checksum (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-58",
@@ -3915,7 +3915,7 @@
           ],
           "giai_thich": "Slide-en: khác nhau thì chắc chắn có lỗi; bằng nhau thì chưa chắc không lỗi (vài lỗi bit có thể bù trừ nhau). UDP không gửi ACK.",
           "kho": false,
-          "nguon": "Chương 6, UDP checksum (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-59",
@@ -3928,7 +3928,7 @@
           ],
           "giai_thich": "QUIC chạy trên UDP ở tầng ứng dụng (Google, dùng cho HTTP/3); thiết lập kết nối, mã hóa và xác thực chỉ trong 1 RTT thay vì 2 handshake nối tiếp TCP + TLS; nhiều stream trong một kết nối, không HOL blocking giữa các stream.",
           "kho": false,
-          "nguon": "Chương 6, QUIC (bổ sung slide-en Chapter 3)"
+          "nguon": "TT Chương 6, mục 9; slide-en Chapter 3"
         },
         {
           "id": "c6-60",
@@ -3941,7 +3941,7 @@
           ],
           "giai_thich": "Điều khiển luồng: tránh làm tràn buffer bên nhận, dựa vào receive window. Kiểm soát tắc nghẽn: tránh làm quá tải mạng, dựa vào cwnd do bên gửi tính. UDP không có cả hai.",
           "kho": false,
-          "nguon": "Chương 6, lỗi thường gặp (slide-vi 06)"
+          "nguon": "TT Chương 6, mục 7; slide 06, trang 61-64"
         }
       ]
     },
@@ -4748,7 +4748,7 @@
           ],
           "giai_thich": "Link là kết nối giữa hai node kề nhau; data link chuyển frame qua một link, mỗi link có thể dùng giao thức khác nhau. Host-to-host là tầng network; process-to-process là transport; truyền bit là physical.",
           "kho": false,
-          "nguon": "Chương 8, mục 1 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 1; slide 08, trang 4"
         },
         {
           "id": "c8-02",
@@ -4761,7 +4761,7 @@
           ],
           "giai_thich": "Bên gửi: nhận packet từ network, đóng gói frame, truy cập đường truyền (nếu chia sẻ). Bên nhận: nhận frame từ physical, kiểm tra lỗi, chuyển lên network. Chọn đường là việc của tầng network.",
           "kho": false,
-          "nguon": "Chương 8, mục 1 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 1; slide 08, trang 5"
         },
         {
           "id": "c8-03",
@@ -4774,7 +4774,7 @@
           ],
           "giai_thich": "LLC (Logical Link Control): điều khiển luồng, kiểm tra lỗi, báo nhận. MAC (Media Access Control): truy cập đường truyền. Đáp án nói \"LLC truy cập đường truyền, MAC điều khiển luồng và kiểm lỗi\" đã đảo vai trò hai lớp. Định tuyến là việc của tầng network, phân giải IP thành MAC là việc của ARP.",
           "kho": false,
-          "nguon": "Chương 8, mục 1 và câu ôn tập 1 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 1; slide 08, trang 6"
         },
         {
           "id": "c8-04",
@@ -4787,7 +4787,7 @@
           ],
           "giai_thich": "Slide-en: tầng link cài ở mỗi host trong NIC hoặc chip (Ethernet, WiFi), là kết hợp phần cứng, phần mềm, firmware, gắn vào bus của host.",
           "kho": false,
-          "nguon": "Chương 8, dịch vụ và vị trí cài đặt (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 1; slide-en Chapter 6"
         },
         {
           "id": "c8-05",
@@ -4800,7 +4800,7 @@
           ],
           "giai_thich": "Truyền tin cậy giữa các node kề ít dùng trên link có tỉ lệ lỗi bit thấp (như cáp), nhưng cần ở link không dây, nơi lỗi bit nhiều. Cáp quang có tỉ lệ lỗi rất thấp.",
           "kho": true,
-          "nguon": "Chương 8, dịch vụ (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 1; slide-en Chapter 6"
         },
         {
           "id": "c8-06",
@@ -4813,7 +4813,7 @@
           ],
           "giai_thich": "Even parity: tổng số bit 1 trong d+1 bit (gồm cả bit parity) phải chẵn; nhận được số lẻ thì có lỗi. Odd parity thì ngược lại.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.1 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 2; slide 08, trang 11-12"
         },
         {
           "id": "c8-07",
@@ -4826,7 +4826,7 @@
           ],
           "giai_thich": "Đếm số bit 1: 0111 0001 1010 1011 có 3 + 1 + 2 + 3 = 9 bit 1 (lẻ). Even parity cần chẵn nên sai; odd parity cần lẻ nên đúng. Dữ liệu thật là 15 bit đầu 011100011010101.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.1, ví dụ slide (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 2; slide 08, trang 12"
         },
         {
           "id": "c8-08",
@@ -4839,7 +4839,7 @@
           ],
           "giai_thich": "Parity một chiều chỉ phát hiện được số bit lỗi lẻ (2 bit lỗi làm tổng vẫn đúng chẵn/lẻ nên không thấy), và không sửa được. Lỗi chùm ngắn hơn r+1 bit là khả năng của CRC.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.1 và lỗi thường gặp (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 2; slide 08, trang 12"
         },
         {
           "id": "c8-09",
@@ -4852,7 +4852,7 @@
           ],
           "giai_thich": "Thêm parity cho mỗi dòng (N), mỗi cột (M) và 1 bit góc: N + M + 1 bit. Bit lỗi nằm ở giao của dòng và cột bị sai, nên sửa được 1 bit lỗi.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.2 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 2; slide 08, trang 13"
         },
         {
           "id": "c8-10",
@@ -4865,7 +4865,7 @@
           ],
           "giai_thich": "N + M + 1 = 3 + 5 + 1 = 9. 8 là quên bit góc. 15 là N × M (số bit dữ liệu). 16 là cộng nhầm thêm 1 vào số bit dữ liệu.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.2 và câu ôn tập 4 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 2; slide 08, trang 13"
         },
         {
           "id": "c8-11",
@@ -4878,7 +4878,7 @@
           ],
           "giai_thich": "Dòng 2 nhận 101100 có 3 bit 1 (lẻ) nên sai; xét các cột thì chỉ cột 2 có số bit 1 lẻ. Bit lỗi nằm ở giao dòng 2 và cột 2 (gửi 1 nhận 0), sửa lại là đúng.",
           "kho": true,
-          "nguon": "Chương 8, mục 2.2, ví dụ slide (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 2; slide 08, trang 14-16"
         },
         {
           "id": "c8-12",
@@ -4891,7 +4891,7 @@
           ],
           "giai_thich": "Checksum: chia d bit thành N số k bit, cộng (nhớ tràn thì cộng vòng lại) được X, checksum là bù 1 của X. Chia cho G là CRC; đếm bit 1 là parity.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 4; slide 08, trang 30"
         },
         {
           "id": "c8-13",
@@ -4904,7 +4904,7 @@
           ],
           "giai_thich": "Bên nhận cộng tất cả (kể cả checksum); nếu kết quả toàn bit 1 thì đúng, ngược lại có lỗi. Đây là lỗi thường gặp trong bảng ôn tập. Chia cho G là cách kiểm tra CRC.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.3 và lỗi thường gặp (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 4; slide 08, trang 31"
         },
         {
           "id": "c8-14",
@@ -4917,7 +4917,7 @@
           ],
           "giai_thich": "Cộng 4 số 4 bit, có nhớ vòng, được tổng 0010. Checksum = bù 1 của tổng = 1101. 0010 là quên lấy bù.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.3, ví dụ slide (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 4; slide 08, trang 30"
         },
         {
           "id": "c8-15",
@@ -4930,7 +4930,7 @@
           ],
           "giai_thich": "1011 + 0101 = 10000, tràn 1 bit nên cộng vòng: 0000 + 1 = 0001. 0001 + 1100 = 1101. Lấy bù 1: 0010. 1101 là quên lấy bù; 0001 là dừng sau hai số đầu.",
           "kho": true,
-          "nguon": "Chương 8, mục 2.3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 4; slide 08, trang 30"
         },
         {
           "id": "c8-16",
@@ -4943,7 +4943,7 @@
           ],
           "giai_thich": "Đánh số từ 1, các vị trí lũy thừa của 2 (1, 2, 4, 8...) là bit parity; các vị trí còn lại là dữ liệu. Ví dụ M = 7: parity ở 1, 2, 4; dữ liệu ở 3, 5, 6, 7.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.4 và lỗi thường gặp (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08, trang 17"
         },
         {
           "id": "c8-17",
@@ -4956,7 +4956,7 @@
           ],
           "giai_thich": "M = 7 có 3 bit parity (vị trí 1, 2, 4) và 4 bit dữ liệu ở vị trí 3, 5, 6, 7. Vị trí 1, 2, 4 là parity.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.4 và câu ôn tập 5 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08, trang 17"
         },
         {
           "id": "c8-18",
@@ -4969,7 +4969,7 @@
           ],
           "giai_thich": "Công thức slide: 2^p ≥ d + p + 1, độ dài từ mã M = d + p. p bit parity phải mã hóa được d + p vị trí lỗi cộng thêm trường hợp không lỗi.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.4 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08 Hamming code, trang 15"
         },
         {
           "id": "c8-19",
@@ -4982,7 +4982,7 @@
           ],
           "giai_thich": "Thử p = 3: 2^3 = 8 < 7 + 3 + 1 = 11, không đủ. p = 4: 16 ≥ 12, đủ. M = 7 + 4 = 11 (ví dụ slide).",
           "kho": true,
-          "nguon": "Chương 8, mục 2.4, ví dụ slide (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08 Hamming code, trang 15"
         },
         {
           "id": "c8-20",
@@ -4995,7 +4995,7 @@
           ],
           "giai_thich": "p = 3: 2^3 = 8 < 5 + 3 + 1 = 9, không đủ. p = 4: 16 ≥ 10, đủ. M = 5 + 4 = 9. Đây cũng là lý do slide nói M = 8 không thể có d = 5 với p = 3.",
           "kho": true,
-          "nguon": "Chương 8, mục 2.4 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08 Hamming code, trang 15"
         },
         {
           "id": "c8-21",
@@ -5008,7 +5008,7 @@
           ],
           "giai_thich": "Bit parity ở vị trí 2^i kiểm tra các vị trí có bit i bằng 1 trong biểu diễn nhị phân: p1 ↔ {1, 3, 5, 7}; p2 ↔ {2, 3, 6, 7}; p4 ↔ {4, 5, 6, 7}.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.4, cách 1 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08, trang 19-20"
         },
         {
           "id": "c8-22",
@@ -5021,7 +5021,7 @@
           ],
           "giai_thich": "d3 = 1, d5 = 0, d6 = 1, d7 = 1. p1 kiểm tra 3, 5, 7 = 1, 0, 1 (2 bit 1) → odd nên p1 = 1. p2 kiểm tra 3, 6, 7 = 1, 1, 1 (3 bit 1) → p2 = 0. p4 kiểm tra 5, 6, 7 = 0, 1, 1 → p4 = 1. Từ mã 1 0 1 1 0 1 1. 1011001 là từ mã bị lỗi trong ví dụ phía nhận.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.4, cách 1 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08, trang 19-23"
         },
         {
           "id": "c8-23",
@@ -5034,7 +5034,7 @@
           ],
           "giai_thich": "Nhóm {1,3,5,7} = 1,1,0,1 (3 bit 1) đúng; nhóm {2,3,6,7} = 0,1,0,1 (2 bit 1) sai; nhóm {4,5,6,7} = 1,0,0,1 (2 bit 1) sai. Vị trí lỗi = 2 + 4 = 6. Sửa bit 6 thành 1 được 1011011.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.4, phía nhận (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08, trang 25-29"
         },
         {
           "id": "c8-24",
@@ -5047,7 +5047,7 @@
           ],
           "giai_thich": "d3 = 0, d5 = 1, d6 = 1, d7 = 0. p1 kiểm tra 3, 5, 7 = 0, 1, 0 (1 bit 1) → even nên p1 = 1. p2 kiểm tra 3, 6, 7 = 0, 1, 0 → p2 = 1. p4 kiểm tra 5, 6, 7 = 1, 1, 0 (2 bit 1) → p4 = 0. Từ mã 1 1 0 0 1 1 0. 0001110 là kết quả nếu dùng odd parity.",
           "kho": true,
-          "nguon": "Chương 8, mục 2.4 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08, trang 19-23"
         },
         {
           "id": "c8-25",
@@ -5060,7 +5060,7 @@
           ],
           "giai_thich": "Nhận 1 1 0 0 0 1 0. Nhóm {1,3,5,7} = 1,0,0,0 (1 bit 1, lẻ) sai. Nhóm {2,3,6,7} = 1,0,1,0 (chẵn) đúng. Nhóm {4,5,6,7} = 0,0,1,0 (lẻ) sai. Vị trí lỗi = 1 + 4 = 5.",
           "kho": true,
-          "nguon": "Chương 8, mục 2.4 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08, trang 24-29"
         },
         {
           "id": "c8-26",
@@ -5073,7 +5073,7 @@
           ],
           "giai_thich": "Vị trí 2^i: bắt đầu từ chính nó, lấy 2^i vị trí rồi bỏ 2^i vị trí. Vị trí 4: lấy 4 bỏ 4 → 4-7, 12-15, 20-23... Vị trí 8: lấy 8 bỏ 8 → 8-15, 24-31.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.4, cách 2 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08 Hamming code, trang 17"
         },
         {
           "id": "c8-27",
@@ -5086,7 +5086,7 @@
           ],
           "giai_thich": "Vị trí lỗi = tổng vị trí các bit parity sai = 2 + 8 = 10. Bit 10 nhận là 1, sửa lại 0. 16 là nhân thay vì cộng.",
           "kho": false,
-          "nguon": "Chương 8, mục 2.4, cách 2 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 3; slide 08 Hamming code, trang 18-24"
         },
         {
           "id": "c8-28",
@@ -5099,7 +5099,7 @@
           ],
           "giai_thich": "CRC phát hiện được mọi lỗi chùm (burst) ngắn hơn r+1 bit, dùng thực tế trong Ethernet và 802.11 WiFi. CRC chỉ phát hiện, không sửa. Sửa 1 bit lỗi là khả năng của Hamming.",
           "kho": false,
-          "nguon": "Chương 8, CRC (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c8-29",
@@ -5112,7 +5112,7 @@
           ],
           "giai_thich": "Thêm r bit 0 vào sau D (tức D·2^r), chia cho G (r+1 bit) bằng phép XOR không nhớ; phần dư r bit là R. Từ mã gửi là (D, R), chia hết cho G.",
           "kho": false,
-          "nguon": "Chương 8, CRC (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c8-30",
@@ -5125,7 +5125,7 @@
           ],
           "giai_thich": "D·2^3 = 101110000; chia XOR cho 1001 được dư 011. Từ mã = D nối R = 101110011. Đáp án R = 0011 sai vì R có đúng r = 3 bit, không phải 4. Đáp án từ mã 011101110 sai vì đặt R lên trước D. Đáp án R = 110 là tính sai phép chia XOR.",
           "kho": true,
-          "nguon": "Chương 8, CRC (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c8-31",
@@ -5138,7 +5138,7 @@
           ],
           "giai_thich": "D·2^3 = 110101000. Chia XOR cho 1011 (mỗi bước XOR 4 bit đầu đang là 1): 1101 ⊕ 1011 = 0110; 1100 ⊕ 1011 = 0111; 1111 ⊕ 1011 = 0100; 1000 ⊕ 1011 = 0011; 1100 ⊕ 1011 = 0111. Còn lại 3 bit cuối là 111 = R. Từ mã 110101111. Kiểm tra lại bằng code: chia 110101111 cho 1011 dư 000.",
           "kho": true,
-          "nguon": "Chương 8, CRC (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c8-32",
@@ -5151,7 +5151,7 @@
           ],
           "giai_thich": "Ba nhóm: channel partitioning (TDM, FDM, CDMA), random access (ALOHA, CSMA...), taking turns (token passing, polling).",
           "kho": false,
-          "nguon": "Chương 8, mục 3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 35"
         },
         {
           "id": "c8-33",
@@ -5164,7 +5164,7 @@
           ],
           "giai_thich": "TDM chia thời gian thành khe, FDM chia tần số thành N kênh; mỗi node chỉ được một phần nên băng thông là R/N, kể cả khi các node khác không gửi gì.",
           "kho": false,
-          "nguon": "Chương 8, mục 3 và câu ôn tập 8 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 37-38"
         },
         {
           "id": "c8-34",
@@ -5177,7 +5177,7 @@
           ],
           "giai_thich": "CDMA: mỗi node một code riêng; 1 bit thành M chip: Zi,m = di·cm. Bên nhận nhân với chính code đó, cộng rồi chia M: Di = (1/M)·Σ Zi,m·cm. Không biết code thì không giải mã được.",
           "kho": true,
-          "nguon": "Chương 8, mục 3, CDMA (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 40"
         },
         {
           "id": "c8-35",
@@ -5190,7 +5190,7 @@
           ],
           "giai_thich": "Pure ALOHA: node gửi bất kỳ lúc nào, đụng độ thì chờ rồi gửi lại. Slotted ALOHA: thời gian chia khe L/R, chỉ gửi ở đầu khe (cần đồng bộ), đụng độ thì gửi lại với xác suất p. Nghe trước khi gửi là CSMA.",
           "kho": false,
-          "nguon": "Chương 8, mục 3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 43-44"
         },
         {
           "id": "c8-36",
@@ -5203,7 +5203,7 @@
           ],
           "giai_thich": "Slotted ALOHA đạt tối đa 1/e ≈ 0,37 (kênh dùng hữu ích 37% thời gian). Pure ALOHA kém hơn: 1/(2e) ≈ 0,18, vì một frame có thể đụng độ với frame gửi trước hoặc sau nó.",
           "kho": true,
-          "nguon": "Chương 8, hiệu suất ALOHA (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 5; slide-en Chapter 6"
         },
         {
           "id": "c8-37",
@@ -5216,7 +5216,7 @@
           ],
           "giai_thich": "Xác suất có một node bất kỳ thành công = N·p·(1−p)^(N−1) = 3 × (1/3) × (2/3)² = 4/9 ≈ 0,44. 4/27 là xác suất một node cụ thể thành công (quên nhân N). 1/e là giới hạn khi N → ∞, không phải N = 3.",
           "kho": true,
-          "nguon": "Chương 8, hiệu suất ALOHA (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 5; slide-en Chapter 6"
         },
         {
           "id": "c8-38",
@@ -5229,7 +5229,7 @@
           ],
           "giai_thich": "CSMA (carrier sense): nghe trước khi gửi; rảnh thì gửi, bận thì chờ; sau khi gửi vẫn nghe, đụng độ thì dừng và gửi lại sau. Chờ token là token passing; chờ được hỏi là polling.",
           "kho": false,
-          "nguon": "Chương 8, mục 3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 45"
         },
         {
           "id": "c8-39",
@@ -5242,7 +5242,7 @@
           ],
           "giai_thich": "CSMA/CD = CSMA + Collision Detection: phát hiện đụng độ, gửi cảnh báo, chờ ngẫu nhiên, đụng tiếp thì chờ gấp đôi; dùng trong Ethernet. CSMA/CA = Collision Avoidance: tránh đụng độ bằng RTS (request to send) và CTS (clear to send).",
           "kho": false,
-          "nguon": "Chương 8, mục 3 và lỗi thường gặp (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 47-48"
         },
         {
           "id": "c8-40",
@@ -5255,7 +5255,7 @@
           ],
           "giai_thich": "CSMA/CD: khi đụng độ, gửi tín hiệu cảnh báo, chờ một thời gian ngẫu nhiên; nếu tiếp tục đụng độ thì chờ gấp đôi. Gửi lại ngay sẽ đụng độ tiếp.",
           "kho": false,
-          "nguon": "Chương 8, mục 3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 47"
         },
         {
           "id": "c8-41",
@@ -5268,7 +5268,7 @@
           ],
           "giai_thich": "tprop là trễ lan truyền lớn nhất giữa hai node, ttrans là thời gian truyền frame lớn nhất. Hiệu suất → 1 khi tprop → 0 (đụng độ được phát hiện gần như tức thì) hoặc ttrans → ∞ (frame dài, chi phí đụng độ nhỏ so với thời gian truyền).",
           "kho": true,
-          "nguon": "Chương 8, hiệu suất CSMA/CD (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 5; slide-en Chapter 6"
         },
         {
           "id": "c8-42",
@@ -5281,7 +5281,7 @@
           ],
           "giai_thich": "Token passing: token đi giữa các node, node muốn gửi phải chiếm token. Hợp tải nặng, đặt được ưu tiên; nhưng chậm hơn CSMA khi tải nhẹ và thiết bị đắt; dùng trong Token Ring. Phụ thuộc node điều phối là nhược điểm của polling.",
           "kho": false,
-          "nguon": "Chương 8, mục 3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 50"
         },
         {
           "id": "c8-43",
@@ -5294,7 +5294,7 @@
           ],
           "giai_thich": "Polling: một node điều phối hỏi lần lượt các node thứ cấp theo thứ tự và ưu tiên; đặt được ưu tiên nhưng tốn chi phí và phụ thuộc node điều phối (node đó hỏng là cả mạng dừng).",
           "kho": false,
-          "nguon": "Chương 8, mục 3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 51"
         },
         {
           "id": "c8-44",
@@ -5307,7 +5307,7 @@
           ],
           "giai_thich": "ARP (Address Resolution Protocol) đổi IP thành MAC và chỉ hoạt động trong cùng đường mạng (vì ARP request là broadcast tầng 2). Đổi tên miền thành IP là DNS.",
           "kho": false,
-          "nguon": "Chương 8, mục 4 và lỗi thường gặp (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 6; slide 08, trang 54"
         },
         {
           "id": "c8-45",
@@ -5320,7 +5320,7 @@
           ],
           "giai_thich": "ARP request là broadcast tầng 2, MAC đích ff.ff.ff.ff.ff.ff, hỏi \"MAC của IP này là gì?\". Node có IP đó trả ARP reply.",
           "kho": false,
-          "nguon": "Chương 8, mục 4 và câu ôn tập 10 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 6; slide 08, trang 60"
         },
         {
           "id": "c8-46",
@@ -5333,7 +5333,7 @@
           ],
           "giai_thich": "Đầu tiên tra ARP table; có thì gửi ngay. Chưa có thì broadcast ARP request, node có IP đó trả ARP reply, lưu vào ARP table (caching) rồi gửi dữ liệu.",
           "kho": false,
-          "nguon": "Chương 8, mục 4 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 6; slide 08, trang 55"
         },
         {
           "id": "c8-47",
@@ -5346,7 +5346,7 @@
           ],
           "giai_thich": "A lưu IP của C (197.15.22.126) cùng MAC của C (A.B.C.7.3.5). A.B.C.1.3.3 và 197.15.22.33 là MAC và IP của chính A.",
           "kho": true,
-          "nguon": "Chương 8, mục 4, ví dụ slide (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 6; slide 08, trang 57-63"
         },
         {
           "id": "c8-48",
@@ -5359,7 +5359,7 @@
           ],
           "giai_thich": "ARP table lưu trong RAM, mỗi record ánh xạ IP → MAC kèm TTL (hết TTL thì xóa). MAC → port là bảng của switch.",
           "kho": false,
-          "nguon": "Chương 8, mục 4 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 6; slide 08, trang 54"
         },
         {
           "id": "c8-49",
@@ -5372,7 +5372,7 @@
           ],
           "giai_thich": "Ethernet: LAN có dây đầu tiên, chuẩn 802.3, tầng Data link và Physical, 10 Mbps - 10 Gbps, topology bus hoặc star, MAC là CSMA/CD; đơn giản, rẻ hơn Token Ring, ATM. 802.11 là WiFi; 802.1Q là VLAN.",
           "kho": false,
-          "nguon": "Chương 8, mục 5 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 7; slide 08, trang 65"
         },
         {
           "id": "c8-50",
@@ -5385,7 +5385,7 @@
           ],
           "giai_thich": "Preamble 8 byte: chuỗi 10101010 để đồng bộ đồng hồ, kèm SOF 10101011 báo bắt đầu frame. Dest/Src address mỗi trường 6 byte; Type 2 byte; CRC ở cuối frame để kiểm lỗi.",
           "kho": true,
-          "nguon": "Chương 8, mục 5, bảng frame Ethernet (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 7; slide 08, trang 67"
         },
         {
           "id": "c8-51",
@@ -5398,7 +5398,7 @@
           ],
           "giai_thich": "Địa chỉ MAC đích và nguồn mỗi trường 6 byte (MAC dài 6 byte); Type 2 byte. 4 byte là độ dài địa chỉ IPv4. 8 byte là Preamble.",
           "kho": false,
-          "nguon": "Chương 8, mục 5, bảng frame Ethernet (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 7; slide 08, trang 67"
         },
         {
           "id": "c8-52",
@@ -5411,7 +5411,7 @@
           ],
           "giai_thich": "100BASE-FX: cáp quang multi-mode 62,5/125, 412 m. 100BASE-TX: CAT5 UTP 100 m. 1000BASE-SX: cáp quang Gigabit 550 m. 10BASE-T: CAT3 UTP 100 m.",
           "kho": true,
-          "nguon": "Chương 8, mục 5, bảng chuẩn Ethernet (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 7; slide 08, trang 72"
         },
         {
           "id": "c8-53",
@@ -5424,7 +5424,7 @@
           ],
           "giai_thich": "1000BASE-LX: cáp quang, 5000 m; 1000BASE-CX: STP, 25 m. 550 m là 1000BASE-SX; 100 m là 1000BASE-T (CAT5 UTP).",
           "kho": true,
-          "nguon": "Chương 8, mục 5, bảng chuẩn Ethernet (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 7; slide 08, trang 73"
         },
         {
           "id": "c8-54",
@@ -5437,7 +5437,7 @@
           ],
           "giai_thich": "10BASE-T: CAT3 UTP, 100 m, star, half hoặc full duplex. 10BASE2 là coax mỏng 185 m; 10BASE5 là coax dày 500 m; 1000BASE-T là CAT5 UTP Gigabit.",
           "kho": false,
-          "nguon": "Chương 8, mục 5, bảng chuẩn Ethernet (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 7; slide 08, trang 71"
         },
         {
           "id": "c8-55",
@@ -5450,7 +5450,7 @@
           ],
           "giai_thich": "MPLS: router MPLS chỉ nhìn nhãn (label) độ dài cố định thay vì longest prefix matching; ý tưởng mượn từ virtual circuit nhưng datagram vẫn giữ địa chỉ IP.",
           "kho": false,
-          "nguon": "Chương 8, MPLS (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 8; slide-en Chapter 6"
         },
         {
           "id": "c8-56",
@@ -5463,7 +5463,7 @@
           ],
           "giai_thich": "MPLS cho phép định tuyến theo cả nguồn và đích (traffic engineering) và fast reroute bằng đường dự phòng tính trước. Cần sửa OSPF/IS-IS để mang thông tin băng thông; router vào dùng RSVP-TE để thiết lập bảng MPLS.",
           "kho": true,
-          "nguon": "Chương 8, MPLS (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 8; slide-en Chapter 6"
         },
         {
           "id": "c8-57",
@@ -5476,7 +5476,7 @@
           ],
           "giai_thich": "Mỗi server rack (20-40 blade) có một TOR switch, nối tới blade bằng Ethernet 40-100 Gbps. Tier-2 switch nối khoảng 16 TOR. Load balancer là thành phần khác, làm việc ở tầng ứng dụng.",
           "kho": false,
-          "nguon": "Chương 8, datacenter (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 8; slide-en Chapter 6"
         },
         {
           "id": "c8-58",
@@ -5489,7 +5489,7 @@
           ],
           "giai_thich": "Thứ tự: DHCP (lấy IP, router, DNS) → ARP (lấy MAC của router để đóng frame) → DNS (lấy IP của www.google.com) → TCP (bắt tay 3 bước) → HTTP. Truy vấn DNS phải đi qua router nên cần MAC của router trước.",
           "kho": false,
-          "nguon": "Chương 8, một ngày của web request (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 8, mục 8; slide-en Chapter 6"
         },
         {
           "id": "c8-59",
@@ -5502,7 +5502,7 @@
           ],
           "giai_thich": "Hai loại link: point-to-point (dialup, host-host, host-switch) và shared (cáp Ethernet chia sẻ, RF như WiFi, vệ tinh). Với link chia sẻ mới cần giao thức MAC để quyết định khi nào được gửi và xử lý đụng độ.",
           "kho": false,
-          "nguon": "Chương 8, mục 3 (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 5; slide 08, trang 33"
         },
         {
           "id": "c8-60",
@@ -5515,7 +5515,7 @@
           ],
           "giai_thich": "Gói tin mang cả (Src IP, Dst IP) và (Src MAC, Dst MAC). MAC dùng giữa hai node kề nhau trong một mạng (đổi qua mỗi chặng), IP dùng đầu cuối. Vì vậy cần ARP để tìm MAC của chặng kế tiếp.",
           "kho": false,
-          "nguon": "Chương 8, mục 4 và lỗi thường gặp (slide-vi 08)"
+          "nguon": "TT Chương 8, mục 6; slide 08, trang 53"
         }
       ]
     },
@@ -5535,7 +5535,7 @@
           ],
           "giai_thich": "Slide: PTTD là môi trường dùng để truyền tín hiệu từ nơi này đến nơi khác. Khuếch đại tín hiệu là việc của repeater (chương 10).",
           "kho": false,
-          "nguon": "Chương 9, mục 1 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 1; slide 09, trang 3"
         },
         {
           "id": "c9-02",
@@ -5548,7 +5548,7 @@
           ],
           "giai_thich": "Slide chia PTTD thành hữu tuyến (đồng trục, xoắn, quang) và vô tuyến (sóng vô tuyến, wireless). Cáp quang là hữu tuyến, không phải vô tuyến.",
           "kho": false,
-          "nguon": "Chương 9, mục 1 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 1; slide 09, trang 3"
         },
         {
           "id": "c9-03",
@@ -5561,7 +5561,7 @@
           ],
           "giai_thich": "Năm vấn đề: chi phí, tốc độ, suy giảm tín hiệu (attenuation), nhiễu, an toàn. Địa chỉ IP, định tuyến, DNS là chuyện của các tầng trên.",
           "kho": false,
-          "nguon": "Chương 9, mục 1 và câu ôn tập 1 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 1; slide 09, trang 4"
         },
         {
           "id": "c9-04",
@@ -5574,7 +5574,7 @@
           ],
           "giai_thich": "Guided media: tín hiệu đi trong môi trường rắn (đồng, cáp quang, coax). Unguided: lan truyền tự do, ví dụ radio. Cáp quang vẫn là guided.",
           "kho": false,
-          "nguon": "Chương 9, guided và unguided (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 1; slide-en Chapter 1"
         },
         {
           "id": "c9-05",
@@ -5587,7 +5587,7 @@
           ],
           "giai_thich": "Bit lan truyền giữa cặp máy phát/thu; physical link là thứ nằm giữa máy phát và máy thu (dây đồng, cáp quang, không khí...).",
           "kho": false,
-          "nguon": "Chương 9, guided và unguided (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 1; slide-en Chapter 1"
         },
         {
           "id": "c9-06",
@@ -5600,7 +5600,7 @@
           ],
           "giai_thich": "Cáp đồng trục: dây đồng trung tâm, lớp cách điện, dây dẫn ngoài (đồng bện hoặc lá, chống nhiễu điện từ, nối đất), ngoài cùng là vỏ plastic. Hai dây dẫn quanh một trục chung. Cặp dây xoắn là cáp xoắn.",
           "kho": false,
-          "nguon": "Chương 9, mục 2 và câu ôn tập 2 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 2; slide 09, trang 7"
         },
         {
           "id": "c9-07",
@@ -5613,7 +5613,7 @@
           ],
           "giai_thich": "Dây dẫn ngoài (đồng bện hoặc lá) bảo vệ dây dẫn trung tâm khỏi nhiễu điện từ và được nối đất để thoát nhiễu. Cách điện là lớp nằm giữa hai dây.",
           "kho": false,
-          "nguon": "Chương 9, mục 2 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 2; slide 09, trang 7"
         },
         {
           "id": "c9-08",
@@ -5626,7 +5626,7 @@
           ],
           "giai_thich": "Cáp mỏng ThinNet (10BASE2): 185 m. Cáp dày ThickNet (10BASE5): 500 m. Mẹo nhớ: số trong tên (2, 5) gần với chiều dài (khoảng 200 m, 500 m). 100 m là của UTP.",
           "kho": false,
-          "nguon": "Chương 9, mục 2 và lỗi thường gặp (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 2; slide 09, trang 8"
         },
         {
           "id": "c9-09",
@@ -5639,7 +5639,7 @@
           ],
           "giai_thich": "Bảng slide: cáp mỏng ThinNet đường kính 6 mm, cáp dày ThickNet 13 mm.",
           "kho": true,
-          "nguon": "Chương 9, mục 2, bảng cáp đồng trục (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 2; slide 09, trang 8"
         },
         {
           "id": "c9-10",
@@ -5652,7 +5652,7 @@
           ],
           "giai_thich": "10BASE5 là ThickNet (13 mm, 500 m). 10BASE2 là ThinNet (6 mm, 185 m).",
           "kho": false,
-          "nguon": "Chương 9, mục 2 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 2; slide 09, trang 8"
         },
         {
           "id": "c9-11",
@@ -5665,7 +5665,7 @@
           ],
           "giai_thich": "Slide-en: coax gồm hai dây đồng đồng tâm, truyền hai chiều, broadband (nhiều kênh tần số trên cùng cáp), hàng trăm Mbps mỗi kênh.",
           "kho": true,
-          "nguon": "Chương 9, coaxial (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 2; slide-en Chapter 1"
         },
         {
           "id": "c9-12",
@@ -5678,7 +5678,7 @@
           ],
           "giai_thich": "Xoắn hai dây thành cặp giúp chống nhiễu ngoài và crosstalk. Mức độ xoắn (số vòng trên 1 m) càng cao thì chống crosstalk càng tốt.",
           "kho": false,
-          "nguon": "Chương 9, mục 3 và câu ôn tập 4 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 15"
         },
         {
           "id": "c9-13",
@@ -5691,7 +5691,7 @@
           ],
           "giai_thich": "Slide: mức độ xoắn (trên 1 m) càng cao thì chống crosstalk càng tốt.",
           "kho": false,
-          "nguon": "Chương 9, mục 3 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 15"
         },
         {
           "id": "c9-14",
@@ -5704,7 +5704,7 @@
           ],
           "giai_thich": "STP: Shielded Twisted Pair (có lớp chống nhiễu). UTP: Unshielded Twisted Pair (không có lớp chống nhiễu). Ngoài ra còn S/STP (Screened Shielded) và S/UTP - FTP (Screened Unshielded).",
           "kho": false,
-          "nguon": "Chương 9, mục 3 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 15"
         },
         {
           "id": "c9-15",
@@ -5717,7 +5717,7 @@
           ],
           "giai_thich": "Slide phân loại cáp xoắn: STP, S/STP (Screened Shielded), UTP, và S/UTP - FTP (Screened Unshielded). Vậy S/UTP còn gọi là FTP.",
           "kho": true,
-          "nguon": "Chương 9, mục 3 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 15"
         },
         {
           "id": "c9-16",
@@ -5730,7 +5730,7 @@
           ],
           "giai_thich": "UTP: rẻ nhất, dễ bị nhiễu điện từ (EMI), tối đa 100 m, đầu nối RJ-45. Chống nhiễu tốt là STP. DB-9 (DIN) là một loại đầu nối của STP.",
           "kho": false,
-          "nguon": "Chương 9, mục 3, bảng UTP và STP (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 16"
         },
         {
           "id": "c9-17",
@@ -5743,7 +5743,7 @@
           ],
           "giai_thich": "Bảng slide: STP đắt hơn ThinNet và UTP, nhưng rẻ hơn ThickNet và cáp quang. UTP là rẻ nhất.",
           "kho": true,
-          "nguon": "Chương 9, mục 3, bảng UTP và STP (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 19"
         },
         {
           "id": "c9-18",
@@ -5756,7 +5756,7 @@
           ],
           "giai_thich": "Bảng slide: STP tốc độ 10 - 100 Mbps, chiều dài tối đa 100 m, đầu nối DIN (DB-9) hoặc RJ-45. SC là đầu nối cáp quang.",
           "kho": true,
-          "nguon": "Chương 9, mục 3, bảng UTP và STP (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 19"
         },
         {
           "id": "c9-19",
@@ -5769,7 +5769,7 @@
           ],
           "giai_thich": "Bảng slide ghi cả UTP và STP đều có chiều dài tối đa 100 m. 185 m là ThinNet, 500 m là ThickNet.",
           "kho": false,
-          "nguon": "Chương 9, mục 3 và câu ôn tập 5 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 16 và 19"
         },
         {
           "id": "c9-20",
@@ -5782,7 +5782,7 @@
           ],
           "giai_thich": "Cáp quang dùng sóng ánh sáng truyền nhờ khúc xạ và phản xạ trong lõi. Vì không phải tín hiệu điện nên không bị nhiễu điện từ.",
           "kho": false,
-          "nguon": "Chương 9, mục 4 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 4; slide 09, trang 25"
         },
         {
           "id": "c9-21",
@@ -5795,7 +5795,7 @@
           ],
           "giai_thich": "Cáp quang: không bị nhiễu, suy dần thấp, chiều dài đến vài km; nhược điểm là rất đắt và khó lắp đặt.",
           "kho": false,
-          "nguon": "Chương 9, mục 4 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 4; slide 09, trang 25"
         },
         {
           "id": "c9-22",
@@ -5808,7 +5808,7 @@
           ],
           "giai_thich": "Theo mode (đường đi của ánh sáng trong lõi): đa mode gồm step-index và graded-index; đơn mode (single mode). Shielded/unshielded là phân loại cáp xoắn; thin/thick là cáp đồng trục.",
           "kho": true,
-          "nguon": "Chương 9, mục 4 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 4; slide 09, trang 26"
         },
         {
           "id": "c9-23",
@@ -5821,7 +5821,7 @@
           ],
           "giai_thich": "Tx biến tín hiệu điện thành xung ánh sáng: dùng LED cho đa mode, LASER cho đơn mode. Đây là lỗi hay đảo trong bảng ôn tập.",
           "kho": false,
-          "nguon": "Chương 9, mục 4 và lỗi thường gặp (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 4; slide 09, trang 29"
         },
         {
           "id": "c9-24",
@@ -5834,7 +5834,7 @@
           ],
           "giai_thich": "Rx (PIN photodiode) chuyển xung ánh sáng thành tín hiệu điện. Tx (LED hoặc LASER) làm chiều ngược lại. SC là một loại connector.",
           "kho": true,
-          "nguon": "Chương 9, mục 4 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 4; slide 09, trang 29"
         },
         {
           "id": "c9-25",
@@ -5847,7 +5847,7 @@
           ],
           "giai_thich": "PTTD vô tuyến dùng không khí làm vật mang tín hiệu thay cho cáp. Các loại: radio, viba, hồng ngoại, laser, vệ tinh...",
           "kho": false,
-          "nguon": "Chương 9, mục 5 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 5; slide 09, trang 31"
         },
         {
           "id": "c9-26",
@@ -5860,7 +5860,7 @@
           ],
           "giai_thich": "Slide nêu 3 lý do: loại bỏ ràng buộc vật lý (không đi cáp được qua địa hình phức tạp), dùng thiết bị di động, thiết lập đường truyền tạm thời. Bảo mật lại chính là bất lợi của vô tuyến.",
           "kho": false,
-          "nguon": "Chương 9, mục 5 và câu ôn tập 9 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 5; slide 09, trang 32"
         },
         {
           "id": "c9-27",
@@ -5873,7 +5873,7 @@
           ],
           "giai_thich": "Sóng radio: broadcast sóng điện từ ở tần số RF, vô hướng, mỗi máy một ăng-ten thu, phụ thuộc dải băng tần. Có hướng, tần số cao hơn, không xuyên kim loại là sóng viba.",
           "kho": false,
-          "nguon": "Chương 9, mục 5 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 5; slide 09, trang 37"
         },
         {
           "id": "c9-28",
@@ -5886,7 +5886,7 @@
           ],
           "giai_thich": "Viba: tần số cao hơn RF, có hướng, mang nhiều thông tin hơn; bất lợi là không xuyên qua kim loại. Radio thì vô hướng.",
           "kho": false,
-          "nguon": "Chương 9, mục 5 và lỗi thường gặp (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 5; slide 09, trang 38"
         },
         {
           "id": "c9-29",
@@ -5899,7 +5899,7 @@
           ],
           "giai_thich": "Slide: bất lợi của vô tuyến là bảo mật, vì tín hiệu lan trong không khí nên dễ bị thu trộm.",
           "kho": false,
-          "nguon": "Chương 9, mục 5 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 5; slide 09, trang 32"
         },
         {
           "id": "c9-30",
@@ -5912,7 +5912,7 @@
           ],
           "giai_thich": "Slide-en: tín hiệu radio mang trong các \"băng\" của phổ điện từ, broadcast, \"half-duplex\", chịu ảnh hưởng môi trường: phản xạ, vật cản, nhiễu.",
           "kho": true,
-          "nguon": "Chương 9, wireless radio (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 5; slide-en Chapter 1"
         },
         {
           "id": "c9-31",
@@ -5925,7 +5925,7 @@
           ],
           "giai_thich": "Slide-en: WiFi 10-100 Mbps, hàng chục mét. 4G cellular: hàng chục Mbps trên khoảng 10 km. Terrestrial microwave điểm-điểm: kênh 45 Mbps.",
           "kho": false,
-          "nguon": "Chương 9, wireless radio (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 5; slide-en Chapter 1"
         },
         {
           "id": "c9-32",
@@ -5938,7 +5938,7 @@
           ],
           "giai_thich": "Satellite: tới 45 Mbps mỗi kênh, trễ đầu-cuối khoảng 270 ms (do khoảng cách lên vệ tinh rất xa). Các phương án sai lệch một bậc 10.",
           "kho": true,
-          "nguon": "Chương 9, wireless radio (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 5; slide-en Chapter 1"
         },
         {
           "id": "c9-33",
@@ -5951,7 +5951,7 @@
           ],
           "giai_thich": "Wide-area (4G cellular): hàng chục Mbps trên khoảng 10 km. WiFi chỉ hàng chục mét. Bluetooth thay cáp ở khoảng cách ngắn. Vệ tinh có trễ khoảng 270 ms.",
           "kho": true,
-          "nguon": "Chương 9, wireless radio (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 5; slide-en Chapter 1"
         },
         {
           "id": "c9-34",
@@ -5964,7 +5964,7 @@
           ],
           "giai_thich": "Bluetooth: thay cáp (cable replacement), khoảng cách ngắn, tốc độ hạn chế. Các phương án còn lại là 4G, terrestrial microwave và satellite.",
           "kho": false,
-          "nguon": "Chương 9, wireless radio (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 5; slide-en Chapter 1"
         },
         {
           "id": "c9-35",
@@ -5977,7 +5977,7 @@
           ],
           "giai_thich": "Terrestrial microwave: điểm-điểm, kênh 45 Mbps. Trễ 270 ms là vệ tinh; thay cáp ngắn là Bluetooth.",
           "kho": false,
-          "nguon": "Chương 9, wireless radio (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 9, mục 5; slide-en Chapter 1"
         },
         {
           "id": "c9-36",
@@ -5990,7 +5990,7 @@
           ],
           "giai_thich": "Theo slide: UTP 100 m, ThinNet 185 m, ThickNet 500 m, cáp quang đến vài km. Đáp án bắt đầu bằng cáp quang sắp theo chiều ngược lại (dài đến ngắn). Đáp án đặt ThinNet trước UTP và đáp án đặt ThickNet trước ThinNet đều sai thứ tự chiều dài.",
           "kho": true,
-          "nguon": "Chương 9, tổng hợp các mục 2-4 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 2-4; slide 09, trang 8, 16, 25"
         },
         {
           "id": "c9-37",
@@ -6003,7 +6003,7 @@
           ],
           "giai_thich": "Cáp quang truyền bằng ánh sáng nên không bị nhiễu điện từ. STP chống nhiễu tốt nhờ lớp chắn, nhưng vẫn là tín hiệu điện. UTP dễ bị nhiễu.",
           "kho": false,
-          "nguon": "Chương 9, mục 3 và mục 4 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 4 và 6; slide 09, trang 25 và 35"
         },
         {
           "id": "c9-38",
@@ -6016,7 +6016,7 @@
           ],
           "giai_thich": "Khoảng cách 2 km vượt xa giới hạn của UTP/STP (100 m) và ThickNet (500 m). Cáp quang có chiều dài đến vài km và không bị nhiễu, dù đắt và khó lắp đặt.",
           "kho": true,
-          "nguon": "Chương 9, mục 4 (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 4; slide 09, trang 25"
         },
         {
           "id": "c9-39",
@@ -6029,7 +6029,7 @@
           ],
           "giai_thich": "Bảng slide: UTP dùng RJ-45; STP dùng DIN (DB-9) hoặc RJ-45. Cáp quang dùng connector như SC.",
           "kho": false,
-          "nguon": "Chương 9, mục 3, bảng UTP và STP (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 16 và 19"
         },
         {
           "id": "c9-40",
@@ -6042,7 +6042,7 @@
           ],
           "giai_thich": "Bảng slide ghi UTP rẻ nhất. STP đắt hơn UTP và ThinNet; ThickNet và cáp quang đắt hơn STP; cáp quang rất đắt.",
           "kho": false,
-          "nguon": "Chương 9, mục 3, bảng UTP và STP (slide-vi 09)"
+          "nguon": "TT Chương 9, mục 3; slide 09, trang 16"
         }
       ]
     },
@@ -6062,7 +6062,7 @@
           ],
           "giai_thich": "Slide: collision là khi hai hay nhiều node cùng gửi dữ liệu lên đường truyền chia sẻ cùng lúc. Gói broadcast là khái niệm của broadcast domain. Mất gói do buffer đầy là tắc nghẽn.",
           "kho": false,
-          "nguon": "Chương 10, mục 1 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 1; slide 10, trang 3"
         },
         {
           "id": "c10-02",
@@ -6075,7 +6075,7 @@
           ],
           "giai_thich": "Bảng slide: tầng 1 gồm modem, repeater, hub; tầng 2 gồm bridge, switch; tầng 3 gồm router, brouter; NIC và access point xếp vào nhóm khác.",
           "kho": false,
-          "nguon": "Chương 10, mục 1, bảng thiết bị theo tầng (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 1; slide 10, trang 5"
         },
         {
           "id": "c10-03",
@@ -6088,7 +6088,7 @@
           ],
           "giai_thich": "Bridge và switch làm việc ở tầng 2, dựa vào địa chỉ MAC để chuyển frame. Router mới ở tầng 3.",
           "kho": false,
-          "nguon": "Chương 10, mục 1, bảng thiết bị theo tầng (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 1; slide 10, trang 5"
         },
         {
           "id": "c10-04",
@@ -6101,7 +6101,7 @@
           ],
           "giai_thich": "Slide: tầng 3 (Network) gồm router và brouter. Switch ở tầng 2. Access point xếp vào nhóm \"Khác\" cùng NIC.",
           "kho": true,
-          "nguon": "Chương 10, mục 1, bảng thiết bị theo tầng (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 1; slide 10, trang 5"
         },
         {
           "id": "c10-05",
@@ -6114,7 +6114,7 @@
           ],
           "giai_thich": "Bảng nhu cầu: kết nối nhiều máy trong 1 mạng → switch, hub, bridge; kết nối nhiều mạng → router; truyền qua đường điện thoại → modem; kéo dài cáp → repeater; mạng không dây → access point.",
           "kho": false,
-          "nguon": "Chương 10, mục 1, bảng nhu cầu (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 1; slide 10, trang 32"
         },
         {
           "id": "c10-06",
@@ -6127,7 +6127,7 @@
           ],
           "giai_thich": "Modem = MOdulate + DEModulate: điều chế tín hiệu số của máy tính thành tín hiệu tương tự trên đường điện thoại, giải điều chế thì ngược lại. Khuếch đại là repeater; đổi IP là NAT.",
           "kho": false,
-          "nguon": "Chương 10, mục 2 và câu ôn tập 1 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 2; slide 10, trang 7"
         },
         {
           "id": "c10-07",
@@ -6140,7 +6140,7 @@
           ],
           "giai_thich": "Repeater nối 2 nhánh mạng, nhận tín hiệu ở một nhánh, khuếch đại (không xử lý nội dung) rồi truyền sang nhánh kia. Số repeater trong một LAN có hạn. Đọc MAC là bridge; đọc IP là router.",
           "kho": false,
-          "nguon": "Chương 10, mục 2 và câu ôn tập 2 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 2; slide 10, trang 8"
         },
         {
           "id": "c10-08",
@@ -6153,7 +6153,7 @@
           ],
           "giai_thich": "Hub tập kết dây mạng: tín hiệu vào một port được chuyển ra tất cả các port, mỗi port là một shared link. Chỉ chuyển đúng port nhận là switch (hoặc intelligent hub).",
           "kho": false,
-          "nguon": "Chương 10, mục 2 và câu ôn tập 3 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 2; slide 10, trang 10"
         },
         {
           "id": "c10-09",
@@ -6166,7 +6166,7 @@
           ],
           "giai_thich": "Passive hub: không khuếch đại. Active hub: như repeater nhiều cổng. Intelligent hub: active hub có chuyển mạch tới đúng port nhận.",
           "kho": true,
-          "nguon": "Chương 10, mục 2 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 2; slide 10, trang 12"
         },
         {
           "id": "c10-10",
@@ -6179,7 +6179,7 @@
           ],
           "giai_thich": "Repeater và hub: tái sinh và chuyển tín hiệu, mở rộng mạng dễ; nhưng không liên kết được segment khác đường mạng, khác phương pháp truy cập hoặc khác PTTD, không nhận dạng được packet, không giảm tải mạng.",
           "kho": false,
-          "nguon": "Chương 10, mục 2 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 2; slide 10, trang 13"
         },
         {
           "id": "c10-11",
@@ -6192,7 +6192,7 @@
           ],
           "giai_thich": "Bridge duy trì bảng MAC - Port (tự động hoặc thủ công): nếu trạm nhận ở cùng segment với trạm gửi thì hủy (lọc) gói; ngược lại chuyển sang segment chứa trạm đích. Bridge không tìm được đường tối ưu khi có nhiều đường.",
           "kho": false,
-          "nguon": "Chương 10, mục 3 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 14"
         },
         {
           "id": "c10-12",
@@ -6205,7 +6205,7 @@
           ],
           "giai_thich": "Bridge: mở rộng cùng một mạng logic với nhiều kiểu cáp; tách mạng để giảm lưu lượng; chậm hơn repeater (phải xử lý gói); không tìm được đường tối ưu khi có nhiều đường; đắt hơn repeater.",
           "kho": false,
-          "nguon": "Chương 10, mục 3 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 16"
         },
         {
           "id": "c10-13",
@@ -6218,7 +6218,7 @@
           ],
           "giai_thich": "Switch = bridge nhiều port, có full-duplex, duy trì bảng CAM (MAC - Port). Cả hai đều ở tầng 2 và dùng địa chỉ MAC.",
           "kho": false,
-          "nguon": "Chương 10, mục 3 và lỗi thường gặp (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 17"
         },
         {
           "id": "c10-14",
@@ -6231,7 +6231,7 @@
           ],
           "giai_thich": "Switch duy trì bảng CAM (Content Addressable Memory) MAC - Port. ARP table ánh xạ IP → MAC; routing table là của router.",
           "kho": true,
-          "nguon": "Chương 10, mục 3 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 17"
         },
         {
           "id": "c10-15",
@@ -6244,7 +6244,7 @@
           ],
           "giai_thich": "Switch: tự học địa chỉ MAC (self-learning), filtering/forwarding, tránh loop. Định tuyến là router; khuếch đại là repeater; cấp IP là DHCP.",
           "kho": false,
-          "nguon": "Chương 10, mục 3 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 18"
         },
         {
           "id": "c10-16",
@@ -6257,7 +6257,7 @@
           ],
           "giai_thich": "Slide liệt kê 3 chế độ: store-and-forward (đọc hết gói), cut-through (đọc 14 byte đầu), fragment-free (đọc một phần gói). Flooding là hành động khi chưa biết MAC đích, không phải chế độ chuyển mạch.",
           "kho": false,
-          "nguon": "Chương 10, mục 3 và câu ôn tập 5 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 18"
         },
         {
           "id": "c10-17",
@@ -6270,7 +6270,7 @@
           ],
           "giai_thich": "Cut-through chỉ đọc 14 byte đầu (đủ để thấy MAC đích) rồi chuyển ngay, nên nhanh nhưng không phát hiện được gói lỗi. Đọc toàn bộ frame là store-and-forward, đảm bảo chính xác.",
           "kho": true,
-          "nguon": "Chương 10, mục 3, bảng chế độ chuyển mạch (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 18"
         },
         {
           "id": "c10-18",
@@ -6283,7 +6283,7 @@
           ],
           "giai_thich": "Store-and-forward đọc hết gói rồi mới chuyển, nhờ đó kiểm tra được lỗi và đảm bảo chính xác. Theo slide-en, cả switch và router đều là thiết bị store-and-forward.",
           "kho": false,
-          "nguon": "Chương 10, mục 3 và slide-en (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 18"
         },
         {
           "id": "c10-19",
@@ -6296,7 +6296,7 @@
           ],
           "giai_thich": "Switch học từ MAC nguồn: nhận frame thì ghi (MAC nguồn, interface, TTL/time stamp). Sau đó mới tra MAC đích để quyết định chuyển. Switch không gửi ARP.",
           "kho": false,
-          "nguon": "Chương 10, mục 3, switch học địa chỉ MAC (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 19"
         },
         {
           "id": "c10-20",
@@ -6309,7 +6309,7 @@
           ],
           "giai_thich": "Chưa có entry cho MAC đích thì switch flood: gửi ra mọi interface trừ interface frame đến. Đây là lỗi hay gặp trong bảng ôn tập.",
           "kho": false,
-          "nguon": "Chương 10, mục 3 và lỗi thường gặp (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 19"
         },
         {
           "id": "c10-21",
@@ -6322,7 +6322,7 @@
           ],
           "giai_thich": "Thuật toán slide-en: nếu có entry và đích nằm cùng segment với nơi frame đến thì drop (frame đã tới được đích trên segment đó); ngược lại forward ra interface của entry.",
           "kho": true,
-          "nguon": "Chương 10, switch chi tiết (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 3; slide-en Chapter 6"
         },
         {
           "id": "c10-22",
@@ -6335,7 +6335,7 @@
           ],
           "giai_thich": "Frame đầu: switch học A ở cổng 1 và flood vì chưa biết A'. Frame trả lời: switch học A' ở cổng 4 (từ MAC nguồn), tra MAC đích A thấy ở cổng 1 nên chỉ forward ra cổng 1, không cần flood.",
           "kho": true,
-          "nguon": "Chương 10, mục 3, ví dụ switch học (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 3; slide 10, trang 20"
         },
         {
           "id": "c10-23",
@@ -6348,7 +6348,7 @@
           ],
           "giai_thich": "Mỗi entry: (MAC address của host, interface tới host đó, time stamp). Switch không lưu IP vì làm việc ở tầng link.",
           "kho": false,
-          "nguon": "Chương 10, switch chi tiết (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 3; slide-en Chapter 6"
         },
         {
           "id": "c10-24",
@@ -6361,7 +6361,7 @@
           ],
           "giai_thich": "Switch trong suốt với host (host không biết có switch) và plug-and-play, self-learning: không cần người quản trị cấu hình bảng.",
           "kho": false,
-          "nguon": "Chương 10, switch chi tiết (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 3; slide-en Chapter 6"
         },
         {
           "id": "c10-25",
@@ -6374,7 +6374,7 @@
           ],
           "giai_thich": "Mỗi host nối riêng vào switch, full duplex, mỗi link là một collision domain nên A-A' và B-B' truyền đồng thời được. Nhưng A → A' và C → A' cùng cần link tới A' nên không đồng thời được.",
           "kho": true,
-          "nguon": "Chương 10, switch chi tiết (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 3; slide-en Chapter 6"
         },
         {
           "id": "c10-26",
@@ -6387,7 +6387,7 @@
           ],
           "giai_thich": "Cả hai đều store-and-forward. Router là thiết bị tầng network (xem header IP), tính bảng bằng thuật toán định tuyến. Switch là thiết bị tầng link (xem header MAC), học bảng bằng flooding và learning.",
           "kho": false,
-          "nguon": "Chương 10, switch chi tiết (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 3; slide-en Chapter 6"
         },
         {
           "id": "c10-27",
@@ -6400,7 +6400,7 @@
           ],
           "giai_thich": "Lý do VLAN: một LAN lớn là một broadcast domain, mọi broadcast (ARP, DHCP, MAC chưa biết) phải đi khắp LAN, kém hiệu quả và kém bảo mật; ngoài ra người dùng đổi vị trí vật lý vẫn muốn ở nhóm logic cũ.",
           "kho": false,
-          "nguon": "Chương 10, VLAN (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c10-28",
@@ -6413,7 +6413,7 @@
           ],
           "giai_thich": "Port-based VLAN gom các port của switch (ví dụ EE: 1-8, CS: 9-15), cô lập lưu lượng giữa các nhóm như hai switch riêng. VLAN cũng có thể định nghĩa theo MAC và gán port động.",
           "kho": false,
-          "nguon": "Chương 10, VLAN (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c10-29",
@@ -6426,7 +6426,7 @@
           ],
           "giai_thich": "Trunk port mang frame của nhiều VLAN giữa các switch, khi một VLAN trải trên nhiều switch. Frame trên trunk được gắn header 802.1Q để biết thuộc VLAN nào.",
           "kho": false,
-          "nguon": "Chương 10, VLAN (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c10-30",
@@ -6439,7 +6439,7 @@
           ],
           "giai_thich": "802.1Q thêm header chứa VLAN ID 12 bit và 3 bit ưu tiên; Tag Protocol Identifier = 81-00.",
           "kho": true,
-          "nguon": "Chương 10, VLAN và câu ôn tập 9 (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c10-31",
@@ -6452,7 +6452,7 @@
           ],
           "giai_thich": "12 bit cho 2^12 = 4096 giá trị khác nhau. 1024 là 2^10; 65536 là 2^16.",
           "kho": true,
-          "nguon": "Chương 10, VLAN (bổ sung slide-en Chapter 6)"
+          "nguon": "TT Chương 10, mục 4; slide-en Chapter 6"
         },
         {
           "id": "c10-32",
@@ -6465,7 +6465,7 @@
           ],
           "giai_thich": "Router nối các mạng logic khác nhau, dùng địa chỉ logic (IP) để xử lý gói: định tuyến (chạy OSPF, RIP, BGP...) và chuyển tiếp theo bảng định tuyến.",
           "kho": false,
-          "nguon": "Chương 10, mục 4 và câu ôn tập 7 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 5; slide 10, trang 23"
         },
         {
           "id": "c10-33",
@@ -6478,7 +6478,7 @@
           ],
           "giai_thich": "NIC chuyển tín hiệu máy tính thành tín hiệu trên PTTD và ngược lại, cung cấp kết nối vật lý. Nối mạng logic là router; truy cập không dây là AP; điều chế là modem.",
           "kho": false,
-          "nguon": "Chương 10, mục 4 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 5; slide 10, trang 24"
         },
         {
           "id": "c10-34",
@@ -6491,7 +6491,7 @@
           ],
           "giai_thich": "AP cho thiết bị truy cập mạng không dây, vai trò như một hub; gồm bộ thu (radio → tín hiệu mạng) và bộ phát (tín hiệu mạng → radio). Một số AP ngày nay tích hợp router, nhưng đó không phải vai trò cơ bản.",
           "kho": false,
-          "nguon": "Chương 10, mục 4 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 5; slide 10, trang 25"
         },
         {
           "id": "c10-35",
@@ -6504,7 +6504,7 @@
           ],
           "giai_thich": "Collision domain là miền dùng chung, có thể xảy ra đụng độ. Broadcast domain là miền nhận được gói broadcast, chứa 1 đến nhiều collision domain.",
           "kho": false,
-          "nguon": "Chương 10, mục 5 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 6; slide 10, trang 27"
         },
         {
           "id": "c10-36",
@@ -6517,7 +6517,7 @@
           ],
           "giai_thich": "Switch, bridge: phân tách collision domain (mỗi port một miền), không tách broadcast domain (trừ VLAN). Router mới tách cả broadcast domain. Repeater, hub mở rộng cùng một collision domain.",
           "kho": false,
-          "nguon": "Chương 10, mục 5 và lỗi thường gặp (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 6; slide 10, trang 28"
         },
         {
           "id": "c10-37",
@@ -6530,7 +6530,7 @@
           ],
           "giai_thich": "Router tách cả collision và broadcast domain (mỗi cổng một broadcast domain). Switch chỉ tách broadcast domain khi dùng VLAN. Hub, repeater không tách gì.",
           "kho": false,
-          "nguon": "Chương 10, mục 5 và câu ôn tập 8 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 6; slide 10, trang 28"
         },
         {
           "id": "c10-38",
@@ -6543,7 +6543,7 @@
           ],
           "giai_thich": "Hub chuyển tín hiệu ra mọi port nên 4 máy chung một collision domain. Switch tách collision domain theo port nên 4 máy là 4 collision domain. Cả hai trường hợp đều chỉ có 1 broadcast domain.",
           "kho": true,
-          "nguon": "Chương 10, mục 5 và câu ôn tập 10 (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 6; slide 10, trang 29"
         },
         {
           "id": "c10-39",
@@ -6556,7 +6556,7 @@
           ],
           "giai_thich": "Mỗi port switch là một collision domain: mỗi switch có 4 port nối máy + 1 port nối router = 5, hai switch được 10. Router tách broadcast domain theo cổng: 2. Đáp án 8 là quên link giữa switch và router.",
           "kho": true,
-          "nguon": "Chương 10, mục 5, áp dụng bảng tác dụng của thiết bị (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 6; slide 10, trang 28-29"
         },
         {
           "id": "c10-40",
@@ -6569,7 +6569,7 @@
           ],
           "giai_thich": "Hub cùng 3 máy và link lên switch là 1 collision domain; 3 port còn lại của switch là 3 collision domain: tổng 4. Không có router hay VLAN nên chỉ 1 broadcast domain. 6 là đếm mỗi máy của hub thành một miền riêng.",
           "kho": true,
-          "nguon": "Chương 10, mục 5, áp dụng bảng tác dụng của thiết bị (slide-vi 10)"
+          "nguon": "TT Chương 10, mục 6; slide 10, trang 28-29"
         }
       ]
     },

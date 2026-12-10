@@ -573,13 +573,22 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
 
-/* Hinh minh hoa cau hoi (truong "hinh" trong JSON) */
-.qfig{margin:14px 0 2px;padding:12px 12px 10px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
-.qfig a{display:block;border-radius:6px}
-.qfig img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
-@media (max-width:520px){.qfig{padding:8px 6px 8px}}
-.qfig figcaption{margin-top:8px;padding-top:8px;border-top:1px dashed #ccd5e2;font-size:.85rem;line-height:1.45;color:#59647a;text-align:center}
+/* Hinh minh hoa cau hoi (truong "hinh" trong JSON). SVG nhung truc tiep, mau lay tu bien cua giao dien. */
+.qfig{margin:14px 0 2px;padding:12px 12px 10px;background:var(--sunk);border:1px solid var(--line);border-radius:12px}
+.qfig a{display:block;border-radius:6px;color:inherit;text-decoration:none}
+.qfig-art{display:block;min-height:60px}
+.qfig-art svg,.qfig-art img{display:block;max-width:100%;height:auto;margin:0 auto}
+.qfig figcaption{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:.85rem;line-height:1.45;color:var(--muted);text-align:center}
+.qfig .f-bg{fill:none}
+.qfig .f-ln{stroke:var(--muted)}
+.qfig .f-ar{fill:var(--muted)}
+.qfig .f-nd{fill:var(--surface);stroke:var(--ink)}
+.qfig .f-hi{fill:var(--accent-soft);stroke:var(--accent)}
+.qfig .f-tx{fill:var(--ink)}
+.qfig .f-mu{fill:var(--muted)}
+.qfig .f-ac{fill:var(--accent)}
+.qfig .f-lb{fill:var(--surface);stroke:var(--line)}
+.qfig .f-sep{stroke:var(--line)}
 .review-item .qfig,.nb-item .qfig{margin:10px 0 6px}
-.review-item .qfig img,.nb-item .qfig img{max-width:min(100%,440px)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .qfig{border-color:#2b3647;filter:brightness(.93)}}
-:root[data-theme="dark"] .qfig{border-color:#2b3647;filter:brightness(.93)}
+.review-item .qfig-art svg,.nb-item .qfig-art svg,.review-item .qfig-art img,.nb-item .qfig-art img{max-width:min(100%,440px)}
+@media (max-width:520px){.qfig{padding:8px 6px 8px}}

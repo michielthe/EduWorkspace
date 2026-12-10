@@ -81,11 +81,27 @@
     return out + plain(s.slice(last));
   }
   /* Câu hỏi có code: phần chữ (đoạn đầu) giữ nguyên, phần còn lại sau dòng xuống đầu tiên là code, hiện trong khung chữ đều, giữ thụt lề. */
-  /* Hình minh họa (trường "hinh": {"file", "chu_thich"}), hiện trong khung dưới lời hỏi. */
+  /* Hình minh họa (trường "hinh": {"file", "chu_thich"}), hiện trong khung dưới lời hỏi.
+     SVG được nhúng thẳng vào trang để tô màu theo giao diện sáng/tối (lớp f-* trong style.css); lỗi tải thì dùng <img>. */
+  var svgCache = {}, svgLoading = {};
+  function figImg(file, alt) { return '<img src="' + esc(file) + '" alt="' + esc(alt) + '" loading="lazy" decoding="async">'; }
+  function loadSvg(file, alt) {
+    if (svgLoading[file]) return;
+    svgLoading[file] = true;
+    fetch(file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (t) { svgCache[file] = t.replace(/<\?xml[^>]*>/, "").replace("<svg ", '<svg role="img" aria-label="' + esc(alt) + '" '); })
+      .catch(function () { svgCache[file] = figImg(file, alt); })
+      .then(function () {
+        document.querySelectorAll(".qfig-art").forEach(function (el) { if (el.getAttribute("data-svg") === file) el.innerHTML = svgCache[file]; });
+      });
+  }
   function qfig(q) {
     var f = q.hinh;
     if (!f || !f.file) return "";
-    return '<figure class="qfig"><a href="' + esc(f.file) + '" target="_blank" rel="noopener" title="Mở hình lớn"><img src="' + esc(f.file) + '" alt="' + esc(f.chu_thich || "Hình minh họa") + '" loading="lazy" decoding="async"></a>'
+    var alt = f.chu_thich || "Hình minh họa", svg = /\.svg$/i.test(f.file);
+    if (svg && !svgCache[f.file]) loadSvg(f.file, alt);
+    return '<figure class="qfig"><a href="' + esc(f.file) + '" target="_blank" rel="noopener" title="Mở hình lớn"><span class="qfig-art" data-svg="' + esc(f.file) + '">'
+      + (svg ? svgCache[f.file] || "" : figImg(f.file, alt)) + "</span></a>"
       + (f.chu_thich ? "<figcaption>" + rich(f.chu_thich) + "</figcaption>" : "") + "</figure>";
   }
   function qrich(s) {

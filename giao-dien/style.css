@@ -589,6 +589,7 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .qfig .f-ac{fill:var(--accent)}
 .qfig .f-lb{fill:var(--surface);stroke:var(--line)}
 .qfig .f-sep{stroke:var(--line)}
+.qfig .f-bad{fill:var(--bad)}
 .review-item .qfig,.nb-item .qfig{margin:10px 0 6px}
 .review-item .qfig-art svg,.nb-item .qfig-art svg,.review-item .qfig-art img,.nb-item .qfig-art img{max-width:min(100%,440px)}
 @media (max-width:520px){.qfig{padding:8px 6px 8px}}

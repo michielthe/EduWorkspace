@@ -1,7 +1,7 @@
 {
   "mon": "Toán học tổ hợp",
   "ma_mon": "toan-hoc-to-hop",
-  "phien_ban": 3,
+  "phien_ban": 4,
   "chuong": [
     {
       "id": "c1",
@@ -1718,7 +1718,7 @@
           ],
           "giai_thich": "Lấy mọi chuỗi con liên tiếp độ dài 3: CAT, ATG, TGT. Chuỗi dài n = 5 có $n - k + 1 = 3$ đoạn.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 1 (k-mer); slide slide 20"
+          "nguon": "TT Tuần 6, mục 1 và Ví dụ 1; slide 20"
         },
         {
           "id": "c6-02",
@@ -1731,7 +1731,7 @@
           ],
           "giai_thich": "Số chuỗi con độ dài k liên tiếp là $n - k + 1 = 12 - 4 + 1 = 9$. Số 8 quên '+1'.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 1 và bảng công thức; slide slide 20"
+          "nguon": "TT Tuần 6, mục 1; slide 20"
         },
         {
           "id": "c6-03",
@@ -1744,7 +1744,7 @@
           ],
           "giai_thich": "Cả ATA = {AT, TA} và TAT = {TA, AT} đều có cùng tập 2-mer, nên lời giải không duy nhất; đó là lý do cần thuật toán tìm đủ mọi s.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 1 (Bài toán giải trình tự gen); slide slide 6–22"
+          "nguon": "TT Tuần 6, Ví dụ 1; slide 6–22"
         },
         {
           "id": "c6-04",
@@ -1757,7 +1757,7 @@
           ],
           "giai_thich": "Bổ đề bắt tay: $\\sum$ deg = $2|E|$ nên $|E| = \\frac{2+2+3+3+4}{2} = 7$. Số 14 là tổng bậc, chưa chia 2.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 2 (Bổ đề bắt tay); slide slide 26–35"
+          "nguon": "TT Tuần 6, mục 2 (bổ đề bắt tay); slide 26–31"
         },
         {
           "id": "c6-05",
@@ -1770,7 +1770,7 @@
           ],
           "giai_thich": "Tổng bậc phải bằng $2|E|$ (chẵn), nhưng $5\\cdot3 = 15$ lẻ nên không tồn tại. $K_{5}$ có mọi đỉnh bậc 4, không phải 3.",
           "kho": true,
-          "nguon": "TT Tuần 6, mục 2 (Bổ đề bắt tay); slide slide 26–35"
+          "nguon": "TT Tuần 6, mục 2 (bổ đề bắt tay); slide 26–31"
         },
         {
           "id": "c6-06",
@@ -1783,7 +1783,7 @@
           ],
           "giai_thich": "Mỗi cạnh có đúng một đỉnh đầu và một đỉnh đuôi nên $\\sum d^{+} = \\sum d^{-} = |E| = 12$ (khác đồ thị vô hướng có tổng bậc $2|E|$).",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 2 (Bổ đề bắt tay, có hướng); slide slide 26–35"
+          "nguon": "TT Tuần 6, mục 2 (bổ đề bắt tay, có hướng); slide 26–31"
         },
         {
           "id": "c6-07",
@@ -1796,7 +1796,7 @@
           ],
           "giai_thich": "Chu trình Euler cần mọi đỉnh bậc chẵn: $K_{5}$ mỗi đỉnh bậc 4. $K_{4}$ bậc 3, $K_{6}$ bậc 5 đều lẻ; $K_{2,3}$ có hai đỉnh bậc 3.",
           "kho": true,
-          "nguon": "TT Tuần 6, mục 2 (Định lý Euler); slide slide 33"
+          "nguon": "TT Tuần 6, mục 3 (định lý Euler); slide 33"
         },
         {
           "id": "c6-08",
@@ -1809,7 +1809,7 @@
           ],
           "giai_thich": "Có đúng 2 đỉnh bậc lẻ nên có đường đi Euler (bắt đầu và kết thúc ở hai đỉnh đó), nhưng vì có đỉnh bậc lẻ nên không có chu trình Euler.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 2 (Định lý Euler); slide slide 33"
+          "nguon": "TT Tuần 6, mục 3 (định lý Euler); slide 33"
         },
         {
           "id": "c6-09",
@@ -1822,7 +1822,7 @@
           ],
           "giai_thich": "Muốn đi qua mỗi cầu đúng một lần cần 0 hoặc 2 đỉnh bậc lẻ; ở đây cả 4 đỉnh đều bậc lẻ nên không có đường đi Euler. Tổng bậc $14 = 2\\cdot7$ khớp bổ đề bắt tay.",
           "kho": false,
-          "nguon": "TT Tuần 6, Ví dụ 4; slide slide 23, 34"
+          "nguon": "TT Tuần 6, Ví dụ 2; slide 23, 34"
         },
         {
           "id": "c6-10",
@@ -1835,7 +1835,7 @@
           ],
           "giai_thich": "Đỉnh bắt đầu có bậc ra nhiều hơn bậc vào đúng 1 (A), đỉnh kết thúc có bậc vào nhiều hơn bậc ra đúng 1 (B); các đỉnh còn lại ra = vào.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 2 (Định lý Euler, có hướng); slide slide 33"
+          "nguon": "TT Tuần 6, mục 3 (định lý Euler, có hướng); slide 33"
         },
         {
           "id": "c6-11",
@@ -1848,7 +1848,7 @@
           ],
           "giai_thich": "De Bruijn: đỉnh là $(k-1)$-mer, cạnh là chính các k-mer. Đáp án 'đỉnh là 3-mer, cạnh nối các 3-mer chồng lấp' mô tả đồ thị chồng lấp.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 3; slide slide 36–43"
+          "nguon": "TT Tuần 6, mục 4; slide 36–41"
         },
         {
           "id": "c6-12",
@@ -1861,7 +1861,7 @@
           ],
           "giai_thich": "Đồ thị chồng lấp có đỉnh là k-mer nên lời giải đi qua mọi đỉnh một lần (Hamilton). De Bruijn có cạnh là k-mer nên đi qua mọi cạnh một lần (Euler).",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 3; slide slide 36–43"
+          "nguon": "TT Tuần 6, mục 4; slide 36–41"
         },
         {
           "id": "c6-13",
@@ -1874,7 +1874,7 @@
           ],
           "giai_thich": "Bài toán Euler có thuật toán hiệu quả (Fleury, Hierholzer), còn Hamilton thuộc lớp NP và chưa biết có thuật toán nhanh hay không (bài toán 'P = NP?').",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 3; slide slide 36–43"
+          "nguon": "TT Tuần 6, mục 4; slide 36–41"
         },
         {
           "id": "c6-14",
@@ -1887,7 +1887,7 @@
           ],
           "giai_thich": "Các 2-mer khác nhau xuất hiện là AT, TG, CA, AG, GT, TC, tức 6 đỉnh; các 2-mer trùng nhau phải gộp thành một đỉnh. Có 6 cạnh (mỗi 3-mer một cạnh).",
           "kho": false,
-          "nguon": "TT Tuần 6, Ví dụ 2; slide slide 35, 39"
+          "nguon": "TT Tuần 6, Ví dụ 3; slide 35, 39"
         },
         {
           "id": "c6-15",
@@ -1900,7 +1900,7 @@
           ],
           "giai_thich": "Đỉnh CA có bậc ra 2 (CA $\\to$ AG, CA $\\to$ AT), bậc vào 1 nên bắt đầu ở CA; đỉnh AG có bậc vào 1, bậc ra 0 nên kết thúc ở AG.",
           "kho": false,
-          "nguon": "TT Tuần 6, Ví dụ 2; slide slide 35, 39"
+          "nguon": "TT Tuần 6, Ví dụ 3; slide 35, 39"
         },
         {
           "id": "c6-16",
@@ -1913,7 +1913,7 @@
           ],
           "giai_thich": "Đường đi Euler CA $\\to$ AT $\\to$ TG $\\to$ GT $\\to$ TC $\\to$ CA $\\to$ AG đọc ra CATGTCAG. Các chuỗi còn lại tạo ra ít nhất một 3-mer không có trong tập (như AGT, TCG, TGC).",
           "kho": true,
-          "nguon": "TT Tuần 6, Ví dụ 2; slide slide 35, 39"
+          "nguon": "TT Tuần 6, Ví dụ 3; slide 35, 39"
         },
         {
           "id": "c6-17",
@@ -1926,7 +1926,7 @@
           ],
           "giai_thich": "Fleury tránh cạnh cầu (xóa nó cắt đồ thị) trừ khi không còn lựa chọn khác; mỗi lựa chọn khác nhau có thể cho một chuỗi s khác nhau.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 3 (Thuật toán Fleury); slide slide 42"
+          "nguon": "TT Tuần 6, mục 5 (Fleury); slide 42"
         },
         {
           "id": "c6-18",
@@ -1939,7 +1939,7 @@
           ],
           "giai_thich": "Fleury phải kiểm tra tính liên thông sau mỗi lần xóa cạnh nên $O(|E|^{2})$; Hierholzer chỉ $O(|E|)$ nên được dùng trong thực tế.",
           "kho": true,
-          "nguon": "TT Tuần 6, mục 3; slide slide 42"
+          "nguon": "TT Tuần 6, mục 5 (Fleury); slide 42"
         },
         {
           "id": "c6-19",
@@ -1952,7 +1952,7 @@
           ],
           "giai_thich": "Đồ thị de Bruijn có 8 đỉnh, 9 cạnh. Duyệt mọi đường đi Euler bằng code thu được 2 chuỗi s, mỗi chuỗi đã kiểm tra lại $f_{3}(s)$ = tập đã cho. (Slide chỉ nêu đề, không nêu đáp số.)",
           "kho": true,
-          "nguon": "TT Tuần 6, Bài tập, Bài 4; slide slide 43"
+          "nguon": "TT Tuần 6, Ví dụ 5; slide 43"
         },
         {
           "id": "c6-20",
@@ -1965,7 +1965,7 @@
           ],
           "giai_thich": "Đảo đoạn nghĩa là đảo thứ tự và đổi dấu từng gen trong đoạn: $({-1}~{+3})$ → $({-3}~{+1})$. Chỉ đảo thứ tự (${+2}~{+3}~{-1}$) hoặc chỉ đổi dấu (${+2}~{+1}~{-3}$) đều sai.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 4 (Phép đảo đoạn gen); slide slide 45–52"
+          "nguon": "TT Tuần 6, mục 6 (phép đảo đoạn) và Ví dụ 6; slide 45–49"
         },
         {
           "id": "c6-21",
@@ -1978,7 +1978,7 @@
           ],
           "giai_thich": "Dãy 0, $g_{1}$, …, $g_{n}$, $n+1$ có $n + 2$ phần tử nên có $n + 1$ cặp liên tiếp (điểm nối); luôn có (điểm tốt) + (điểm gãy) = $n + 1$.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 4 (Định lý điểm gãy); slide slide 50"
+          "nguon": "TT Tuần 6, mục 6 (điểm gãy); slide 50"
         },
         {
           "id": "c6-22",
@@ -1991,7 +1991,7 @@
           ],
           "giai_thich": "Xét $0 \\mid {+1}~{-2}~{+3} \\mid 4$: cặp $(0, {+1})$ tốt, $({+1}, {-2})$ gãy, $({-2}, {+3})$ gãy, $({+3}, 4)$ tốt. Vậy 2 điểm gãy, $d \\ge 1$, và thực tế d = 1 (đảo gen $-2$).",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 4 và Phần V câu 9; slide slide 50"
+          "nguon": "TT Tuần 6, mục 6 (điểm gãy); slide 50"
         },
         {
           "id": "c6-23",
@@ -2004,7 +2004,7 @@
           ],
           "giai_thich": "9 điểm nối; chỉ $(+3,+4)$ và $(+4,+5)$ là điểm tốt, còn lại 7 điểm gãy (như $(0,+3)$, $(+5,-2)$, $(-2,-8)$, …). Số 9 là tổng số điểm nối, 2 là số điểm tốt.",
           "kho": true,
-          "nguon": "TT Tuần 6, Ví dụ 6; slide slide 52"
+          "nguon": "TT Tuần 6, Ví dụ 7; slide 52"
         },
         {
           "id": "c6-24",
@@ -2017,7 +2017,7 @@
           ],
           "giai_thich": "Mỗi phép đảo giảm tối đa 2 điểm gãy nên $d \\ge \\frac{11}{2} = 5{,}5$; vì d nguyên nên $d \\ge 6$. Khác với 'làm tròn xuống' vì số phép đảo phải là số nguyên.",
           "kho": false,
-          "nguon": "TT Tuần 6, Ví dụ 7; slide slide 49–50"
+          "nguon": "TT Tuần 6, Ví dụ 8; slide 49–50"
         },
         {
           "id": "c6-25",
@@ -2030,7 +2030,7 @@
           ],
           "giai_thich": "$0 \\mid {+2}~{+1} \\mid 3$: cả ba cặp $(0, {+2})$, $({+2}, {+1})$, $({+1}, 3)$ đều gãy. Định lý chỉ cho chặn dưới $d \\ge \\lceil \\frac{3}{2}\\rceil = 2$, nhưng tìm kiếm vét cạn cho d = 3 (đảo cả đoạn cho ${-1}~{-2}$ rồi đổi dấu từng gen), nên chặn dưới không phải giá trị chính xác.",
           "kho": true,
-          "nguon": "TT Tuần 6, mục 4 và mục 5 (Lỗi thường gặp); slide slide 50"
+          "nguon": "TT Tuần 6, mục 6 và Các cặp dễ nhầm; slide 50"
         },
         {
           "id": "c6-26",
@@ -2043,7 +2043,7 @@
           ],
           "giai_thich": "Chặn dưới là 6 (từ 11 điểm gãy), chặn trên 7 vì slide chỉ ra cách làm 7 phép đảo (cách ăn tham cần 11). Giá trị chính xác không có trong slide, cần kiểm tra lại.",
           "kho": true,
-          "nguon": "TT Tuần 6, Ví dụ 7; slide slide 49–50"
+          "nguon": "TT Tuần 6, Ví dụ 8; slide 49–50"
         },
         {
           "id": "c6-27",
@@ -2056,7 +2056,46 @@
           ],
           "giai_thich": "2-break gồm phép đảo ngược (một đoạn), phép cắt (chọn 2 điểm nối phân biệt) và phép nối (2 vòng, mỗi vòng một điểm nối). Khoảng cách $d_{2}$-break là số phép ít nhất để biến vòng này thành vòng kia.",
           "kho": false,
-          "nguon": "TT Tuần 6, mục 4 (2-break); slide slide 57"
+          "nguon": "TT Tuần 6, mục 7 (2-break); slide 57"
+        },
+        {
+          "id": "c6-28",
+          "hoi": "Tập 3-mer {AGC, CCT, CTT, GCC, GCT, TAG, TGC, TTA, TTG} cho 4 chuỗi gen ứng viên. Biết s chứa cả đoạn CCTT và đoạn AGCT. Chuỗi s là gì?",
+          "dap_an": [
+            "TTGCCTTAGCT",
+            "TTAGCCTTGCT",
+            "TTAGCTTGCCT",
+            "TTGCTTAGCCT"
+          ],
+          "giai_thich": "Duyệt mọi đường đi Euler trong đồ thị de Bruijn (bắt đầu ở TT, kết thúc ở CT) được 4 ứng viên; chỉ TTGCCTTAGCT chứa cả CCTT lẫn AGCT. TTAGCCTTGCT thiếu AGCT, TTAGCTTGCCT và TTGCTTAGCCT thiếu CCTT.",
+          "kho": true,
+          "nguon": "TT Tuần 6, Ví dụ 9; BT-DoThi-P1, Bài 3"
+        },
+        {
+          "id": "c6-29",
+          "hoi": "Đọc được Set = {AAT, ATC, ATC, CCG, CCG, CGA, GAA, GAA, TCC} từ một chuỗi gen. Giả sử mọi lỗi đều là lỗi lặp (một 3-mer bị đọc thừa). Có ít nhất bao nhiêu lỗi lặp?",
+          "dap_an": [
+            "2",
+            "1",
+            "3",
+            "0"
+          ],
+          "giai_thich": "Trong đồ thị de Bruijn có 3 đỉnh có bậc ra lớn hơn bậc vào (AT, GA, CC) nên không có đường đi Euler. Bỏ một bản lặp chỉ cân bằng được một cặp đỉnh, mà đường đi Euler cho phép còn 1 cặp lệch, nên cần bỏ ít nhất 2 bản (ví dụ ATC, CCG cho s = GAATCCGAA).",
+          "kho": true,
+          "nguon": "TT Tuần 6, Ví dụ 10; BT-DoThi-P1, Bài 5"
+        },
+        {
+          "id": "c6-30",
+          "hoi": "Với tập 3-mer {AGC, CCT, CTT, GCC, GCT, TAG, TGC, TTA, TTG}, đường đi Euler trong đồ thị de Bruijn phải bắt đầu ở đỉnh nào?",
+          "dap_an": [
+            "TT",
+            "CT",
+            "GC",
+            "AG"
+          ],
+          "giai_thich": "TT có 2 cạnh ra (TTA, TTG) và 1 cạnh vào (CTT) nên là đỉnh đầu; CT có 2 cạnh vào, 1 cạnh ra nên là đỉnh cuối. GC có 2 vào, 2 ra nên cân bằng.",
+          "kho": false,
+          "nguon": "TT Tuần 6, Ví dụ 9; BT-DoThi-P1, Bài 3"
         }
       ]
     },

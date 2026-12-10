@@ -1,7 +1,7 @@
 {
   "mon": "Toán học tổ hợp",
   "ma_mon": "toan-hoc-to-hop",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -2978,7 +2978,7 @@
         },
         {
           "id": "c9-16",
-          "hoi": "Với lát cắt $P=\\{A,C\\}$ của mạng ví dụ 1 (A→B 5, A→C 5, B→D 6, B→E 3, C→D 3, C→E 1, D→Z 6, E→Z 6; nguồn A, thu Z), giá trị lát cắt là bao nhiêu?",
+          "hoi": "Với lát cắt $P=\\{A,C\\}$ của mạng ví dụ 1 (hình dưới, nguồn A, thu Z), giá trị lát cắt là bao nhiêu?",
           "dap_an": [
             "9",
             "7",
@@ -2987,11 +2987,15 @@
           ],
           "giai_thich": "Cung từ P sang ngoài: A→B (5), C→D (3), C→E (1), tổng 9. Cung A→C nằm trong P nên không tính.",
           "kho": true,
-          "nguon": "TT Tuần 9, Ví dụ 3; slide Mth50-Tuan 9, trang 3"
+          "nguon": "TT Tuần 9, Ví dụ 3; slide Mth50-Tuan 9, trang 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t9-mang-vd1-cat-ac.svg",
+            "chu_thich": "Mạng ví dụ 1, số trên cung là thông lượng. Đỉnh tô xanh thuộc P."
+          }
         },
         {
           "id": "c9-17",
-          "hoi": "Với lát cắt $P=\\{A,B\\}$ của mạng ví dụ 1 (A→B 5, A→C 5, B→D 6, B→E 3, C→D 3, C→E 1, D→Z 6, E→Z 6; nguồn A, thu Z), giá trị lát cắt là bao nhiêu?",
+          "hoi": "Với lát cắt $P=\\{A,B\\}$ của mạng ví dụ 1 (hình dưới, nguồn A, thu Z), giá trị lát cắt là bao nhiêu?",
           "dap_an": [
             "14",
             "9",
@@ -3000,11 +3004,15 @@
           ],
           "giai_thich": "Cung từ P sang ngoài: A→C (5), B→D (6), B→E (3), tổng 14. Số 11 là quên cung A→C; số 17 là cộng thêm cung A→B nằm trong P. Đã tính lại bằng code.",
           "kho": true,
-          "nguon": "TT Tuần 9, mục 3; slide Mth50-Tuan 9, trang 3"
+          "nguon": "TT Tuần 9, mục 3; slide Mth50-Tuan 9, trang 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t9-mang-vd1-cat-ab.svg",
+            "chu_thich": "Mạng ví dụ 1, số trên cung là thông lượng. Đỉnh tô xanh thuộc P."
+          }
         },
         {
           "id": "c9-18",
-          "hoi": "Luồng cực đại của mạng ví dụ 1 (A→B 5, A→C 5, B→D 6, B→E 3, C→D 3, C→E 1, D→Z 6, E→Z 6; nguồn A, thu Z) có giá trị bao nhiêu?",
+          "hoi": "Luồng cực đại của mạng ví dụ 1 (hình dưới, nguồn A, thu Z) có giá trị bao nhiêu?",
           "dap_an": [
             "9",
             "10",
@@ -3013,7 +3021,11 @@
           ],
           "giai_thich": "Lát cắt $\\{A,C\\}$ có giá trị 9 và Ford–Fulkerson tìm được luồng giá trị 9, nên cực đại là 9. Số 10 là tổng ra từ A nhưng C chỉ chuyển tiếp được 4; số 7 là luồng ban đầu.",
           "kho": true,
-          "nguon": "TT Tuần 9, Ví dụ 4; slide Mth50-Tuan 9, trang 5–6"
+          "nguon": "TT Tuần 9, Ví dụ 4; slide Mth50-Tuan 9, trang 5–6",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t9-mang-vd1.svg",
+            "chu_thich": "Mạng ví dụ 1, số trên cung là thông lượng."
+          }
         },
         {
           "id": "c9-19",
@@ -3026,7 +3038,11 @@
           ],
           "giai_thich": "Cạnh thuận có $c-f=6-5=1$, cạnh nghịch có $f=5$. Đảo ngược hai số là nhầm vai trò cạnh thuận và nghịch.",
           "kho": true,
-          "nguon": "TT Tuần 9, mục 4; slide Mth50-Tuan 9, trang 5–6"
+          "nguon": "TT Tuần 9, mục 4; slide Mth50-Tuan 9, trang 5–6",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t9-canh-thang-du.svg",
+            "chu_thich": "Trái: cung B→D với luồng 5, thông lượng 6. Phải: hai cung tương ứng trong đồ thị thặng dư."
+          }
         },
         {
           "id": "c9-20",
@@ -3056,7 +3072,7 @@
         },
         {
           "id": "c9-22",
-          "hoi": "Mạng nhỏ: S→A 3, S→B 2, A→B 1, A→T 2, B→T 3. Luồng cực đại từ S đến T là bao nhiêu?",
+          "hoi": "Mạng nhỏ trong hình (nguồn S, thu T). Luồng cực đại từ S đến T là bao nhiêu?",
           "dap_an": [
             "5",
             "4",
@@ -3065,7 +3081,11 @@
           ],
           "giai_thich": "Đẩy S→A→T 2, S→A→B→T 1, S→B→T 2, tổng 5. Lát cắt $\\{S\\}$ có giá trị $3+2=5$ nên không thể hơn. Đã chạy lại bằng code.",
           "kho": true,
-          "nguon": "TT Tuần 9, mục 5 (bài tự soạn); slide Mth50-Tuan 9, trang 7"
+          "nguon": "TT Tuần 9, mục 5 (bài tự soạn); slide Mth50-Tuan 9, trang 7",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t9-mang-nho.svg",
+            "chu_thich": "Số trên cung là thông lượng."
+          }
         },
         {
           "id": "c9-23",
@@ -3078,7 +3098,11 @@
           ],
           "giai_thich": "$\\mathrm{val}(f)=f(A,B)+f(A,C)=5+2=7$, bằng tổng vào Z là $6+1=7$. Số 10 là tổng thông lượng ra từ A.",
           "kho": false,
-          "nguon": "TT Tuần 9, Ví dụ 2; slide Mth50-Tuan 9, trang 2"
+          "nguon": "TT Tuần 9, Ví dụ 2; slide Mth50-Tuan 9, trang 2",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/t9-mang-vd1.svg",
+            "chu_thich": "Mạng ví dụ 1, số trên cung là thông lượng."
+          }
         },
         {
           "id": "c9-24",

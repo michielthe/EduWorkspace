@@ -81,6 +81,13 @@
     return out + plain(s.slice(last));
   }
   /* Câu hỏi có code: phần chữ (đoạn đầu) giữ nguyên, phần còn lại sau dòng xuống đầu tiên là code, hiện trong khung chữ đều, giữ thụt lề. */
+  /* Hình minh họa (trường "hinh": {"file", "chu_thich"}), hiện trong khung dưới lời hỏi. */
+  function qfig(q) {
+    var f = q.hinh;
+    if (!f || !f.file) return "";
+    return '<figure class="qfig"><a href="' + esc(f.file) + '" target="_blank" rel="noopener" title="Mở hình lớn"><img src="' + esc(f.file) + '" alt="' + esc(f.chu_thich || "Hình minh họa") + '" loading="lazy" decoding="async"></a>'
+      + (f.chu_thich ? "<figcaption>" + rich(f.chu_thich) + "</figcaption>" : "") + "</figure>";
+  }
   function qrich(s) {
     s = String(s == null ? "" : s);
     var i = s.indexOf("\n");
@@ -270,7 +277,7 @@
             nC++; nQ += c.cau.length;
             c.cau.forEach(function (q) {
               if (q.kho) nHard++;
-              if (q.hoi.length < 120 && !/[$\n]/.test(q.hoi + q.dap_an.join("")) && q.dap_an.every(function (a) { return a.length <= 70; }))
+              if (!q.hinh && q.hoi.length < 120 && !/[$\n]/.test(q.hoi + q.dap_an.join("")) && q.dap_an.every(function (a) { return a.length <= 70; }))
                 pool.push({ q: q, m: withQ[i], d: d, ch: c });
             });
           });
@@ -795,7 +802,7 @@
     h += '</div></div><article class="panel qcard' + (dir > 0 ? " from-next" : dir < 0 ? " from-prev" : "") + '" id="qcard">'
       + '<div class="qtags"><span class="qnum">Câu <b>' + (s.cur + 1) + "</b></span>" + (q.kho ? '<span class="tag">Khó</span>' : "") + chapTag(s, it)
       + heartBtn(s.d.ma_mon, q.id) + "</div>"
-      + '<div class="qtext">' + qrich(q.hoi) + '</div><div class="opts">';
+      + '<div class="qtext">' + qrich(q.hoi) + "</div>" + qfig(q) + '<div class="opts">';
     it.order.forEach(function (dIdx, pos) {
       var c = "opt";
       if (locked) c += dIdx === 0 ? " right" : (pos === it.pick ? " wrong" : " dim");
@@ -956,7 +963,7 @@
       h += '<section class="stack"><h2>Cần xem lại</h2><div class="review">';
       review.forEach(function (it) {
         var q = it.q, sk = it.pick === null;
-        h += '<div class="panel review-item' + (sk && !ex ? " skip" : "") + '"><div class="review-top"><div class="review-q">' + qrich(q.hoi) + "</div>" + heartBtn(s.d.ma_mon, q.id) + "</div>"
+        h += '<div class="panel review-item' + (sk && !ex ? " skip" : "") + '"><div class="review-top"><div class="review-q">' + qrich(q.hoi) + "</div>" + heartBtn(s.d.ma_mon, q.id) + "</div>" + qfig(q)
           + (sk ? '<div class="small ' + (ex ? "ans-bad" : "muted") + '">' + (ex ? "Bỏ trống (tính là sai)" : "Chưa làm") + "</div>" : '<div class="small ans-bad">Bạn chọn: ' + rich(q.dap_an[it.order[it.pick]]) + "</div>")
           + '<div class="small ans-ok">Đáp án đúng: ' + rich(q.dap_an[0]) + '</div><div class="small">' + rich(q.giai_thich) + "</div></div>";
       });
@@ -1081,7 +1088,7 @@
             + '<span class="nb-actions">' + heartBtn(g.m.ma_mon, q.id)
             + (!isLuu ? '<button class="icon-btn" data-bo-sai="' + key + '" title="Bỏ khỏi danh sách hay sai" aria-label="Bỏ khỏi danh sách hay sai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>' : "")
             + "</span></div>"
-            + '<div class="nb-q">' + qrich(q.hoi) + "</div>"
+            + '<div class="nb-q">' + qrich(q.hoi) + "</div>" + qfig(q)
             + '<div class="nb-ans"><span class="nb-lbl">Đáp án</span><span class="nb-ans-txt">' + rich(q.dap_an[0]) + "</span></div>"
             + '<button class="link-btn nb-toggle" aria-expanded="false">Xem giải thích</button>'
             + '<div class="nb-gt" hidden><span>' + rich(q.giai_thich) + "</span>" + (q.nguon ? '<span class="source">Nguồn: ' + esc(q.nguon) + "</span>" : "") + "</div></article>";

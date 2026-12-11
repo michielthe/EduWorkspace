@@ -398,10 +398,34 @@
           "file": "tai-lieu/sinh-hoa-co-so/tt-chuong-05-trao-doi-chat-va-nang-luong-sinh-hoc.pdf"
         },
         {
-          "ten": "Chương 6 - Chuyển hóa carbohydrate",
+          "ten": "Chương 6.1 - Phân giải carbohydrate",
           "loai": "Tóm tắt",
           "chuong": "c6",
-          "file": "tai-lieu/sinh-hoa-co-so/tt-chuong-06-chuyen-hoa-carbohydrate.pdf"
+          "file": "tai-lieu/sinh-hoa-co-so/tt-chuong-06-1-phan-giai-carbohydrate.pdf"
+        },
+        {
+          "ten": "Chương 6.2 - Tổng hợp carbohydrate",
+          "loai": "Tóm tắt",
+          "chuong": "c62",
+          "file": "tai-lieu/sinh-hoa-co-so/tt-chuong-06-2-tong-hop-carbohydrate.pdf"
+        },
+        {
+          "ten": "Chương 7.1 - Phân giải chất béo",
+          "loai": "Tóm tắt",
+          "chuong": "c71",
+          "file": "tai-lieu/sinh-hoa-co-so/tt-chuong-07-1-phan-giai-chat-beo.pdf"
+        },
+        {
+          "ten": "Chương 7.2 - Tổng hợp chất béo",
+          "loai": "Tóm tắt",
+          "chuong": "c72",
+          "file": "tai-lieu/sinh-hoa-co-so/tt-chuong-07-2-tong-hop-chat-beo.pdf"
+        },
+        {
+          "ten": "Chương 8 - Chuyển hóa amino acid",
+          "loai": "Tóm tắt",
+          "chuong": "c8",
+          "file": "tai-lieu/sinh-hoa-co-so/tt-chuong-08-chuyen-hoa-amino-acid.pdf"
         },
         {
           "ten": "Bài tập ôn Chương 1-4",

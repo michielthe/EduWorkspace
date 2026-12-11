@@ -149,10 +149,10 @@
   function chapLabel(ch, pos) {
     if (/^Chương\s+Thực tập/i.test(ch.ten)) return "TT";
     if (ch.nhom === "Bài tập") return "BT";
-    var m = ch.ten.match(/(\d+(?:-\d+)?)(?:\s+([A-ZĐ]{2,4})\b)?/), n = m ? m[1] + (m[2] ? "-" + m[2] : "") : String(pos);
+    var m = ch.ten.match(/(\d+(?:[-.]\d+)?)(?:\s+([A-ZĐ]{2,4})\b)?/), n = m ? m[1] + (m[2] ? "-" + m[2] : "") : String(pos);
     return (ch.nhom === "PerfectEN" ? "E" : "") + n;
   }
-  function chapShort(ch) { return ch.ten.replace(/^Chương\s+(?=Thực tập)/, "").replace(/^(Chương|Bài|Tuần|PerfectEN)\s*\d+(?:-\d+)?(?:\s+[A-ZĐ]{2,4})?\s*-\s*/, ""); }
+  function chapShort(ch) { return ch.ten.replace(/^Chương\s+(?=Thực tập)/, "").replace(/^(Chương|Bài|Tuần|PerfectEN)\s*\d+(?:[-.]\d+)?(?:\s+[A-ZĐ]{2,4})?\s*-\s*/, ""); }
   function chapPos(d, ch) { return d.chuong.indexOf(ch) + 1; }
   /* khu: "hien-tai" = môn của người dùng, "tong" = môn của người khác. Thiếu thì là "hien-tai". */
   function khuOf(m) { return m && m.khu === "tong" ? "tong" : "hien-tai"; }

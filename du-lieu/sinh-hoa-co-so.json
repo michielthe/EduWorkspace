@@ -1,7 +1,7 @@
 {
   "mon": "Sinh hóa cơ sở",
   "ma_mon": "sinh-hoa-co-so",
-  "phien_ban": 2,
+  "phien_ban": 3,
   "chuong": [
     {
       "id": "c1",
@@ -2394,7 +2394,7 @@
     {
       "id": "c6",
       "nhom": "Bài giảng",
-      "ten": "Chương 6 - Chuyển hóa carbohydrate",
+      "ten": "Chương 6.1 - Phân giải carbohydrate",
       "cau": [
         {
           "id": "c6-01",
@@ -2407,7 +2407,7 @@
           ],
           "giai_thich": "Glucose + ATP thành glucose-6-phosphate; phản ứng không thuận nghịch.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 3; slide Chương 6 phần I, trang 20"
         },
         {
           "id": "c6-02",
@@ -2420,7 +2420,7 @@
           ],
           "giai_thich": "PFK-1 bị ATP, citrate ức chế và AMP, fructose-2,6-bisphosphate hoạt hóa.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 4; slide Chương 6 phần I, trang 22"
         },
         {
           "id": "c6-03",
@@ -2433,7 +2433,7 @@
           ],
           "giai_thich": "Từ bước này một glucose cho hai phân tử triose phosphate.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 3; slide Chương 6 phần I, trang 9"
         },
         {
           "id": "c6-04",
@@ -2446,7 +2446,7 @@
           ],
           "giai_thich": "Tiêu tốn 2 ATP ở giai đoạn đầu, tạo 4 ATP ở giai đoạn sau nên lợi nhuận 2 ATP.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 3; slide Chương 6 phần I, trang 19"
         },
         {
           "id": "c6-05",
@@ -2459,7 +2459,7 @@
           ],
           "giai_thich": "Hai bước này tạo ATP bằng phosphoglycerate kinase và pyruvate kinase.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 4; slide Chương 6 phần I, trang 18"
         },
         {
           "id": "c6-06",
@@ -2472,7 +2472,7 @@
           ],
           "giai_thich": "Không có O2, NADH không được oxy hóa qua chuỗi hô hấp.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 5; slide Chương 6 phần I, trang 27"
         },
         {
           "id": "c6-07",
@@ -2485,7 +2485,7 @@
           ],
           "giai_thich": "Pyruvate decarboxylase và alcohol dehydrogenase; NADH bị oxy hóa tái tạo NAD+.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 5; slide Chương 6 phần I, trang 26"
         },
         {
           "id": "c6-08",
@@ -2498,7 +2498,7 @@
           ],
           "giai_thich": "Là phức hợp nhiều enzyme ở chất nền ty thể, cần thiamine pyrophosphate, lipoate, FAD, NAD+, CoA.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2"
+          "nguon": "TT Chương 6.1, mục 6; slide Chương 6 phần I, trang 31"
         },
         {
           "id": "c6-09",
@@ -2511,7 +2511,7 @@
           ],
           "giai_thich": "Thiếu thiamine gây bệnh beriberi, tích lũy pyruvate và lactate.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.2"
+          "nguon": "TT Chương 6.1, mục 6; slide Chương 6 phần I, trang 35"
         },
         {
           "id": "c6-10",
@@ -2524,7 +2524,7 @@
           ],
           "giai_thich": "Chu trình tái tạo oxaloacetate sau 8 bước.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2"
+          "nguon": "TT Chương 6.1, mục 7; slide Chương 6 phần I, trang 38"
         },
         {
           "id": "c6-11",
@@ -2537,7 +2537,7 @@
           ],
           "giai_thich": "Tương đương khoảng 10 ATP (3 x 2,5 + 1,5 + 1).",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2"
+          "nguon": "TT Chương 6.1, mục 7; slide Chương 6 phần I, trang 40"
         },
         {
           "id": "c6-12",
@@ -2550,7 +2550,7 @@
           ],
           "giai_thich": "Bị ATP và NADH ức chế, bị ADP hoạt hóa; còn có citrate synthase và alpha-ketoglutarate dehydrogenase.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.2"
+          "nguon": "TT Chương 6.1, mục 7; slide Chương 6 phần I, trang 46"
         },
         {
           "id": "c6-13",
@@ -2563,7 +2563,7 @@
           ],
           "giai_thich": "Trừ succinate dehydrogenase gắn ở màng trong ty thể (phức hợp II).",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2"
+          "nguon": "TT Chương 6.1, mục 7; slide Chương 6 phần I, trang 37"
         },
         {
           "id": "c6-14",
@@ -2576,7 +2576,7 @@
           ],
           "giai_thich": "Nó chuyển succinate thành fumarate và tạo FADH2.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.2"
+          "nguon": "TT Chương 6.1, mục 8; slide Chương 6 phần I, trang 50"
         },
         {
           "id": "c6-15",
@@ -2589,7 +2589,7 @@
           ],
           "giai_thich": "Đường phân 7, PDH 5, Krebs 20. Giá trị 38 là hệ số cũ (NADH 3, FADH2 2).",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.2"
+          "nguon": "TT Chương 6.1, mục 9; slide Chương 6 phần I, trang 57"
         },
         {
           "id": "c6-16",
@@ -2602,7 +2602,7 @@
           ],
           "giai_thich": "Giai đoạn oxy hóa tạo NADPH; giai đoạn không oxy hóa chuyển đổi các đường.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.3"
+          "nguon": "TT Chương 6.1, mục 10; slide Chương 6 phần I, trang 63"
         },
         {
           "id": "c6-17",
@@ -2615,85 +2615,7 @@
           ],
           "giai_thich": "Thiếu enzyme này gây thiếu máu tan huyết với một số thuốc hoặc đậu fava.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.3"
-        },
-        {
-          "id": "c6-18",
-          "hoi": "Tân tạo đường (gluconeogenesis) là",
-          "dap_an": [
-            "Tổng hợp glucose từ chất không phải carbohydrate",
-            "Phân giải glucose thành pyruvate trong bào tương",
-            "Tổng hợp glycogen từ glucose ở gan và cơ",
-            "Chuyển glucose thành acid béo để dự trữ ở mô mỡ"
-          ],
-          "giai_thich": "Xảy ra chủ yếu ở gan và thận khi đói.",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.4"
-        },
-        {
-          "id": "c6-19",
-          "hoi": "Tân tạo đường không đơn thuần là đường phân đi ngược lại vì",
-          "dap_an": [
-            "Ba phản ứng một chiều của đường phân phải được đi vòng",
-            "Tân tạo dùng chính các enzyme đường phân ở mọi bước",
-            "Tân tạo không cần năng lượng ATP hay GTP trong quá trình",
-            "Tân tạo diễn ra hoàn toàn bên trong ty thể của tế bào"
-          ],
-          "giai_thich": "Phản ứng của hexokinase, PFK-1 và pyruvate kinase được thay bằng glucose-6-phosphatase, fructose-1,6-bisphosphatase, PEP carboxykinase cùng pyruvate carboxylase.",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.4"
-        },
-        {
-          "id": "c6-20",
-          "hoi": "Enzyme nào chỉ có trong tân tạo đường mà không có trong đường phân?",
-          "dap_an": [
-            "Fructose-1,6-bisphosphatase",
-            "Hexokinase",
-            "Phosphofructokinase-1",
-            "Pyruvate kinase"
-          ],
-          "giai_thich": "Cũng gồm glucose-6-phosphatase, PEP carboxykinase và pyruvate carboxylase.",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.4"
-        },
-        {
-          "id": "c6-21",
-          "hoi": "Pyruvate carboxylase cần coenzyme",
-          "dap_an": [
-            "Biotin",
-            "Thiamine pyrophosphate",
-            "Pyridoxal phosphate",
-            "Folate"
-          ],
-          "giai_thich": "Chuyển pyruvate thành oxaloacetate trong ty thể, tiêu tốn ATP.",
-          "kho": true,
-          "nguon": "TT Chương 6, mục 6.4"
-        },
-        {
-          "id": "c6-22",
-          "hoi": "Tổng hợp 1 glucose từ 2 pyruvate trong tân tạo đường tiêu tốn",
-          "dap_an": [
-            "4 ATP, 2 GTP và 2 NADH",
-            "2 ATP",
-            "6 ATP, 2 NADPH",
-            "Không tiêu tốn năng lượng"
-          ],
-          "giai_thich": "Tổng cộng 6 liên kết phosphate giàu năng lượng, trong khi đường phân chỉ thu 2 ATP.",
-          "kho": true,
-          "nguon": "TT Chương 6, mục 6.4"
-        },
-        {
-          "id": "c6-23",
-          "hoi": "Chu trình Cori là",
-          "dap_an": [
-            "Lactate từ cơ đến gan tân tạo thành glucose rồi về cơ",
-            "Alanine từ cơ đến gan tạo glucose rồi quay về cơ",
-            "Acid béo từ mô mỡ đến gan để oxy hóa thành thể ketone",
-            "Glycogen từ gan đến cơ để được phân giải thành ATP"
-          ],
-          "giai_thich": "Giúp tái sử dụng lactate và tránh toan lactic.",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.4"
+          "nguon": "TT Chương 6.1, mục 10; slide Chương 6 phần I, trang 64"
         },
         {
           "id": "c6-24",
@@ -2706,111 +2628,7 @@
           ],
           "giai_thich": "Cần pyridoxal phosphate (vitamin B6); enzyme cắt nhánh xử lý liên kết alpha(1->6).",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.5"
-        },
-        {
-          "id": "c6-25",
-          "hoi": "Glycogen synthase gắn glucose vào chuỗi glycogen từ",
-          "dap_an": [
-            "UDP-glucose, tạo liên kết alpha(1->4)",
-            "ADP-glucose, tạo liên kết alpha(1->6)",
-            "Glucose tự do, tạo liên kết beta(1->4)",
-            "GDP-glucose, tạo liên kết alpha(1->6)"
-          ],
-          "giai_thich": "Enzyme tạo nhánh cắt đoạn và gắn bằng alpha(1->6).",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.5"
-        },
-        {
-          "id": "c6-26",
-          "hoi": "Glucagon kích thích",
-          "dap_an": [
-            "Phân giải glycogen và tân tạo đường ở gan",
-            "Tổng hợp glycogen từ glucose ở gan và cơ",
-            "Hấp thu glucose từ máu vào tế bào cơ và mỡ",
-            "Tổng hợp acid béo từ acetyl-CoA ở tế bào gan"
-          ],
-          "giai_thich": "Thông qua cAMP và protein kinase A, hoạt hóa phosphorylase.",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.5"
-        },
-        {
-          "id": "c6-27",
-          "hoi": "Insulin có tác dụng",
-          "dap_an": [
-            "Giảm đường huyết, kích thích tổng hợp glycogen",
-            "Tăng đường huyết, kích thích phân giải glycogen",
-            "Kích thích tân tạo đường ở gan khi đói",
-            "Kích thích giải phóng glucose từ glycogen ở gan"
-          ],
-          "giai_thich": "Insulin hoạt hóa phosphatase làm glycogen synthase hoạt động.",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.5"
-        },
-        {
-          "id": "c6-28",
-          "hoi": "Adrenaline kích thích phân giải glycogen ở cơ để",
-          "dap_an": [
-            "Cung cấp glucose-6-phosphate cho đường phân khi vận động",
-            "Giải phóng glucose tự do vào máu để duy trì đường huyết",
-            "Tổng hợp thêm glycogen để dự trữ năng lượng trong cơ",
-            "Kích thích tụy tiết thêm insulin vào máu tuần hoàn"
-          ],
-          "giai_thich": "Cơ không có glucose-6-phosphatase nên không đưa glucose vào máu.",
-          "kho": true,
-          "nguon": "TT Chương 6, mục 6.5"
-        },
-        {
-          "id": "c6-29",
-          "hoi": "Bệnh nhân thiếu glucose-6-phosphatase (bệnh von Gierke) có biểu hiện",
-          "dap_an": [
-            "Hạ đường huyết lúc đói và gan to do tích glycogen",
-            "Tăng đường huyết kéo dài và gan teo nhỏ dần đi",
-            "Thiếu máu tan huyết khi dùng một số loại thuốc",
-            "Gan nhỏ lại do không còn dự trữ glycogen nào"
-          ],
-          "giai_thich": "Gan không thể thải glucose-6-phosphate thành glucose cho máu.",
-          "kho": true,
-          "nguon": "TT Chương 6, mục 6.5"
-        },
-        {
-          "id": "c6-30",
-          "hoi": "Quá trình quang hợp cố định CO2 theo chu trình Calvin cần",
-          "dap_an": [
-            "ATP và NADPH từ pha sáng",
-            "Chỉ ATP từ chuỗi hô hấp",
-            "Chỉ NADH",
-            "Oxygen"
-          ],
-          "giai_thich": "Cố định 3 CO2 thành 1 triose phosphate tiêu thụ 9 ATP và 6 NADPH.",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.6"
-        },
-        {
-          "id": "c6-31",
-          "hoi": "Enzyme cố định CO2 trong chu trình Calvin là",
-          "dap_an": [
-            "Rubisco (ribulose-1,5-bisphosphate carboxylase)",
-            "PEP carboxylase (phosphoenolpyruvate carboxylase)",
-            "Pyruvate carboxylase (cần biotin làm coenzyme)",
-            "Carbonic anhydrase (carbonic anhydrase của hồng cầu)"
-          ],
-          "giai_thich": "Rubisco gắn CO2 vào ribulose-1,5-bisphosphate tạo hai 3-phosphoglycerate.",
-          "kho": false,
-          "nguon": "TT Chương 6, mục 6.6"
-        },
-        {
-          "id": "c6-32",
-          "hoi": "Tinh bột ở thực vật được tổng hợp từ nucleotide-đường",
-          "dap_an": [
-            "ADP-glucose",
-            "UDP-glucose",
-            "GDP-glucose",
-            "CDP-glucose"
-          ],
-          "giai_thich": "Còn sucrose và glycogen dùng UDP-glucose.",
-          "kho": true,
-          "nguon": "TT Chương 6, mục 6.6"
+          "nguon": "TT Chương 6.1, mục 11; slide Chương 6 phần I, trang 77"
         },
         {
           "id": "c6-33",
@@ -2823,7 +2641,7 @@
           ],
           "giai_thich": "Hồng cầu trưởng thành mất nhân và ty thể, sản phẩm cuối là lactate.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 2; slide Chương 6 phần I, trang 17"
         },
         {
           "id": "c6-34",
@@ -2836,46 +2654,2661 @@
           ],
           "giai_thich": "Đây là cơ chế điều hòa ngược giúp tiết kiệm glucose.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.1"
+          "nguon": "TT Chương 6.1, mục 4; slide Chương 6 phần I, trang 22"
         },
         {
-          "id": "c6-35",
-          "hoi": "Fructose-2,6-bisphosphate là chất",
+          "id": "c6-38",
+          "hoi": "Đường phân diễn ra ở vị trí nào trong tế bào?",
           "dap_an": [
-            "Kích thích PFK-1 và ức chế fructose-1,6-bisphosphatase",
-            "Ức chế PFK-1 và kích thích fructose-1,6-bisphosphatase",
-            "Chỉ ức chế hexokinase mà không tác động lên PFK-1",
-            "Chỉ hoạt hóa pyruvate kinase mà không tác động lên PFK-1"
+            "Tế bào chất",
+            "Chất nền ti thể",
+            "Màng trong ti thể",
+            "Lưới nội chất trơn"
           ],
-          "giai_thich": "Là tín hiệu điều hòa hai chiều của đường phân và tân tạo.",
-          "kho": true,
-          "nguon": "TT Chương 6, mục 6.4"
+          "giai_thich": "Đường phân xảy ra ở tế bào chất và không cần O2; Krebs mới ở chất nền ti thể.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 2; slide Chương 6 phần I, trang 16"
         },
         {
-          "id": "c6-36",
-          "hoi": "Galactose được chuyển hóa thành glucose qua",
+          "id": "c6-39",
+          "hoi": "Quá trình đường phân gồm bao nhiêu bước phản ứng?",
           "dap_an": [
-            "Galactose-1-phosphate và UDP-galactose",
-            "Fructose-1-phosphate",
-            "Glucose-6-phosphate trực tiếp",
-            "Ribose-5-phosphate"
+            "10 bước",
+            "8 bước",
+            "12 bước",
+            "5 bước"
           ],
-          "giai_thich": "Thiếu enzyme gây bệnh galactosemia.",
-          "kho": true,
-          "nguon": "TT Chương 6, mục 6.7"
+          "giai_thich": "Đường phân có 10 bước: pha đầu gồm bước 1–5, pha sau gồm bước 6–10.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 2; slide Chương 6 phần I, trang 9"
         },
         {
-          "id": "c6-37",
-          "hoi": "Fructose được chuyển hóa chủ yếu ở",
+          "id": "c6-40",
+          "hoi": "Pha đầu của đường phân (bước 1–5) có vai trò chính là gì?",
           "dap_an": [
-            "Gan, bắt đầu bằng fructokinase tạo fructose-1-phosphate",
-            "Cơ vân, bắt đầu bằng hexokinase tạo fructose-6-phosphate",
-            "Thận, bắt đầu bằng PFK-1 tạo fructose-1,6-bisphosphate",
-            "Não, bắt đầu bằng glucokinase tạo fructose-6-phosphate"
+            "Phosphoryl hóa glucose và tạo glyceraldehyde 3-phosphate",
+            "Tạo ATP và NADH từ glyceraldehyde 3-phosphate",
+            "Oxy hóa pyruvate thành acetyl-CoA trong ti thể",
+            "Tái tạo NAD+ bằng cách khử pyruvate thành lactate"
           ],
-          "giai_thich": "Đi vào đường phân qua glyceraldehyde-3-phosphate và dihydroxyacetone phosphate, bỏ qua bước điều hòa PFK-1.",
+          "giai_thich": "Pha đầu tốn 2 ATP để phosphoryl hóa glucose rồi cắt thành triose phosphate; ATP và NADH được tạo ở pha sau.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 2; slide Chương 6 phần I, trang 10"
+        },
+        {
+          "id": "c6-41",
+          "hoi": "Theo slide, nhóm tế bào nào lấy năng lượng duy nhất từ đường phân?",
+          "dap_an": [
+            "Hồng cầu, tủy thận, não và tinh trùng",
+            "Gan, cơ tim, vỏ thận và mô mỡ",
+            "Cơ xương, gan, phổi và ruột non",
+            "Mô mỡ nâu, cơ tim, thận và gan"
+          ],
+          "giai_thich": "Slide nêu hồng cầu, tủy thận, não và tinh trùng dùng đường phân làm nguồn năng lượng trao đổi duy nhất.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 2; slide Chương 6 phần I, trang 17"
+        },
+        {
+          "id": "c6-42",
+          "hoi": "Chất nào sau đây hoạt hóa phosphofructokinase-1 (PFK-1)?",
+          "dap_an": [
+            "AMP và fructose 2,6-bisphosphate",
+            "ATP và citrate",
+            "NADH và acetyl-CoA",
+            "Glucose 6-phosphate và ATP"
+          ],
+          "giai_thich": "PFK-1 bị ATP, citrate ức chế và được AMP, fructose 2,6-bisphosphate hoạt hóa: tế bào thiếu năng lượng thì đẩy nhanh đường phân.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 4; slide Chương 6 phần I, trang 22"
+        },
+        {
+          "id": "c6-43",
+          "hoi": "Ba con đường dị hóa pyruvate được nêu trong slide là gì?",
+          "dap_an": [
+            "Lên men ethanol, lên men lactate, oxy hóa thành acetyl-CoA",
+            "Lên men ethanol, tạo đường, tổng hợp acid béo",
+            "Lên men lactate, con đường pentose, chu trình urea",
+            "Oxy hóa thành acetyl-CoA, tạo glycogen, tạo ribose"
+          ],
+          "giai_thich": "Hai đường kỵ khí là lên men ethanol (nấm men) và lên men lactate (cơ, hồng cầu); đường hiếu khí là oxy hóa thành acetyl-CoA.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 1; slide Chương 6 phần I, trang 24"
+        },
+        {
+          "id": "c6-44",
+          "hoi": "Hiệu ứng Pasteur mô tả hiện tượng nào?",
+          "dap_an": [
+            "Ở điều kiện kỵ khí, tế bào tiêu thụ glucose nhanh và nhiều hơn hẳn",
+            "Ở điều kiện hiếu khí, tế bào tiêu thụ glucose nhiều hơn hẳn",
+            "Oxy ức chế hoàn toàn quá trình đường phân ở mọi tế bào",
+            "Lên men tạo nhiều ATP hơn hô hấp hiếu khí trên mỗi glucose"
+          ],
+          "giai_thich": "Lên men chỉ được 2 ATP/glucose nên tế bào phải tiêu thụ nhiều glucose hơn hẳn so với khi có O2.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 5; slide Chương 6 phần I, trang 60"
+        },
+        {
+          "id": "c6-45",
+          "hoi": "Theo slide, mức tiêu thụ glucose ở điều kiện kỵ khí gấp khoảng bao nhiêu lần ở điều kiện hiếu khí?",
+          "dap_an": [
+            "Khoảng 16 lần",
+            "Khoảng 2 lần",
+            "Khoảng 32 lần",
+            "Khoảng 8 lần"
+          ],
+          "giai_thich": "Hiếu khí cho 32 ATP, lên men cho 2 ATP; để có cùng lượng ATP cần 32 : 2 = 16 lần glucose.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.7"
+          "nguon": "TT Chương 6.1, mục 5; slide Chương 6 phần I, trang 60"
+        },
+        {
+          "id": "c6-46",
+          "hoi": "Phức hệ pyruvate dehydrogenase cần 5 coenzyme nào?",
+          "dap_an": [
+            "TPP, acid lipoic, CoA-SH, NAD+, FAD",
+            "TPP, biotin, CoA-SH, NAD+, FAD",
+            "PLP, acid lipoic, CoA-SH, NADP+, FAD",
+            "TPP, acid lipoic, ACP, NAD+, FMN"
+          ],
+          "giai_thich": "Slide liệt kê TPP, acid lipoic, CoA-SH, NAD+ và FAD. Biotin là coenzyme của pyruvate carboxylase, PLP của transaminase.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 6; slide Chương 6 phần I, trang 35"
+        },
+        {
+          "id": "c6-47",
+          "hoi": "Tính từ 1 glucose qua đường phân, khử carboxyl pyruvate và 2 vòng Krebs, tổng số NADH tạo ra là bao nhiêu?",
+          "dap_an": [
+            "10 NADH",
+            "8 NADH",
+            "6 NADH",
+            "12 NADH"
+          ],
+          "giai_thich": "Đường phân 2, pyruvate thành acetyl-CoA 2, Krebs 2 × 3 = 6; tổng 10 NADH (kèm 2 FADH2 và 4 ATP).",
+          "kho": true,
+          "nguon": "TT Chương 6.1, mục 7; slide Chương 6 phần I, trang 42"
+        },
+        {
+          "id": "c6-48",
+          "hoi": "Trong chu trình Krebs, enzyme loại nguyên tử carbon dưới dạng CO2 được gọi chung là gì?",
+          "dap_an": [
+            "Decarboxylase",
+            "Dehydrogenase",
+            "Kinase",
+            "Isomerase"
+          ],
+          "giai_thich": "Carbon rời chu trình dưới dạng CO2 nhờ decarboxylase; hydro được NAD+, FAD nhận nhờ dehydrogenase.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 7; slide Chương 6 phần I, trang 38"
+        },
+        {
+          "id": "c6-49",
+          "hoi": "FADH2 tạo ra khi succinate chuyển thành fumarate đưa điện tử vào chuỗi hô hấp qua phức hệ nào?",
+          "dap_an": [
+            "Phức hệ II",
+            "Phức hệ I",
+            "Phức hệ III",
+            "Phức hệ IV"
+          ],
+          "giai_thich": "Phức hệ II (succinate dehydrogenase) dùng FADH2 để khử coenzyme Q; NADH vào qua phức hệ I.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 8; slide Chương 6 phần I, trang 50"
+        },
+        {
+          "id": "c6-50",
+          "hoi": "Chất mang điện tử di động chuyển e− từ phức hệ III đến phức hệ IV là gì?",
+          "dap_an": [
+            "Cytochrome c",
+            "Coenzyme Q",
+            "NADH",
+            "FADH2"
+          ],
+          "giai_thich": "Coenzyme Q chuyển e− từ phức hệ I, II tới III; cytochrome c chuyển tiếp từ III tới IV.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 8; slide Chương 6 phần I, trang 50"
+        },
+        {
+          "id": "c6-51",
+          "hoi": "Vì sao 1 NADH tạo được nhiều ATP (2,5) hơn 1 FADH2 (1,5)?",
+          "dap_an": [
+            "Điện tử của NADH vào chuỗi từ phức hệ I nên bơm được nhiều H+ hơn",
+            "FADH2 không chuyển được điện tử tới O2 trong chuỗi hô hấp",
+            "NADH được ATP synthase oxy hóa trực tiếp mà không qua chuỗi",
+            "FADH2 chỉ được oxy hóa ở tế bào chất nên mất năng lượng"
+          ],
+          "giai_thich": "FADH2 vào ở phức hệ II, bỏ qua phức hệ I (một điểm bơm H+), nên gradient proton tạo ra ít hơn.",
+          "kho": true,
+          "nguon": "TT Chương 6.1, mục 8; slide Chương 6 phần I, trang 50, 53"
+        },
+        {
+          "id": "c6-52",
+          "hoi": "Ba cơ chế tổng hợp ATP được nêu trong slide là gì?",
+          "dap_an": [
+            "Phosphoryl hóa mức cơ chất, phosphoryl hóa oxy hóa, quang phosphoryl hóa",
+            "Phosphoryl hóa mức cơ chất, khử carboxyl, quang phosphoryl hóa",
+            "Phosphoryl hóa oxy hóa, phosphoryl phân, chuyển amin",
+            "Quang phosphoryl hóa, thủy phân, phosphoryl hóa oxy hóa"
+          ],
+          "giai_thich": "Slide nêu ba cơ chế: mức cơ chất (đường phân, Krebs), oxy hóa (chuỗi hô hấp), quang phosphoryl hóa (pha sáng).",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 8; slide Chương 6 phần I, trang 48"
+        },
+        {
+          "id": "c6-53",
+          "hoi": "Khi oxy hóa hoàn toàn 1 glucose (NADH = 2,5 ATP; FADH2 = 1,5 ATP), giai đoạn phosphoryl hóa oxy hóa tạo bao nhiêu ATP?",
+          "dap_an": [
+            "28 ATP",
+            "32 ATP",
+            "26 ATP",
+            "4 ATP"
+          ],
+          "giai_thich": "10 NADH × 2,5 + 2 FADH2 × 1,5 = 25 + 3 = 28; cộng 4 ATP mức cơ chất được 32. Con số 26 ứng với cách tính NADH đường phân theo con thoi khác.",
+          "kho": true,
+          "nguon": "TT Chương 6.1, mục 9; slide Chương 6 phần I, trang 57, 58"
+        },
+        {
+          "id": "c6-54",
+          "hoi": "Ở động vật, con đường pentose phosphate diễn ra ở đâu?",
+          "dap_an": [
+            "Tế bào chất",
+            "Chất nền ti thể",
+            "Tế bào chất và lạp thể",
+            "Lưới nội chất hạt"
+          ],
+          "giai_thich": "Ở động vật chỉ diễn ra ở tế bào chất; ở thực vật diễn ra cả ở tế bào chất và lạp thể.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 10; slide Chương 6 phần I, trang 64"
+        },
+        {
+          "id": "c6-55",
+          "hoi": "Con đường pentose phosphate hoạt động mạnh ở những mô nào?",
+          "dap_an": [
+            "Tuyến vú, mô mỡ, vỏ thượng thận, gan",
+            "Cơ xương, hồng cầu, não, tủy thận",
+            "Cơ tim, phổi, ruột non, xương",
+            "Tinh trùng, hồng cầu, cơ xương, da"
+          ],
+          "giai_thich": "Các mô tổng hợp nhiều acid béo và steroid cần NADPH nên con đường pentose phosphate hoạt động mạnh.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 10; slide Chương 6 phần I, trang 65"
+        },
+        {
+          "id": "c6-56",
+          "hoi": "Ở mô chỉ cần NADPH, 3 phân tử ribose 5-phosphate được chuyển đổi thành gì?",
+          "dap_an": [
+            "2 hexose và 1 triose",
+            "3 hexose",
+            "1 hexose và 3 triose",
+            "5 triose"
+          ],
+          "giai_thich": "Bảo toàn carbon: 3 × 5C = 15C = 2 × 6C + 3C, nên được 2 hexose và 1 triose quay lại đường phân.",
+          "kho": true,
+          "nguon": "TT Chương 6.1, mục 10; slide Chương 6 phần I, trang 68"
+        },
+        {
+          "id": "c6-57",
+          "hoi": "Enzyme loại nhánh glycogen có hai hoạt tính nào?",
+          "dap_an": [
+            "Transferase và glucosidase",
+            "Kinase và phosphatase",
+            "Phosphorylase và synthase",
+            "Isomerase và mutase"
+          ],
+          "giai_thich": "Transferase chuyển 3 gốc glucose sang mạch khác, glucosidase cắt gốc ở điểm nhánh α1→6 và giải phóng glucose tự do.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 11; slide Chương 6 phần I, trang 77"
+        },
+        {
+          "id": "c6-58",
+          "hoi": "Ở ruột non, amylase do tuyến tụy tiết ra thủy phân tinh bột tạo chủ yếu những sản phẩm nào?",
+          "dap_an": [
+            "Maltose, maltotriose và dextrin giới hạn",
+            "Glucose 1-phosphate và glucose",
+            "Sucrose, lactose và trehalose",
+            "Glucose 6-phosphate và fructose"
+          ],
+          "giai_thich": "Amylase tụy cho maltose, maltotriose, dextrin giới hạn; enzyme ở màng tế bào ruột mới cắt tiếp thành glucose.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 11; slide Chương 6 phần I, trang 76"
+        },
+        {
+          "id": "c6-59",
+          "hoi": "Vì sao phân tử glycogen càng phân nhánh thì phân giải càng nhanh?",
+          "dap_an": [
+            "Có nhiều đầu không khử để glycogen phosphorylase cắt cùng lúc",
+            "Liên kết α1→6 ở điểm nhánh dễ thủy phân hơn liên kết α1→4",
+            "Glycogen phân nhánh tan trong nước tốt hơn nên tự phân hủy",
+            "Enzyme loại nhánh hoạt động nhanh hơn glycogen phosphorylase"
+          ],
+          "giai_thich": "Phân rã glycogen bắt đầu từ đầu không khử; càng nhiều nhánh càng nhiều đầu không khử nên tốc độ tăng.",
+          "kho": true,
+          "nguon": "TT Chương 6.1, mục 11; slide Chương 6 phần I, trang 78"
+        },
+        {
+          "id": "c6-60",
+          "hoi": "Sản phẩm chủ yếu của phân rã glycogen bằng phosphoryl phân là gì?",
+          "dap_an": [
+            "Glucose 1-phosphate",
+            "Glucose tự do",
+            "Glucose 6-phosphate",
+            "UDP-glucose"
+          ],
+          "giai_thich": "Glycogen phosphorylase gắn phosphate vào C-1 nên sản phẩm chủ yếu là glucose 1-P; chỉ gốc ở điểm nhánh ra glucose tự do.",
+          "kho": false,
+          "nguon": "TT Chương 6.1, mục 11; slide Chương 6 phần I, trang 80"
+        }
+      ]
+    },
+    {
+      "id": "c62",
+      "nhom": "Bài giảng",
+      "ten": "Chương 6.2 - Tổng hợp carbohydrate",
+      "cau": [
+        {
+          "id": "c62-01",
+          "hoi": "Gluconeogenesis là quá trình gì?",
+          "dap_an": [
+            "Tổng hợp glucose từ tiền chất không phải saccharide",
+            "Phân giải glycogen thành glucose 1-phosphate",
+            "Tổng hợp glycogen từ glucose qua UDP-glucose",
+            "Oxy hóa glucose thành pyruvate ở tế bào chất"
+          ],
+          "giai_thich": "Gluconeogenesis là tạo đường mới từ lactate, pyruvate, glycerol, amino acid… chứ không từ đường có sẵn.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 1; slide Chương 6 phần II, trang 3"
+        },
+        {
+          "id": "c62-02",
+          "hoi": "Ở động vật, tiền chất nào được dùng để tạo đường mới?",
+          "dap_an": [
+            "Lactate, pyruvate, glycerol và một số amino acid",
+            "Acid béo chẵn carbon và acetyl-CoA từ oxy hóa β",
+            "CO2 và H2O nhờ năng lượng ánh sáng mặt trời",
+            "Sucrose và tinh bột hấp thu từ thức ăn hằng ngày"
+          ],
+          "giai_thich": "Slide nêu ở động vật từ lactate, pyruvate, glycerol và một số amino acid. Acetyl-CoA không tạo glucose được ở động vật.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 1; slide Chương 6 phần II, trang 3"
+        },
+        {
+          "id": "c62-03",
+          "hoi": "Ở mầm cây, đường được tổng hợp chủ yếu từ nguồn nào?",
+          "dap_an": [
+            "Chất béo và protein dự trữ",
+            "CO2 và H2O qua quang hợp",
+            "Lactate từ quá trình lên men",
+            "Glycogen dự trữ trong hạt"
+          ],
+          "giai_thich": "Mầm cây chưa quang hợp mạnh nên tạo đường từ chất béo và protein dự trữ; cây trưởng thành mới tạo từ CO2 và H2O.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 1; slide Chương 6 phần II, trang 3"
+        },
+        {
+          "id": "c62-04",
+          "hoi": "Ở động vật, glucose được tạo mới chủ yếu ở cơ quan nào?",
+          "dap_an": [
+            "Gan và thận",
+            "Cơ và não",
+            "Hồng cầu và tim",
+            "Mô mỡ và ruột"
+          ],
+          "giai_thich": "Glucose tạo ở gan và thận rồi cung cấp cho não, mô cơ và hồng cầu.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 1; slide Chương 6 phần II, trang 15"
+        },
+        {
+          "id": "c62-05",
+          "hoi": "Vì sao tạo đường không thể chỉ là đường phân chạy ngược?",
+          "dap_an": [
+            "Ba phản ứng hexokinase, PFK-1, pyruvate kinase không thuận nghịch",
+            "Tế bào không có đủ NADH để khử ngược pyruvate thành glucose",
+            "Các enzyme đường phân đều bị phân hủy khi tế bào thiếu glucose",
+            "Đường phân xảy ra trong ti thể còn tạo đường ở tế bào chất"
+          ],
+          "giai_thich": "Ba phản ứng tỏa nhiều năng lượng không đảo được nên phải đi vòng bằng enzyme khác; các bước còn lại dùng chung.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 2; slide Chương 6 phần II, trang 5"
+        },
+        {
+          "id": "c62-06",
+          "hoi": "Trong tạo đường, bước thay cho phản ứng của pyruvate kinase dùng những enzyme nào?",
+          "dap_an": [
+            "Pyruvate carboxylase và PEP carboxykinase",
+            "Fructose 1,6-bisphosphatase và aldolase",
+            "Glucose 6-phosphatase và hexokinase",
+            "Pyruvate dehydrogenase và enolase"
+          ],
+          "giai_thich": "Pyruvate được carboxyl hóa thành oxaloacetate rồi PEP carboxykinase chuyển thành PEP, đi vòng qua bước pyruvate kinase.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 2; slide Chương 6 phần II, trang 7"
+        },
+        {
+          "id": "c62-07",
+          "hoi": "Enzyme nào thay cho PFK-1 khi tạo đường?",
+          "dap_an": [
+            "Fructose 1,6-bisphosphatase",
+            "Glucose 6-phosphatase",
+            "PEP carboxykinase",
+            "Aldolase"
+          ],
+          "giai_thich": "FBPase-1 thủy phân fructose 1,6-bisphosphate thành fructose 6-phosphate + Pi. Aldolase là enzyme dùng chung hai chiều.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 2; slide Chương 6 phần II, trang 9"
+        },
+        {
+          "id": "c62-08",
+          "hoi": "Enzyme nào thay cho hexokinase ở bước cuối tạo glucose tự do?",
+          "dap_an": [
+            "Glucose 6-phosphatase",
+            "Glucokinase",
+            "Phosphoglucomutase",
+            "Fructose 1,6-bisphosphatase"
+          ],
+          "giai_thich": "Glucose 6-phosphatase cắt phosphate khỏi glucose 6-P để giải phóng glucose; glucokinase lại là enzyme phosphoryl hóa glucose.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 2; slide Chương 6 phần II, trang 9"
+        },
+        {
+          "id": "c62-09",
+          "hoi": "Pyruvate carboxylase, enzyme mở đầu tạo đường từ pyruvate, cần coenzyme nào?",
+          "dap_an": [
+            "Biotin",
+            "Thiamine pyrophosphate",
+            "Pyridoxal phosphate",
+            "NADPH"
+          ],
+          "giai_thich": "Pyruvate carboxylase gắn CO2 vào pyruvate nhờ biotin và ATP, tạo oxaloacetate trong ti thể.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 2"
+        },
+        {
+          "id": "c62-10",
+          "hoi": "Tổng hợp 1 glucose từ 2 pyruvate tiêu tốn những gì?",
+          "dap_an": [
+            "4 ATP, 2 GTP và 2 NADH",
+            "2 ATP và 2 NADH",
+            "6 ATP và 2 NADPH",
+            "4 ATP và 2 FADH2"
+          ],
+          "giai_thich": "Phương trình: 2 pyruvate + 4ATP + 2GTP + 2NADH + 4H2O → glucose + …; đường phân thì chỉ lãi 2 ATP.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 3; slide Chương 6 phần II, trang 14"
+        },
+        {
+          "id": "c62-11",
+          "hoi": "Tạo 1 glucose từ 2 pyruvate tiêu tốn tổng cộng bao nhiêu liên kết phosphate cao năng?",
+          "dap_an": [
+            "6 liên kết",
+            "2 liên kết",
+            "4 liên kết",
+            "8 liên kết"
+          ],
+          "giai_thich": "4 ATP + 2 GTP = 6 liên kết cao năng (chưa kể 2 NADH). Con số 4 là quên tính GTP.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 3; slide Chương 6 phần II, trang 14"
+        },
+        {
+          "id": "c62-12",
+          "hoi": "So với năng lượng đường phân giải phóng, năng lượng tạo đường tiêu tốn như thế nào?",
+          "dap_an": [
+            "Nhiều hơn hẳn: 6 liên kết cao năng so với 2 ATP",
+            "Bằng nhau vì là hai chiều của cùng một quá trình",
+            "Ít hơn vì tạo đường dùng nhiều enzyme hơn",
+            "Không tốn năng lượng vì chỉ đảo ngược các bước"
+          ],
+          "giai_thich": "Tạo đường tốn 4 ATP + 2 GTP + 2 NADH, trong khi đường phân chỉ cho 2 ATP; đây là cái giá để cả hai chiều tự diễn ra.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 3; slide Chương 6 phần II, trang 14"
+        },
+        {
+          "id": "c62-13",
+          "hoi": "Khi acetyl-CoA dư thừa trong ti thể thì điều gì xảy ra?",
+          "dap_an": [
+            "Kích thích tạo glucose từ pyruvate và ức chế tạo acetyl-CoA từ pyruvate",
+            "Ức chế tạo glucose từ pyruvate và kích thích tạo acetyl-CoA",
+            "Kích thích cả pyruvate dehydrogenase lẫn pyruvate carboxylase",
+            "Ức chế pyruvate carboxylase để giữ pyruvate cho đường phân"
+          ],
+          "giai_thich": "Dư acetyl-CoA nghĩa là đủ nhiên liệu cho Krebs: pyruvate được chuyển sang tạo đường, còn PDH bị kìm.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 4; slide Chương 6 phần II, trang 11"
+        },
+        {
+          "id": "c62-14",
+          "hoi": "Khi nồng độ AMP và ADP trong tế bào cao thì đường phân bị ảnh hưởng ra sao?",
+          "dap_an": [
+            "Đường phân được kích thích",
+            "Đường phân bị ức chế",
+            "Tạo đường được kích thích",
+            "Không ảnh hưởng gì"
+          ],
+          "giai_thich": "AMP, ADP cao báo thiếu năng lượng nên kích thích PFK-1, tăng đường phân; ATP và citrate dư thì ngược lại.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 4; slide Chương 6 phần II, trang 12"
+        },
+        {
+          "id": "c62-15",
+          "hoi": "Glucagon được tiết ra trong trường hợp nào?",
+          "dap_an": [
+            "Nồng độ đường trong máu thấp",
+            "Nồng độ đường trong máu cao",
+            "Ngay sau bữa ăn nhiều tinh bột",
+            "Khi insulin trong máu tăng cao"
+          ],
+          "giai_thich": "Glucagon tiết khi đường huyết thấp để tăng đường huyết; insulin tiết khi đường huyết cao.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 4; slide Chương 6 phần II, trang 13"
+        },
+        {
+          "id": "c62-16",
+          "hoi": "Theo slide, quá trình tạo đường ở gan được điều hòa ở hai vị trí nào?",
+          "dap_an": [
+            "Carboxyl hóa pyruvate và dephosphoryl hóa fructose 1,6-bisphosphate",
+            "Phosphoryl hóa glucose và cắt fructose 1,6-bisphosphate",
+            "Oxy hóa glyceraldehyde 3-P và tạo PEP từ 2-phosphoglycerate",
+            "Tạo UDP-glucose và gắn glucose vào glycogen"
+          ],
+          "giai_thich": "Hai điểm điều hòa: pyruvate carboxylase (carboxyl hóa pyruvate) và FBPase-1 (dephosphoryl hóa fructose 1,6-bisP).",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 4; slide Chương 6 phần II, trang 15"
+        },
+        {
+          "id": "c62-17",
+          "hoi": "Các chất trung gian của chu trình Krebs (citrate, malate…) tạo được glucose vì chúng dễ chuyển thành chất nào?",
+          "dap_an": [
+            "Oxaloacetate, tiền chất trực tiếp tạo PEP",
+            "Acetyl-CoA, tiền chất trực tiếp tạo pyruvate",
+            "Pyruvate, tiền chất trực tiếp tạo glucose 6-P",
+            "Succinyl-CoA, tiền chất trực tiếp tạo fructose 6-P"
+          ],
+          "giai_thich": "Citrate, isocitrate, α-ketoglutarate, succinate, fumarate, malate đều đổi được thành oxaloacetate, rồi PEP carboxykinase tạo PEP.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 1; slide Chương 6 phần II, trang 14"
+        },
+        {
+          "id": "c62-18",
+          "hoi": "Fructose 2,6-bisphosphate có tác dụng gì lên đường phân và tạo đường?",
+          "dap_an": [
+            "Kích thích PFK-1 và ức chế fructose 1,6-bisphosphatase",
+            "Ức chế PFK-1 và kích thích fructose 1,6-bisphosphatase",
+            "Kích thích cả PFK-1 lẫn fructose 1,6-bisphosphatase",
+            "Ức chế hexokinase và kích thích glucose 6-phosphatase"
+          ],
+          "giai_thich": "Fructose 2,6-bisP đẩy đường phân (hoạt hóa PFK-1) và kìm tạo đường (ức chế FBPase-1), giúp hai chiều không chạy cùng lúc.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 4; slide Chương 6 phần I, trang 22"
+        },
+        {
+          "id": "c62-19",
+          "hoi": "Pha sáng của quang hợp xảy ra ở đâu?",
+          "dap_an": [
+            "Màng thylakoid",
+            "Stroma của lục lạp",
+            "Chất nền ti thể",
+            "Tế bào chất"
+          ],
+          "giai_thich": "Màng thylakoid chứa sắc tố và enzyme pha sáng; stroma chứa enzyme cố định CO2.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 5; slide Chương 6 phần II, trang 19"
+        },
+        {
+          "id": "c62-20",
+          "hoi": "Pha cố định CO2 (pha tối) diễn ra ở đâu?",
+          "dap_an": [
+            "Stroma của lục lạp",
+            "Màng thylakoid",
+            "Lòng thylakoid (lumen)",
+            "Tế bào chất"
+          ],
+          "giai_thich": "Dịch lỏng bao quanh thylakoid (stroma) chứa phần lớn enzyme của chu trình Calvin.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 5; slide Chương 6 phần II, trang 19"
+        },
+        {
+          "id": "c62-21",
+          "hoi": "Sản phẩm giàu năng lượng tạo ra ở pha sáng là gì?",
+          "dap_an": [
+            "ATP, NADPH và O2",
+            "Glucose và O2",
+            "ATP, NADH và CO2",
+            "NADPH, CO2 và H2O"
+          ],
+          "giai_thich": "Pha sáng hấp thu quang năng tạo ATP, NADPH và giải phóng O2; glucose được tạo ở pha tối.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 5; slide Chương 6 phần II, trang 18"
+        },
+        {
+          "id": "c62-22",
+          "hoi": "Chu trình Calvin cần những chất nào từ pha sáng?",
+          "dap_an": [
+            "ATP và NADPH",
+            "ATP và NADH",
+            "NADPH và O2",
+            "FADH2 và ATP"
+          ],
+          "giai_thich": "ATP cung cấp năng lượng, NADPH cung cấp năng lực khử để khử CO2 thành triose.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 6; slide Chương 6 phần II, trang 17"
+        },
+        {
+          "id": "c62-23",
+          "hoi": "Chất nhận CO2 trong chu trình Calvin là gì?",
+          "dap_an": [
+            "Ribulose 1,5-bisphosphate",
+            "3-Phosphoglycerate",
+            "Phosphoenolpyruvate",
+            "Glyceraldehyde 3-phosphate"
+          ],
+          "giai_thich": "CO2 được cố định lên ribulose 1,5-bisphosphate; 3-phosphoglycerate là sản phẩm của bước cố định.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 6; slide Chương 6 phần II, trang 27"
+        },
+        {
+          "id": "c62-24",
+          "hoi": "Sản phẩm của bước cố định CO2 trong chu trình Calvin là gì?",
+          "dap_an": [
+            "3-Phosphoglycerate",
+            "Glyceraldehyde 3-phosphate",
+            "Ribose 5-phosphate",
+            "Oxaloacetate"
+          ],
+          "giai_thich": "Cố định CO2 lên RuBP tạo 3-phosphoglycerate; bước khử mới biến nó thành glyceraldehyde 3-P.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 6; slide Chương 6 phần II, trang 27"
+        },
+        {
+          "id": "c62-25",
+          "hoi": "Để cố định 3 CO2 thành 1 glyceraldehyde 3-phosphate, chu trình Calvin tiêu thụ bao nhiêu ATP và NADPH?",
+          "dap_an": [
+            "9 ATP và 6 NADPH",
+            "6 ATP và 6 NADPH",
+            "9 ATP và 9 NADPH",
+            "3 ATP và 6 NADPH"
+          ],
+          "giai_thich": "Bước khử tốn 6 ATP + 6 NADPH, bước tái tạo RuBP tốn thêm 3 ATP; tổng 9 ATP và 6 NADPH.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 6; slide Chương 6 phần II, trang 22"
+        },
+        {
+          "id": "c62-26",
+          "hoi": "Muốn tạo 1 phân tử glucose (6C) từ CO2 qua chu trình Calvin, cần bao nhiêu ATP và NADPH?",
+          "dap_an": [
+            "18 ATP và 12 NADPH",
+            "9 ATP và 6 NADPH",
+            "12 ATP và 18 NADPH",
+            "18 ATP và 18 NADPH"
+          ],
+          "giai_thich": "1 glucose = 2 glyceraldehyde 3-P = 6 CO2, nên gấp đôi: 2 × 9 = 18 ATP, 2 × 6 = 12 NADPH.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 6; slide Chương 6 phần II, trang 22"
+        },
+        {
+          "id": "c62-27",
+          "hoi": "Enzyme xúc tác bước cố định CO2 trong chu trình Calvin là gì?",
+          "dap_an": [
+            "Rubisco",
+            "PEP carboxykinase",
+            "Pyruvate carboxylase",
+            "Acetyl-CoA carboxylase"
+          ],
+          "giai_thich": "Rubisco gắn CO2 vào ribulose 1,5-bisphosphate; các enzyme còn lại là carboxylase của con đường khác.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 6"
+        },
+        {
+          "id": "c62-28",
+          "hoi": "Hệ thống quang nào tạo ra chất khử mạnh NADPH?",
+          "dap_an": [
+            "Hệ thống quang I",
+            "Hệ thống quang II",
+            "Cytochrome b6f",
+            "ATP synthase"
+          ],
+          "giai_thich": "Hệ quang II tích điện nhờ quang năng (lấy e− từ nước), hệ quang I tạo chất khử mạnh NADPH.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 5; slide Chương 6 phần II, trang 25"
+        },
+        {
+          "id": "c62-29",
+          "hoi": "Trong pha sáng, ATP được tạo như thế nào?",
+          "dap_an": [
+            "H+ được bơm từ stroma vào lumen rồi chảy ra stroma qua ATP synthase",
+            "H+ được bơm từ lumen ra stroma rồi chảy vào lumen qua ATP synthase",
+            "ATP tạo bằng phosphoryl hóa mức cơ chất trong stroma",
+            "ATP tạo khi NADPH bị oxy hóa trực tiếp bởi O2"
+          ],
+          "giai_thich": "Dòng e− kéo H+ vào lumen; dòng H+ chảy ngược ra stroma qua ATP synthase đi kèm tổng hợp ATP (quang phosphoryl hóa).",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 5; slide Chương 6 phần II, trang 20"
+        },
+        {
+          "id": "c62-30",
+          "hoi": "Trong phương trình quang hợp tổng quát, H2D là gì?",
+          "dap_an": [
+            "Chất cho điện tử và hydro, như H2O, H2S hay lactate",
+            "Chất nhận điện tử cuối cùng của pha sáng",
+            "Sản phẩm đường tạo ra từ chu trình Calvin",
+            "Sắc tố hấp thu ánh sáng trong màng thylakoid"
+          ],
+          "giai_thich": "H2D là chất cho e− tùy loài: H2O ở cây xanh, H2S hoặc lactate ở một số vi khuẩn; D là dạng oxy hóa của nó.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 5; slide Chương 6 phần II, trang 24"
+        },
+        {
+          "id": "c62-31",
+          "hoi": "Tế bào dị dưỡng tổng hợp carbohydrate từ tiền chất chứa ít nhất bao nhiêu nguyên tử carbon?",
+          "dap_an": [
+            "3C",
+            "2C",
+            "1C",
+            "6C"
+          ],
+          "giai_thich": "Slide nêu tế bào dị dưỡng bắt đầu từ tiền chất ít nhất 3C (pyruvate, lactate, glycerol…).",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 1; slide Chương 6 phần II, trang 23"
+        },
+        {
+          "id": "c62-32",
+          "hoi": "Tiền chất hoạt hóa trực tiếp để tổng hợp glycogen là gì?",
+          "dap_an": [
+            "UDP-glucose",
+            "ADP-glucose",
+            "Glucose 6-phosphate",
+            "GDP-glucose"
+          ],
+          "giai_thich": "Glycogen synthase gắn gốc glucose của UDP-glucose vào đầu không khử; ADP-glucose dùng cho tinh bột.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 7; slide Chương 6 phần II, trang 30"
+        },
+        {
+          "id": "c62-33",
+          "hoi": "Tinh bột ở thực vật được tổng hợp từ nucleotide-đường nào?",
+          "dap_an": [
+            "ADP-glucose",
+            "UDP-glucose",
+            "CDP-glucose",
+            "GDP-glucose"
+          ],
+          "giai_thich": "Tinh bột dùng ADP-glucose làm dạng vận chuyển và hoạt hóa glucose; glycogen và sucrose dùng UDP-glucose.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 8; slide Chương 6 phần II, trang 38"
+        },
+        {
+          "id": "c62-34",
+          "hoi": "Thứ tự đúng của quá trình tổng hợp glycogen từ glucose là gì?",
+          "dap_an": [
+            "Glucose → glucose 6-P → glucose 1-P → UDP-glucose → glycogen",
+            "Glucose → glucose 1-P → glucose 6-P → UDP-glucose → glycogen",
+            "Glucose → UDP-glucose → glucose 6-P → glucose 1-P → glycogen",
+            "Glucose → glucose 6-P → ADP-glucose → glucose 1-P → glycogen"
+          ],
+          "giai_thich": "Hexokinase tạo glucose 6-P, phosphoglucomutase đổi thành glucose 1-P, rồi UTP tạo UDP-glucose, glycogen synthase gắn vào mạch.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 7; slide Chương 6 phần II, trang 34"
+        },
+        {
+          "id": "c62-35",
+          "hoi": "Enzyme nào chuyển glucose 6-phosphate thành glucose 1-phosphate?",
+          "dap_an": [
+            "Phosphoglucomutase",
+            "Hexokinase",
+            "UDP-glucose pyrophosphorylase",
+            "Glycogen synthase"
+          ],
+          "giai_thich": "Phosphoglucomutase chuyển nhóm phosphate từ C-6 sang C-1, bước 2 trong tổng hợp glycogen.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 7; slide Chương 6 phần II, trang 34"
+        },
+        {
+          "id": "c62-36",
+          "hoi": "Enzyme nào tạo mạch nhánh α1→6 cho glycogen?",
+          "dap_an": [
+            "Glycosyl-(4→6)-transferase",
+            "Glycogen phosphorylase",
+            "Glucosidase của enzyme loại nhánh",
+            "Starch synthase"
+          ],
+          "giai_thich": "Enzyme tạo nhánh (amylo-(α1→4)-to-(α1→6)-transglycosylase) chuyển một đoạn mạch sang vị trí 6.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 7; slide Chương 6 phần II, trang 33"
+        },
+        {
+          "id": "c62-37",
+          "hoi": "Glycogen synthase và glycogen phosphorylase được điều hòa phối hợp bằng cách nào?",
+          "dap_an": [
+            "Phosphoryl hóa và dephosphoryl hóa",
+            "Ức chế ngược bởi sucrose",
+            "Thay đổi nồng độ O2 trong tế bào",
+            "Cắt bỏ đoạn tiền enzyme (zymogen)"
+          ],
+          "giai_thich": "Hai enzyme được phosphoryl hóa, dephosphoryl hóa theo chiều ngược nhau, nên tổng hợp và phân giải không chạy đồng thời.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 7; slide Chương 6 phần II, trang 36"
+        },
+        {
+          "id": "c62-38",
+          "hoi": "Phát biểu nào đúng về sucrose ở thực vật?",
+          "dap_an": [
+            "Là đường vận chuyển chính, bị ức chế ngược bởi chính sản phẩm",
+            "Là dạng dự trữ chính trong lạp thể, tổng hợp từ ADP-glucose",
+            "Chỉ tổng hợp ở rễ cây và được điều hòa bằng hormone insulin",
+            "Được tổng hợp từ glycogen nhờ enzyme glycogen phosphorylase"
+          ],
+          "giai_thich": "Sucrose tạo từ UDP-glucose, là dạng đường vận chuyển chủ yếu, điều hòa bằng ức chế ngược của chính sản phẩm.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 8; slide Chương 6 phần II, trang 37"
+        },
+        {
+          "id": "c62-39",
+          "hoi": "Tinh bột được tổng hợp ở đâu trong tế bào thực vật?",
+          "dap_an": [
+            "Lạp thể",
+            "Tế bào chất",
+            "Ti thể",
+            "Không bào"
+          ],
+          "giai_thich": "Starch synthase ở lạp thể gắn lần lượt gốc glucose từ ADP-glucose vào đầu không khử của tinh bột có sẵn.",
+          "kho": false,
+          "nguon": "TT Chương 6.2, mục 8; slide Chương 6 phần II, trang 38"
+        },
+        {
+          "id": "c62-40",
+          "hoi": "Theo slide, phản ứng nào là phản ứng chìa khóa điều hòa toàn bộ quá trình tổng hợp glycogen?",
+          "dap_an": [
+            "Phản ứng tổng hợp NDP-glucose (UDP-glucose)",
+            "Phản ứng phosphoryl hóa glucose bởi hexokinase",
+            "Phản ứng tạo nhánh α1→6",
+            "Phản ứng chuyển glucose 6-P thành glucose 1-P"
+          ],
+          "giai_thich": "Slide nhấn mạnh phản ứng tạo NDP-glucose là điểm điều hòa then chốt của tổng hợp glycogen.",
+          "kho": true,
+          "nguon": "TT Chương 6.2, mục 7; slide Chương 6 phần II, trang 31"
+        }
+      ]
+    },
+    {
+      "id": "c71",
+      "nhom": "Bài giảng",
+      "ten": "Chương 7.1 - Phân giải chất béo",
+      "cau": [
+        {
+          "id": "c71-01",
+          "hoi": "Ở động vật và vi khuẩn, quá trình oxy hóa acid béo chủ yếu nhằm mục đích gì?",
+          "dap_an": [
+            "Tạo năng lượng",
+            "Cung cấp tiền chất cho đồng hóa",
+            "Tạo nước cho tế bào",
+            "Tổng hợp glucose mới"
+          ],
+          "giai_thich": "Ở động vật đa bào, đơn bào và vi khuẩn, oxy hóa acid béo chủ yếu để tạo năng lượng; ở thực vật chủ yếu để cung cấp tiền chất.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 1; slide Chương 7 phần 1, trang 2"
+        },
+        {
+          "id": "c71-02",
+          "hoi": "Ở thực vật, quá trình oxy hóa acid béo chủ yếu nhằm mục đích gì?",
+          "dap_an": [
+            "Cung cấp tiền chất cho các quá trình đồng hóa",
+            "Tạo năng lượng ATP cho mọi hoạt động của lá",
+            "Sinh nhiệt giữ ấm cho hạt khi trời lạnh",
+            "Tạo O2 cung cấp cho quá trình hô hấp"
+          ],
+          "giai_thich": "Ở thực vật, vai trò cung cấp năng lượng chỉ là phụ; acetyl-CoA chủ yếu làm tiền chất sinh tổng hợp.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 1; slide Chương 7 phần 1, trang 2"
+        },
+        {
+          "id": "c71-03",
+          "hoi": "Tên khoa học chung của dầu, mỡ là gì?",
+          "dap_an": [
+            "Triacylglycerol",
+            "Phospholipid",
+            "Cholesteryl ester",
+            "Glycerol 3-phosphate"
+          ],
+          "giai_thich": "Dầu, mỡ là triacylglycerol (triglyceride), nguồn cung cấp acid béo chính.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 1; slide Chương 7 phần 1, trang 3"
+        },
+        {
+          "id": "c71-04",
+          "hoi": "Vì sao triacylglycerol phải được nhũ hóa trước khi bị lipase thủy phân?",
+          "dap_an": [
+            "TAG kị nước, còn lipase là protein tan trong nước",
+            "Lipase chỉ hoạt động khi có muối mật làm coenzyme",
+            "TAG phải được phosphoryl hóa trước khi bị cắt",
+            "Nhũ hóa giúp TAG đi thẳng vào máu không cần thủy phân"
+          ],
+          "giai_thich": "TAG kị nước kết thành giọt lớn; muối mật chia nhỏ giọt mỡ để enzyme tan trong nước tiếp xúc được.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 1; slide Chương 7 phần 1, trang 4"
+        },
+        {
+          "id": "c71-05",
+          "hoi": "Muối mật được tạo ra ở đâu và dự trữ ở đâu?",
+          "dap_an": [
+            "Tạo ở gan, dự trữ ở túi mật",
+            "Tạo ở túi mật, dự trữ ở gan",
+            "Tạo ở tụy, dự trữ ở ruột non",
+            "Tạo ở ruột non, dự trữ ở gan"
+          ],
+          "giai_thich": "Các acid mật tạo ở gan, dự trữ ở túi mật và được tiết vào ruột non khi cần.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 2; slide Chương 7 phần 1, trang 7"
+        },
+        {
+          "id": "c71-06",
+          "hoi": "Muối mật là muối Na hoặc K của những acid nào?",
+          "dap_an": [
+            "Acid glycocholic và acid taurocholic",
+            "Acid palmitic và acid oleic",
+            "Acid arachidonic và acid linoleic",
+            "Acid lactic và acid pyruvic"
+          ],
+          "giai_thich": "Slide nêu muối mật là muối Na, K của acid mật như glycocholic, taurocholic.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 2; slide Chương 7 phần 1, trang 7"
+        },
+        {
+          "id": "c71-07",
+          "hoi": "Sau khi được hấp thu vào tế bào ruột, sản phẩm thủy phân chất béo biến đổi thế nào?",
+          "dap_an": [
+            "Kết hợp lại thành triacylglycerol",
+            "Đi thẳng vào máu dưới dạng acid béo tự do",
+            "Bị oxy hóa β ngay trong tế bào ruột",
+            "Chuyển hết thành glucose để vào máu"
+          ],
+          "giai_thich": "Trong tế bào ruột, sản phẩm thủy phân tái tạo TAG rồi đóng gói với cholesterol và apolipoprotein thành chylomicron.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 2; slide Chương 7 phần 1, trang 5, 7"
+        },
+        {
+          "id": "c71-08",
+          "hoi": "Chylomicron được tạo thành từ những thành phần nào?",
+          "dap_an": [
+            "Triacylglycerol, cholesterol và apolipoprotein",
+            "Glycerol, acid béo tự do và albumin huyết thanh",
+            "Muối mật, lipase và triacylglycerol từ ruột",
+            "Phospholipid, glucose và hormone insulin"
+          ],
+          "giai_thich": "TAG kết hợp với cholesterol và nhóm protein đặc hiệu (apolipoprotein) tạo chylomicron.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 2; slide Chương 7 phần 1, trang 7"
+        },
+        {
+          "id": "c71-09",
+          "hoi": "Chylomicron di chuyển từ ruột vào vòng tuần hoàn máu qua đường nào?",
+          "dap_an": [
+            "Hệ bạch huyết",
+            "Tĩnh mạch cửa gan trực tiếp",
+            "Ống mật chủ",
+            "Ống tụy"
+          ],
+          "giai_thich": "Chylomicron đi từ tế bào ruột qua hệ bạch huyết rồi vào máu, tới các mô.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 2; slide Chương 7 phần 1, trang 5"
+        },
+        {
+          "id": "c71-10",
+          "hoi": "Apolipoprotein nào trên chylomicron hoạt hóa lipase ở mao mạch?",
+          "dap_an": [
+            "Apo C-II",
+            "Apo B-48",
+            "Apo C-III",
+            "Apo A-I"
+          ],
+          "giai_thich": "Apo C-II hoạt hóa lipase mao mạch để thủy phân TAG thành glycerol và acid béo cho mô hấp thu.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 2; slide Chương 7 phần 1, trang 5"
+        },
+        {
+          "id": "c71-11",
+          "hoi": "Triacylglycerol chiếm bao nhiêu khối lượng của chylomicron?",
+          "dap_an": [
+            "Hơn 80%",
+            "Khoảng 50%",
+            "Dưới 20%",
+            "Khoảng 30%"
+          ],
+          "giai_thich": "TAG đóng gói bên trong chiếm hơn 80% khối lượng; bề mặt là lớp phospholipid với apolipoprotein.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 2; slide Chương 7 phần 1, trang 6"
+        },
+        {
+          "id": "c71-12",
+          "hoi": "Ở mô mỡ, acid béo giải phóng từ chylomicron được dùng thế nào?",
+          "dap_an": [
+            "Ester hóa lại thành TAG dự trữ",
+            "Oxy hóa ngay để tạo ATP",
+            "Chuyển thành glucose",
+            "Thải ra ngoài qua thận"
+          ],
+          "giai_thich": "Acid béo được oxy hóa tạo năng lượng ở mô cơ, còn ở mô mỡ được ester hóa lại thành TAG dự trữ.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 2; slide Chương 7 phần 1, trang 5"
+        },
+        {
+          "id": "c71-13",
+          "hoi": "Glycerol từ thủy phân TAG đi vào đường phân dưới dạng chất nào?",
+          "dap_an": [
+            "Glyceraldehyde 3-phosphate",
+            "Pyruvate",
+            "Acetyl-CoA",
+            "Glucose 6-phosphate"
+          ],
+          "giai_thich": "Glycerol được phosphoryl hóa, oxy hóa thành dihydroxyacetone phosphate rồi glyceraldehyde 3-P, chất trung gian đường phân.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 3; slide Chương 7 phần 1, trang 9"
+        },
+        {
+          "id": "c71-14",
+          "hoi": "Oxy hóa β acid béo xảy ra chủ yếu ở đâu trong tế bào động vật?",
+          "dap_an": [
+            "Ti thể",
+            "Tế bào chất",
+            "Lưới nội chất trơn",
+            "Nhân tế bào"
+          ],
+          "giai_thich": "Slide ghi vị trí xảy ra oxy hóa β là ti thể; tổng hợp acid béo mới diễn ra ở tế bào chất.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 3; slide Chương 7 phần 1, trang 13"
+        },
+        {
+          "id": "c71-15",
+          "hoi": "Acid béo có từ 14 carbon trở lên vào ti thể bằng cách nào?",
+          "dap_an": [
+            "Hoạt hóa rồi qua con thoi carnitine dạng acyl-carnitine",
+            "Khuếch tán tự do qua màng ti thể, không cần hoạt hóa",
+            "Gắn với ACP rồi đi qua kênh porin của màng ngoài",
+            "Được chylomicron đưa thẳng vào chất nền ti thể"
+          ],
+          "giai_thich": "Acid béo ≥14C được hoạt hóa thành acyl-CoA, rồi qua con thoi carnitine ở dạng acyl-carnitine.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 3; slide Chương 7 phần 1, trang 13, 14"
+        },
+        {
+          "id": "c71-16",
+          "hoi": "Acid béo có chuỗi từ 12 carbon trở xuống đi vào ti thể như thế nào?",
+          "dap_an": [
+            "Vào thẳng không cần kênh vận chuyển, hoạt hóa trong ti thể",
+            "Bắt buộc dùng con thoi carnitine như acid béo chuỗi dài",
+            "Phải được kéo dài thành 16C rồi mới vào được ti thể",
+            "Không vào ti thể mà bị oxy hóa β ngay ở tế bào chất"
+          ],
+          "giai_thich": "Acid béo ≤12C vào ti thể không cần trợ giúp của kênh vận chuyển và được hoạt hóa tại đó.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 3; slide Chương 7 phần 1, trang 13, 14"
+        },
+        {
+          "id": "c71-17",
+          "hoi": "Bước nào là bước giới hạn tốc độ và điểm kiểm soát quan trọng nhất của oxy hóa acid béo?",
+          "dap_an": [
+            "Vận chuyển carnitine–acylcarnitine vào ti thể",
+            "Phản ứng cắt mạch của thiolase",
+            "Phản ứng hydrat hóa của enoyl-CoA hydratase",
+            "Oxy hóa acetyl-CoA trong chu trình Krebs"
+          ],
+          "giai_thich": "Slide nêu vận chuyển carnitine–acylcarnitine là bước giới hạn tốc độ và điểm kiểm soát quan trọng nhất.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 3; slide Chương 7 phần 1, trang 14"
+        },
+        {
+          "id": "c71-18",
+          "hoi": "Phản ứng thứ nhất của mỗi vòng oxy hóa β do enzyme nào xúc tác và tạo ra gì?",
+          "dap_an": [
+            "Acyl-CoA dehydrogenase, tạo FADH2",
+            "β-Hydroxyacyl-CoA dehydrogenase, tạo NADH",
+            "Enoyl-CoA hydratase, gắn thêm H2O",
+            "Thiolase, tách ra acetyl-CoA"
+          ],
+          "giai_thich": "Bước 1 khử hydro tạo nối đôi giữa C2 và C3, chất nhận e− là FAD thành FADH2.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 4; slide Chương 7 phần 1, trang 19"
+        },
+        {
+          "id": "c71-19",
+          "hoi": "Phản ứng thứ ba của vòng oxy hóa β tạo ra coenzyme khử nào?",
+          "dap_an": [
+            "NADH",
+            "FADH2",
+            "NADPH",
+            "Không tạo coenzyme khử"
+          ],
+          "giai_thich": "β-Hydroxyacyl-CoA dehydrogenase chuyển β-hydroxyacyl-CoA thành β-ketoacyl-CoA, NAD+ thành NADH (2,5 ATP).",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 4; slide Chương 7 phần 1, trang 19"
+        },
+        {
+          "id": "c71-20",
+          "hoi": "Phản ứng khử hydro thứ nhất của vòng oxy hóa β giống phản ứng nào trong chu trình TCA?",
+          "dap_an": [
+            "Succinate thành fumarate",
+            "Malate thành oxaloacetate",
+            "Isocitrate thành α-ketoglutarate",
+            "Citrate thành isocitrate"
+          ],
+          "giai_thich": "Cả hai đều tạo nối đôi C=C và dùng FAD; bước khử hydro thứ hai (NAD+) mới giống malate thành oxaloacetate.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 4; slide Chương 7 phần 1, trang 19"
+        },
+        {
+          "id": "c71-21",
+          "hoi": "Enzyme nào tách acetyl-CoA ở bước cuối của mỗi vòng oxy hóa β?",
+          "dap_an": [
+            "Thiolase (acyl-CoA acetyltransferase)",
+            "Acyl-CoA dehydrogenase",
+            "Enoyl-CoA hydratase",
+            "Carnitine acyltransferase"
+          ],
+          "giai_thich": "Thiolase cắt β-ketoacyl-CoA thành acetyl-CoA và acyl-CoA mới ngắn hơn 2C.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 4; slide Chương 7 phần 1, trang 19"
+        },
+        {
+          "id": "c71-22",
+          "hoi": "Sau mỗi vòng oxy hóa β, chuỗi acyl-CoA thay đổi như thế nào?",
+          "dap_an": [
+            "Ngắn đi 2 nguyên tử carbon",
+            "Ngắn đi 1 nguyên tử carbon",
+            "Dài thêm 2 nguyên tử carbon",
+            "Không đổi số carbon nhưng mất 1 nối đôi"
+          ],
+          "giai_thich": "Mỗi vòng tách 1 acetyl-CoA (2C), để lại acyl-CoA ngắn hơn 2C cho vòng tiếp theo.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 4; slide Chương 7 phần 1, trang 19"
+        },
+        {
+          "id": "c71-23",
+          "hoi": "Palmitoyl-CoA (16C) trải qua bao nhiêu vòng oxy hóa β và tạo bao nhiêu acetyl-CoA?",
+          "dap_an": [
+            "7 vòng và 8 acetyl-CoA",
+            "8 vòng và 8 acetyl-CoA",
+            "7 vòng và 7 acetyl-CoA",
+            "8 vòng và 7 acetyl-CoA"
+          ],
+          "giai_thich": "Số vòng = 16/2 − 1 = 7; vòng cuối cắt 4C thành 2 acetyl-CoA nên có 16/2 = 8 acetyl-CoA.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 5; slide Chương 7 phần 1, trang 20"
+        },
+        {
+          "id": "c71-24",
+          "hoi": "Mỗi vòng oxy hóa β tạo ra bao nhiêu ATP qua chuỗi hô hấp (tính FADH2 = 1,5; NADH = 2,5)?",
+          "dap_an": [
+            "4 ATP",
+            "5 ATP",
+            "3 ATP",
+            "2,5 ATP"
+          ],
+          "giai_thich": "Mỗi vòng có 1 FADH2 (1,5) và 1 NADH (2,5), cộng lại 4 ATP; chưa tính acetyl-CoA.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 5; slide Chương 7 phần 1, trang 20"
+        },
+        {
+          "id": "c71-25",
+          "hoi": "Oxy hóa hoàn toàn 1 phân tử acid palmitic tạo ra thực sự bao nhiêu ATP?",
+          "dap_an": [
+            "106 ATP",
+            "108 ATP",
+            "129 ATP",
+            "80 ATP"
+          ],
+          "giai_thich": "7 vòng × 4 = 28, 8 acetyl-CoA × 10 = 80, tổng 108; trừ 2 ATP hoạt hóa còn 106. Con số 129 là theo hệ số cũ.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 5; slide Chương 7 phần 1, trang 23"
+        },
+        {
+          "id": "c71-26",
+          "hoi": "Tính theo cách của slide, oxy hóa hoàn toàn 1 phân tử acid stearic (18:0) tạo ra thực sự bao nhiêu ATP?",
+          "dap_an": [
+            "120 ATP",
+            "122 ATP",
+            "106 ATP",
+            "128 ATP"
+          ],
+          "giai_thich": "18C: 8 vòng × 4 = 32; 9 acetyl-CoA × 10 = 90; tổng 122, trừ 2 ATP hoạt hóa còn 120.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 5; slide Chương 7 phần 1, trang 20–23"
+        },
+        {
+          "id": "c71-27",
+          "hoi": "Hoạt hóa acid palmitic thành palmitoyl-CoA tiêu tốn năng lượng tương đương bao nhiêu ATP?",
+          "dap_an": [
+            "2 ATP (ATP bị phân giải thành AMP)",
+            "1 ATP (ATP thành ADP)",
+            "3 ATP",
+            "Không tốn ATP"
+          ],
+          "giai_thich": "Hoạt hóa dùng 1 ATP nhưng cắt thành AMP + PPi, tương đương 2 liên kết cao năng, nên trừ 2 ATP.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 5; slide Chương 7 phần 1, trang 23"
+        },
+        {
+          "id": "c71-28",
+          "hoi": "Nước tạo ra từ oxy hóa acid béo đặc biệt quan trọng với đối tượng nào?",
+          "dap_an": [
+            "Động vật ngủ đông",
+            "Cây trong mùa mưa",
+            "Vi khuẩn kỵ khí",
+            "Cá sống dưới nước"
+          ],
+          "giai_thich": "Động vật ngủ đông không ăn uống thời gian dài nên cần cả năng lượng lẫn nước từ oxy hóa chất béo.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 5; slide Chương 7 phần 1, trang 21, 27"
+        },
+        {
+          "id": "c71-29",
+          "hoi": "Oxy hóa acid béo không bão hòa dạng cis cần thêm enzyme nào?",
+          "dap_an": [
+            "Enoyl-CoA isomerase",
+            "Propionyl-CoA carboxylase",
+            "Methylmalonyl-CoA mutase",
+            "Acetyl-CoA carboxylase"
+          ],
+          "giai_thich": "Enoyl-CoA hydratase không tác dụng trên nối đôi cis, nên enoyl-CoA isomerase đổi cis thành trans-Δ2 trước.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 6; slide Chương 7 phần 1, trang 25"
+        },
+        {
+          "id": "c71-30",
+          "hoi": "Oleoyl-CoA (18:1, Δ9) sau 3 vòng oxy hóa β đầu tiên tạo ra những gì?",
+          "dap_an": [
+            "3 acetyl-CoA và cis-Δ3-dodecenoyl-CoA",
+            "3 acetyl-CoA và trans-Δ2-dodecenoyl-CoA",
+            "2 acetyl-CoA và cis-Δ9-tetradecenoyl-CoA",
+            "3 acetyl-CoA và propionyl-CoA"
+          ],
+          "giai_thich": "Sau 3 vòng còn 12C với nối đôi cis ở vị trí 3; cần isomerase đổi thành trans-Δ2 mới đi tiếp được.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 6; slide Chương 7 phần 1, trang 25"
+        },
+        {
+          "id": "c71-31",
+          "hoi": "Oxy hóa hoàn toàn oleoyl-CoA (18:1) tạo ra tổng cộng bao nhiêu acetyl-CoA?",
+          "dap_an": [
+            "9 acetyl-CoA",
+            "8 acetyl-CoA",
+            "6 acetyl-CoA",
+            "3 acetyl-CoA"
+          ],
+          "giai_thich": "3 acetyl-CoA ở 3 vòng đầu và 6 acetyl-CoA ở 5 vòng sau, tổng 9 (đúng bằng 18/2).",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 6; slide Chương 7 phần 1, trang 25"
+        },
+        {
+          "id": "c71-32",
+          "hoi": "Vòng oxy hóa β cuối cùng của acid béo có số carbon lẻ tạo ra chất gì?",
+          "dap_an": [
+            "Propionyl-CoA",
+            "Acetyl-CoA",
+            "Malonyl-CoA",
+            "Acetoacetyl-CoA"
+          ],
+          "giai_thich": "Acid béo lẻ cho propionyl-CoA (3C) ở vòng cuối thay vì 2 acetyl-CoA.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 6; slide Chương 7 phần 1, trang 26"
+        },
+        {
+          "id": "c71-33",
+          "hoi": "Propionyl-CoA từ acid béo lẻ cuối cùng được chuyển thành chất nào để vào chu trình Krebs?",
+          "dap_an": [
+            "Succinyl-CoA",
+            "Pyruvate",
+            "Acetyl-CoA",
+            "Oxaloacetate"
+          ],
+          "giai_thich": "Propionyl-CoA được carboxyl hóa thành methylmalonyl-CoA, qua epimerase và mutase thành succinyl-CoA (4C).",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 6; slide Chương 7 phần 1, trang 26"
+        },
+        {
+          "id": "c71-34",
+          "hoi": "Ở peroxisome, FADH2 ở bước oxy hóa đầu tiên của vòng oxy hóa β chuyển điện tử như thế nào?",
+          "dap_an": [
+            "Trực tiếp cho O2 tạo H2O2, năng lượng mất dưới dạng nhiệt",
+            "Qua chuỗi hô hấp đến O2, tạo H2O và tích lũy ATP",
+            "Cho NADP+ để tạo NADPH phục vụ tổng hợp acid béo",
+            "Cho coenzyme Q rồi chuyển tiếp tới phức hệ III"
+          ],
+          "giai_thich": "Ở peroxisome không có chuỗi hô hấp; FADH2 chuyển e− thẳng cho O2 tạo H2O2, năng lượng thành nhiệt chứ không thành ATP.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 7; slide Chương 7 phần 1, trang 32"
+        },
+        {
+          "id": "c71-35",
+          "hoi": "Thermogenin (UCP1) ở mô mỡ nâu sinh nhiệt bằng cơ chế nào?",
+          "dap_an": [
+            "Đưa proton về chất nền ti thể bỏ qua ATP synthase",
+            "Thủy phân ATP ngay sau khi tổng hợp",
+            "Ức chế chuỗi hô hấp để giữ năng lượng trong NADH",
+            "Oxy hóa acid béo ở peroxisome tạo H2O2"
+          ],
+          "giai_thich": "UCP1 ở màng trong ti thể là kênh vận chuyển proton; gradient proton tiêu tán thành nhiệt thay vì tạo ATP.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 9; slide Chương 7 phần 1, trang 29"
+        },
+        {
+          "id": "c71-36",
+          "hoi": "Quá trình sinh nhiệt trong tế bào mỡ nâu được kích hoạt bởi điều kiện nào?",
+          "dap_an": [
+            "Nhiệt độ lạnh",
+            "Ăn nhiều đường",
+            "Nồng độ ATP cao",
+            "Thiếu oxy"
+          ],
+          "giai_thich": "Sinh nhiệt ở mỡ nâu đáp ứng với lạnh và phụ thuộc phần lớn vào hoạt động của UCP.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 9; slide Chương 7 phần 1, trang 29"
+        },
+        {
+          "id": "c71-37",
+          "hoi": "Khi cơ thể hấp thu nhiều carbohydrate, quá trình oxy hóa acid béo thay đổi ra sao?",
+          "dap_an": [
+            "Bị ức chế, nhường chỗ cho tổng hợp acid béo",
+            "Tăng mạnh để dùng hết năng lượng dư",
+            "Chuyển từ ti thể sang peroxisome",
+            "Không thay đổi vì hai quá trình độc lập"
+          ],
+          "giai_thich": "Nhiều carbohydrate thì tế bào chuyển sang tổng hợp acid béo, còn oxy hóa acid béo bị kìm.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 8; slide Chương 7 phần 1, trang 30"
+        },
+        {
+          "id": "c71-38",
+          "hoi": "Chu trình glyoxylate có ở đâu?",
+          "dap_an": [
+            "Glyoxysome của hạt đang nảy mầm",
+            "Ti thể tế bào gan động vật",
+            "Tế bào cơ xương",
+            "Hồng cầu người"
+          ],
+          "giai_thich": "Hạt nảy mầm dùng chu trình glyoxylate trong glyoxysome để biến chất béo dự trữ thành đường.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 10; slide Chương 7 phần 1, trang 33"
+        },
+        {
+          "id": "c71-39",
+          "hoi": "Vì sao động vật không tổng hợp được glucose từ acid béo chẵn carbon?",
+          "dap_an": [
+            "Thiếu enzyme biến acetyl-CoA thành chất trung gian tạo đường",
+            "Acid béo không được oxy hóa thành acetyl-CoA ở động vật",
+            "Acetyl-CoA bị đào thải hết qua thận trước khi dùng",
+            "Gan động vật không có đủ các enzyme của tạo đường"
+          ],
+          "giai_thich": "Động vật thiếu enzyme của chu trình glyoxylate; 2C của acetyl-CoA bị mất thành 2 CO2 trong Krebs nên không giữ lại được carbon.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 10; slide Chương 7 phần 1, trang 36"
+        },
+        {
+          "id": "c71-40",
+          "hoi": "Trong chu trình glyoxylate, bao nhiêu nhóm acetyl đi vào và carbon rời đi dưới dạng gì?",
+          "dap_an": [
+            "2 nhóm acetyl vào, 4 carbon rời đi dưới dạng succinate",
+            "1 nhóm acetyl vào, 2 carbon rời đi dưới dạng CO2",
+            "2 nhóm acetyl vào, 4 carbon rời đi dưới dạng 4 CO2",
+            "3 nhóm acetyl vào, 6 carbon rời đi dưới dạng glucose"
+          ],
+          "giai_thich": "Hai acetyl (4C) vào và rời đi nguyên vẹn dưới dạng succinate, rồi thành malate, oxaloacetate và đường.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 10; slide Chương 7 phần 1, trang 34"
+        },
+        {
+          "id": "c71-41",
+          "hoi": "Ba thể ketone gồm những chất nào?",
+          "dap_an": [
+            "Acetoacetate, β-hydroxybutyrate và acetone",
+            "Acetyl-CoA, malonyl-CoA và acetone",
+            "Pyruvate, lactate và acetoacetate",
+            "Acetone, ethanol và acetaldehyde"
+          ],
+          "giai_thich": "Thể ketone là acetoacetate, β-hydroxybutyrate và acetone, tạo từ acetyl-CoA ở gan.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 11; slide Chương 7 phần 1, trang 38"
+        },
+        {
+          "id": "c71-42",
+          "hoi": "Thể ketone được tổng hợp chủ yếu ở cơ quan nào?",
+          "dap_an": [
+            "Gan",
+            "Cơ tim",
+            "Não",
+            "Thận"
+          ],
+          "giai_thich": "Ketogenesis phân giải acid béo tạo thể ketone ở gan, rồi vận chuyển tới mô khác dùng.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 11; slide Chương 7 phần 1, trang 38"
+        },
+        {
+          "id": "c71-43",
+          "hoi": "Những mô nào dùng thể ketone làm nguồn năng lượng quan trọng?",
+          "dap_an": [
+            "Cơ tim, cơ xương, vỏ thận (và não khi đói)",
+            "Hồng cầu, tế bào gan và tủy thận",
+            "Chỉ có tế bào gan, nơi tạo ra thể ketone",
+            "Mô mỡ trắng, tuyến vú và hồng cầu"
+          ],
+          "giai_thich": "Thể ketone đổi lại thành acetyl-CoA ở cơ tim, cơ xương, vỏ thận; não dùng khi đói hoặc tiểu đường. Gan tạo nhưng không dùng.",
+          "kho": false,
+          "nguon": "TT Chương 7.1, mục 11; slide Chương 7 phần 1, trang 38, 40"
+        },
+        {
+          "id": "c71-44",
+          "hoi": "Vì sao bệnh tiểu đường không điều trị hay nhịn ăn làm tăng tạo thể ketone?",
+          "dap_an": [
+            "Tạo đường kéo oxaloacetate đi, TCA chậm, acetyl-CoA dư thành ketone",
+            "Insulin tăng cao kích thích gan chuyển glucose thành ketone",
+            "Thiếu acid béo nên gan phải tạo ketone từ amino acid",
+            "Ketone được tạo ra để dự trữ glucose dư thừa trong máu"
+          ],
+          "giai_thich": "Oxaloacetate bị kéo sang tạo đường, acetyl-CoA từ oxy hóa β không vào Krebs được nên chuyển thành thể ketone.",
+          "kho": true,
+          "nguon": "TT Chương 7.1, mục 11; slide Chương 7 phần 1, trang 39"
+        }
+      ]
+    },
+    {
+      "id": "c72",
+      "nhom": "Bài giảng",
+      "ten": "Chương 7.2 - Tổng hợp chất béo",
+      "cau": [
+        {
+          "id": "c72-01",
+          "hoi": "Tiền chất trực tiếp để tổng hợp acid béo là gì?",
+          "dap_an": [
+            "Acetyl-CoA",
+            "Glycerol 3-phosphate",
+            "Pyruvate",
+            "Propionyl-CoA"
+          ],
+          "giai_thich": "Acid béo được ghép từ các đơn vị 2C có nguồn gốc acetyl-CoA (qua malonyl-CoA).",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 1; slide Chương 7 phần 2, trang 4"
+        },
+        {
+          "id": "c72-02",
+          "hoi": "Vì sao tổng hợp acid béo không phải là sự đảo ngược của phân giải acid béo?",
+          "dap_an": [
+            "Hai quá trình dùng enzyme khác nhau và xảy ra ở vị trí khác nhau",
+            "Tổng hợp không dùng acetyl-CoA làm nguyên liệu",
+            "Phân giải xảy ra ở tế bào chất còn tổng hợp ở ti thể",
+            "Tổng hợp chỉ có ở thực vật còn phân giải ở động vật"
+          ],
+          "giai_thich": "Tổng hợp ở tế bào chất với phức hợp FAS và NADPH; phân giải ở ti thể với enzyme riêng lẻ và NAD+, FAD.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 1; slide Chương 7 phần 2, trang 4"
+        },
+        {
+          "id": "c72-03",
+          "hoi": "Phản ứng quyết định tốc độ của quá trình tổng hợp acid béo là gì?",
+          "dap_an": [
+            "Tạo malonyl-CoA nhờ acetyl-CoA carboxylase",
+            "Ngưng tụ malonyl-ACP với acyl-ACP nhờ KS",
+            "Tách palmitate khỏi ACP nhờ thioesterase",
+            "Khử nối đôi nhờ enoyl-ACP reductase"
+          ],
+          "giai_thich": "Bước khởi đầu do acetyl-CoA carboxylase xúc tác là bước quyết định tốc độ và điểm điều hòa chính.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 2; slide Chương 7 phần 2, trang 5"
+        },
+        {
+          "id": "c72-04",
+          "hoi": "Ở động vật và nấm men, acid béo được tổng hợp chủ yếu ở đâu?",
+          "dap_an": [
+            "Tế bào chất",
+            "Chất nền ti thể",
+            "Peroxisome",
+            "Lục lạp"
+          ],
+          "giai_thich": "Tổng hợp ở tế bào chất, nơi có NADPH từ con đường pentose phosphate.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 6; slide Chương 7 phần 2, trang 17"
+        },
+        {
+          "id": "c72-05",
+          "hoi": "Ở thực vật, acid béo được tổng hợp ở đâu?",
+          "dap_an": [
+            "Stroma của lục lạp",
+            "Tế bào chất",
+            "Chất nền ti thể",
+            "Glyoxysome"
+          ],
+          "giai_thich": "Ở thực vật, tổng hợp acid béo diễn ra trong stroma lục lạp, cũng là nơi NADPH được tạo ra.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 6; slide Chương 7 phần 2, trang 18"
+        },
+        {
+          "id": "c72-06",
+          "hoi": "Coenzyme khử dùng trong tổng hợp acid béo là gì?",
+          "dap_an": [
+            "NADPH",
+            "NADH",
+            "FADH2",
+            "NAD+"
+          ],
+          "giai_thich": "Tổng hợp dùng NADPH làm chất khử; phân giải dùng NAD+ và FAD làm chất nhận e−.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 1; slide Chương 7 phần 2, trang 33"
+        },
+        {
+          "id": "c72-07",
+          "hoi": "Trong tổng hợp acid béo, các chất trung gian được gắn với chất mang nào?",
+          "dap_an": [
+            "Acyl carrier protein (ACP)",
+            "Coenzyme A",
+            "Carnitine",
+            "Albumin"
+          ],
+          "giai_thich": "Khi tổng hợp, chuỗi acyl gắn với ACP; khi phân giải thì gắn với CoA.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 1; slide Chương 7 phần 2, trang 33"
+        },
+        {
+          "id": "c72-08",
+          "hoi": "Đơn vị cung cấp 2C cho mỗi vòng kéo dài mạch trong tổng hợp acid béo là gì?",
+          "dap_an": [
+            "Malonyl-CoA",
+            "Acetyl-CoA",
+            "Propionyl-CoA",
+            "Succinyl-CoA"
+          ],
+          "giai_thich": "Malonyl-CoA (3C) góp 2C và mất 1 CO2 ở bước ngưng tụ; acetyl-CoA chỉ làm mồi ban đầu.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 1; slide Chương 7 phần 2, trang 33"
+        },
+        {
+          "id": "c72-09",
+          "hoi": "Fatty acid synthase I (FAS I) có ở nhóm sinh vật nào?",
+          "dap_an": [
+            "Động vật có xương sống và nấm",
+            "Thực vật và vi khuẩn",
+            "Chỉ có ở vi khuẩn",
+            "Chỉ có ở thực vật bậc cao"
+          ],
+          "giai_thich": "FAS I có ở động vật có xương sống và nấm; FAS II có ở thực vật và vi khuẩn.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 3; slide Chương 7 phần 2, trang 6"
+        },
+        {
+          "id": "c72-10",
+          "hoi": "Đặc điểm nào đúng với fatty acid synthase II (FAS II)?",
+          "dap_an": [
+            "Mỗi bước do một enzyme riêng, tạo nhiều loại sản phẩm",
+            "Là một chuỗi polypeptide đa chức năng duy nhất",
+            "Chỉ tạo một sản phẩm và không giải phóng chất trung gian",
+            "Có ở động vật có xương sống và nấm"
+          ],
+          "giai_thich": "FAS II ở thực vật, vi khuẩn gồm các enzyme riêng; chất trung gian có thể khuếch tán sang con đường khác.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 3; slide Chương 7 phần 2, trang 6"
+        },
+        {
+          "id": "c72-11",
+          "hoi": "FAS I ở động vật có xương sống có đặc điểm nào?",
+          "dap_an": [
+            "Một chuỗi polypeptide đa chức năng, tạo một sản phẩm duy nhất",
+            "Hai chuỗi polypeptide, tạo nhiều sản phẩm khác nhau",
+            "Nhiều enzyme rời, chất trung gian khuếch tán tự do",
+            "Nằm trong lục lạp và dùng NADH làm chất khử"
+          ],
+          "giai_thich": "FAS I ở động vật có xương sống là 1 chuỗi đa chức năng (ở nấm là 2 chuỗi), không giải phóng chất trung gian.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 3; slide Chương 7 phần 2, trang 6"
+        },
+        {
+          "id": "c72-12",
+          "hoi": "Thứ tự đúng của 4 phản ứng trong mỗi vòng tổng hợp acid béo là gì?",
+          "dap_an": [
+            "Ngưng tụ, khử, tách nước, khử",
+            "Khử, ngưng tụ, khử, tách nước",
+            "Tách nước, khử, ngưng tụ, khử",
+            "Ngưng tụ, tách nước, khử, khử"
+          ],
+          "giai_thich": "Ngưng tụ malonyl với acyl, khử C=O thành –OH, tách H2O tạo nối đôi, khử nối đôi thành nối đơn.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 4; slide Chương 7 phần 2, trang 10–13"
+        },
+        {
+          "id": "c72-13",
+          "hoi": "Ở bước ngưng tụ của vòng tổng hợp acid béo, chất nào được giải phóng?",
+          "dap_an": [
+            "CO2",
+            "H2O",
+            "NADPH",
+            "Acetyl-CoA"
+          ],
+          "giai_thich": "Malonyl trùng hợp với acetyl (acyl) và giải phóng CO2, chính CO2 đã gắn vào ở bước tạo malonyl-CoA.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 4; slide Chương 7 phần 2, trang 10"
+        },
+        {
+          "id": "c72-14",
+          "hoi": "Sau mỗi vòng 4 phản ứng, mạch acid béo đang tổng hợp dài thêm bao nhiêu carbon?",
+          "dap_an": [
+            "2 carbon",
+            "1 carbon",
+            "3 carbon",
+            "4 carbon"
+          ],
+          "giai_thich": "Mỗi vòng thêm 2C từ malonyl (3C) trừ 1 CO2.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 4; slide Chương 7 phần 2, trang 8"
+        },
+        {
+          "id": "c72-15",
+          "hoi": "Quá trình kéo dài mạch trên FAS dừng lại khi tạo ra acid béo nào?",
+          "dap_an": [
+            "Palmitate (16C)",
+            "Stearate (18C)",
+            "Oleate (18:1)",
+            "Laurate (12C)"
+          ],
+          "giai_thich": "FAS kéo dài tới 16C (palmitate) thì dừng; acid béo dài hơn do hệ thống kéo dài riêng.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 4; slide Chương 7 phần 2, trang 8"
+        },
+        {
+          "id": "c72-16",
+          "hoi": "Enzyme nào tách palmitate ra khỏi ACP?",
+          "dap_an": [
+            "Thioesterase (TE)",
+            "β-Ketoacyl-ACP synthase (KS)",
+            "Enoyl-ACP reductase (ER)",
+            "Malonyl/acetyl-CoA–ACP transferase (MAT)"
+          ],
+          "giai_thich": "Thioesterase thủy phân liên kết thioester, giải phóng palmitate khỏi phức hợp enzyme.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 4; slide Chương 7 phần 2, trang 15"
+        },
+        {
+          "id": "c72-17",
+          "hoi": "Tổng hợp 1 palmitate (16C) cần bao nhiêu vòng kéo dài mạch?",
+          "dap_an": [
+            "7 vòng",
+            "8 vòng",
+            "16 vòng",
+            "6 vòng"
+          ],
+          "giai_thich": "Mồi acetyl (2C) + 7 vòng × 2C = 16C, nên cần 7 vòng (và 7 malonyl-CoA).",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 5; slide Chương 7 phần 2, trang 15"
+        },
+        {
+          "id": "c72-18",
+          "hoi": "Tổng hợp 1 phân tử palmitate từ acetyl-CoA tiêu tốn bao nhiêu NADPH?",
+          "dap_an": [
+            "14 NADPH",
+            "7 NADPH",
+            "16 NADPH",
+            "8 NADPH"
+          ],
+          "giai_thich": "Mỗi vòng có 2 bước khử, mỗi bước 1 NADPH: 7 vòng × 2 = 14 NADPH.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 5; slide Chương 7 phần 2, trang 16"
+        },
+        {
+          "id": "c72-19",
+          "hoi": "Tổng hợp 1 phân tử palmitate từ acetyl-CoA tiêu tốn bao nhiêu ATP?",
+          "dap_an": [
+            "7 ATP",
+            "8 ATP",
+            "14 ATP",
+            "0 ATP"
+          ],
+          "giai_thich": "ATP chỉ dùng ở bước tạo malonyl-CoA (acetyl-CoA carboxylase); cần 7 malonyl-CoA nên tốn 7 ATP.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 5; slide Chương 7 phần 2, trang 16"
+        },
+        {
+          "id": "c72-20",
+          "hoi": "Tổng hợp 1 phân tử palmitate cần tổng cộng bao nhiêu phân tử acetyl-CoA?",
+          "dap_an": [
+            "8 acetyl-CoA",
+            "7 acetyl-CoA",
+            "16 acetyl-CoA",
+            "14 acetyl-CoA"
+          ],
+          "giai_thich": "1 acetyl-CoA làm mồi + 7 acetyl-CoA chuyển thành malonyl-CoA = 8 acetyl-CoA.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 5; slide Chương 7 phần 2, trang 16"
+        },
+        {
+          "id": "c72-21",
+          "hoi": "Ở tế bào động vật, NADPH cho tổng hợp acid béo được cung cấp chủ yếu bởi con đường nào?",
+          "dap_an": [
+            "Con đường pentose phosphate",
+            "Chu trình Krebs",
+            "Chuỗi hô hấp",
+            "Đường phân"
+          ],
+          "giai_thich": "Con đường pentose phosphate ở tế bào chất tạo NADPH, đúng nơi tổng hợp acid béo.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 6; slide Chương 7 phần 2, trang 17"
+        },
+        {
+          "id": "c72-22",
+          "hoi": "Vì sao ăn nhiều đường vượt nhu cầu có thể làm tăng chất béo dự trữ?",
+          "dap_an": [
+            "Glucose cung cấp đủ acetyl-CoA, ATP và NADPH để tạo acid béo",
+            "Glucose được gắn trực tiếp vào glycerol để tạo thành TAG",
+            "Insulin chuyển glucose thành cholesterol rồi thành TAG",
+            "Glucose bị oxy hóa β thành acid béo trong chất nền ti thể"
+          ],
+          "giai_thich": "Đường phân và PDH cho acetyl-CoA, hô hấp cho ATP, pentose phosphate cho NADPH; DHAP còn cho glycerol 3-P.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 6; slide Chương 7 phần 2, trang 20"
+        },
+        {
+          "id": "c72-23",
+          "hoi": "Acetyl-CoA tạo trong ti thể được đưa ra tế bào chất để tổng hợp acid béo dưới dạng chất nào?",
+          "dap_an": [
+            "Citrate",
+            "Malonyl-CoA",
+            "Acetyl-carnitine",
+            "Pyruvate"
+          ],
+          "giai_thich": "Acetyl-CoA kết hợp oxaloacetate thành citrate, citrate ra tế bào chất rồi được cắt lại thành acetyl-CoA.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 6; slide Chương 7 phần 2, trang 22"
+        },
+        {
+          "id": "c72-24",
+          "hoi": "Hai enzyme quan trọng điều phối giữa tổng hợp và phân hủy acid béo là gì?",
+          "dap_an": [
+            "Acetyl-CoA carboxylase và carnitine acyltransferase 1",
+            "Thiolase và thioesterase của phức hợp FAS",
+            "Lipase của mô mỡ và phức hợp fatty acid synthase",
+            "Acyl-CoA dehydrogenase và enoyl-ACP reductase"
+          ],
+          "giai_thich": "ACC mở đầu tổng hợp; carnitine acyltransferase 1 đưa acid béo vào ti thể để oxy hóa β.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 7; slide Chương 7 phần 2, trang 24"
+        },
+        {
+          "id": "c72-25",
+          "hoi": "Malonyl-CoA ngăn acid béo vừa tổng hợp bị phân giải ngay bằng cách nào?",
+          "dap_an": [
+            "Ức chế carnitine acyltransferase 1, chặn acid béo vào ti thể",
+            "Ức chế thiolase trong chất nền ti thể, dừng oxy hóa β",
+            "Hoạt hóa thioesterase để giải phóng acid béo ra máu",
+            "Ức chế lipase ở mô mỡ, giữ acid béo trong TAG"
+          ],
+          "giai_thich": "Malonyl-CoA cao (đang tổng hợp) ức chế carnitine acyltransferase 1 nên acyl-CoA không vào ti thể để oxy hóa β.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 7; slide Chương 7 phần 2, trang 24"
+        },
+        {
+          "id": "c72-26",
+          "hoi": "Khi đường huyết cao, insulin tác động lên acetyl-CoA carboxylase như thế nào?",
+          "dap_an": [
+            "Hoạt hóa enzyme (qua dephosphoryl hóa)",
+            "Bất hoạt enzyme (qua phosphoryl hóa)",
+            "Phân hủy enzyme",
+            "Không ảnh hưởng tới enzyme"
+          ],
+          "giai_thich": "Insulin kích hoạt phosphatase, ACC dạng hoạt động tăng tổng hợp; glucagon làm ACC bị phosphoryl hóa, bất hoạt.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 7; slide Chương 7 phần 2, trang 24"
+        },
+        {
+          "id": "c72-27",
+          "hoi": "Stearate (18C) được tạo từ palmitate nhờ hệ thống nào?",
+          "dap_an": [
+            "Hệ thống kéo dài chuỗi ở lưới nội chất trơn và ti thể",
+            "Fatty acid synthase chạy thêm 1 vòng trong tế bào chất",
+            "Fatty acyl-CoA desaturase ở lục lạp thực vật",
+            "Thiolase hoạt động theo chiều ngược trong ti thể"
+          ],
+          "giai_thich": "Acid béo bão hòa >16C tạo nhờ hệ thống kéo dài (fatty acid elongation system) ở lưới nội chất trơn và ti thể.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 8; slide Chương 7 phần 2, trang 25"
+        },
+        {
+          "id": "c72-28",
+          "hoi": "Enzyme tạo oleate 18:1(Δ9) từ stearate ở mô động vật là gì?",
+          "dap_an": [
+            "Fatty acyl-CoA desaturase",
+            "Enoyl-CoA isomerase",
+            "Acetyl-CoA carboxylase",
+            "Enoyl-ACP reductase"
+          ],
+          "giai_thich": "Fatty acyl-CoA desaturase tạo nối đôi Δ9, biến palmitate thành palmitoleate và stearate thành oleate.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 8; slide Chương 7 phần 2, trang 26"
+        },
+        {
+          "id": "c72-29",
+          "hoi": "Hai acid béo thiết yếu mà động vật phải lấy từ thực vật là gì?",
+          "dap_an": [
+            "Linoleate và α-linolenate",
+            "Palmitate và stearate",
+            "Oleate và palmitoleate",
+            "Arachidonate và stearate"
+          ],
+          "giai_thich": "Động vật không tổng hợp được linoleate và α-linolenate; oleate, palmitoleate thì tạo được nhờ desaturase.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 8; slide Chương 7 phần 2, trang 26"
+        },
+        {
+          "id": "c72-30",
+          "hoi": "Arachidonate là tiền chất tạo nhóm chất điều hòa nào?",
+          "dap_an": [
+            "Eicosanoid: prostaglandin, thromboxane, leukotriene",
+            "Hormone steroid: cortisol, aldosterone, estrogen",
+            "Muối mật: glycocholate và taurocholate ở gan",
+            "Thể ketone: acetoacetate, β-hydroxybutyrate"
+          ],
+          "giai_thich": "Linoleate biến thành arachidonate, tiền chất eicosanoid có chức năng điều hòa giống hormone.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 8; slide Chương 7 phần 2, trang 26"
+        },
+        {
+          "id": "c72-31",
+          "hoi": "Ký hiệu nào đúng cho α-linolenate?",
+          "dap_an": [
+            "18:3(Δ9,12,15)",
+            "18:2(Δ9,12)",
+            "18:3(Δ6,9,12)",
+            "20:4(Δ5,8,11,14)"
+          ],
+          "giai_thich": "α-linolenate 18:3(Δ9,12,15); linoleate 18:2(Δ9,12); γ-linolenate 18:3(Δ6,9,12); arachidonate 20:4.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 8; slide Chương 7 phần 2, trang 26"
+        },
+        {
+          "id": "c72-32",
+          "hoi": "Triacylglycerol và glycerophospholipid có chung chất trung gian nào trong quá trình tổng hợp?",
+          "dap_an": [
+            "Phosphatidate",
+            "Mevalonate",
+            "Malonyl-CoA",
+            "Squalene"
+          ],
+          "giai_thich": "Cả hai tạo từ acyl-CoA và glycerol 3-phosphate qua phosphatidate.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 9; slide Chương 7 phần 2, trang 28"
+        },
+        {
+          "id": "c72-33",
+          "hoi": "Glycerol 3-phosphate dùng tổng hợp TAG được tạo từ những nguồn nào?",
+          "dap_an": [
+            "Dihydroxyacetone phosphate và glycerol",
+            "Acetyl-CoA và malonyl-CoA",
+            "Phosphatidate và cholesterol",
+            "Pyruvate và lactate"
+          ],
+          "giai_thich": "Glycerol 3-P tạo từ dihydroxyacetone phosphate (trung gian đường phân) hoặc từ glycerol.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 9; slide Chương 7 phần 2, trang 28"
+        },
+        {
+          "id": "c72-34",
+          "hoi": "Giai đoạn đầu tổng hợp cholesterol ghép 3 phân tử acetate thành chất nào?",
+          "dap_an": [
+            "Mevalonate (6C)",
+            "Squalene (30C)",
+            "Isopentenyl pyrophosphate (5C)",
+            "Malonyl-CoA (3C)"
+          ],
+          "giai_thich": "3 acetate (2C) ghép thành mevalonate 6C; mevalonate mới hoạt hóa thành IPP 5C.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 10; slide Chương 7 phần 2, trang 29"
+        },
+        {
+          "id": "c72-35",
+          "hoi": "Đơn vị 5C hoạt hóa trong tổng hợp cholesterol là gì?",
+          "dap_an": [
+            "3-Isopentenyl pyrophosphate",
+            "Mevalonate",
+            "Squalene",
+            "Phosphatidate"
+          ],
+          "giai_thich": "Mevalonate được hoạt hóa thành 3-isopentenyl pyrophosphate (IPP, 5C), đơn vị isoprene.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 10; slide Chương 7 phần 2, trang 29"
+        },
+        {
+          "id": "c72-36",
+          "hoi": "Squalene trong tổng hợp cholesterol có bao nhiêu carbon và tạo từ bao nhiêu đơn vị isoprene?",
+          "dap_an": [
+            "30C, từ 6 đơn vị isoprene",
+            "30C, từ 5 đơn vị isoprene",
+            "27C, từ 6 đơn vị isoprene",
+            "24C, từ 4 đơn vị isoprene"
+          ],
+          "giai_thich": "6 isoprene × 5C = 30C squalene; squalene vòng hóa thành nhân steroid. 27C là của cholesterol.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 10; slide Chương 7 phần 2, trang 29"
+        },
+        {
+          "id": "c72-37",
+          "hoi": "Cholesterol là tiền chất tổng hợp nhóm hormone nào?",
+          "dap_an": [
+            "Hormone steroid: glucocorticoid, mineralocorticoid, sinh dục",
+            "Hormone peptide: insulin, glucagon, hormone tăng trưởng",
+            "Hormone amin: adrenaline, noradrenaline, thyroxine",
+            "Eicosanoid: prostaglandin, thromboxane, leukotriene"
+          ],
+          "giai_thich": "Cholesterol cho hormone steroid, muối mật, vitamin D; eicosanoid tạo từ arachidonate.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 10; slide Chương 7 phần 2, trang 32"
+        },
+        {
+          "id": "c72-38",
+          "hoi": "Hạt lipoprotein nào giàu cholesterol, khi cao trong máu gây xơ vữa động mạch?",
+          "dap_an": [
+            "LDL",
+            "HDL",
+            "Chylomicron",
+            "VLDL"
+          ],
+          "giai_thich": "LDL giàu cholesterol và cholesteryl ester; LDL cao là nguyên nhân xơ vữa động mạch vành.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 11; slide Chương 7 phần 2, trang 31"
+        },
+        {
+          "id": "c72-39",
+          "hoi": "Hạt lipoprotein nào chứa chủ yếu triacylglycerol?",
+          "dap_an": [
+            "Chylomicron",
+            "LDL",
+            "HDL",
+            "Cholesteryl ester"
+          ],
+          "giai_thich": "Chylomicron chủ yếu chứa TAG; LDL giàu cholesterol; HDL ít cholesterol.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 11; slide Chương 7 phần 2, trang 31"
+        },
+        {
+          "id": "c72-40",
+          "hoi": "IPP (isopentenyl pyrophosphate) ngoài cholesterol còn là tiền chất của nhóm chất nào?",
+          "dap_an": [
+            "Vitamin A, E, K, sắc tố và cao su tự nhiên",
+            "Vitamin B1, B2, B6, coenzyme A và NAD+",
+            "Acid béo bão hòa chuỗi dài trên 16C",
+            "Các amino acid nhân thơm Phe, Tyr, Trp"
+          ],
+          "giai_thich": "IPP (5C) là đơn vị isoprene, tiền chất vitamin A, E, K, sắc tố, cao su tự nhiên, tinh dầu thực vật.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 10; slide Chương 7 phần 2, trang 32"
+        },
+        {
+          "id": "c72-41",
+          "hoi": "So sánh nào đúng giữa tổng hợp và phân giải acid béo?",
+          "dap_an": [
+            "Tổng hợp ở tế bào chất dùng NADPH; phân giải ở ti thể dùng NAD+, FAD",
+            "Tổng hợp ở ti thể dùng NAD+; phân giải ở tế bào chất dùng NADPH",
+            "Cả hai cùng ở ti thể và cùng dùng CoA làm chất mang",
+            "Tổng hợp dùng acetyl-CoA làm đơn vị, phân giải tạo malonyl-CoA"
+          ],
+          "giai_thich": "Bảng so sánh: tổng hợp ở tế bào chất, ACP, NADPH, đơn vị malonyl-CoA; phân giải ở ti thể, CoA, NAD+ và FAD, ra acetyl-CoA.",
+          "kho": true,
+          "nguon": "TT Chương 7.2, mục 1; slide Chương 7 phần 2, trang 33"
+        },
+        {
+          "id": "c72-42",
+          "hoi": "VLDL chứa những thành phần nào?",
+          "dap_an": [
+            "Triacylglycerol, cholesterol và cholesteryl ester",
+            "Chỉ có triacylglycerol, không có cholesterol",
+            "Ít cholesterol, không chứa cholesteryl ester",
+            "Chỉ có phospholipid và apolipoprotein"
+          ],
+          "giai_thich": "Theo slide, VLDL chứa TAG, cholesterol và cholesteryl ester.",
+          "kho": false,
+          "nguon": "TT Chương 7.2, mục 11; slide Chương 7 phần 2, trang 31"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "nhom": "Bài giảng",
+      "ten": "Chương 8 - Chuyển hóa amino acid",
+      "cau": [
+        {
+          "id": "c8-01",
+          "hoi": "Endopeptidase xúc tác phân cắt loại liên kết nào?",
+          "dap_an": [
+            "Liên kết peptide bên trong chuỗi polypeptide",
+            "Amino acid ở đầu N của chuỗi polypeptide",
+            "Amino acid ở đầu C của chuỗi polypeptide",
+            "Liên kết disulfide giữa các chuỗi protein"
+          ],
+          "giai_thich": "Endopeptidase cắt bên trong chuỗi; exopeptidase cắt từng amino acid ở đầu N (aminopeptidase) hoặc đầu C (carboxypeptidase).",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide Chương 8, trang 2"
+        },
+        {
+          "id": "c8-02",
+          "hoi": "Nhóm nào gồm toàn endopeptidase?",
+          "dap_an": [
+            "Pepsin, trypsin, chymotrypsin",
+            "Aminopeptidase, carboxypeptidase, dipeptidase",
+            "Pepsin, aminopeptidase, carboxypeptidase",
+            "Trypsin, dipeptidase, aminopeptidase"
+          ],
+          "giai_thich": "Slide nêu pepsin, trypsin, chymotrypsin là endopeptidase; aminopeptidase, carboxypeptidase là exopeptidase.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide Chương 8, trang 2"
+        },
+        {
+          "id": "c8-03",
+          "hoi": "Carboxypeptidase cắt amino acid ở vị trí nào?",
+          "dap_an": [
+            "Đầu C của chuỗi polypeptide",
+            "Đầu N của chuỗi polypeptide",
+            "Giữa chuỗi, sau Lys và Arg",
+            "Giữa chuỗi, trước Leu"
+          ],
+          "giai_thich": "Carboxypeptidase là exopeptidase cắt từ đầu C; aminopeptidase cắt từ đầu N.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide Chương 8, trang 2"
+        },
+        {
+          "id": "c8-04",
+          "hoi": "Trypsin cắt liên kết peptide ở phía C của những amino acid nào?",
+          "dap_an": [
+            "Lys và Arg",
+            "Phe, Trp và Tyr",
+            "Leu, Phe, Trp và Tyr",
+            "Gly và Ala"
+          ],
+          "giai_thich": "Trypsin đặc hiệu Lys, Arg (phía C); chymotrypsin đặc hiệu amino acid nhân thơm.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide Chương 8, trang 3"
+        },
+        {
+          "id": "c8-05",
+          "hoi": "Chymotrypsin cắt liên kết peptide ở vị trí nào?",
+          "dap_an": [
+            "Phía C của Phe, Trp, Tyr",
+            "Phía C của Lys, Arg",
+            "Phía N của Leu, Phe, Trp, Tyr",
+            "Phía N của Gly, Ala"
+          ],
+          "giai_thich": "Chymotrypsin cắt phía C của amino acid nhân thơm Phe, Trp, Tyr.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide Chương 8, trang 3"
+        },
+        {
+          "id": "c8-06",
+          "hoi": "Pepsin cắt liên kết peptide ở vị trí nào?",
+          "dap_an": [
+            "Phía N của Leu, Phe, Trp, Tyr",
+            "Phía C của Phe, Trp, Tyr",
+            "Phía C của Lys, Arg",
+            "Phía N của Lys, Arg"
+          ],
+          "giai_thich": "Pepsin cắt liên kết tạo bởi đầu N của Leu và các amino acid nhân thơm; khác với trypsin, chymotrypsin cắt phía C.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 1; slide Chương 8, trang 3, 4"
+        },
+        {
+          "id": "c8-07",
+          "hoi": "Trypsin thủy phân peptide Ala–Lys–Phe–Gly–Arg–Trp–Val sẽ cho bao nhiêu đoạn?",
+          "dap_an": [
+            "3 đoạn",
+            "2 đoạn",
+            "4 đoạn",
+            "5 đoạn"
+          ],
+          "giai_thich": "Trypsin cắt phía C của Lys (vị trí 2) và Arg (vị trí 5): Ala–Lys | Phe–Gly–Arg | Trp–Val.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 1; slide Chương 8, trang 3"
+        },
+        {
+          "id": "c8-08",
+          "hoi": "Chymotrypsin thủy phân peptide Gly–Phe–Ala–Tyr–Lys–Ser cho những đoạn nào?",
+          "dap_an": [
+            "Gly–Phe, Ala–Tyr, Lys–Ser",
+            "Gly, Phe–Ala, Tyr–Lys–Ser",
+            "Gly–Phe–Ala–Tyr–Lys, Ser",
+            "Gly–Phe–Ala, Tyr–Lys–Ser"
+          ],
+          "giai_thich": "Chymotrypsin cắt phía C của Phe và Tyr. Cắt phía N (Gly | Phe–Ala | …) là kiểu của pepsin; cắt sau Lys là trypsin.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 1; slide Chương 8, trang 3"
+        },
+        {
+          "id": "c8-09",
+          "hoi": "Hormone nào kích thích dạ dày tiết HCl và pepsinogen?",
+          "dap_an": [
+            "Gastrin",
+            "Insulin",
+            "Glucagon",
+            "Secretin"
+          ],
+          "giai_thich": "Protein vào dạ dày kích thích niêm mạc tiết gastrin, gastrin kích thích tiết HCl và pepsinogen.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2; slide Chương 8, trang 4"
+        },
+        {
+          "id": "c8-10",
+          "hoi": "Các protease của tụy được tiết vào ruột non ở dạng nào?",
+          "dap_an": [
+            "Zymogen (tiền enzyme chưa hoạt động)",
+            "Enzyme đã hoạt động sẵn",
+            "Phức hợp với muối mật",
+            "Dạng gắn với chylomicron"
+          ],
+          "giai_thich": "Tụy tiết trypsinogen, chymotrypsinogen, procarboxypeptidase dạng zymogen, được hoạt hóa ở ruột non.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2; slide Chương 8, trang 4"
+        },
+        {
+          "id": "c8-11",
+          "hoi": "Vì sao quá trình thủy phân protein trong ống tiêu hóa rất hiệu quả?",
+          "dap_an": [
+            "Pepsin, trypsin, chymotrypsin cắt chuỗi ở các vị trí khác nhau",
+            "Mỗi enzyme đều cắt được mọi liên kết peptide trong chuỗi",
+            "Protein tự thủy phân trong môi trường acid của dạ dày",
+            "Chỉ một enzyme cắt nhưng có tốc độ hoạt động rất nhanh"
+          ],
+          "giai_thich": "Ba enzyme đặc hiệu khác nhau nên phối hợp cắt protein thành nhiều đoạn nhỏ, tạo điều kiện cho exopeptidase.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2; slide Chương 8, trang 5"
+        },
+        {
+          "id": "c8-12",
+          "hoi": "Amino acid hấp thu qua ruột được vận chuyển chủ yếu tới cơ quan nào?",
+          "dap_an": [
+            "Gan",
+            "Thận",
+            "Cơ",
+            "Não"
+          ],
+          "giai_thich": "Amino acid qua biểu mô ruột vào máu, theo tuần hoàn về gan; gan là nơi dị hóa amino acid chính.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2; slide Chương 8, trang 4, 10"
+        },
+        {
+          "id": "c8-13",
+          "hoi": "Động vật ăn thịt có thể lấy tới bao nhiêu phần trăm năng lượng từ oxy hóa amino acid?",
+          "dap_an": [
+            "90%",
+            "10%",
+            "50%",
+            "30%"
+          ],
+          "giai_thich": "Slide nêu động vật ăn thịt lấy tới 90% năng lượng; ở người amino acid chỉ cung cấp 10–15%.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 3; slide Chương 8, trang 7"
+        },
+        {
+          "id": "c8-14",
+          "hoi": "Ở người, phân giải amino acid cung cấp khoảng bao nhiêu phần trăm năng lượng cho cơ thể?",
+          "dap_an": [
+            "10–15%",
+            "40–50%",
+            "Khoảng 90%",
+            "Dưới 1%"
+          ],
+          "giai_thich": "Slide ghi các con đường phân giải amino acid cung cấp 10~15% năng lượng cho cơ thể người.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 3; slide Chương 8, trang 36"
+        },
+        {
+          "id": "c8-15",
+          "hoi": "Trường hợp nào KHÔNG làm tăng dị hóa amino acid?",
+          "dap_an": [
+            "Dư carbohydrate và chất béo, lượng đạm ăn vào vừa đủ",
+            "Khẩu phần giàu đạm vượt nhu cầu tổng hợp protein",
+            "Thiếu hụt nguồn carbohydrate và chất béo",
+            "Amino acid từ phân giải protein nội bào không dùng hết"
+          ],
+          "giai_thich": "Ba trường hợp còn lại là ba tình huống slide nêu; khi đủ năng lượng từ đường, mỡ và đạm vừa đủ thì amino acid ưu tiên tổng hợp protein.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 3; slide Chương 8, trang 8"
+        },
+        {
+          "id": "c8-16",
+          "hoi": "Coenzyme của phản ứng chuyển amin (aminotransferase) là gì?",
+          "dap_an": [
+            "Pyridoxal phosphate (PLP)",
+            "Thiamine pyrophosphate (TPP)",
+            "Biotin",
+            "Coenzyme A"
+          ],
+          "giai_thich": "PLP (dạng của vitamin B6) là coenzyme của aminotransferase và của decarboxylase amino acid.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Chương 8, trang 13"
+        },
+        {
+          "id": "c8-17",
+          "hoi": "Trong phản ứng chuyển amin ở gan, nhóm –NH2 của amino acid được chuyển cho chất nào?",
+          "dap_an": [
+            "α-Ketoglutarate, tạo glutamate",
+            "Oxaloacetate, tạo asparagine",
+            "Pyruvate, tạo lactate",
+            "Acetyl-CoA, tạo acetylglutamate"
+          ],
+          "giai_thich": "Đa số amino acid chuyển –NH2 cho α-ketoglutarate (tế bào chất) tạo glutamate, glutamate rồi vào ti thể.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Chương 8, trang 11"
+        },
+        {
+          "id": "c8-18",
+          "hoi": "Enzyme nào giải phóng NH4+ từ glutamate trong ti thể tế bào gan?",
+          "dap_an": [
+            "Glutamate dehydrogenase",
+            "Glutamine synthetase",
+            "Aspartate aminotransferase",
+            "Arginase"
+          ],
+          "giai_thich": "L-glutamate dehydrogenase khử amin glutamate, tạo NH4+ và α-ketoglutarate.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Chương 8, trang 17"
+        },
+        {
+          "id": "c8-19",
+          "hoi": "Chỉ số men gan ALT (SGPT) là enzyme nào?",
+          "dap_an": [
+            "Glutamate–pyruvate transaminase",
+            "Glutamate–oxaloacetate transaminase",
+            "Glutamate dehydrogenase",
+            "Alanine dehydrogenase"
+          ],
+          "giai_thich": "ALT = GPT (glutamate–pyruvate); AST = GOT (glutamate–oxaloacetate). Cả hai dùng chẩn đoán tổn thương gan.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Chương 8, trang 14"
+        },
+        {
+          "id": "c8-20",
+          "hoi": "Phản ứng do AST (GOT) xúc tác là phản ứng nào?",
+          "dap_an": [
+            "Glutamate + oxaloacetate ⇌ α-ketoglutarate + aspartate",
+            "Glutamate + pyruvate ⇌ α-ketoglutarate + alanine",
+            "Glutamate + NH4+ + ATP → glutamine",
+            "Glutamate + NAD+ → α-ketoglutarate + NH4+ + NADH"
+          ],
+          "giai_thich": "AST chuyển –NH2 giữa glutamate và oxaloacetate, tạo aspartate; phản ứng với pyruvate là của ALT.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 4; slide Chương 8, trang 14"
+        },
+        {
+          "id": "c8-21",
+          "hoi": "Phản ứng khử carboxyl amino acid tạo ra sản phẩm gì?",
+          "dap_an": [
+            "CO2 và amine",
+            "NH3 và α-keto acid",
+            "α-Keto acid và glutamate",
+            "Urea và fumarate"
+          ],
+          "giai_thich": "Decarboxylase (coenzyme PLP) tách CO2: RCH(NH2)COOH → CO2 + RCH2NH2 (amine).",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Chương 8, trang 16"
+        },
+        {
+          "id": "c8-22",
+          "hoi": "NH3 tạo ra ở hầu hết các mô được vận chuyển về gan dưới dạng không độc nào?",
+          "dap_an": [
+            "Glutamine",
+            "Urea",
+            "Uric acid",
+            "NH4+ tự do"
+          ],
+          "giai_thich": "NH4+ kết hợp glutamate tạo glutamine nhờ glutamine synthetase; glutamine là dạng vận chuyển không độc.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide Chương 8, trang 23"
+        },
+        {
+          "id": "c8-23",
+          "hoi": "NH3 từ mô cơ được vận chuyển về gan chủ yếu dưới dạng nào?",
+          "dap_an": [
+            "Alanine",
+            "Glutamate",
+            "Urea",
+            "Aspartate"
+          ],
+          "giai_thich": "Ở cơ, –NH2 của glutamate được chuyển cho pyruvate tạo alanine, alanine theo máu về gan.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide Chương 8, trang 21"
+        },
+        {
+          "id": "c8-24",
+          "hoi": "Mô tả nào đúng về chu trình glucose–alanine?",
+          "dap_an": [
+            "Cơ chuyển –NH2 cho pyruvate thành alanine; gan đổi lại thành glucose gửi về cơ",
+            "Cơ chuyển lactate về gan; gan tạo glucose từ lactate rồi trả lại cho cơ",
+            "Gan chuyển alanine cho cơ để cơ dùng nhóm amin tổng hợp urea",
+            "Cơ chuyển glucose về gan; gan tạo alanine từ glucose rồi trả lại cơ"
+          ],
+          "giai_thich": "Chu trình glucose–alanine vừa đưa nhóm amin về gan vừa tái tạo glucose; dạng chuyển lactate là chu trình Cori.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 5; slide Chương 8, trang 21, 22"
+        },
+        {
+          "id": "c8-25",
+          "hoi": "Phản ứng tạo glutamine từ glutamate và NH4+ cần thêm những gì?",
+          "dap_an": [
+            "ATP và Mg2+ (glutamine synthetase)",
+            "NADPH và biotin",
+            "PLP và α-ketoglutarate",
+            "GTP và carbamoyl phosphate"
+          ],
+          "giai_thich": "Glutamate + NH4+ + ATP → glutamine + ADP + Pi, xúc tác bởi glutamine synthetase, cần Mg2+.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide Chương 8, trang 23"
+        },
+        {
+          "id": "c8-26",
+          "hoi": "Động vật sống trong nước thải nitơ dưới dạng nào và được gọi là gì?",
+          "dap_an": [
+            "NH4+, gọi là ammonotelic",
+            "Urea, gọi là ureotelic",
+            "Uric acid, gọi là uricotelic",
+            "Glutamine, gọi là ammonotelic"
+          ],
+          "giai_thich": "Động vật sống trong nước thải thẳng NH4+ ra nước (ammonotelic).",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6; slide Chương 8, trang 24"
+        },
+        {
+          "id": "c8-27",
+          "hoi": "Chim và bò sát bài tiết nitơ dưới dạng nào?",
+          "dap_an": [
+            "Uric acid",
+            "Urea",
+            "NH4+",
+            "Creatinine"
+          ],
+          "giai_thich": "Chim, bò sát thải uric acid nên gọi là uricotelic; động vật có xương sống trên cạn khác thải urea.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6; slide Chương 8, trang 24"
+        },
+        {
+          "id": "c8-28",
+          "hoi": "Bước đầu tiên của chu trình urea diễn ra ở đâu và tạo ra chất gì?",
+          "dap_an": [
+            "Trong ti thể, ornithine + carbamoyl phosphate tạo citrulline",
+            "Trong tế bào chất, citrulline + aspartate tạo argininosuccinate",
+            "Trong ti thể, arginine bị thủy phân tạo urea",
+            "Trong tế bào chất, ornithine + aspartate tạo arginine"
+          ],
+          "giai_thich": "Bước 1 ở ti thể đưa nhóm amin thứ nhất vào (carbamoyl phosphate) tạo citrulline; citrulline rồi ra tế bào chất.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 7; slide Chương 8, trang 29"
+        },
+        {
+          "id": "c8-29",
+          "hoi": "Nhóm amin thứ hai đi vào chu trình urea được cung cấp bởi chất nào?",
+          "dap_an": [
+            "Aspartate",
+            "Carbamoyl phosphate",
+            "Glutamine",
+            "Alanine"
+          ],
+          "giai_thich": "Aspartate góp nhóm amin thứ hai khi kết hợp với citrulline tạo argininosuccinate.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 7; slide Chương 8, trang 29"
+        },
+        {
+          "id": "c8-30",
+          "hoi": "Chất nào nối chu trình urea với chu trình Krebs?",
+          "dap_an": [
+            "Fumarate",
+            "Citrulline",
+            "Ornithine",
+            "Carbamoyl phosphate"
+          ],
+          "giai_thich": "Argininosuccinate tách thành arginine và fumarate; fumarate đi vào chu trình citric acid.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 7; slide Chương 8, trang 29"
+        },
+        {
+          "id": "c8-31",
+          "hoi": "Tổng hợp 1 phân tử urea tiêu tốn năng lượng bao nhiêu?",
+          "dap_an": [
+            "3 ATP, tương đương 4 liên kết phosphate cao năng",
+            "2 ATP, tương đương 2 liên kết phosphate cao năng",
+            "4 ATP, tương đương 4 liên kết phosphate cao năng",
+            "3 ATP, tương đương 3 liên kết phosphate cao năng"
+          ],
+          "giai_thich": "2 ATP → 2 ADP khi tạo carbamoyl phosphate; 1 ATP → AMP + PPi, PPi → 2Pi khi tạo argininosuccinate: 4 liên kết.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 7; slide Chương 8, trang 30"
+        },
+        {
+          "id": "c8-32",
+          "hoi": "Enzyme nào xúc tác bước cuối của chu trình urea, giải phóng urea và tái tạo ornithine?",
+          "dap_an": [
+            "Arginase, thủy phân arginine",
+            "Argininosuccinate lyase, cắt argininosuccinate",
+            "Ornithine transcarbamoylase, tạo citrulline",
+            "Carbamoyl phosphate synthetase, tạo carbamoyl phosphate"
+          ],
+          "giai_thich": "Arginase thủy phân arginine thành urea và ornithine. Slide tóm tắt ghi nhầm cơ chất là argininosuccinate.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 7; slide Chương 8, trang 29, 34"
+        },
+        {
+          "id": "c8-33",
+          "hoi": "Chu trình urea khép kín khi nào?",
+          "dap_an": [
+            "Khi ornithine được tái tạo từ arginine",
+            "Khi citrulline đi ra khỏi ti thể",
+            "Khi fumarate đi vào chu trình Krebs",
+            "Khi carbamoyl phosphate được tạo thành"
+          ],
+          "giai_thich": "Urea là sản phẩm thứ hai của phản ứng cuối; ornithine tái tạo quay lại nhận carbamoyl phosphate mới.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 7; slide Chương 8, trang 25"
+        },
+        {
+          "id": "c8-34",
+          "hoi": "Vì sao không thể chữa khiếm khuyết enzyme chu trình urea bằng khẩu phần hoàn toàn không có protein?",
+          "dap_an": [
+            "Cơ thể cần lấy amino acid thiết yếu (khoảng ½ trong 20) từ thức ăn",
+            "Không có protein thì gan ngừng hẳn việc tạo glucose mới",
+            "Không có protein thì NH4+ trong máu càng tích lũy nhiều",
+            "Chu trình urea cần protein nguyên vẹn làm cơ chất trực tiếp"
+          ],
+          "giai_thich": "Người cần amino acid thiết yếu từ thức ăn nên không thể bỏ hẳn protein; điều trị cần cách khác.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 8; slide Chương 8, trang 31"
+        },
+        {
+          "id": "c8-35",
+          "hoi": "Chất nào giúp bài tiết đạm ra khỏi cơ thể khi chu trình urea bị sai hỏng?",
+          "dap_an": [
+            "Benzoate và phenylbutyrate",
+            "Glyphosate và benzoate",
+            "Insulin và glucagon",
+            "Biotin và pyridoxal phosphate"
+          ],
+          "giai_thich": "Slide nêu benzoate và phenylbutyrate giúp thải đạm theo đường khác khi chu trình urea hỏng.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 8; slide Chương 8, trang 33"
+        },
+        {
+          "id": "c8-36",
+          "hoi": "Thiếu enzyme của chu trình urea dẫn đến bệnh gì?",
+          "dap_an": [
+            "Hyperammonemia (tăng amoniac máu)",
+            "Phenylketonuria",
+            "Tiểu đường",
+            "Sỏi thận calci oxalate"
+          ],
+          "giai_thich": "NH4+ không được chuyển thành urea sẽ tích lũy gây độc: hyperammonemia hoặc tích lũy chất trung gian.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 8; slide Chương 8, trang 31"
+        },
+        {
+          "id": "c8-37",
+          "hoi": "Amino acid sinh đường (glucogenic) được phân giải thành những chất nào?",
+          "dap_an": [
+            "Succinyl-CoA, pyruvate, α-ketoglutarate, fumarate, oxaloacetate",
+            "Acetyl-CoA, acetoacetyl-CoA, acetoacetate và acetone",
+            "Acetoacetate, β-hydroxybutyrate, acetone và acetyl-CoA",
+            "Malonyl-CoA, propionyl-CoA, acetyl-CoA và acetoacetyl-CoA"
+          ],
+          "giai_thich": "Các chất này là tiền chất tạo glucose nên amino acid tương ứng gọi là glucogenic.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 9; slide Chương 8, trang 36"
+        },
+        {
+          "id": "c8-38",
+          "hoi": "Amino acid sinh ceton (ketogenic) được phân giải thành những chất nào?",
+          "dap_an": [
+            "Acetyl-CoA và acetoacetyl-CoA",
+            "Pyruvate và oxaloacetate",
+            "Succinyl-CoA và fumarate",
+            "α-Ketoglutarate và glutamate"
+          ],
+          "giai_thich": "Acetyl-CoA, acetoacetyl-CoA là tiền chất tổng hợp acid béo và thể ketone, không tạo glucose được.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 9; slide Chương 8, trang 36"
+        },
+        {
+          "id": "c8-39",
+          "hoi": "Theo slide, những amino acid nào đi vào chu trình TCA qua oxaloacetate?",
+          "dap_an": [
+            "Asparagine và aspartate",
+            "Glutamine và glutamate",
+            "Valine và methionine",
+            "Alanine và serine"
+          ],
+          "giai_thich": "Asn, Asp qua oxaloacetate; Gln, Glu qua α-ketoglutarate; Val, Met qua succinyl-CoA; Ala, Ser qua pyruvate.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 9; slide Chương 8, trang 44"
+        },
+        {
+          "id": "c8-40",
+          "hoi": "Trong các amino acid sau, chất nào chỉ thuộc nhóm sinh ceton (vào qua acetyl-CoA, acetoacetyl-CoA)?",
+          "dap_an": [
+            "Leucine",
+            "Alanine",
+            "Valine",
+            "Glutamate"
+          ],
+          "giai_thich": "Leucine đi qua acetoacetyl-CoA và acetyl-CoA; alanine qua pyruvate, valine qua succinyl-CoA, glutamate qua α-ketoglutarate đều sinh đường.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 9; slide Chương 8, trang 44"
+        },
+        {
+          "id": "c8-41",
+          "hoi": "Bệnh phenylketonuria (PKU) do thiếu enzyme nào?",
+          "dap_an": [
+            "Phenylalanine hydroxylase",
+            "Tyrosine aminotransferase",
+            "Glutamate dehydrogenase",
+            "Arginase"
+          ],
+          "giai_thich": "Phenylalanine hydroxylase ở gan chuyển Phe thành Tyr; thiếu enzyme làm Phe máu rất cao, tích tụ phenylketone.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 10; slide Chương 8, trang 42"
+        },
+        {
+          "id": "c8-42",
+          "hoi": "Chế độ ăn điều trị trẻ bị PKU là gì?",
+          "dap_an": [
+            "Không có Phe và bổ sung đầy đủ Tyr",
+            "Không có Tyr và bổ sung nhiều Phe",
+            "Không có protein hoàn toàn",
+            "Bổ sung nhiều Phe và Trp"
+          ],
+          "giai_thich": "Hạn chế Phe để tránh tích tụ, đồng thời bổ sung Tyr vì Tyr không còn tạo được từ Phe.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 10; slide Chương 8, trang 43"
+        },
+        {
+          "id": "c8-43",
+          "hoi": "Tryptophan là tiền chất tổng hợp những chất nào?",
+          "dap_an": [
+            "Nicotinate, indoleacetate và serotonin",
+            "Melanin, thyroxine và adrenaline",
+            "Creatine, heme và glutathione",
+            "Histamine, GABA và dopamine"
+          ],
+          "giai_thich": "Slide nêu tryptophan là tiền chất của nicotinate, indoleacetate (auxin) và serotonin.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 10; slide Chương 8, trang 41"
+        },
+        {
+          "id": "c8-44",
+          "hoi": "Chuyển hóa amino acid nào ở thận liên quan đến sỏi thận calci oxalate?",
+          "dap_an": [
+            "Glycine",
+            "Glutamate",
+            "Leucine",
+            "Lysine"
+          ],
+          "giai_thich": "Glycine có thể chuyển thành oxalate ở thận; calci oxalate là thành phần chính của sỏi thận.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 10; slide Chương 8, trang 39"
+        },
+        {
+          "id": "c8-45",
+          "hoi": "Nhóm sinh vật nào tổng hợp được cả 20 amino acid?",
+          "dap_an": [
+            "Thực vật và vi khuẩn",
+            "Động vật có vú",
+            "Chỉ có nấm men",
+            "Động vật và thực vật"
+          ],
+          "giai_thich": "Thực vật, vi khuẩn tổng hợp đủ 20; động vật chỉ khoảng ½, số còn lại là amino acid thiết yếu.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 11; slide Chương 8, trang 60"
+        },
+        {
+          "id": "c8-46",
+          "hoi": "Con đường đưa NH4+ vào phân tử sinh học chung cho mọi cơ thể sống là gì?",
+          "dap_an": [
+            "NH4+ + α-ketoglutarate → glutamate (glutamate dehydrogenase)",
+            "NH4+ + oxaloacetate → aspartate (aspartate aminotransferase)",
+            "NH4+ + pyruvate → alanine (alanine aminotransferase)",
+            "NH4+ + HCO3− → urea (arginase)"
+          ],
+          "giai_thich": "Slide nêu con đường sinh tổng hợp glutamate từ NH4+ và α-ketoglutarate là chung cho mọi cơ thể sống.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 12; slide Chương 8, trang 51"
+        },
+        {
+          "id": "c8-47",
+          "hoi": "Alanine và aspartate được tổng hợp từ pyruvate và oxaloacetate bằng phản ứng nào?",
+          "dap_an": [
+            "Chuyển amin nhờ aminotransferase",
+            "Khử carboxyl nhờ decarboxylase",
+            "Thủy phân nhờ asparaginase",
+            "Cố định CO2 nhờ carboxylase"
+          ],
+          "giai_thich": "Pyruvate và oxaloacetate nhận –NH2 từ glutamate (aminotransferase) thành alanine và aspartate.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide Chương 8, trang 53"
+        },
+        {
+          "id": "c8-48",
+          "hoi": "Những amino acid thiết yếu nào được tổng hợp từ aspartate (ở thực vật, vi khuẩn)?",
+          "dap_an": [
+            "Methionine, lysine, threonine",
+            "Valine, leucine, isoleucine",
+            "Tryptophan, phenylalanine, tyrosine",
+            "Proline, arginine, glutamine"
+          ],
+          "giai_thich": "Met, Lys, Thr đi từ aspartate; Val, Leu, Ile từ pyruvate; Trp, Phe, Tyr từ chorismate; Pro, Arg, Gln từ glutamate.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 13; slide Chương 8, trang 54, 60"
+        },
+        {
+          "id": "c8-49",
+          "hoi": "Serine được tổng hợp từ tiền chất nào?",
+          "dap_an": [
+            "3-Phosphoglycerate",
+            "Oxaloacetate",
+            "α-Ketoglutarate",
+            "Erythrose 4-phosphate"
+          ],
+          "giai_thich": "Serine tạo từ 3-phosphoglycerate (trung gian đường phân); serine lại là tiền chất của cysteine.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide Chương 8, trang 60"
+        },
+        {
+          "id": "c8-50",
+          "hoi": "Chorismate là chất trung gian quan trọng để tổng hợp những amino acid nào?",
+          "dap_an": [
+            "Tryptophan, phenylalanine, tyrosine",
+            "Methionine, lysine, threonine",
+            "Glutamine, proline, arginine",
+            "Alanine, valine, leucine"
+          ],
+          "giai_thich": "Từ chorismate chia 2 nhánh: một nhánh tạo Trp, một nhánh tạo Phe và Tyr (amino acid nhân thơm).",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide Chương 8, trang 56"
+        },
+        {
+          "id": "c8-51",
+          "hoi": "Glyphosate (thuốc diệt cỏ RoundUp) diệt cỏ theo cơ chế nào?",
+          "dap_an": [
+            "Giống PEP, cạnh tranh gắn EPSP synthase, chặn tạo chorismate",
+            "Giống glutamate, ức chế glutamine synthetase",
+            "Giống ATP, ức chế Rubisco trong chu trình Calvin",
+            "Giống acetyl-CoA, ức chế acetyl-CoA carboxylase"
+          ],
+          "giai_thich": "Glyphosate có cấu trúc giống PEP, chiếm tâm hoạt động EPSP synthase nên cây không tổng hợp được Trp, Tyr, Phe.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 13; slide Chương 8, trang 59"
+        },
+        {
+          "id": "c8-52",
+          "hoi": "Histidine được tổng hợp từ tiền chất nào?",
+          "dap_an": [
+            "PRPP (5-phosphoribosyl-1-pyrophosphate)",
+            "Chorismate",
+            "Pyruvate",
+            "Oxaloacetate"
+          ],
+          "giai_thich": "His tạo từ PRPP; con đường này liên thông với tổng hợp adenine và guanine.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 13; slide Chương 8, trang 60"
+        },
+        {
+          "id": "c8-53",
+          "hoi": "Theo bảng trong slide, amino acid nào là thiết yếu ở người?",
+          "dap_an": [
+            "Threonine",
+            "Alanine",
+            "Serine",
+            "Glutamate"
+          ],
+          "giai_thich": "Threonine là thiết yếu; alanine, serine, glutamate thuộc nhóm không thiết yếu.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 11; slide Chương 8, trang 32"
         }
       ]
     },

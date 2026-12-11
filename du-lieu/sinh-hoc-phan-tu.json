@@ -1,7 +1,7 @@
 {
   "mon": "Sinh học phân tử đại cương",
   "ma_mon": "sinh-hoc-phan-tu",
-  "phien_ban": 2,
+  "phien_ban": 3,
   "chuong": [
     {
       "id": "c1",
@@ -3245,7 +3245,7 @@
           ],
           "giai_thich": "Slide 15: 20 loại aminoacyl-tRNA synthetase gắn chuyên biệt 20 loại amino acid lên tRNA.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 3; slide Bài 5, trang 15"
+          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 15"
         },
         {
           "id": "c5-31",
@@ -3258,7 +3258,7 @@
           ],
           "giai_thich": "(a) Loại 2P của ATP, gắn AMP vào đầu COO⁻ của a.a → a.a–AMP; (b) loại AMP, nối COO⁻ của a.a vào đầu tRNA-CCA-3’OH.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 3; slide Bài 5, trang 15"
+          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 15"
         },
         {
           "id": "c5-32",
@@ -3284,7 +3284,7 @@
           ],
           "giai_thich": "Slide 19: RBS/Shine-Dalgarno ở 5’UTR-mRNA tương tác với 16S rRNA/30S Rb.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 19"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 19"
         },
         {
           "id": "c5-34",
@@ -3297,7 +3297,7 @@
           ],
           "giai_thich": "IF2-GTP gắn fMet-tRNA, khớp anticodon với codon mở đầu ở P/30S. EF-Tu-GTP đưa tRNA-a.a vào vị trí A trong giai đoạn kéo dài.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 19"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 19"
         },
         {
           "id": "c5-35",
@@ -3310,7 +3310,7 @@
           ],
           "giai_thich": "Sau khi fMet-tRNA khớp codon mở đầu, 30S thay đổi cấu hình → IF3 rời; sau đó IF2 thủy giải GTP, IF1, IF2 rời và 50S sáp nhập.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 19"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 19"
         },
         {
           "id": "c5-36",
@@ -3323,7 +3323,7 @@
           ],
           "giai_thich": "Slide 19: 50S sáp nhập với 30S → phức hợp khởi sự 70S (A, E trống; P có fMet-tRNA).",
           "kho": false,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 19"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 19"
         },
         {
           "id": "c5-37",
@@ -3336,7 +3336,7 @@
           ],
           "giai_thich": "tRNA-a.a gắn với EF-Tu-GTP đến Rb (A-FBC). EF-G-GTP làm dịch chuyển ribosome; IF2 dùng cho khởi sự; RF3 cho kết thúc.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 20"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 20"
         },
         {
           "id": "c5-38",
@@ -3349,7 +3349,7 @@
           ],
           "giai_thich": "Slide 20: codon-anticodon đúng → tại FBC, EF-Tu-GTP thủy giải thành EF-Tu-GDP, không gắn tRNA-a.a và rời FBC/Rb; tRNA xoay đầu 3’ mang a.a vào PTC.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 20"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 20"
         },
         {
           "id": "c5-39",
@@ -3362,7 +3362,7 @@
           ],
           "giai_thich": "EF-G-GTP đến FBC, thủy giải thành EF-G-GDP làm dịch chuyển: tRNA-polypeptide từ A sang P, tRNA từ P sang E; A trống chứa codon tiếp theo.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 20"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 20"
         },
         {
           "id": "c5-40",
@@ -3375,7 +3375,7 @@
           ],
           "giai_thich": "Slide 20: dịch chuyển đến mã bộ ba kế tiếp: tRNA-polypeptide từ A sang P, tRNA từ P sang E; vị trí A trống chờ codon mới.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 20"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 20"
         },
         {
           "id": "c5-41",
@@ -3388,7 +3388,7 @@
           ],
           "giai_thich": "Slide 21: UAG – RF1; UAA – RF1/RF2; UGA – RF2. RF3 không nhận diện codon; RRF giải phóng ribosome.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 21"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 21"
         },
         {
           "id": "c5-42",
@@ -3401,7 +3401,7 @@
           ],
           "giai_thich": "UAG chỉ RF1, UGA chỉ RF2, UAA cả RF1 và RF2. AUG là codon mở đầu.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 21"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 21"
         },
         {
           "id": "c5-43",
@@ -3414,7 +3414,7 @@
           ],
           "giai_thich": "RF1/2 có “peptide anticodon” nhận diện codon kết thúc ở A; motif GGQ hướng vào PTC, tại đó liên kết của –COOH cuối chuỗi được hình thành với H2O → giải phóng polypeptide.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 22"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 22"
         },
         {
           "id": "c5-44",
@@ -3427,7 +3427,7 @@
           ],
           "giai_thich": "RF1/2 lôi kéo RF3-GDP vào FBC và kích hoạt RF3 giải phóng GDP, gắn GTP → RF3-GTP; lúc này RF1/2 là GTP-exchange factor. Sau đó FBC thủy giải RF3-GTP, giải phóng RF1/2 và RF3-GDP.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 22"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 22"
         },
         {
           "id": "c5-45",
@@ -3440,7 +3440,7 @@
           ],
           "giai_thich": "Slide 24: RRF vào A trống; EF-G-GTP vào FBC, tạo EF-G-GDP, dịch RRF từ A qua P, giải phóng tRNA; RRF tách 70S thành 50S và 30S; IF3 gắn lên 30S.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 4; slide Bài 5, trang 24"
+          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 24"
         },
         {
           "id": "c5-46",
@@ -3453,7 +3453,7 @@
           ],
           "giai_thich": "Slide 27: 43S preinitiation complex = 40S + eIFs (… + eIF2-GTP/tRNA-Met(i)). 5’UTR-mRNA + eIF4s tạo cấu trúc nhận diện khởi sự.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 27"
+          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 27"
         },
         {
           "id": "c5-47",
@@ -3466,7 +3466,7 @@
           ],
           "giai_thich": "Slide 28: anticodon tRNA-Met(i) tại vị trí P/43S dò tìm (scanning) codon mở đầu đầu tiên; sau đó eIFs tách ra và 60S sáp nhập tạo 80S.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 28"
+          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 28"
         },
         {
           "id": "c5-48",
@@ -3479,7 +3479,7 @@
           ],
           "giai_thich": "Slide 27: 5’UTR-mRNA + eIFs (… + eIF4s) → cấu trúc nhận diện khởi sự; eIF4s cho phép 43S nhận diện và tương tác với 5’UTR-mRNA (eIF4E gắn cap 5’).",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 26–27"
+          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 26–27"
         },
         {
           "id": "c5-49",
@@ -3492,7 +3492,7 @@
           ],
           "giai_thich": "Prokaryote: 16S rRNA bắt cặp Shine-Dalgarno, tạo 70S. Eukaryote: eIF4s nhận diện 5’UTR/cap, 43S scanning tìm AUG đầu tiên, tạo 80S; hệ eIFs phức tạp hơn nhiều.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 19, 26–28"
+          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 19, 26–28"
         },
         {
           "id": "c5-50",
@@ -3505,7 +3505,7 @@
           ],
           "giai_thich": "Polysome (polyribosome): nhiều ribosome đang dịch mã trên 1 mRNA → bảo vệ mRNA, ổn định dịch mã, tạo nhiều polypeptide cùng loại (monocistronic) hay khác loại (polycistronic).",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 29"
+          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 29"
         },
         {
           "id": "c5-51",
@@ -3518,7 +3518,7 @@
           ],
           "giai_thich": "Slide 31: một số synthetase có editing site cùng synthetic site để hạn chế gắn/hoạt hóa nhầm a.a lên tRNA.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 31"
+          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 31"
         },
         {
           "id": "c5-52",
@@ -3531,7 +3531,7 @@
           ],
           "giai_thich": "Hình slide 31: Leu quá lớn, không vào synthetic site; Ile vừa synthetic site nhưng không vừa editing site (nhỏ hơn); Val vừa cả hai nên đi từ synthetic site sang editing site và bị loại.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 31"
+          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 31"
         },
         {
           "id": "c5-53",
@@ -3544,7 +3544,7 @@
           ],
           "giai_thich": "Slide 32: cặp đúng → (a) rNu2–rNu3/anticodon tương tác với rNu/16S rRNA; (b) EF-Tu-GTP vào FBC thủy giải; (c) cặp được giữ ổn định khi tRNA xoay a.a vào PTC.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5; slide Bài 5, trang 32"
+          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 32"
         },
         {
           "id": "c5-54",
@@ -3557,7 +3557,7 @@
           ],
           "giai_thich": "Slide 34: biến đổi sau dịch mã tạo protein → ổn định / định vị / hoạt động chức năng.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 34"
+          "nguon": "TT Chương 5, mục 7; slide Bài 5, trang 34"
         },
         {
           "id": "c5-55",
@@ -3570,7 +3570,7 @@
           ],
           "giai_thich": "Slide 34: thêm protein nhỏ/peptide (sumoyl hóa, ubiquitin hóa); biến đổi a.a (deamin hóa, citrullin hóa); biến đổi liên kết cộng hóa trị (disulfide); thêm nhóm chức (phosphate…).",
           "kho": false,
-          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 34"
+          "nguon": "TT Chương 5, mục 7; slide Bài 5, trang 34"
         },
         {
           "id": "c5-56",
@@ -3583,7 +3583,7 @@
           ],
           "giai_thich": "Hình slide 33: disulfide cross-linking – hai Cys tạo liên kết disulfide. Phosphate gắn Ser/Thr/Tyr; methyl gắn Lys/Arg; hydroxyl gắn Pro/Lys.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 33"
+          "nguon": "TT Chương 5, mục 7; slide Bài 5, trang 33"
         },
         {
           "id": "c5-57",
@@ -3596,7 +3596,7 @@
           ],
           "giai_thich": "Slide 34: các biến đổi có thể diễn ra khi dịch mã đang diễn ra (co-translational) hoặc sau khi dịch mã hoàn tất (post-translational).",
           "kho": false,
-          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 34"
+          "nguon": "TT Chương 5, mục 7; slide Bài 5, trang 34"
         },
         {
           "id": "c5-58",
@@ -3609,7 +3609,7 @@
           ],
           "giai_thich": "Hình slide 35: preproinsulin (peptide tín hiệu – B – C – A) → bỏ peptide tín hiệu → proinsulin → tạo cầu disulfide → bỏ chuỗi C → insulin (A + B).",
           "kho": true,
-          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 35"
+          "nguon": "TT Chương 5, mục 7; slide Bài 5, trang 35"
         },
         {
           "id": "c5-59",
@@ -3622,7 +3622,716 @@
           ],
           "giai_thich": "Chuỗi C (C-peptide) và peptide tín hiệu bị cắt bỏ; insulin còn chuỗi A và B liên kết bằng cầu disulfide.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 6; slide Bài 5, trang 35"
+          "nguon": "TT Chương 5, mục 7; slide Bài 5, trang 35"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "nhom": "Bài giảng",
+      "ten": "Bài 6 - Điều hòa biểu hiện gen",
+      "cau": [
+        {
+          "id": "c6-01",
+          "hoi": "Trạng thái biểu hiện thường trực của hầu hết các gen ở Prokaryote là gì?",
+          "dap_an": [
+            "Trạng thái “mở”: gen biểu hiện mức thấp, rò rỉ ngay cả khi chưa cần",
+            "Trạng thái “đóng”: gen không biểu hiện khi tế bào không có nhu cầu",
+            "Trạng thái “mở” hoàn toàn: gen luôn biểu hiện ở mức tối đa",
+            "Trạng thái “đóng” do bị gói chặt trong heterochromatin"
+          ],
+          "giai_thich": "Prokaryote cần đổi biểu hiện gen nhanh để thích nghi nên gen ở trạng thái “mở”, biểu hiện mức thấp (leak); khi cần thì tăng/giảm tập trung.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Bài 6, trang 2"
+        },
+        {
+          "id": "c6-02",
+          "hoi": "Trạng thái biểu hiện thường trực của hầu hết các gen ở tế bào Eukaryote đa bào là gì?",
+          "dap_an": [
+            "“Đóng”: gen không biểu hiện khi tế bào không có nhu cầu",
+            "“Mở”: gen biểu hiện mức thấp rò rỉ ngay khi chưa có nhu cầu",
+            "“Mở”: gen luôn biểu hiện mức cao trong mọi tế bào",
+            "“Đóng”: gen chỉ mở khi có lactose trong môi trường"
+          ],
+          "giai_thich": "Ở Eukaryote, mỗi tế bào biểu hiện gen theo chức năng đã biệt hóa; hầu hết gen ở trạng thái “đóng”, không biểu hiện khi không cần.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Bài 6, trang 3"
+        },
+        {
+          "id": "c6-03",
+          "hoi": "Theo slide, Prokaryote kiểm soát biểu hiện gen chủ yếu ở những cấp độ nào?",
+          "dap_an": [
+            "Phiên mã và sau dịch mã",
+            "Biến đổi cấu trúc nhiễm sắc chất và cắt-nối mRNA",
+            "Cắt-nối mRNA và RNA editing",
+            "Mọi cấp độ từ cấu trúc DNA đến protein"
+          ],
+          "giai_thich": "Prokaryote kiểm soát chủ yếu ở phiên mã và sau dịch mã; Eukaryote có thể kiểm soát ở bất kỳ cấp độ nào.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Bài 6, trang 4"
+        },
+        {
+          "id": "c6-04",
+          "hoi": "Nhóm yếu tố nào sau đây là trình tự điều hòa thuộc gen/cụm gen?",
+          "dap_an": [
+            "Operator, enhancer, silencer, insulator",
+            "Repressor, activator, sigma, CAP",
+            "pH, nhiệt độ, cAMP, allolactose",
+            "RNA pol, rNTPs, ion Mg2+, TFs"
+          ],
+          "giai_thich": "Đối tượng được điều hòa gồm trình tự điều hòa thuộc gen như operator, enhancer, silencer, insulator; repressor, CAP là protein điều hòa; pH, cAMP là tín hiệu.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 2; slide Bài 6, trang 5"
+        },
+        {
+          "id": "c6-05",
+          "hoi": "Đặc tính “cascade” của điều hòa biểu hiện gen nghĩa là gì?",
+          "dap_an": [
+            "Sản phẩm gen đầu nguồn là nhân tố điều hòa một hay nhiều gen hạ nguồn",
+            "Một gen được phiên mã nhiều lần liên tiếp bởi nhiều RNA pol",
+            "Một mRNA được nhiều ribosome dịch mã cùng lúc tạo polysome",
+            "Một tín hiệu chỉ điều hòa đúng một gen duy nhất trong tế bào"
+          ],
+          "giai_thich": "Cascade: khởi phát biểu hiện 1 gen có thể mở rộng điều hòa nhiều gen vì sản phẩm gen đầu nguồn điều hòa gen hạ nguồn.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 2; slide Bài 6, trang 6"
+        },
+        {
+          "id": "c6-06",
+          "hoi": "Kiểu điều hòa “cảm ứng” (inducible) có đặc điểm nào?",
+          "dap_an": [
+            "Bình thường gen bị khóa; có tín hiệu thì gen được mở biểu hiện",
+            "Bình thường gen mở; có tín hiệu thì gen bị giảm hay bị khóa",
+            "Gen luôn mở, tín hiệu chỉ làm tăng mức biểu hiện",
+            "Gen luôn khóa, tín hiệu không làm thay đổi biểu hiện"
+          ],
+          "giai_thich": "Cảm ứng: gen thường bị khóa, tế bào nhận tín hiệu tác động lên protein điều hòa thì gen “mở”. Ngược lại là kiểu ức chế (repressible).",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Bài 6, trang 7"
+        },
+        {
+          "id": "c6-07",
+          "hoi": "Trong điều hòa âm, protein điều hòa ở trạng thái hoạt động có tác dụng gì?",
+          "dap_an": [
+            "Khóa hoặc giảm biểu hiện gen (repressor)",
+            "Mở hoặc tăng cường biểu hiện gen (activator)",
+            "Không ảnh hưởng đến biểu hiện của gen",
+            "Phân hủy mRNA của chính gen điều hòa"
+          ],
+          "giai_thich": "Điều hòa âm (−) dùng repressor, protein ức chế/giảm/khóa biểu hiện; điều hòa dương (+) dùng activator mở/tăng biểu hiện.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Bài 6, trang 7"
+        },
+        {
+          "id": "c6-08",
+          "hoi": "Ở kiểu “ức chế âm”, khi CÓ tín hiệu thì gen và protein điều hòa ở trạng thái nào?",
+          "dap_an": [
+            "Gen khóa; protein điều hòa hoạt động",
+            "Gen mở; protein điều hòa bất hoạt",
+            "Gen khóa; protein điều hòa bất hoạt",
+            "Gen mở; protein điều hòa hoạt động"
+          ],
+          "giai_thich": "Ức chế âm: không tín hiệu thì gen mở, repressor bất hoạt; có tín hiệu thì repressor hoạt động, gen khóa (như operon trp với Trp).",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 3; slide Bài 6, trang 8"
+        },
+        {
+          "id": "c6-09",
+          "hoi": "Ở kiểu “cảm ứng dương”, khi KHÔNG có tín hiệu thì gen và protein điều hòa ở trạng thái nào?",
+          "dap_an": [
+            "Gen khóa; protein điều hòa bất hoạt",
+            "Gen khóa; protein điều hòa hoạt động",
+            "Gen mở; protein điều hòa hoạt động",
+            "Gen mở; protein điều hòa bất hoạt"
+          ],
+          "giai_thich": "Cảm ứng dương: protein là activator; không tín hiệu thì activator bất hoạt nên gen khóa; có tín hiệu thì activator hoạt động, gen mở.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 3; slide Bài 6, trang 8"
+        },
+        {
+          "id": "c6-10",
+          "hoi": "Operon (cụm gen) có cấu trúc cơ bản gồm những gì?",
+          "dap_an": [
+            "Promoter + operator + các gen cấu trúc",
+            "Promoter + enhancer + một gen cấu trúc",
+            "Operator + intron + các exon",
+            "Gen điều hòa + terminator + 5'UTR"
+          ],
+          "giai_thich": "Operon = P (promoter) + O (operator) + các gen cấu trúc mã hóa polypeptide, phiên mã cùng nhau.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4; slide Bài 6, trang 11"
+        },
+        {
+          "id": "c6-11",
+          "hoi": "Các gen cấu trúc trong một operon được phiên mã tạo ra loại mRNA nào?",
+          "dap_an": [
+            "mRNA polycistronic, mỗi gen tạo một CDS",
+            "mRNA monocistronic cho từng gen riêng lẻ",
+            "pre-mRNA cần cắt intron trước khi dịch",
+            "mRNA có cap 5' và đuôi polyA dài"
+          ],
+          "giai_thich": "Các gen cấu trúc của operon phiên mã cùng nhau tạo polycistronic mRNA, vùng mã hóa của mỗi gen tạo 1 CDS.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4; slide Bài 6, trang 11"
+        },
+        {
+          "id": "c6-12",
+          "hoi": "Ba gen cấu trúc của operon lac là gì?",
+          "dap_an": [
+            "lacZ, lacY, lacA",
+            "lacI, lacZ, lacY",
+            "lacO, lacP, lacZ",
+            "lacZ, lacA, lacC"
+          ],
+          "giai_thich": "Operon lac = P + O + 3 gen cấu trúc lacZ, lacY, lacA; lacI là gen điều hòa không thuộc operon.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 5; slide Bài 6, trang 12"
+        },
+        {
+          "id": "c6-13",
+          "hoi": "Gen lacZ của operon lac mã hóa enzyme nào?",
+          "dap_an": [
+            "β-galactosidase",
+            "Permease",
+            "Transacetylase",
+            "Lactose synthase"
+          ],
+          "giai_thich": "lacZ mã hóa β-galactosidase (cắt lactose), lacY mã hóa permease (vận chuyển), lacA mã hóa transacetylase.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 5; slide Bài 6, trang 13"
+        },
+        {
+          "id": "c6-14",
+          "hoi": "Phát biểu nào đúng về gen lacI?",
+          "dap_an": [
+            "Mã hóa repressor LacI và không thuộc operon lac",
+            "Mã hóa repressor LacI và nằm giữa lacZ và lacY",
+            "Mã hóa protein CAP và nằm trong operon lac",
+            "Là trình tự operator để repressor gắn vào"
+          ],
+          "giai_thich": "LacI ức chế phiên mã, được mã hóa bởi gen điều hòa lacI, không thuộc operon lac.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 5; slide Bài 6, trang 13"
+        },
+        {
+          "id": "c6-15",
+          "hoi": "Tín hiệu nội bào trực tiếp làm repressor LacI bất hoạt là gì?",
+          "dap_an": [
+            "Allolactose",
+            "Glucose",
+            "cAMP",
+            "Tryptophan"
+          ],
+          "giai_thich": "Lactose môi trường được chuyển thành allolactose nội bào; allolactose gắn LacI làm LacI rời operator.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 5; slide Bài 6, trang 13"
+        },
+        {
+          "id": "c6-16",
+          "hoi": "Protein CAP gắn cAMP có vai trò gì với operon lac?",
+          "dap_an": [
+            "Tăng cường phiên mã khoảng 50 lần",
+            "Ức chế phiên mã khoảng 70 lần",
+            "Kết thúc phiên mã sớm ở vùng leader",
+            "Phân giải lactose thành glucose"
+          ],
+          "giai_thich": "CAP (Catabolite Activator Protein) + cAMP tăng hoạt động phiên mã đang mở của operon lac khoảng 50 lần.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 5; slide Bài 6, trang 14"
+        },
+        {
+          "id": "c6-17",
+          "hoi": "Khi môi trường có cả glucose và lactose, operon lac hoạt động thế nào?",
+          "dap_an": [
+            "Phiên mã thấp vì cAMP thấp, CAP không hỗ trợ",
+            "Phiên mã mạnh vì LacI rời operator",
+            "Khóa hoàn toàn vì LacI gắn chặt operator",
+            "Phiên mã mạnh vì CAP-cAMP gắn CAP site"
+          ],
+          "giai_thich": "Có lactose nên LacI rời O, nhưng có glucose nên cAMP thấp, CAP không tăng cường: tế bào ưu tiên dùng glucose, phiên mã lac thấp.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 5; slide Bài 6, trang 14"
+        },
+        {
+          "id": "c6-18",
+          "hoi": "Môi trường nào làm operon lac phiên mã mạnh nhất?",
+          "dap_an": [
+            "Có lactose, không có glucose",
+            "Có lactose, có glucose",
+            "Không lactose, không glucose",
+            "Không lactose, có glucose"
+          ],
+          "giai_thich": "Mạnh nhất khi LacI bất hoạt (có lactose) và CAP-cAMP hoạt hóa (glucose thấp, cAMP cao).",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 5; slide Bài 6, trang 15"
+        },
+        {
+          "id": "c6-19",
+          "hoi": "Xét theo LacI, operon lac thuộc kiểu điều hòa nào?",
+          "dap_an": [
+            "Cảm ứng âm",
+            "Ức chế âm",
+            "Cảm ứng dương",
+            "Ức chế dương"
+          ],
+          "giai_thich": "Bình thường operon lac bị LacI (repressor) khóa, có lactose thì mở: cảm ứng, protein là repressor nên là điều hòa âm.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 5; slide Bài 6, trang 12"
+        },
+        {
+          "id": "c6-20",
+          "hoi": "Vì sao arabinose được bổ sung vào thực phẩm cho người bệnh tiểu đường?",
+          "dap_an": [
+            "Ức chế sucrase chuyển hóa sucrose thành glucose ở ruột non",
+            "Kích thích tụy tiết insulin mạnh hơn sau bữa ăn",
+            "Được chuyển ngay thành glucose với tốc độ chậm",
+            "Gắn với CAP làm giảm hấp thu glucose ở ruột"
+          ],
+          "giai_thich": "Theo slide, arabinose ức chế enzyme sucrase (ruột non) chuyển sucrose thành glucose, nên dùng cho người tiểu đường.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Bài 6, trang 17"
+        },
+        {
+          "id": "c6-21",
+          "hoi": "Operon ara gồm những thành phần nào?",
+          "dap_an": [
+            "PBAD + araI/araO + 3 gen araB, araA, araD",
+            "PBAD + operator + 5 gen araE, D, C, B, A",
+            "Promoter + trpL + 3 gen araB, araA, araC",
+            "PBAD + enhancer + 2 gen araB và araD"
+          ],
+          "giai_thich": "Operon ara = PBAD + các operator (araI, araO) + 3 gen araB, araA, araD; araC là gen mã hóa protein điều hòa AraC.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Bài 6, trang 17"
+        },
+        {
+          "id": "c6-22",
+          "hoi": "Khi không có arabinose, AraC dimer đóng vai trò gì?",
+          "dap_an": [
+            "Repressor ức chế phiên mã operon ara",
+            "Activator hoạt hóa phiên mã cùng cAMP-CAP",
+            "Sigma giúp RNA pol nhận diện PBAD",
+            "Enzyme chuyển hóa arabinose thành ribulose"
+          ],
+          "giai_thich": "AraC dimer không gắn arabinose là repressor (tạo vòng DNA giữa araO2 và araI1) ức chế phiên mã.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Bài 6, trang 18"
+        },
+        {
+          "id": "c6-23",
+          "hoi": "Khi có arabinose, AraC hoạt hóa phiên mã operon ara cùng với sự hỗ trợ của yếu tố nào?",
+          "dap_an": [
+            "cAMP-CAP",
+            "LacI-allolactose",
+            "TrpR-tryptophan",
+            "Sigma 32"
+          ],
+          "giai_thich": "AraC dimer-arabinose là activator, hoạt hóa phiên mã cùng sự hỗ trợ của cAMP-CAP.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Bài 6, trang 18"
+        },
+        {
+          "id": "c6-24",
+          "hoi": "Nhận định nào đúng về kiểu điều hòa của operon ara?",
+          "dap_an": [
+            "Cảm ứng; AraC vừa là repressor vừa là activator",
+            "Ức chế âm; AraC chỉ là repressor khi có arabinose",
+            "Cảm ứng âm thuần túy giống LacI",
+            "Ức chế dương; AraC là activator khi thiếu arabinose"
+          ],
+          "giai_thich": "Operon ara bị khóa khi không có arabinose và mở khi có arabinose (cảm ứng); AraC là repressor khi không có, activator khi có arabinose.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 6; slide Bài 6, trang 18"
+        },
+        {
+          "id": "c6-25",
+          "hoi": "Operon trp gồm những thành phần nào?",
+          "dap_an": [
+            "Promoter + operator + trpL + 5 gen trpE, D, C, B, A",
+            "Promoter + operator + 3 gen trpZ, Y, A",
+            "Promoter + trpR + 4 gen trpE, D, C, B",
+            "Promoter + CAP site + trpL + 5 gen cấu trúc"
+          ],
+          "giai_thich": "Operon trp = Promoter + Operator + trpL + 5 gen cấu trúc trpE, D, C, B, A mã hóa enzyme tổng hợp Trp.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Bài 6, trang 19"
+        },
+        {
+          "id": "c6-26",
+          "hoi": "Tín hiệu kích hoạt repressor TrpR của operon trp là gì?",
+          "dap_an": [
+            "Tryptophan tự do",
+            "Trp-tRNA",
+            "Allolactose",
+            "cAMP"
+          ],
+          "giai_thich": "Repressor TrpR bình thường bất hoạt; Trp tự do gắn TrpR làm TrpR gắn operator khóa phiên mã. Trp-tRNA là tín hiệu của suy giảm phiên mã.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Bài 6, trang 20"
+        },
+        {
+          "id": "c6-27",
+          "hoi": "Repressor và trpL lần lượt làm giảm phiên mã operon trp khoảng bao nhiêu lần?",
+          "dap_an": [
+            "Khoảng 70 lần và khoảng 10 lần",
+            "Khoảng 10 lần và khoảng 70 lần",
+            "Khoảng 50 lần và khoảng 10 lần",
+            "Khoảng 70 lần và khoảng 50 lần"
+          ],
+          "giai_thich": "Theo slide: điều hòa qua repressor giảm phiên mã ~70 lần, qua trpL (suy giảm) ~10 lần; con số 50 lần là của CAP-cAMP ở operon lac.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 7; slide Bài 6, trang 19"
+        },
+        {
+          "id": "c6-28",
+          "hoi": "Tín hiệu của cơ chế suy giảm phiên mã (attenuation) trên operon trp là gì?",
+          "dap_an": [
+            "Trp-tRNA",
+            "Tryptophan tự do gắn TrpR",
+            "cAMP gắn CAP",
+            "Arabinose gắn AraC"
+          ],
+          "giai_thich": "Suy giảm phiên mã dùng tín hiệu Trp-tRNA, dựa vào phiên mã và dịch mã đồng thời trên vùng trpL.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Bài 6, trang 22"
+        },
+        {
+          "id": "c6-29",
+          "hoi": "Cơ chế suy giảm phiên mã trên operon trp dựa vào đặc điểm nào của vi khuẩn?",
+          "dap_an": [
+            "Phiên mã và dịch mã diễn ra đồng thời",
+            "mRNA được gắn cap 5' trước khi dịch",
+            "Intron trong trpL được cắt bỏ",
+            "Ribosome chỉ dịch sau khi phiên mã xong"
+          ],
+          "giai_thich": "Ở vi khuẩn, ribosome dịch đoạn leader ngay khi RNA đang được phiên mã; vị trí ribosome quyết định cấu trúc 2–3 hay 3–4.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 7; slide Bài 6, trang 22"
+        },
+        {
+          "id": "c6-30",
+          "hoi": "Cấu trúc nào trên RNA trpL cùng polyU tạo tín hiệu kết thúc phiên mã?",
+          "dap_an": [
+            "Cặp đoạn 3–4",
+            "Cặp đoạn 2–3",
+            "Cặp đoạn 1–2",
+            "Cặp đoạn 1–4"
+          ],
+          "giai_thich": "4 vùng trên trpL có thể tạo cấu trúc thứ cấp; cặp 3–4 cùng polyU là tín hiệu kết thúc, cặp 2–3 là antiterminator.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Bài 6, trang 21"
+        },
+        {
+          "id": "c6-31",
+          "hoi": "Khi Trp-tRNA ít (Trp thấp), điều gì xảy ra ở vùng trpL?",
+          "dap_an": [
+            "Ribosome dừng ở codon Trp đoạn 1, tạo cặp 2–3 nên phiên mã tiếp tục",
+            "Ribosome đi qua đoạn 1, che đoạn 2, tạo cặp 3–4 nên phiên mã dừng",
+            "Repressor TrpR gắn operator nên phiên mã dừng",
+            "Ribosome dừng ở đoạn 4, tạo cặp 1–2 nên phiên mã dừng"
+          ],
+          "giai_thich": "Thiếu Trp-tRNA, ribosome dừng ở 2 codon Trp liền kề của đoạn 1; đoạn 2 bắt cặp đoạn 3 (antiterminator) nên không tạo 3–4, phiên mã tiếp.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 7; slide Bài 6, trang 22"
+        },
+        {
+          "id": "c6-32",
+          "hoi": "Đặc điểm chung của peptide leader ở các operon có suy giảm phiên mã (Trp, His, Leu…) là gì?",
+          "dap_an": [
+            "Giàu chính amino acid mà operon tổng hợp",
+            "Luôn dài đúng 14 amino acid",
+            "Không chứa codon nào của amino acid đó",
+            "Được dịch sau khi phiên mã kết thúc"
+          ],
+          "giai_thich": "Leader His có 7 His liền, Leu có chuỗi LLLL, Trp có WW: leader giàu chính amino acid mà operon điều hòa, độ dài khác nhau (14–32).",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 7; slide Bài 6, trang 23"
+        },
+        {
+          "id": "c6-33",
+          "hoi": "Nhân tố sigma nào điều hòa nhóm gen sốc nhiệt (heat shock) ở E. coli?",
+          "dap_an": [
+            "σ32 (rpoH)",
+            "σ70 (rpoD)",
+            "σ54 (rpoN)",
+            "σS (rpoS)"
+          ],
+          "giai_thich": "σ32 do gen rpoH mã hóa, điều hòa gen sốc nhiệt; σ70 cho gen housekeeping, σ54 chuyển hóa nitrogen, σS pha ổn định.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8; slide Bài 6, trang 24"
+        },
+        {
+          "id": "c6-34",
+          "hoi": "Ở trạng thái bình thường, vì sao hầu hết nhân tố sigma bất hoạt trong tế bào?",
+          "dap_an": [
+            "Do gắn với yếu tố ức chế (inhibitor)",
+            "Do bị methyl hóa tại các đảo CpG",
+            "Do gen của nó không được phiên mã",
+            "Do bị giữ lại bởi protein Rho hexamer"
+          ],
+          "giai_thich": "Hầu hết sigma ở trạng thái bất hoạt do tương tác với yếu tố ức chế; tế bào giải phóng sigma bằng phân hủy, biến đổi trực tiếp hoặc partner-switching inhibitor.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8; slide Bài 6, trang 24"
+        },
+        {
+          "id": "c6-35",
+          "hoi": "Ở nhiệt độ cao, vì sao σ32 được tự do để hỗ trợ phiên mã gen sốc nhiệt?",
+          "dap_an": [
+            "DnaK/J bận gắn protein gấp sai nên không giữ σ32 cho FtsH",
+            "FtsH bị biến tính nên không phân giải được σ32 nữa",
+            "Nhiệt độ cao làm tăng phiên mã gen rpoD mã hóa σ70",
+            "σ32 gắn vào protein gấp sai rồi cùng đến promoter HS"
+          ],
+          "giai_thich": "Bình thường DnaK/J gắn σ32 để protease FtsH phân giải. Nhiệt cao tạo nhiều protein gấp sai, DnaK/J ưu tiên gắn chúng nên σ32 tự do.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 8; slide Bài 6, trang 26"
+        },
+        {
+          "id": "c6-36",
+          "hoi": "Histone AcetylTransferase (HAT) tác động thế nào lên nucleosome?",
+          "dap_an": [
+            "Gắn acetyl lên lysine histone, mở nucleosome",
+            "Khử acetyl khỏi lysine histone, đóng nucleosome",
+            "Gắn methyl lên CpG, kéo HDAC đến đóng nucleosome",
+            "Cắt DNA ở vị trí HSS để tháo rời nucleosome"
+          ],
+          "giai_thich": "HAT gắn acetyl lên lysine(+) của histone, giảm tương tác với DNA(−), mở nucleosome, DNA tự do; HDAC làm ngược lại.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 9; slide Bài 6, trang 31"
+        },
+        {
+          "id": "c6-37",
+          "hoi": "Methyl hóa DNA ở Eukaryote chủ yếu tập trung ở đâu và do enzyme nào?",
+          "dap_an": [
+            "Ở các vị trí CpG, do DNMTs",
+            "Ở TATA box, do HAT",
+            "Ở đuôi lysine histone, do HDAC",
+            "Ở vùng AT giàu, do DNA demethylase"
+          ],
+          "giai_thich": "DNA MethylTransferases (DNMTs) methyl hóa DNA tập trung tại CpG, đánh dấu DNA.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 9; slide Bài 6, trang 32"
+        },
+        {
+          "id": "c6-38",
+          "hoi": "Methyl Binding Proteins (MBPs) góp phần khóa biểu hiện gen bằng cách nào?",
+          "dap_an": [
+            "Gắn DNA đã methyl hóa, kéo HDAC đến khóa vị trí cis",
+            "Gắn DNA chưa methyl hóa, kéo HAT đến mở nucleosome",
+            "Loại nhóm –CH3 khỏi DNA để đóng nucleosome lại",
+            "Gắn trực tiếp vào RNA pol II để chặn khởi sự phiên mã"
+          ],
+          "giai_thich": "MBPs tương tác với DNA được methyl hóa và có ái lực với HDAC, làm khóa vị trí điều hòa (cis) trên DNA.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 9; slide Bài 6, trang 32"
+        },
+        {
+          "id": "c6-39",
+          "hoi": "Locus Control Region (LCR) giúp gen biểu hiện bằng cách nào?",
+          "dap_an": [
+            "Vùng HSS và nhân tố chuyên biệt mở NSC tại locus",
+            "Tạo cấu trúc kẹp tóc làm kết thúc phiên mã sớm",
+            "Gắn đuôi polyA vào đầu 3' của mRNA trưởng thành",
+            "Cắt bỏ các đoạn V, D, J không cần trong gen"
+          ],
+          "giai_thich": "LCR gồm các vùng HSS + nhân tố chuyên biệt (theo giai đoạn phát triển), định hướng mở cấu trúc NSC tại locus để gen ở đó biểu hiện.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 9; slide Bài 6, trang 30"
+        },
+        {
+          "id": "c6-40",
+          "hoi": "Ở nấm men S. cerevisiae, các vùng HMLα, HMRa được biểu hiện bằng cách nào?",
+          "dap_an": [
+            "Được sao chép và tái tổ hợp vào MAT locus",
+            "Được khử acetyl histone tại chính vị trí đó",
+            "Được dịch chuyển nhờ transposon đến đầu mút",
+            "Được phiên mã trực tiếp nhờ nhân tố σ"
+          ],
+          "giai_thich": "HMLα, HMRa nằm gần đầu mút NST nên bị khóa; muốn biểu hiện phải sao chép và tái tổ hợp vào vị trí hoạt động duy nhất là MAT locus.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 10; slide Bài 6, trang 34"
+        },
+        {
+          "id": "c6-41",
+          "hoi": "Sự đa dạng kháng thể có được chủ yếu nhờ cơ chế nào?",
+          "dap_an": [
+            "Tái tổ hợp các mảnh V, D, J thành gen hoàn chỉnh",
+            "Mỗi kháng thể có sẵn một gen riêng trong bộ gen",
+            "RNA editing đổi C thành U trên mRNA kháng thể",
+            "Suy giảm phiên mã ở vùng leader của gen kháng thể"
+          ],
+          "giai_thich": "Tế bào không có gen kháng thể hoàn chỉnh; các mảnh V, D, J, C trên NST được tái tổ hợp tạo “gen tạo KT” ở tế bào miễn dịch trưởng thành.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 10; slide Bài 6, trang 35"
+        },
+        {
+          "id": "c6-42",
+          "hoi": "Thí nghiệm enhancer (slide 37) cho thấy enhancer có đặc điểm nào?",
+          "dap_an": [
+            "Tăng phiên mã dù ở xa, đảo chiều hay sau gen, nhưng cần promoter",
+            "Chỉ tăng phiên mã khi nằm sát ngay trước vị trí +1 của gen",
+            "Tự khởi sự phiên mã mạnh ngay cả khi không có promoter",
+            "Chỉ hoạt động khi cùng chiều và nằm trước promoter"
+          ],
+          "giai_thich": "Enhancer ở −200, −1000, đảo chiều hay +1000 đều cho phiên mã mạnh, còn enhancer không có promoter thì không phiên mã.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 11; slide Bài 6, trang 37"
+        },
+        {
+          "id": "c6-43",
+          "hoi": "Ba domain cơ bản của một nhân tố TRANS là gì?",
+          "dap_an": [
+            "DBD, SSD, TAD",
+            "DBD, CTD, TATA",
+            "SSD, HAT, HSS",
+            "TAD, CAP, CTCF"
+          ],
+          "giai_thich": "Nhân tố TRANS gồm DBD (DNA Binding Domain), SSD (Signal Sensing Domain), TAD (Transactivation Domain).",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 11; slide Bài 6, trang 39"
+        },
+        {
+          "id": "c6-44",
+          "hoi": "Trình tự CIS nào có vai trò định hướng phiên mã giữa các gen?",
+          "dap_an": [
+            "Insulator",
+            "Enhancer",
+            "Silencer",
+            "TATA box"
+          ],
+          "giai_thich": "Theo slide: enhancer tăng cường, silencer ức chế/khóa, insulator điều hướng phiên mã giữa các gen.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 11; slide Bài 6, trang 38"
+        },
+        {
+          "id": "c6-45",
+          "hoi": "Ở locus Igf2/H19 từ mẹ (không methyl hóa), vì sao Igf2 không biểu hiện?",
+          "dap_an": [
+            "CTCF gắn insulator, enhancer chỉ tác động lên H19",
+            "CTCF không gắn insulator, enhancer tác động lên Igf2",
+            "Promoter Igf2 bị methyl hóa hoàn toàn",
+            "Enhancer bị cắt bỏ khỏi locus của mẹ"
+          ],
+          "giai_thich": "Locus mẹ không methyl hóa nên CTCF gắn insulator, chặn enhancer với Igf2; enhancer tác động H19 (H19 ON, Igf2 OFF).",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 11; slide Bài 6, trang 38"
+        },
+        {
+          "id": "c6-46",
+          "hoi": "Bước đầu tiên trong tương tác cis–trans của activator theo slide là gì?",
+          "dap_an": [
+            "Activator gắn enhancer làm DNA uốn cong",
+            "Activator kéo Mediator đến promoter",
+            "Activator acetyl hóa histone trực tiếp",
+            "RNA pol II gắn TATA box trước"
+          ],
+          "giai_thich": "Thứ tự: (1) activator gắn enhancer làm DNA uốn cong; (2) kéo nhân tố đồng hoạt hóa (SWI/SNF, HAT); (3) gắn Mediator kéo RNA pol và nhân tố cơ bản đến promoter.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 11; slide Bài 6, trang 40"
+        },
+        {
+          "id": "c6-47",
+          "hoi": "Gen chuỗi nặng IgM tạo ra dạng bám màng hay dạng tiết nhờ cơ chế nào?",
+          "dap_an": [
+            "Splicing giữ hoặc bỏ exon mã hóa domain bám màng",
+            "RNA editing đổi Gln thành Arg trong mRNA chuỗi nặng",
+            "Tái tổ hợp V-D-J khác nhau trong mỗi lần phiên mã",
+            "Methyl hóa promoter của gen chuỗi nặng IgM"
+          ],
+          "giai_thich": "Pre-mRNA chuỗi nặng IgM được điều hòa splicing (dựa vào vị trí tín hiệu gắn polyA) tạo mRNA có/không có exon bám màng.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 12; slide Bài 6, trang 42"
+        },
+        {
+          "id": "c6-48",
+          "hoi": "Enzyme APOBEC1 chỉnh sửa mRNA Apo-B ở ruột tạo ra kết quả nào?",
+          "dap_an": [
+            "C thành U, codon CAA thành UAA (stop), tạo Apo-B48 ngắn",
+            "A thành I, codon CAG đọc thành CGG, tạo Apo-B100",
+            "C thành U, codon CAA thành CAU, tạo Apo-B100 dài",
+            "A thành I, codon UAA thành UIA, tạo Apo-B48"
+          ],
+          "giai_thich": "APOBEC1 là cytidine deaminase (C→U): CAA (Gln) thành UAA (stop) nên ruột tạo Apo-B48 ngắn; gan không sửa tạo Apo-B100.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 12; slide Bài 6, trang 45"
+        },
+        {
+          "id": "c6-49",
+          "hoi": "Chỉnh sửa A thành I của ADAR2 trên mRNA GluR2 có hệ quả gì?",
+          "dap_an": [
+            "Codon Gln (CAG) đọc như Arg, thụ thể không thấm Ca2+",
+            "Codon Gln (CAA) thành stop, protein bị ngắn lại",
+            "Codon Arg đọc như Gln, thụ thể thấm Ca2+ mạnh hơn",
+            "mRNA bị phân hủy, không tạo thụ thể GluR2"
+          ],
+          "giai_thich": "Ribosome đọc inosine (I) như G: CAG (Gln) thành CIG đọc như CGG (Arg), GluR2 chuyển từ thấm Ca2+ sang không thấm (Q/R).",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 12; slide Bài 6, trang 45"
+        },
+        {
+          "id": "c6-50",
+          "hoi": "Khi Fe nội bào thấp, IRE-binding protein tác động lên mRNA ferritin thế nào?",
+          "dap_an": [
+            "Gắn IRE ở 5'UTR, chặn 43S nên không dịch mã ferritin",
+            "Gắn IRE ở 3'UTR, giữ mRNA bền để dịch nhiều ferritin",
+            "Rời IRE ở 5'UTR, cho phép dịch mã ferritin",
+            "Cắt mRNA ferritin tại vị trí IRE"
+          ],
+          "giai_thich": "IRE cis ở 5'UTR mRNA ferritin; Fe thấp, IRE-BP gắn IRE khóa tương tác pre-43S với 5'UTR, ngăn khởi sự dịch mã ferritin.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 13; slide Bài 6, trang 48"
+        },
+        {
+          "id": "c6-51",
+          "hoi": "Vì sao khi Fe nội bào dư thừa, tế bào giảm tổng hợp thụ thể transferrin?",
+          "dap_an": [
+            "IRE-BP không gắn IRE ở 3'UTR nên mRNA kém bền, bị phân hủy",
+            "IRE-BP gắn IRE ở 5'UTR nên chặn khởi sự dịch mã",
+            "Fe gắn trực tiếp vào ribosome làm ngừng dịch mã",
+            "miRNA bổ sung hoàn toàn cắt mRNA ở 5'UTR"
+          ],
+          "giai_thich": "Fe dư làm IRE-BP đổi cấu hình, không gắn IRE ở 3'UTR; mRNA thụ thể transferrin không được bảo vệ, bị phân hủy, không dịch mã.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 13; slide Bài 6, trang 49"
+        },
+        {
+          "id": "c6-52",
+          "hoi": "miRNA/RISC bổ sung hoàn toàn với mRNA đích thường dẫn đến kết quả nào?",
+          "dap_an": [
+            "Phân hủy mRNA đích",
+            "Ức chế dịch mã nhưng mRNA vẫn bền",
+            "Tăng cường dịch mã mRNA đích",
+            "Gắn thêm đuôi polyA vào mRNA đích"
+          ],
+          "giai_thich": "Theo hình slide 50: bổ sung một phần thì ức chế dịch mã, bổ sung hoàn toàn thì phân hủy mRNA.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 13; slide Bài 6, trang 50"
+        },
+        {
+          "id": "c6-53",
+          "hoi": "Khi tế bào có heme, protein kinase HCI và eIF2 ở trạng thái nào?",
+          "dap_an": [
+            "HCI bất hoạt, eIF2 tự do tạo eIF2-GTP khởi sự dịch mã",
+            "HCI hoạt động, phosphoryl hóa eIF2 thành eIF2-P",
+            "HCI bất hoạt, eIF2-P tích tụ làm ngừng dịch mã",
+            "HCI hoạt động, eIF2-GTP tăng mạnh"
+          ],
+          "giai_thich": "HCI + heme (tín hiệu nội bào) thì HCI bất hoạt nên không tạo eIF2-P; eIF2 tự do thành eIF2-GTP tham gia khởi sự dịch mã.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 14; slide Bài 6, trang 52"
+        },
+        {
+          "id": "c6-54",
+          "hoi": "Protein bất thường hoặc không còn được sử dụng bị phân hủy theo con đường nào?",
+          "dap_an": [
+            "Gắn ubiquitin rồi bị proteasome phân hủy",
+            "Gắn acetyl rồi bị HDAC phân hủy",
+            "Gắn methyl rồi bị DNMT phân hủy",
+            "Gắn phosphate rồi bị HCI phân hủy"
+          ],
+          "giai_thich": "Protein bất thường được gắn ubiquitin (ubiquitylation, nhờ E1, E2, E3) rồi bị protease/proteasome phân hủy.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 14; slide Bài 6, trang 53"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "mon": "Vi sinh vật học",
   "ma_mon": "vi-sinh",
-  "phien_ban": 3,
+  "phien_ban": 4,
   "chuong": [
     {
       "id": "c1",
@@ -501,6 +501,110 @@
           "giai_thich": "Bảng lịch sử slide 21 ghi 1684, slide 24 ghi 1676 kèm chú thích khác nhau theo tài liệu. Chú thích “1648” trong hình mâu thuẫn năm sinh nên là lỗi cần kiểm tra lại.",
           "kho": true,
           "nguon": "TT Chương 1, mục 6.1 và Lưu ý (slide 21, 24, 25); slide Ch 1-Mod"
+        },
+        {
+          "id": "c1-39",
+          "hoi": "Khí quyển Trái đất sơ khai khác khí quyển hiện nay ở điểm cơ bản nào?",
+          "dap_an": [
+            "Không có oxy phân tử",
+            "Không có khí nitrogen",
+            "Không có hơi nước",
+            "Có nồng độ oxy cao hơn hiện nay"
+          ],
+          "giai_thich": "Khí quyển đầu tiên không có O2; oxy chỉ xuất hiện sau khi quang hợp sinh oxy ra đời.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 3; slide Ch 1-Mod"
+        },
+        {
+          "id": "c1-40",
+          "hoi": "Vi sinh vật đóng vai trò nào trong lĩnh vực môi trường?",
+          "dap_an": [
+            "Phân hủy chất thải, cải thiện ô nhiễm",
+            "Tổng hợp thuốc trừ sâu hóa học",
+            "Làm tăng nồng độ kim loại nặng trong đất",
+            "Ngăn quá trình tuần hoàn vật chất"
+          ],
+          "giai_thich": "Về môi trường, vi sinh vật phân hủy chất thải và cải thiện môi trường ô nhiễm thuốc trừ sâu, thuốc diệt cỏ.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 4; slide Ch 1-Mod"
+        },
+        {
+          "id": "c1-41",
+          "hoi": "Vi sinh vật được dùng trong lĩnh vực năng lượng theo cách nào?",
+          "dap_an": [
+            "Tạo methane làm nhiên liệu và tạo H2",
+            "Đốt trực tiếp sinh khối vi sinh vật",
+            "Chuyển điện năng thành hóa năng trong pin",
+            "Tổng hợp dầu mỏ từ carbon vô cơ"
+          ],
+          "giai_thich": "Vi sinh vật tạo khí methane dùng làm nhiên liệu và tạo H2 từ năng lượng ánh sáng cùng các nguồn vô cơ, hữu cơ.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 4; slide Ch 1-Mod"
+        },
+        {
+          "id": "c1-42",
+          "hoi": "Quan sát nào của Pasteur với nấm mốc Aspergillus dẫn tới kết luận phản ứng do sinh vật sống xúc tác?",
+          "dap_an": [
+            "Nấm chỉ biến dưỡng D-tartrate",
+            "Nấm biến dưỡng cả hai đồng phân với tốc độ như nhau",
+            "Nấm chỉ mọc khi có mặt oxy tinh khiết",
+            "Nấm tạo ra tinh thể tartrate mới trong môi trường"
+          ],
+          "giai_thich": "Nấm mốc chỉ biến dưỡng D-tartrate chứ không biến dưỡng đồng phân quang học L-tartrate, điều mà một phản ứng thuần hóa học không phân biệt được.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 6; slide Ch 1-Mod"
+        },
+        {
+          "id": "c1-43",
+          "hoi": "Hai câu hỏi lớn thúc đẩy vi sinh vật học ở thế kỷ 19 là gì?",
+          "dap_an": [
+            "Phát sinh ngẫu nhiên và bản chất bệnh truyền nhiễm",
+            "Vi sinh vật có bao nhiêu giới, và tế bào có mấy dạng",
+            "Enzyme hoạt động thế nào, và DNA có cấu trúc gì",
+            "Kháng sinh tác dụng ra sao, và vì sao vi khuẩn kháng thuốc"
+          ],
+          "giai_thich": "Hai câu hỏi lớn của thời kỳ đó là sự phát sinh ngẫu nhiên có xảy ra không và bản chất của bệnh truyền nhiễm là gì.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 6; slide Ch 1-Mod"
+        },
+        {
+          "id": "c1-44",
+          "hoi": "Pasteur để lại những ứng dụng thực tiễn nào ngoài việc bác bỏ thuyết phát sinh ngẫu nhiên?",
+          "dap_an": [
+            "Thanh trùng và vắc xin than, tả gà, dại",
+            "Quy tắc phân lập chủng thuần và môi trường thạch",
+            "Kỹ thuật nhuộm Gram và kính hiển vi đối pha",
+            "Phát hiện penicillin và streptomycin"
+          ],
+          "giai_thich": "Pasteur để lại phương pháp thanh trùng (pasteurization) và các vắc xin phòng bệnh than, tả gà, dại.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 6; slide Ch 1-Mod"
+        },
+        {
+          "id": "c1-45",
+          "hoi": "Vì sao kỹ thuật chủng thuần trở thành nền tảng của vi sinh vật học?",
+          "dap_an": [
+            "Vì quy tắc Koch đòi hỏi nuôi được chủng thuần",
+            "Vì chủng thuần giúp vi khuẩn mọc nhanh hơn trong tự nhiên",
+            "Vì chỉ chủng thuần mới giữ được tính kháng kháng sinh",
+            "Vì chủng thuần loại bỏ được đột biến của vi khuẩn"
+          ],
+          "giai_thich": "Quy tắc Koch đòi hỏi nuôi tác nhân thành chủng thuần trên môi trường vô trùng rồi dùng chính chủng đó gây lại bệnh, nên kỹ thuật chủng thuần trở thành nền tảng của ngành.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 7; slide Ch 1-Mod"
+        },
+        {
+          "id": "c1-46",
+          "hoi": "Archaea có quan hệ phát sinh loài gần với nhóm nào hơn?",
+          "dap_an": [
+            "Gần Eukarya hơn là gần Bacteria",
+            "Gần Bacteria hơn là gần Eukarya",
+            "Cách đều Bacteria và Eukarya",
+            "Không thuộc cùng cây phát sinh với hai giới kia"
+          ],
+          "giai_thich": "Theo cây phát sinh dựa trên rRNA, Archaea gần Eukarya hơn là gần Bacteria, dù cả Archaea và Bacteria đều là tế bào tiền nhân.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 3; slide Ch 1-Mod"
         }
       ]
     },
@@ -3025,6 +3129,188 @@
           "giai_thich": "Slide nêu sản xuất sản phẩm trao đổi chất, vắc xin, protein hữu nhũ, sinh vật chuyển gen, xử lý môi trường, thuốc điều hòa biểu hiện gen, liệu pháp gen.",
           "kho": true,
           "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 6; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-29",
+          "hoi": "Vì sao vector tạo dòng cần mang dấu hiệu di truyền chọn lọc?",
+          "dap_an": [
+            "Để nhận ra tế bào đã nhận vector",
+            "Để tăng số bản sao của vector trong tế bào",
+            "Để vector tự sao chép độc lập với bộ gen chủ",
+            "Để vector gắn được vào nhiễm sắc thể tế bào chủ"
+          ],
+          "giai_thich": "Dấu hiệu chọn lọc, thường là gen kháng kháng sinh, cho phép chỉ tế bào mang vector mới mọc được, nhờ đó tìm ra chúng giữa khối tế bào không nhận vector.",
+          "kho": true,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 2; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-30",
+          "hoi": "Polycloning site trên vector có vai trò gì?",
+          "dap_an": [
+            "Cung cấp nhiều vị trí cắt giới hạn để chèn gen",
+            "Giúp vector tự sao chép nhiều bản sao",
+            "Mã hóa enzyme ligase cho phản ứng nối",
+            "Cho phép vector chuyển sang tế bào chủ khác loài"
+          ],
+          "giai_thich": "Polycloning site tập trung nhiều trình tự nhận biết của enzyme cắt giới hạn nên dễ chọn cách chèn đoạn DNA ngoại lai.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 2; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-31",
+          "hoi": "Vì sao vector phage lambda cần chứa ít trình tự nhận biết của enzyme cắt giới hạn?",
+          "dap_an": [
+            "Để cắt chèn đúng vị trí mong muốn",
+            "Để phage nhân bản nhanh hơn trong tế bào chủ",
+            "Để phage không bị tế bào chủ nhận diện",
+            "Để tăng kích thước đoạn DNA mang được"
+          ],
+          "giai_thich": "Vector có càng ít vị trí cắt thì khi xử lý bằng enzyme giới hạn, vector càng ít bị cắt vụn và đoạn ngoại lai chỉ chèn vào đúng chỗ mong muốn.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 2; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-32",
+          "hoi": "Vị trí cos của phage lambda trên cosmid dùng để làm gì?",
+          "dap_an": [
+            "Giúp cosmid lắp vào phần tử phage lambda",
+            "Giúp cosmid tự sao chép trong nấm men",
+            "Mã hóa enzyme integrase của phage",
+            "Cho phép cosmid gắn vào nhiễm sắc thể của E. coli"
+          ],
+          "giai_thich": "Cosmid là plasmid có mang vị trí cos, nhờ đó được lắp vào phần tử phage lambda, cho hiệu suất chuyển gen cao hơn.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 2; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-33",
+          "hoi": "Vì sao YAC sao chép được như một nhiễm sắc thể bình thường của nấm men?",
+          "dap_an": [
+            "Vì nó mang các yếu tố của nhiễm sắc thể nấm men",
+            "Vì nó có kích thước lớn hơn plasmid thường",
+            "Vì nó được chuyển vào tế bào bằng phage",
+            "Vì nó chứa vị trí cos của phage lambda"
+          ],
+          "giai_thich": "YAC là nhiễm sắc thể nhân tạo của nấm men, mang các yếu tố cần thiết nên được sao chép và phân chia như nhiễm sắc thể bình thường của nấm men.",
+          "kho": true,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 2; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-34",
+          "hoi": "Nhược điểm của Bacillus subtilis khi dùng làm tế bào chủ là gì?",
+          "dap_an": [
+            "Plasmid không ổn định trong tế bào chủ",
+            "Có tạo nội độc tố",
+            "Không tiết được protein ra ngoài",
+            "Là vi sinh vật gây bệnh cơ hội"
+          ],
+          "giai_thich": "Bacillus subtilis không gây bệnh, không tạo nội độc tố và tiết protein, nhưng plasmid lại không ổn định trong tế bào này.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 3; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-35",
+          "hoi": "Virus động vật như SV40 hay retrovirus được dùng làm vector cho mục đích nào?",
+          "dap_an": [
+            "Dòng hóa gen vào tế bào hữu nhũ",
+            "Biểu hiện gen trong vi khuẩn Gram dương",
+            "Tạo ngân hàng cDNA trong nấm men",
+            "Giải trình tự đoạn DNA mạch đơn"
+          ],
+          "giai_thich": "Virus động vật được dùng để dòng hóa gen vào tế bào hữu nhũ, dựa trên cơ chế tiềm tan.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 3; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-36",
+          "hoi": "Phương pháp bổ trợ đột biến dùng để chọn dòng mục tiêu trong trường hợp nào?",
+          "dap_an": [
+            "Khi gen ngoại lai đồng dạng với gen tế bào chủ",
+            "Khi gen ngoại lai hoàn toàn không biểu hiện",
+            "Khi vector là phage và cần lai plaque",
+            "Khi cần giải trình tự toàn bộ ngân hàng gen"
+          ],
+          "giai_thich": "Bổ trợ đột biến áp dụng khi gen ngoại lai được biểu hiện và đồng dạng với gen của tế bào chủ, nhờ đó bù được kiểu hình đột biến của tế bào chủ.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 4; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-37",
+          "hoi": "Vì sao vector biểu hiện thường dùng promoter có cơ chế tắt mở?",
+          "dap_an": [
+            "Để chỉ cho gen biểu hiện khi cần",
+            "Để promoter được RNA polymerase của tế bào chủ nhận diện",
+            "Để tăng số bản sao của vector",
+            "Để giữ đúng khung dịch mã của gen ngoại lai"
+          ],
+          "giai_thich": "Promoter kiểu lac, trp có thể tắt mở, nên nuôi tế bào đến mật độ mong muốn rồi mới cảm ứng biểu hiện, tránh sản phẩm tái tổ hợp gây hại tích lũy từ sớm.",
+          "kho": true,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 4; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-38",
+          "hoi": "Khi gắn gen ngoại lai vào vector biểu hiện, yêu cầu nào về khung dịch mã phải được bảo đảm?",
+          "dap_an": [
+            "Đoạn gen phải nằm đúng khung đọc so với mã khởi đầu",
+            "Đoạn gen phải dài bội số của 10 nucleotide",
+            "Đoạn gen phải bắt đầu bằng trình tự Shine-Dalgarno",
+            "Đoạn gen phải không chứa codon kết thúc"
+          ],
+          "giai_thich": "Gen ngoại lai phải được đặt đúng khung đọc so với mã khởi đầu, nếu lệch khung thì protein tạo ra sẽ sai hoàn toàn.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 4; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-39",
+          "hoi": "Trong tổng hợp hóa học oligonucleotide, nucleotide đầu tiên được xử lý thế nào?",
+          "dap_an": [
+            "Gắn lên giá thể rắn có lỗ rồi thêm dần",
+            "Hòa tan trong dung dịch rồi để các nucleotide tự nối ngẫu nhiên",
+            "Gắn vào một vector plasmid làm điểm khởi đầu",
+            "Được phiên mã ngược từ một mẫu RNA ngắn"
+          ],
+          "giai_thich": "Quy trình điển hình là gắn nucleotide đầu tiên lên giá thể rắn có lỗ, sau đó tuần tự gắn thêm các nucleotide tiếp theo.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 5; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-40",
+          "hoi": "Vì sao PCR dùng Taq DNA polymerase chứ không dùng DNA polymerase thường?",
+          "dap_an": [
+            "Vì Taq chịu được nhiệt của bước biến tính",
+            "Vì Taq tổng hợp theo cả hai chiều 5 phẩy và 3 phẩy",
+            "Vì Taq không cần mồi để khởi đầu tổng hợp",
+            "Vì Taq chỉ hoạt động trên khuôn RNA"
+          ],
+          "giai_thich": "Taq DNA polymerase chịu nhiệt nên không bị biến tính ở bước biến tính, không phải thêm enzyme mới sau mỗi chu kỳ.",
+          "kho": true,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 5; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-41",
+          "hoi": "Ngân hàng cDNA khác ngân hàng DNA bộ gen ở điểm cơ bản nào?",
+          "dap_an": [
+            "Chỉ chứa gen đang được phiên mã ở mô đó",
+            "Chứa toàn bộ trình tự của bộ gen kể cả vùng không mã hóa",
+            "Chỉ chứa các đoạn DNA được tổng hợp hóa học",
+            "Chỉ chứa các gen kháng kháng sinh"
+          ],
+          "giai_thich": "cDNA được tạo từ mRNA của mô lấy mẫu, nên ngân hàng cDNA chỉ chứa trình tự mã hóa của những gen đang được phiên mã ở mô đó.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 6; slide Ch 4-2-Mod"
+        },
+        {
+          "id": "c42-42",
+          "hoi": "Đột biến phá vỡ gen bằng cách chèn đoạn kháng kháng sinh có lợi thế gì?",
+          "dap_an": [
+            "Vừa mất chức năng gen vừa có dấu chọn lọc",
+            "Giữ nguyên chức năng gen nhưng tăng mức biểu hiện",
+            "Chỉ thay một amino acid trên sản phẩm protein",
+            "Làm tăng số bản sao của gen trong tế bào"
+          ],
+          "giai_thich": "Đoạn kháng kháng sinh vừa cắt đứt tính liên tục của gen vừa là dấu hiệu chọn lọc để tìm ra dòng đã mang đột biến.",
+          "kho": false,
+          "nguon": "TT Chương 4-2 Kỹ thuật di truyền, mục 7; slide Ch 4-2-Mod"
         }
       ]
     },

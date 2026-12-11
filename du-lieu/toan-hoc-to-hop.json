@@ -1,7 +1,7 @@
 {
   "mon": "Toán học tổ hợp",
   "ma_mon": "toan-hoc-to-hop",
-  "phien_ban": 6,
+  "phien_ban": 7,
   "chuong": [
     {
       "id": "c1",
@@ -3192,6 +3192,415 @@
           "giai_thich": "Ghi chú của slide: khi không còn đường tăng, lát cắt tạo bởi các đỉnh đi được từ S có giá trị đúng bằng giá trị luồng, tức là lát cắt nhỏ nhất. T không đi được nên không thuộc P.",
           "kho": true,
           "nguon": "TT Tuần 9, mục 5; slide Mth50-Tuan 9, trang 7"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "nhom": "Ôn đề thi",
+      "ten": "Chương 10 - Ôn thi cuối kỳ thực hành: đếm và đồ thị",
+      "cau": [
+        {
+          "id": "c10-01",
+          "hoi": "Đề Mã mẫu vật: vị trí đầu là chữ in hoa, cả mã có ít nhất một chữ thường và một dấu phân cách. Với $a,b,c,d=1,2,3,4$ và $n=3$, có bao nhiêu mã hợp lệ?",
+          "dap_an": [
+            "48",
+            "200",
+            "24",
+            "30"
+          ],
+          "giai_thich": "$T=10$, $e=n-1=2$: $2\\cdot(10^2-7^2-6^2+3^2)=2\\cdot24=48$. Ra 24 là quên nhân $b$; ra 30 là quên cộng lại phần giao $3^2$; 200 là chưa bỏ mã thiếu chữ thường hay dấu phân cách.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 1; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-02",
+          "hoi": "Trong bài Mã mẫu vật, vì sao phải dùng pow(x, e, mod) thay cho x**e % mod?",
+          "dap_an": [
+            "Vì $e$ tới $10^{18}$, x**e quá lớn, không chạy kịp",
+            "Vì x**e trả về số thực nên sai các chữ số cuối",
+            "Vì pow tự trừ các trường hợp âm khi bù trừ",
+            "Vì x**e không dùng được khi x lớn hơn số mod"
+          ],
+          "giai_thich": "pow(x, e, mod) lũy thừa nhanh và lấy dư từng bước, chỉ khoảng 60 phép nhân. x**e với số nguyên vẫn đúng nhưng số có hàng tỉ tỉ chữ số nên không bao giờ chạy xong.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục B.1 và C bài 1; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-03",
+          "hoi": "Một bạn viết trong C++ dòng const long long MOD = 10e9 + 7; để lấy dư cho $10^9+7$. Dòng này sai ở đâu?",
+          "dap_an": [
+            "10e9 là số thực $10^{10}$, MOD thành 10000000007",
+            "10e9 là $10^{9}$ nhưng kiểu int nên bị tràn số",
+            "Hằng số lấy dư phải khai báo bằng #define",
+            "Không sai, 10e9 + 7 đúng bằng 1000000007"
+          ],
+          "giai_thich": "10e9 nghĩa là $10\\times10^9=10^{10}$ và là số thực. Viết 1000000007 (C++) hoặc 10**9 + 7 (Python).",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục E, lỗi hay gặp; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-04",
+          "hoi": "Số nghiệm nguyên của $x_1+x_2+x_3=7$ với mọi $x_i\\ge1$ là bao nhiêu?",
+          "dap_an": [
+            "15",
+            "36",
+            "21",
+            "28"
+          ],
+          "giai_thich": "Đổi $y_i=x_i-1\\ge0$, tổng 4: $C_{6}^{2}=15$. Ra 36 là quên đổi biến, dùng $C_{9}^{2}$ của trường hợp $x_i\\ge0$.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục B.4; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-05",
+          "hoi": "Đề Chia hạt giống với $n=6$, $k=3$, $l=1$, $u=(2,3,4)$. Số cách chia là bao nhiêu?",
+          "dap_an": [
+            "6",
+            "10",
+            "7",
+            "9"
+          ],
+          "giai_thich": "$S=3$. Không cận trên: $C_5^2=10$. Khay 1 vượt ($r=1$): $C_3^2=3$; khay 2 vượt ($r=0$): $C_2^2=1$; khay 3 vượt thì $r<0$. Kết quả $10-3-1=6$. Ra 10 là bỏ quên cận trên, ra 7 là quên trừ trường hợp khay 2 vượt.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 2; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-06",
+          "hoi": "Trong lời giải Chia hạt giống, dòng r -= u[i] - l + 1 (khi bit i của mask bật) có ý nghĩa gì?",
+          "dap_an": [
+            "Ép trước $v_i+1$ hạt vào khay $i$ để nó vượt cận",
+            "Bỏ cận dưới $l$ của khay $i$ ra khỏi tổng số hạt",
+            "Đếm số khay bị vượt để biết dấu cộng hay trừ",
+            "Trừ đi các cách khay $i$ nhận đúng $u_i$ hạt"
+          ],
+          "giai_thich": "Sau khi bỏ cận dưới, khay $i$ có cận trên $v_i=u_i-l$. Khay vi phạm khi nhận ít nhất $v_i+1=u_i-l+1$ hạt, nên đặt trước số hạt đó rồi chia tự do phần còn lại $r$.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 2; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-07",
+          "hoi": "Bài Chia hạt giống có tổng sau khi bỏ cận dưới là $S=n-kl$. Nếu $S<0$ thì đáp số là bao nhiêu?",
+          "dap_an": [
+            "0, vì không đủ hạt cho mỗi khay ít nhất $l$",
+            "1, vì chỉ có cách chia rỗng",
+            "$C_{k-1}^{k-1}=1$ theo công thức chia kẹo",
+            "Vẫn tính bù trừ như thường với $S$ âm"
+          ],
+          "giai_thich": "Cần ít nhất $kl$ hạt để mỗi khay có $l$ hạt. $n<kl$ thì không có cách nào, in 0 và dừng ngay, nếu không bảng giai thừa có kích thước âm.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 2; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-08",
+          "hoi": "Bù trừ trên các tập con của $k=15$ khay cần duyệt bao nhiêu giá trị mask?",
+          "dap_an": [
+            "32768",
+            "15",
+            "225",
+            "65536"
+          ],
+          "giai_thich": "Mỗi khay vượt hoặc không: $2^{15}=32768$ tập con, mask chạy từ 0 tới $2^{15}-1$. 65536 là $2^{16}$.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục B.3; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-09",
+          "hoi": "Có bao nhiêu cách chia 4 người khác nhau vào 3 nhóm có tên, mỗi nhóm ít nhất một người?",
+          "dap_an": [
+            "36",
+            "33",
+            "81",
+            "6"
+          ],
+          "giai_thich": "Toàn ánh: $3^4-3\\cdot2^4+3\\cdot1^4=81-48+3=36$. Ra 33 là quên cộng lại $3\\cdot1^4$.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục B.4; bài cũ T3.2, T3.5; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-10",
+          "hoi": "Số hoán vị của 5 phần tử không có điểm bất động $D_5$ bằng bao nhiêu?",
+          "dap_an": [
+            "44",
+            "45",
+            "53",
+            "64"
+          ],
+          "giai_thich": "$D_n=(n-1)(D_{n-1}+D_{n-2})$: $D_2=1$, $D_3=2$, $D_4=9$, $D_5=4\\cdot(9+2)=44$.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục D3, T3.10; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-11",
+          "hoi": "Hệ thống trong hình dưới có 4 ống (2 ống song song nối bể 1 và 2). Có bao nhiêu hành trình từ bể 1 về bể 1 qua đúng 2 ống?",
+          "dap_an": [
+            "5",
+            "2",
+            "3",
+            "4"
+          ],
+          "giai_thich": "Ma trận kề đếm số ống: hàng 1 là $(0,2,1)$. $M^2[1][1]=2\\cdot2+1\\cdot1=5$: đi sang 2 rồi về (2 ống đi, 2 ống về) và sang 3 rồi về. Ra 2 là gán M[u][v]=1 cho ống song song.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 3; đề ôn tập cuối kỳ thực hành (coding.fit)",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/c10-ong-song-song.svg",
+            "chu_thich": "Mỗi đường nối là một ống dẫn hai chiều; giữa bể 1 và 2 có 2 ống song song."
+          }
+        },
+        {
+          "id": "c10-12",
+          "hoi": "Ở bài Mạng ống dẫn, nếu lúc đọc ống ta gán M[u-1][v-1] = 1 thay vì += 1, truy vấn $(1,2,k=1)$ của hình mẫu (2 ống nối 1 và 2) in ra gì?",
+          "dap_an": [
+            "1 thay vì 2",
+            "2, vẫn đúng như cũ",
+            "0, vì ma trận mất cạnh",
+            "4, vì cạnh bị đếm hai lần"
+          ],
+          "giai_thich": "Gán bằng 1 làm mất ống song song thứ hai, nên chỉ đếm được 1 hành trình. Phải cộng dồn += 1.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 3; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-13",
+          "hoi": "Khi $k=0$, phép lũy thừa ma trận $M^k$ trong bài đếm hành trình phải bắt đầu từ ma trận nào?",
+          "dap_an": [
+            "Ma trận đơn vị $I$",
+            "Ma trận kề $M$",
+            "Ma trận toàn số 0",
+            "Ma trận toàn số 1"
+          ],
+          "giai_thich": "$M^0=I$: chỉ có 1 hành trình độ dài 0 từ một bể tới chính nó, tới bể khác thì 0. Biến kết quả trong vòng lũy thừa cũng khởi tạo bằng $I$.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 3; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-14",
+          "hoi": "Độ phức tạp tính $M^k$ (ma trận $n\\times n$) bằng lũy thừa nhị phân là gì?",
+          "dap_an": [
+            "$O(n^3\\log k)$",
+            "$O(n^3k)$",
+            "$O(n^2\\log k)$",
+            "$O(nk)$"
+          ],
+          "giai_thich": "Có khoảng $\\log_2 k$ lần bình phương, mỗi lần nhân hai ma trận mất $O(n^3)$. Với $n=20$, $k=10^{18}$ là khoảng $60\\cdot8000$ phép nhân.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục B.1 và C bài 3; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-15",
+          "hoi": "Đoạn code sau in ra gì?\n\nmod = 7\na, e = 3, 5\nr = 1\nwhile e > 0:\n    if e & 1:\n        r = r * a % mod\n    a = a * a % mod\n    e >>= 1\nprint(r)",
+          "dap_an": [
+            "5",
+            "1",
+            "6",
+            "4"
+          ],
+          "giai_thich": "Đây là lũy thừa nhanh $3^5 \\bmod 7$. $3^5=243=34\\cdot7+5$, nên in 5.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục B.1; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-16",
+          "hoi": "Tính $M^{13}$ bằng lũy thừa nhị phân ($13=1101_2$). Có bao nhiêu lần nhân ma trận lũy thừa hiện tại vào biến kết quả?",
+          "dap_an": [
+            "3",
+            "4",
+            "13",
+            "2"
+          ],
+          "giai_thich": "Chỉ nhân vào kết quả khi bit thấp bằng 1. $1101_2$ có 3 bit 1 nên nhân 3 lần ($M^1$, $M^4$, $M^8$); số lần bình phương là 4.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục B.1; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-17",
+          "hoi": "Với đồ thị có hướng trong hình dưới, độ dài đường đi ngắn nhất từ 1 tới 4 và số đường đạt độ dài đó là gì?",
+          "dap_an": [
+            "4 và 3",
+            "4 và 2",
+            "5 và 1",
+            "4 và 1"
+          ],
+          "giai_thich": "Ba đường dài 4: 1→2→4 ($1+3$), 1→3→4 ($2+2$), 1→2→3→4 ($1+1+2$). Cung thẳng 1→4 dài 5 nên không tính.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 4; đề ôn tập cuối kỳ thực hành (coding.fit)",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/c10-dijkstra-dem.svg",
+            "chu_thich": "Đồ thị có hướng, số trên cung là độ trễ."
+          }
+        },
+        {
+          "id": "c10-18",
+          "hoi": "Trong Dijkstra đếm số đường ngắn nhất, khi xét cạnh $u\\to v$ mà nd == dist[v] thì làm gì?",
+          "dap_an": [
+            "cnt[v] += cnt[u], giữ nguyên dist[v]",
+            "cnt[v] = cnt[u] và đẩy v vào hàng đợi",
+            "cnt[v] += 1 vì có thêm một đường",
+            "Bỏ qua vì dist[v] không đổi"
+          ],
+          "giai_thich": "Bằng nhau nghĩa là mọi đường ngắn nhất tới $u$ nối thêm cạnh này đều là đường ngắn nhất tới $v$, nên cộng cnt[u] chứ không cộng 1.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 4; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-19",
+          "hoi": "Nếu trong nhánh nd < dist[v] ta viết nhầm cnt[v] += cnt[u] thay vì cnt[v] = cnt[u], kết quả sẽ thế nào?",
+          "dap_an": [
+            "Số đường có thể bị đếm thừa",
+            "Không đổi, vì cnt[v] khi ấy luôn bằng 0",
+            "Độ dài ngắn nhất dist[t] bị sai",
+            "Số đường luôn nhỏ hơn thật"
+          ],
+          "giai_thich": "Lúc gặp đường tốt hơn, cnt[v] có thể đang giữ số đường của độ dài cũ (dài hơn). Phải gán lại; cộng dồn sẽ đếm thừa. dist vẫn đúng vì không phụ thuộc cnt.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 4; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-20",
+          "hoi": "Dòng if du > dist[u]: continue ngay sau khi lấy $(du,u)$ ra khỏi hàng đợi dùng để làm gì?",
+          "dap_an": [
+            "Bỏ bản ghi cũ, đã lỗi thời của $u$",
+            "Dừng thuật toán khi đã tới đỉnh đích",
+            "Bỏ các đỉnh không tới được từ s",
+            "Tránh đi vào cạnh có trọng số âm"
+          ],
+          "giai_thich": "Một đỉnh có thể được đẩy nhiều lần. Bản ghi có du lớn hơn dist[u] là bản cũ; xử lý lại sẽ chậm và cộng cnt[u] cho các đỉnh kề thêm lần nữa.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 4; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-21",
+          "hoi": "Đề Chuyển dữ liệu ghi kênh truyền đi từ $u$ tới $v$ theo chiều ghi trong dữ liệu. Khi đọc cạnh (u, v, w) ta làm gì?",
+          "dap_an": [
+            "Chỉ adj[u].append((v, w))",
+            "adj[u] và adj[v] đều thêm",
+            "Chỉ adj[v].append((u, w))",
+            "Gộp các kênh song song thành một"
+          ],
+          "giai_thich": "Đồ thị có hướng nên chỉ thêm chiều $u\\to v$. Kênh song song phải giữ riêng vì mỗi kênh tạo một luồng khác.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 4; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-22",
+          "hoi": "Trong bài Chuyển dữ liệu, vì sao không lấy dư dist mà chỉ lấy dư cnt?",
+          "dap_an": [
+            "dist cần giá trị thật để so sánh",
+            "dist luôn nhỏ hơn $10^9+7$ nên lấy dư thừa",
+            "Đề cấm dùng phép % với độ dài",
+            "Lấy dư dist làm hàng đợi ưu tiên chạy chậm hơn"
+          ],
+          "giai_thich": "Dijkstra so sánh nd với dist[v]; lấy dư sẽ làm sai thứ tự. Độ trễ lớn nhất khoảng $10^5\\cdot10^4=10^9$, vừa long long. Số đường thì có thể rất lớn nên mới lấy dư.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 4; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-23",
+          "hoi": "Nhóm test có mọi kênh độ trễ bằng 1. Thuật toán nào đủ để tìm đường ngắn nhất và đếm số đường?",
+          "dap_an": [
+            "BFS, đếm cnt như Dijkstra",
+            "DFS duyệt mọi đường đi",
+            "Lũy thừa ma trận kề",
+            "Sắp xếp cạnh rồi duyệt tham lam"
+          ],
+          "giai_thich": "Trọng số bằng nhau thì BFS cho khoảng cách theo số cạnh; cập nhật cnt giống hệt (gán khi tốt hơn, cộng khi bằng).",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục C, bài 4; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-24",
+          "hoi": "Chạy Dijkstra có mảng prev trên đồ thị vô hướng trong hình dưới, nguồn $s=1$, đích 3. Dòng in ra theo định dạng \"d k v1 ... vk\" là gì?",
+          "dap_an": [
+            "4 4 1 4 2 3",
+            "5 3 1 2 3",
+            "5 3 1 4 3",
+            "4 3 1 2 3"
+          ],
+          "giai_thich": "Đường ngắn nhất 1→4→2→3 dài $1+1+2=4$, có 4 đỉnh. Hai đường 1→2→3 và 1→4→3 đều dài 5.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục D4, T9.4; đề ôn tập cuối kỳ thực hành (coding.fit)",
+          "hinh": {
+            "file": "hinh/cau-hoi/toan-hoc-to-hop/c10-truy-vet.svg",
+            "chu_thich": "Đồ thị vô hướng, số trên cạnh là trọng số."
+          }
+        },
+        {
+          "id": "c10-25",
+          "hoi": "Có bao nhiêu số từ 1 tới 100 không chia hết cho 4 và không chia hết cho 6?",
+          "dap_an": [
+            "67",
+            "63",
+            "59",
+            "75"
+          ],
+          "giai_thich": "$100-\\lfloor100/4\\rfloor-\\lfloor100/6\\rfloor+\\lfloor100/12\\rfloor=100-25-16+8=67$. Ra 63 là dùng $4\\cdot6=24$ thay cho BCNN 12; ra 59 là quên cộng lại phần giao.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục D3, T3.4; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-26",
+          "hoi": "Đoạn code sau in ra gì? (đã import math)\n\nprint(math.perm(5, 2), math.comb(5, 2), math.perm(3, 5))",
+          "dap_an": [
+            "20 10 0",
+            "10 20 0",
+            "20 10 lỗi",
+            "25 10 0"
+          ],
+          "giai_thich": "perm là chỉnh hợp $A_5^2=20$, comb là tổ hợp $C_5^2=10$. $k>n$ thì cả hai trả về 0, không báo lỗi.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục D1, T1.7 và T2.7; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-27",
+          "hoi": "Số bộ nguyên không âm $(x_1,x_2,x_3)$ thỏa $x_1+x_2+x_3\\le4$ là bao nhiêu?",
+          "dap_an": [
+            "35",
+            "15",
+            "21",
+            "20"
+          ],
+          "giai_thich": "Thêm biến bù $x_4=4-(x_1+x_2+x_3)\\ge0$: phương trình 4 ẩn tổng 4, $C_{7}^{3}=35$. Ra 15 là chỉ đếm tổng đúng bằng 4.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục D2, T2.13; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-28",
+          "hoi": "Khi lập bảng nghịch đảo giai thừa, vì sao dùng inv[i-1] = inv[i] * i % mod?",
+          "dap_an": [
+            "Vì $\\frac{1}{(i-1)!}=\\frac{1}{i!}\\cdot i$",
+            "Vì $\\frac{1}{(i-1)!}=\\frac{1}{i!}+i$ theo Fermat",
+            "Để tránh phải chia cho 0 khi $i=0$",
+            "Vì pow(i, mod-2, mod) không chạy được với $i$ lớn"
+          ],
+          "giai_thich": "Chỉ tính một nghịch đảo inv[N] bằng Fermat, rồi lùi dần bằng phép nhân, cả bảng mất $O(N)$ thay vì $O(N\\log p)$.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục B.2; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-29",
+          "hoi": "Trong C++, (a - b) % MOD có thể ra số âm. Cách sửa đúng là gì?",
+          "dap_an": [
+            "((a - b) % MOD + MOD) % MOD",
+            "abs(a - b) % MOD",
+            "(a - b) % (MOD + 1)",
+            "(a % MOD - b) % MOD"
+          ],
+          "giai_thich": "Phép % của C++ giữ dấu số bị chia nên hiệu âm cho kết quả âm; cộng MOD rồi lấy dư lần nữa. Python thì % luôn trả về số không âm.",
+          "kho": false,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục E, lỗi hay gặp; đề ôn tập cuối kỳ thực hành (coding.fit)"
+        },
+        {
+          "id": "c10-30",
+          "hoi": "Lớp 30 người: Toán 15, Lập trình 7, AI 5; Toán và Lập trình 5, Toán và AI 4, Lập trình và AI 4; cả ba 4. Có bao nhiêu người không vào câu lạc bộ nào?",
+          "dap_an": [
+            "12",
+            "8",
+            "3",
+            "16"
+          ],
+          "giai_thich": "Hợp $=15+7+5-5-4-4+4=18$, còn $30-18=12$. Ra 8 là quên cộng lại giao ba (hợp 22). Mọi vùng Venn đều không âm nên số liệu không mâu thuẫn.",
+          "kho": true,
+          "nguon": "TT Ôn thi cuối kỳ thực hành, mục D3, T3.3; đề ôn tập cuối kỳ thực hành (coding.fit)"
         }
       ]
     }

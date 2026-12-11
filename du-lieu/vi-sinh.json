@@ -1,7 +1,7 @@
 {
   "mon": "Vi sinh vật học",
   "ma_mon": "vi-sinh",
-  "phien_ban": 2,
+  "phien_ban": 3,
   "chuong": [
     {
       "id": "c1",
@@ -3695,6 +3695,2920 @@
           "giai_thich": "Hepadnavirus có DNA mạch kép không hoàn toàn; sau khi vào chủ một protein của virion giúp hoàn tất.",
           "kho": false,
           "nguon": "TT Chương 4-2 Virus, mục 6; slide Ch 4-2-VIRUS"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "nhom": "Bài giảng",
+      "ten": "Chương 5 - Tiến hóa và đa dạng vi sinh vật",
+      "cau": [
+        {
+          "id": "c5-01",
+          "hoi": "Theo slide, các hồ lớn và đại dương trên Trái đất xuất hiện vào khoảng thời điểm nào?",
+          "dap_an": [
+            "Khoảng 3,86 tỷ năm trước",
+            "Khoảng 4,6 tỷ năm trước",
+            "Khoảng 2,5 tỷ năm trước",
+            "Khoảng 1,5 tỷ năm trước"
+          ],
+          "giai_thich": "Trái đất hình thành khoảng 4,6 tỷ năm trước, còn hồ lớn và đại dương xuất hiện muộn hơn, khoảng 3,86 tỷ năm trước.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 1; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-02",
+          "hoi": "Bằng chứng hóa thạch cổ nhất về sự hiện diện của vi sinh vật là gì?",
+          "dap_an": [
+            "Stromatolite, sinh khối vi sinh vật hóa thạch",
+            "Các tinh thể pyrite FeS2 trong đá trầm tích",
+            "Dấu vết bào tử nấm trong đá granite",
+            "Màng lipid hóa thạch trong băng vĩnh cửu"
+          ],
+          "giai_thich": "Stromatolite là các lớp sinh khối vi sinh vật dạng sợi đã hóa thạch, được xem là bằng chứng cổ về sự sống vi sinh vật.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 1; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-03",
+          "hoi": "Đặc điểm nào sau đây đúng với khí quyển Trái đất sơ khai theo slide?",
+          "dap_an": [
+            "Không có O2, nhiệt độ trên 100 độ C",
+            "Giàu O2 nhưng không có CO2",
+            "Có O2 ở nồng độ thấp và nhiệt độ dưới 0 độ C",
+            "Chỉ gồm N2 và O2 ở nhiệt độ thường"
+          ],
+          "giai_thich": "Trái đất sơ khai không có O2, chứa H2O, CH4, CO2, N2, NH3, CO, H2, H2S, FeS, HCN và nóng trên 100 độ C.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 1; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-04",
+          "hoi": "Theo slide, các đại phân tử đầu tiên được hình thành nhờ phản ứng nào?",
+          "dap_an": [
+            "Phản ứng loại nước trên bề mặt khô của giá thể",
+            "Phản ứng thủy phân trong nước biển ấm",
+            "Phản ứng lên men của vi khuẩn cổ",
+            "Phản ứng quang hợp sinh oxy của tảo lam"
+          ],
+          "giai_thich": "Các đại phân tử hình thành do phản ứng loại nước trên bề mặt khô của giá thể vô cơ như FeS2 hay đất sét; chất hữu cơ đơn giản thì hình thành bằng phản ứng quang hóa.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 1; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-05",
+          "hoi": "Vì sao các phân tử hữu cơ trên Trái đất sơ khai tồn tại rất bền?",
+          "dap_an": [
+            "Vì môi trường không có O2 nên chúng không bị oxy hóa",
+            "Vì nhiệt độ rất thấp làm chậm mọi phản ứng",
+            "Vì chúng được màng lipid bảo vệ ngay từ đầu",
+            "Vì nồng độ muối cao ngăn mọi phản ứng hóa học"
+          ],
+          "giai_thich": "Khí quyển sơ khai không có O2 nên các phân tử hữu cơ không bị oxy hóa, nhờ vậy tích lũy được.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 1; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-06",
+          "hoi": "Trong giai đoạn sớm của dạng sống RNA, RNA đảm nhiệm chức năng gì?",
+          "dap_an": [
+            "Vừa sao mã vừa có một vài chức năng xúc tác",
+            "Chỉ lưu trữ thông tin, còn protein xúc tác",
+            "Chỉ xúc tác, còn DNA lưu trữ thông tin",
+            "Chỉ vận chuyển amino acid cho ribosome"
+          ],
+          "giai_thich": "Giai đoạn sớm của dạng sống RNA, RNA có chức năng sao mã và một vài chức năng xúc tác cần thiết.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 2; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-07",
+          "hoi": "Giai đoạn tế bào RNA được đặc trưng bởi điều gì?",
+          "dap_an": [
+            "RNA được bao bọc bởi một túi lipoprotein",
+            "RNA được gắn vào vách peptidoglycan",
+            "RNA được sao chép bởi DNA polymerase",
+            "RNA được bao bởi vỏ capsid protein 20 mặt"
+          ],
+          "giai_thich": "Ở giai đoạn tế bào RNA, RNA đã được bao bọc bởi một túi lipoprotein, tạo ranh giới với môi trường.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 2; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-08",
+          "hoi": "Vì sao protein dần thay thế RNA trong vai trò xúc tác ở giai đoạn muộn của dạng sống RNA?",
+          "dap_an": [
+            "Vì tính chuyên biệt xúc tác của RNA không cao",
+            "Vì RNA bị phân hủy hoàn toàn bởi nhiệt độ cao",
+            "Vì protein có khả năng tự sao chép tốt hơn RNA",
+            "Vì RNA không thể gắn với ion kim loại"
+          ],
+          "giai_thich": "Tính chuyên biệt xúc tác của RNA không cao, trong khi yêu cầu về độ phức tạp của tế bào tăng dần, tạo áp lực chọn lọc protein làm xúc tác.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 2; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-09",
+          "hoi": "Ưu điểm của DNA so với RNA khiến dạng sống DNA được chọn lọc là gì?",
+          "dap_an": [
+            "Sao chép chính xác hơn và bền hơn",
+            "Có khả năng xúc tác mạnh hơn nhiều",
+            "Có thể dịch mã trực tiếp thành protein",
+            "Có thể tồn tại ngoài tế bào mà không cần vỏ bọc"
+          ],
+          "giai_thich": "DNA sao chép với độ chính xác cao hơn và bền hơn, phù hợp để lưu trữ thông tin di truyền, nhờ đó hình thành dòng DNA đến RNA đến protein.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 2; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-10",
+          "hoi": "Ba enzyme được nêu trong phương thức hóa năng vô cơ kỵ khí của tế bào nguyên thủy là gì?",
+          "dap_an": [
+            "Hydrogenase, S0 reductase và ATPase",
+            "Hydrogenase, nitrogenase và catalase",
+            "Catalase, peroxidase và ATPase",
+            "Nitrogenase, rubisco và ATPase"
+          ],
+          "giai_thich": "Tế bào nguyên thủy dùng H2S và FeS làm chất cho và nhận điện tử với ba enzyme là hydrogenase, S0 reductase và ATPase.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 3; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-11",
+          "hoi": "Giả thuyết tự dưỡng về nguồn carbon của tế bào nguyên thủy dựa trên bằng chứng nào?",
+          "dap_an": [
+            "Aquifex ở gốc cây phát sinh loài lại tự dưỡng",
+            "E. coli có thể tự dưỡng khi thiếu chất hữu cơ",
+            "Tảo lam xuất hiện sớm nhất trong hóa thạch",
+            "Vi khuẩn khử sulfate chỉ dùng CO2 làm nguồn carbon"
+          ],
+          "giai_thich": "Aquifex nằm ở gốc cây phát sinh loài, bộ gen rất nhỏ nhưng tự dưỡng được, là cơ sở cho giả thuyết tự dưỡng carbon.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 3; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-12",
+          "hoi": "Theo trình tự tiến hóa các phương thức biến dưỡng năng lượng, phương thức nào xuất hiện đầu tiên?",
+          "dap_an": [
+            "Hóa năng vô cơ kỵ khí",
+            "Quang năng sinh oxy",
+            "Hô hấp hiếu khí",
+            "Hô hấp kỵ khí"
+          ],
+          "giai_thich": "Hóa năng vô cơ kỵ khí là phương thức đầu tiên, sau đó mới hình thành porphyrin, cytochrome rồi hô hấp kỵ khí và các phương thức khác.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-13",
+          "hoi": "Trong trình tự tiến hóa biến dưỡng năng lượng, hô hấp hiếu khí xuất hiện sau sự kiện nào?",
+          "dap_an": [
+            "Sau khi quang năng sinh oxy hình thành",
+            "Ngay sau hóa năng vô cơ kỵ khí",
+            "Trước khi có chlorophyll",
+            "Sau khi tầng O3 hình thành"
+          ],
+          "giai_thich": "Hô hấp hiếu khí chỉ có thể xuất hiện sau khi quang năng sinh oxy tạo ra O2 trong môi trường.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 4; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-14",
+          "hoi": "Sự hình thành tầng O3 có ý nghĩa gì theo slide?",
+          "dap_an": [
+            "Giúp sinh vật tiến hóa trên cạn",
+            "Khởi đầu cho hô hấp kỵ khí",
+            "Làm xuất hiện các dạng sống RNA",
+            "Giúp hình thành vòng porphyrin"
+          ],
+          "giai_thich": "Tầng O3 chắn tia cực tím, nhờ đó sinh vật tiến hóa được trên cạn; đây là bước cuối trong trình tự nêu ở slide.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-15",
+          "hoi": "Theo thuyết nội cộng sinh, ti thể có nguồn gốc từ đâu?",
+          "dap_an": [
+            "Tế bào tiền nhân có phương thức hô hấp hiếu khí",
+            "Tế bào tiền nhân quang năng sinh oxy",
+            "Một đoạn màng của lưới nội chất gấp vào trong",
+            "Virus DNA mạch kép sát nhập vào tế bào chủ"
+          ],
+          "giai_thich": "Ti thể là nội cộng sinh của tế bào tiền nhân hô hấp hiếu khí, còn lục lạp là nội cộng sinh của tế bào tiền nhân quang năng sinh oxy.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 5; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-16",
+          "hoi": "Việc tổ chức bộ gen theo phương thức phân đoạn ở tế bào nhân thật mang lại lợi ích nào sau đây?",
+          "dap_an": [
+            "Quản lý dung lượng lớn thông tin di truyền",
+            "Giúp bộ gen sao chép nhanh gấp đôi so với tiền nhân",
+            "Loại bỏ hoàn toàn đột biến khi phân bào",
+            "Cho phép dịch mã đồng thời với phiên mã"
+          ],
+          "giai_thich": "Bộ gen phân đoạn giúp quản lý lượng lớn thông tin, bảo đảm sao mã và phân chia trật tự, đồng thời tạo nguồn tái tổ hợp phong phú.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 5; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-17",
+          "hoi": "Nguyên tắc xác định quan hệ tiến hóa dựa trên đại phân tử là gì?",
+          "dap_an": [
+            "Tách khỏi tổ tiên càng lâu, càng nhiều base khác biệt",
+            "Sinh vật càng lớn thì số base khác biệt càng nhiều",
+            "Đại phân tử càng dài thì quan hệ tiến hóa càng gần",
+            "Số base khác biệt càng lớn thì hai loài càng gần nhau"
+          ],
+          "giai_thich": "Hai vi sinh vật cùng tổ tiên, có đại phân tử cùng chức năng, thì tách nhau càng lâu số base khác biệt càng lớn.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 6; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-18",
+          "hoi": "Một đại phân tử được dùng làm thước đo tiến hóa cần có đặc điểm nào?",
+          "dap_an": [
+            "Hiện diện rộng, cùng chức năng, tiến hóa không nhanh",
+            "Chỉ hiện diện ở vi khuẩn và tiến hóa rất nhanh",
+            "Có kích thước lớn nhất trong tế bào",
+            "Chỉ có ở sinh vật nhân thật và biến đổi liên tục"
+          ],
+          "giai_thich": "Thước đo tiến hóa phải hiện diện rộng rãi trong sinh vật, cùng chức năng và không tiến hóa quá nhanh.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 6; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-19",
+          "hoi": "Vì sao rRNA 16S, 18S phù hợp để so sánh cả hai loài rất xa nhau lẫn hai loài rất gần nhau?",
+          "dap_an": [
+            "Vì phân tử có cả vùng tiến hóa nhanh và vùng chậm",
+            "Vì phân tử này có kích thước thay đổi theo loài",
+            "Vì phân tử này chỉ hiện diện ở vi khuẩn và vi khuẩn cổ",
+            "Vì phân tử này được sao chép bởi ba loại RNA polymerase"
+          ],
+          "giai_thich": "SSU rRNA có những vùng tiến hóa nhanh dùng cho loài gần nhau và những vùng thay đổi chậm dùng cho loài xa nhau.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 6; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-20",
+          "hoi": "Cơ sở dữ liệu lưu trữ các trình tự SSU rRNA dùng để định danh được gọi là gì?",
+          "dap_an": [
+            "RDP (Ribosomal Database Project)",
+            "GenBank Taxonomy Browser",
+            "Bergey Manual Online",
+            "ICTV Database"
+          ],
+          "giai_thich": "Slide nêu cơ sở dữ liệu RDP (Ribosomal Database Project) với hơn 489.840 trình tự SSU rRNA.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 6; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-21",
+          "hoi": "Mẫu dò phát sinh loài được tạo ra như thế nào?",
+          "dap_an": [
+            "Tổng hợp trình tự nhận diện rồi đánh dấu huỳnh quang",
+            "Kháng thể đơn dòng được gắn với enzyme tạo màu",
+            "Toàn bộ bộ gen được cắt bằng enzyme giới hạn",
+            "Protein bề mặt được đánh dấu bằng đồng vị phóng xạ"
+          ],
+          "giai_thich": "Mẫu dò phát sinh loài là các trình tự nhận diện được tổng hợp và đánh dấu huỳnh quang để phát hiện chuyên biệt vi sinh vật.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 7; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-22",
+          "hoi": "Kỹ thuật FISH là sự kết hợp của những yếu tố nào?",
+          "dap_an": [
+            "Mẫu dò phát sinh loài và lai in situ",
+            "Phản ứng PCR và điện di gel agarose",
+            "Kháng thể đơn dòng và kính hiển vi điện tử",
+            "Nuôi tích lũy và đếm khuẩn lạc"
+          ],
+          "giai_thich": "FISH là lai in situ huỳnh quang, kết hợp mẫu dò phát sinh loài đánh dấu huỳnh quang với phương pháp lai phân tử tại chỗ.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 7; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-23",
+          "hoi": "Ưu điểm lớn nhất của việc giải trình tự rRNA trong sinh thái học vi sinh vật là gì?",
+          "dap_an": [
+            "Phân tích được thành phần quần xã mà không cần phân lập, nuôi cấy",
+            "Xác định được chính xác mức độ ác tính của từng chủng",
+            "Cho biết tốc độ tăng trưởng thật của từng loài trong tự nhiên",
+            "Thay thế hoàn toàn việc quan sát bằng kính hiển vi"
+          ],
+          "giai_thich": "Giải trình tự rRNA cho phép phân tích thành phần quần xã mà không cần phân lập và nuôi cấy, điều mà phương pháp truyền thống không làm được.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 7; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-24",
+          "hoi": "Vách tế bào của Archaea có thành phần đặc trưng nào?",
+          "dap_an": [
+            "Glycoprotein, không có peptidoglycan",
+            "Peptidoglycan dày",
+            "Cellulose hoặc chitin",
+            "Lipopolysaccharide và peptidoglycan mỏng"
+          ],
+          "giai_thich": "Archaea có vách glycoprotein, không chứa peptidoglycan; peptidoglycan là của Bacteria, còn cellulose, chitin là của Eukarya.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 8; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-25",
+          "hoi": "Liên kết giữa glycerol và chuỗi kỵ nước trong lipid màng của Archaea là loại nào?",
+          "dap_an": [
+            "Liên kết ether",
+            "Liên kết ester",
+            "Liên kết peptide",
+            "Liên kết glycoside"
+          ],
+          "giai_thich": "Archaea dùng liên kết ether, còn Bacteria và Eukarya dùng liên kết ester.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 8; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-26",
+          "hoi": "Số loại RNA polymerase ở Bacteria, Archaea và Eukarya lần lượt là bao nhiêu?",
+          "dap_an": [
+            "1, 2 và 3",
+            "1, 1 và 2",
+            "2, 3 và 3",
+            "3, 2 và 1"
+          ],
+          "giai_thich": "Bacteria có một loại RNA polymerase (4 polypeptide), Archaea có hai loại (8 đến 10 polypeptide mỗi loại), Eukarya có ba loại (10 đến 12 polypeptide mỗi enzyme).",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 8; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-27",
+          "hoi": "Amino acid đầu tiên trong dịch mã ở Bacteria là gì?",
+          "dap_an": [
+            "Formylmethionine",
+            "Methionine",
+            "Alanine",
+            "Glycine"
+          ],
+          "giai_thich": "Bacteria mở đầu bằng formylmethionine, còn Archaea và Eukarya dùng methionine.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 8; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-28",
+          "hoi": "Về ribosome, nhóm nào sau đây giống nhau?",
+          "dap_an": [
+            "Bacteria và Archaea đều có ribosome 70S",
+            "Archaea và Eukarya đều có ribosome 70S",
+            "Bacteria và Eukarya đều có ribosome 80S",
+            "Cả ba giới đều có ribosome 80S"
+          ],
+          "giai_thich": "Bacteria và Archaea có ribosome 70S, Eukarya có ribosome 80S.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 8; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-29",
+          "hoi": "Thành phần GC được dùng chủ yếu để làm gì trong phân loại học phân tử?",
+          "dap_an": [
+            "Chứng minh hai chủng không có liên hệ với nhau",
+            "Khẳng định hai chủng cùng một loài",
+            "Xác định tên loài chính xác đến mức dưới loài",
+            "Đo tốc độ tiến hóa của một chủng"
+          ],
+          "giai_thich": "Thành phần GC khác nhau cho thấy hai vi sinh vật không liên hệ; GC giống nhau chưa đủ để kết luận có liên hệ.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 9; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-30",
+          "hoi": "Hai chủng lai DNA-DNA đạt 75% so với chủng chuẩn được xếp vào quan hệ nào?",
+          "dap_an": [
+            "Cùng loài nhưng khác chủng",
+            "Cùng giống nhưng khác loài",
+            "Khác giống",
+            "Cùng chủng, chỉ khác dòng"
+          ],
+          "giai_thich": "Trên 70% lai là cùng loài khác chủng; trên 20% là cùng giống; dưới 10% là khác giống.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 9; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-31",
+          "hoi": "Hai vi khuẩn có phần trăm lai DNA-DNA là 8% thì kết luận gì?",
+          "dap_an": [
+            "Hai chủng khác giống",
+            "Hai chủng cùng loài",
+            "Hai chủng cùng giống khác loài",
+            "Không thể kết luận gì"
+          ],
+          "giai_thich": "Dưới 10% lai nghĩa là hai chủng khác giống nhau.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 9; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-32",
+          "hoi": "Kỹ thuật FAME dựa trên phân tích thành phần nào và bằng thiết bị gì?",
+          "dap_an": [
+            "Lipid và acid béo dạng methyl ester, phân tích bằng sắc ký khí",
+            "Protein bề mặt, phân tích bằng điện di hai chiều",
+            "DNA bộ gen, phân tích bằng điện di gel agarose",
+            "Polysaccharide vách, phân tích bằng kính hiển vi điện tử"
+          ],
+          "giai_thich": "FAME (fatty acid methyl ester) tách chiết lipid và acid béo, tạo dẫn xuất methyl ester rồi phân tích bằng sắc ký khí GC.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 9; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-33",
+          "hoi": "Ribotyping (vân tay RNA) là sự kết hợp của hai kỹ thuật nào?",
+          "dap_an": [
+            "Cắt giới hạn và lai mẫu dò phát sinh loài",
+            "PCR và giải trình tự Sanger",
+            "Nuôi tích lũy và đếm khuẩn lạc",
+            "Nhuộm Gram và soi kính hiển vi huỳnh quang"
+          ],
+          "giai_thich": "Vân tay RNA kết hợp cắt giới hạn với lai bằng mẫu dò phát sinh loài.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 9; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-34",
+          "hoi": "Chủng điển hình (type strain) trong bộ sưu tập giống có vai trò gì?",
+          "dap_an": [
+            "Làm chủng chuẩn mang các đặc điểm của loài",
+            "Làm đối chứng âm trong nuôi cấy",
+            "Là chủng đã bị nhược độc để sản xuất vắc xin",
+            "Là chủng có tốc độ tăng trưởng nhanh nhất"
+          ],
+          "giai_thich": "Các bộ sưu tập giống lưu chủng điển hình để làm chủng chuẩn có các đặc điểm của loài.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 10; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-35",
+          "hoi": "Trong các bậc phân loại nêu ở slide, đơn vị nào nhỏ nhất?",
+          "dap_an": [
+            "Dòng (clone)",
+            "Chủng (strain)",
+            "Loài (species)",
+            "Giống (genus)"
+          ],
+          "giai_thich": "Dòng là các tế bào của cùng một quần thể, nhỏ hơn chủng; chủng là các tế bào khá đồng nhất về mặt di truyền.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 10; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-36",
+          "hoi": "Khóa phân loại Bergey sắp xếp vi khuẩn chủ yếu dựa trên cơ sở nào?",
+          "dap_an": [
+            "Các đặc tính kiểu hình của vi khuẩn",
+            "Trình tự toàn bộ bộ gen của từng loài",
+            "Phần trăm lai DNA-DNA với chủng chuẩn",
+            "Thành phần lipid màng và liên kết ether"
+          ],
+          "giai_thich": "Khóa Bergey thuộc phân loại truyền thống, sắp xếp theo các đặc tính kiểu hình như nhuộm Gram, hình thái, nội bào tử, phản ứng sinh hóa, miễn dịch.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 10; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-37",
+          "hoi": "Giới Bacteria theo slide gồm bao nhiêu nhánh tiến hóa tạo thành bao nhiêu ngành?",
+          "dap_an": [
+            "14 nhánh tạo thành 14 ngành",
+            "5 nhánh tạo thành 5 ngành",
+            "3 nhánh tạo thành 3 ngành",
+            "20 nhánh tạo thành 20 ngành"
+          ],
+          "giai_thich": "Slide nêu giới Vi khuẩn gồm 14 nhánh tiến hóa hình thành 14 ngành.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 11; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-38",
+          "hoi": "Nhóm vi khuẩn nào sau đây thuộc ngành Proteobacteria?",
+          "dap_an": [
+            "Vi khuẩn đường ruột như Escherichia, Salmonella",
+            "Vi khuẩn lam như Nostoc, Oscillatoria",
+            "Xoắn khuẩn như Treponema, Leptospira",
+            "Vi khuẩn Gram dương GC cao như Streptomyces"
+          ],
+          "giai_thich": "Proteobacteria gồm vi khuẩn tía, nitrate hóa, Pseudomonas, vi khuẩn đường ruột, Vibrio, Rickettsia, khử sulfate và nhiều nhóm khác.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 11; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-39",
+          "hoi": "Trong ngành vi khuẩn Gram dương, nhóm nào thuộc phân nhóm GC cao?",
+          "dap_an": [
+            "Corynebacterium, Mycobacterium, Streptomyces",
+            "Staphylococcus, Streptococcus, Lactobacillus",
+            "Bacillus, Clostridium, Sporosarcina",
+            "Mycoplasma, Spiroplasma"
+          ],
+          "giai_thich": "Nhóm GC cao gồm đơn bào như Corynebacterium, Arthrobacter, Mycobacterium và dạng sợi như Streptomyces, Actinomyces.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 11; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-40",
+          "hoi": "Mycoplasma được xếp vào nhóm nào trong ngành vi khuẩn Gram dương?",
+          "dap_an": [
+            "Nhóm GC thấp, không có vách",
+            "Nhóm GC thấp, tạo bào tử",
+            "Nhóm GC cao, dạng sợi",
+            "Nhóm GC cao, đơn bào"
+          ],
+          "giai_thich": "Mycoplasma và Spiroplasma thuộc nhóm GC thấp, không vách tế bào.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 11; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-41",
+          "hoi": "Ba ngành của giới Archaea theo slide là gì?",
+          "dap_an": [
+            "Euryarchaeota, Crenarchaeota, Korarchaeota",
+            "Euryarchaeota, Proteobacteria, Crenarchaeota",
+            "Crenarchaeota, Cyanobacteria, Korarchaeota",
+            "Thermotoga, Aquifex, Euryarchaeota"
+          ],
+          "giai_thich": "Giới Archaea gồm ba ngành Euryarchaeota, Crenarchaeota và Korarchaeota.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 12; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-42",
+          "hoi": "Archaea sinh methane và Archaea ưa mặn cực đoan thuộc ngành nào?",
+          "dap_an": [
+            "Euryarchaeota",
+            "Crenarchaeota",
+            "Korarchaeota",
+            "Proteobacteria"
+          ],
+          "giai_thich": "Euryarchaeota gồm nhóm ưa mặn cực đoan (Halobacterium), sinh methane (Methanobacterium), Thermoplasma và nhóm ưa nhiệt cực đoan.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 12; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-43",
+          "hoi": "Sulfolobus và Pyrodictium được xếp vào ngành nào?",
+          "dap_an": [
+            "Crenarchaeota",
+            "Euryarchaeota",
+            "Korarchaeota",
+            "Deinococci"
+          ],
+          "giai_thich": "Crenarchaeota gồm Archaea ưa nhiệt ở vùng núi lửa trên cạn (Sulfolobus, Thermoproteus) và dưới đại dương (Pyrodictium, Pyrolobus).",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 12; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-44",
+          "hoi": "Trong nhóm Protozoa, chi Plasmodium thuộc nhóm nào?",
+          "dap_an": [
+            "Apicomplexa",
+            "Ciliophora",
+            "Sarcodina",
+            "Mastigophora"
+          ],
+          "giai_thich": "Theo slide, Apicomplexa gồm Plasmodium; Ciliophora có Paramecium, Sarcodina có Amoeba, Mastigophora có Trypanosoma.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 13; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-45",
+          "hoi": "Saccharomyces thuộc nhóm nấm nào?",
+          "dap_an": [
+            "Ascomycetes",
+            "Basidiomycetes",
+            "Zygomycetes",
+            "Deuteromycetes"
+          ],
+          "giai_thich": "Saccharomyces thuộc Ascomycetes; Agaricus thuộc Basidiomycetes; Mucor, Rhizopus thuộc Zygomycetes; Penicillium, Aspergillus, Candida thuộc Deuteromycetes.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 13; slide Ch 5-Mod"
+        },
+        {
+          "id": "c5-46",
+          "hoi": "Dictyostelium và Physarum được xếp vào nhóm nào?",
+          "dap_an": [
+            "Mốc nhày (slime molds)",
+            "Tảo (algae)",
+            "Protozoa",
+            "Nấm sợi Ascomycetes"
+          ],
+          "giai_thich": "Slide xếp Dictyostelium và Physarum vào nhóm mốc nhày.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 13; slide Ch 5-Mod"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "nhom": "Bài giảng",
+      "ten": "Chương 6 - Sinh thái học vi sinh vật",
+      "cau": [
+        {
+          "id": "c6-01",
+          "hoi": "Sinh thái học vi sinh vật nghiên cứu vấn đề nào sau đây?",
+          "dap_an": [
+            "Cách quần thể tụ thành quần xã và tương tác với môi trường",
+            "Cách phân loại vi sinh vật theo trình tự rRNA 16S",
+            "Cơ chế gây bệnh của vi sinh vật trên người",
+            "Cách tổng hợp protein tái tổ hợp trong vi khuẩn"
+          ],
+          "giai_thich": "Sinh thái học vi sinh vật nghiên cứu vi sinh vật về khía cạnh sinh thái: quần thể tụ thành quần xã và tương tác giữa quần xã với nhau, với môi trường.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-02",
+          "hoi": "Hai mục tiêu chính của sinh thái học vi sinh vật là gì?",
+          "dap_an": [
+            "Nghiên cứu đa dạng và hoạt tính của vi sinh vật",
+            "Nghiên cứu độc lực và khả năng kháng kháng sinh",
+            "Nghiên cứu cấu trúc vách và màng tế bào",
+            "Nghiên cứu cơ chế sao chép và phiên mã"
+          ],
+          "giai_thich": "Hai mục tiêu là xác định đa dạng sinh học (chủng loại, số lượng, tương tác) và đo hoạt tính vi sinh vật trong tự nhiên.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-03",
+          "hoi": "Habitat khác niche ở điểm nào?",
+          "dap_an": [
+            "Habitat là môi trường sống chung, niche là vi môi trường tối ưu",
+            "Habitat là vi môi trường, còn niche là toàn bộ hệ sinh thái",
+            "Habitat chỉ dùng cho vi khuẩn, niche chỉ dùng cho nấm",
+            "Habitat là nơi vi sinh vật bị ức chế, niche là nơi chúng chết"
+          ],
+          "giai_thich": "Habitat là môi trường sống nơi các quần thể, quần dưỡng hình thành quần xã; niche là vi môi trường tối ưu cho sự tăng trưởng.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 2; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-04",
+          "hoi": "Vì sao tính không đồng nhất của vi môi trường lại quan trọng?",
+          "dap_an": [
+            "Vì nó quyết định tính đa dạng của vi sinh vật",
+            "Vì nó làm giảm tốc độ tăng trưởng xuống bằng không",
+            "Vì nó ngăn mọi vi sinh vật bám lên bề mặt",
+            "Vì nó làm các quần thể hợp nhất thành một loài"
+          ],
+          "giai_thich": "Trong một không gian hẹp tồn tại nhiều vi môi trường khác nhau; tính không đồng nhất này quyết định tính đa dạng của vi sinh vật.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 2; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-05",
+          "hoi": "Bề mặt giá thể có vai trò gì với vi sinh vật trong tự nhiên?",
+          "dap_an": [
+            "Cung cấp dinh dưỡng, che chở và làm giá đỡ",
+            "Cung cấp năng lượng ánh sáng cho quang hợp",
+            "Làm giảm nồng độ chất dinh dưỡng tại chỗ",
+            "Ngăn cản sự hình thành màng sinh khối"
+          ],
+          "giai_thich": "Bề mặt cung cấp chất dinh dưỡng, bảo vệ khỏi kẻ thù và thay đổi hóa lý, giữ vi sinh vật khỏi bị rửa trôi.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-06",
+          "hoi": "Vì sao vi sinh vật thường tập trung thành biofilm trên bề mặt giá thể?",
+          "dap_an": [
+            "Vì nồng độ chất dinh dưỡng ở bề mặt cao hơn",
+            "Vì bề mặt luôn có nhiều oxy hơn trong dung dịch",
+            "Vì bề mặt ngăn cản hoàn toàn các loài cạnh tranh",
+            "Vì nhiệt độ bề mặt luôn tối ưu cho tăng trưởng"
+          ],
+          "giai_thich": "Chất dinh dưỡng giới hạn ở bề mặt có nồng độ cao hơn, nên vi sinh vật hiện diện trên bề mặt tạo thành màng sinh khối.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-07",
+          "hoi": "Các chất dự trữ như PHA, PHB, polyphosphate được vi sinh vật dùng khi nào?",
+          "dap_an": [
+            "Khi tài nguyên của môi trường cạn kiệt",
+            "Khi nồng độ dinh dưỡng đang rất cao",
+            "Khi vừa bắt đầu pha hàm mũ",
+            "Khi nhiệt độ môi trường giảm dưới 0 độ C"
+          ],
+          "giai_thich": "Chất dinh dưỡng trong tự nhiên được cung cấp theo xung; các chất dự trữ trong tế bào được dùng khi nguồn tài nguyên cạn kiệt.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-08",
+          "hoi": "Đặc điểm tăng trưởng của vi sinh vật trong tự nhiên so với nuôi cấy thuần là gì?",
+          "dap_an": [
+            "Pha hàm mũ thường ngắn và tốc độ nhỏ hơn rất nhiều",
+            "Pha hàm mũ kéo dài và tốc độ cao hơn",
+            "Tốc độ tăng trưởng bằng nhau nhưng mật độ cao hơn",
+            "Không có pha tiềm tàng và pha ổn định"
+          ],
+          "giai_thich": "Trong tự nhiên pha hàm mũ thường ngắn, tốc độ nhỏ hơn rất nhiều so với nuôi cấy thuần do dinh dưỡng thấp, phân bố không đều và bị cạnh tranh.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-09",
+          "hoi": "Tập hợp các quần thể khác loài có chung đặc tính về nguồn dinh dưỡng và yếu tố hóa lý được gọi là gì?",
+          "dap_an": [
+            "Quần dưỡng (guild)",
+            "Quần thể (population)",
+            "Quần xã (community)",
+            "Hệ sinh thái (ecosystem)"
+          ],
+          "giai_thich": "Quần dưỡng là tập hợp các quần thể khác loài có đặc tính chung về nguồn dinh dưỡng và yếu tố hóa lý trong một vi môi trường.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-10",
+          "hoi": "Quần xã vi sinh vật được định nghĩa thế nào?",
+          "dap_an": [
+            "Tập hợp nhiều quần dưỡng có sinh lý bổ trợ nhau",
+            "Tập hợp các tế bào cùng loài trong một vi môi trường",
+            "Tập hợp nhiều hệ sinh thái liên hệ nhau về năng lượng",
+            "Tập hợp các tế bào có cùng tốc độ tăng trưởng"
+          ],
+          "giai_thich": "Quần xã là tập hợp nhiều quần dưỡng trong cùng điều kiện môi trường, tiến hành các quá trình sinh lý bổ trợ nhau để cùng tăng trưởng.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-11",
+          "hoi": "Mục đích của nuôi tích lũy (enrichment culture) là gì?",
+          "dap_an": [
+            "Làm tăng tỷ lệ tương đối của vi sinh vật mục tiêu",
+            "Đếm chính xác tổng số tế bào trong mẫu",
+            "Xác định trình tự rRNA của toàn bộ quần xã",
+            "Đo hoạt tính enzyme ngay tại hiện trường"
+          ],
+          "giai_thich": "Nuôi tích lũy dùng môi trường chọn lọc và điều kiện tối ưu để làm tăng tỷ lệ tương đối của vi sinh vật mục tiêu.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-12",
+          "hoi": "Nhược điểm chính của nuôi tích lũy trong phân tích tính đa dạng là gì?",
+          "dap_an": [
+            "Quần thể thu được chưa chắc chiếm ưu thế trong mẫu",
+            "Không thể phân lập được chủng thuần sau đó",
+            "Luôn làm chết các vi sinh vật kỵ khí",
+            "Đòi hỏi thiết bị giải trình tự rất đắt tiền"
+          ],
+          "giai_thich": "Nuôi tích lũy trong hệ kín chỉ thu được quần thể tăng trưởng nhanh, nên quần thể thu được chưa chắc chiếm ưu thế trong mẫu tự nhiên.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 6; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-13",
+          "hoi": "Cột Winogradsky được dùng để làm gì?",
+          "dap_an": [
+            "Nuôi tích lũy nhiều quần dưỡng từ bùn ao hồ",
+            "Đếm số khuẩn lạc trên môi trường chọn lọc",
+            "Đo nồng độ oxy trong vi môi trường",
+            "Tách tế bào mục tiêu bằng chùm laser"
+          ],
+          "giai_thich": "Cột Winogradsky dùng bùn, nước ao hồ có bổ sung chất hữu cơ quan tâm, thu được nhiều quần thể đa dạng của nhiều quần dưỡng.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-14",
+          "hoi": "Hệ ổn hóa (chemostat) trong nghiên cứu sinh thái học được dùng để làm gì?",
+          "dap_an": [
+            "Phân lập quần thể biến dưỡng độc chất",
+            "Khử trùng mẫu trước khi phân lập",
+            "Định lượng tế bào sống bằng nhuộm huỳnh quang",
+            "Giải trình tự SSU rRNA của quần xã"
+          ],
+          "giai_thich": "Hệ ổn hóa nuôi cấy liên tục trong môi trường lỏng chứa nguồn carbon quan tâm, giúp làm giàu và phân lập quần thể biến dưỡng độc chất.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-15",
+          "hoi": "Phương pháp pha loãng trong ống thạch mềm được dùng để phân lập nhóm vi sinh vật nào?",
+          "dap_an": [
+            "Các chủng kỵ khí",
+            "Các chủng hiếu khí bắt buộc",
+            "Các chủng ưa nhiệt cực đoan",
+            "Các chủng quang dưỡng"
+          ],
+          "giai_thich": "Pha loãng trong ống thạch mềm (agar shake tube) dùng phân lập chủng kỵ khí; hộp ria dùng cho hiếu khí hoặc kỵ khí không nghiêm ngặt.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-16",
+          "hoi": "Ngoài phân lập, các phương pháp pha loãng còn có thể dùng để làm gì?",
+          "dap_an": [
+            "Xác định quần thể chiếm ưu thế trong mẫu",
+            "Xác định trình tự gen nitrogenase",
+            "Đo nồng độ H2S trong vi môi trường",
+            "Phân biệt tế bào sống và chết"
+          ],
+          "giai_thich": "Các phương pháp pha loãng có thể dùng để xác định quần thể chiếm ưu thế trong mẫu tự nhiên.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 7; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-17",
+          "hoi": "Cách nào sau đây được dùng để kiểm tra một chủng đã thuần hay chưa?",
+          "dap_an": [
+            "Soi kính và xem đặc điểm khuẩn lạc",
+            "Đo nồng độ ATP tổng của mẫu",
+            "Đếm số bản sao plasmid trong tế bào",
+            "Xác định LD50 trên chuột"
+          ],
+          "giai_thich": "Kiểm tra chủng thuần bằng quan sát hiển vi, quan sát đặc điểm khuẩn lạc trên đĩa hay ống lắc và kiểm tra phát triển trên các môi trường khác.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-18",
+          "hoi": "Kỹ thuật FISH dùng loại mẫu dò nào?",
+          "dap_an": [
+            "Mẫu dò đánh dấu huỳnh quang",
+            "Kháng thể đơn dòng gắn enzyme peroxidase",
+            "Mẫu dò protein đánh dấu phóng xạ",
+            "Mồi PCR gắn biotin"
+          ],
+          "giai_thich": "FISH dùng mẫu dò nucleic acid đánh dấu huỳnh quang: mẫu dò phát sinh loài ở các mức phân loại khác nhau, hoặc mẫu dò chuyên biệt một gen mục tiêu.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-19",
+          "hoi": "Kết hợp FISH với kính hiển vi laser đồng tiêu (confocal) cho phép làm gì?",
+          "dap_an": [
+            "Quan sát thành phần và tương tác trong mẫu tự nhiên",
+            "Đo chính xác tổng ATP của quần xã",
+            "Phân lập vi sinh vật bằng chùm laser hồng ngoại",
+            "Xác định tỷ số đồng vị bền trong đá cổ"
+          ],
+          "giai_thich": "Kết hợp FISH với confocal laser microscope cho phép quan sát và đặc trưng hóa thành phần cũng như sự tương tác của các nhóm vi sinh vật.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-20",
+          "hoi": "Ưu điểm của FISH với các vi sinh vật chưa nuôi cấy được là gì?",
+          "dap_an": [
+            "Mô tả hình thái, mật độ và tương tác của chúng",
+            "Xác định được toàn bộ bộ gen của chúng",
+            "Giúp chúng tăng trưởng trong môi trường chọn lọc",
+            "Đo được liều gây chết LD50 của chúng"
+          ],
+          "giai_thich": "Với vi sinh vật chưa nuôi cấy được, FISH cho phép mô tả hình thái, mật độ và tương tác với các sinh vật khác.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-21",
+          "hoi": "Kỹ thuật nhíp quang học (optical tweezer) dùng để làm gì?",
+          "dap_an": [
+            "Tách tế bào đánh dấu huỳnh quang bằng chùm laser",
+            "Đo hoạt tính enzyme trong vi môi trường",
+            "Đánh dấu nhiễm sắc thể bằng mẫu dò huỳnh quang",
+            "Pha loãng mẫu theo bậc 10 để tính MPN"
+          ],
+          "giai_thich": "Nhíp quang học dùng kính hiển vi đảo có nguồn laser hồng ngoại mạnh và bộ vi thao tác để tách tế bào mục tiêu đã đánh dấu huỳnh quang.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-22",
+          "hoi": "Nhíp quang học đặc biệt hữu ích để phân lập nhóm vi sinh vật nào?",
+          "dap_an": [
+            "Chủng tăng trưởng chậm và nhóm thiểu số",
+            "Chủng tăng trưởng nhanh và chiếm ưu thế",
+            "Vi sinh vật ưa nhiệt cực đoan",
+            "Vi sinh vật có khả năng tạo bào tử"
+          ],
+          "giai_thich": "Ứng dụng của nhíp quang học là phân lập các chủng tăng trưởng chậm và các vi sinh vật thiểu số trong quần xã.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-23",
+          "hoi": "Kỹ thuật nhuộm nhiễm sắc thể (chromosome painting) dùng để làm gì?",
+          "dap_an": [
+            "Định lượng nhóm mang một gen nhất định",
+            "Phân biệt tế bào sống và tế bào chết",
+            "Đo tốc độ tiêu thụ oxy của quần xã",
+            "Xác định pH của vi môi trường"
+          ],
+          "giai_thich": "Nhuộm NST cắt gen hay bộ gen thành mẫu dò 50 đến 200 bp đánh dấu huỳnh quang để tìm sự hiện diện và định lượng một nhóm sinh lý, ví dụ nhóm mang gen nitrogenase.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 8; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-24",
+          "hoi": "Trong quy trình xác định thành phần quần xã bằng SSU rRNA, bước đầu tiên là gì?",
+          "dap_an": [
+            "Thu nhận DNA tổng từ mẫu",
+            "Lập cây phát sinh loài",
+            "Giải trình tự SSU rRNA",
+            "Tuyển chọn dòng bằng lai in situ"
+          ],
+          "giai_thich": "Quy trình bắt đầu bằng thu nhận DNA tổng, sau đó PCR bằng mồi chuyên biệt, lập ngân hàng dòng, tuyển chọn, giải trình tự rồi lập cây phát sinh loài.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-25",
+          "hoi": "Trong phương pháp MPN, sau khi lập các dãy ống pha loãng và đọc kết quả thì bước tiếp theo là gì?",
+          "dap_an": [
+            "Tra bảng MPN",
+            "Đếm số khuẩn lạc trên đĩa",
+            "Nhuộm DAPI và soi kính huỳnh quang",
+            "Đo độ đục bằng máy quang phổ"
+          ],
+          "giai_thich": "MPN pha loãng bậc 10 với 3 hoặc 5 ống lặp lại, định tính sự hiện diện dựa trên tín hiệu dễ quan sát, rồi tra bảng MPN.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 9; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-26",
+          "hoi": "Nhược điểm của việc định lượng tổng tế bào bằng acridine orange hoặc DAPI là gì?",
+          "dap_an": [
+            "Không phân biệt tế bào sống và chết",
+            "Chỉ áp dụng được cho vi khuẩn Gram dương",
+            "Đòi hỏi phải nuôi cấy mẫu trước",
+            "Chỉ phát hiện được tế bào có tiên mao"
+          ],
+          "giai_thich": "Acridine orange và DAPI nhuộm nucleic acid để đếm tổng tế bào nhưng không phân biệt sống và chết.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 9; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-27",
+          "hoi": "Trong định lượng phân biệt sống và chết bằng nhuộm huỳnh quang, chất nào nhuộm tế bào chết?",
+          "dap_an": [
+            "Propidium iodide",
+            "DAPI",
+            "Acridine orange",
+            "Crystal violet"
+          ],
+          "giai_thich": "Tổng tế bào được nhuộm bằng phẩm phát huỳnh quang, còn tế bào chết được nhuộm bằng propidium iodide.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 9; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-28",
+          "hoi": "Ưu điểm của định lượng bằng kháng thể phát huỳnh quang là gì?",
+          "dap_an": [
+            "Phát hiện mục tiêu với tính chuyên biệt cao",
+            "Cho biết tốc độ tăng trưởng của quần thể",
+            "Không cần kính hiển vi huỳnh quang",
+            "Phân biệt được mọi loài trong quần xã cùng lúc"
+          ],
+          "giai_thich": "Định lượng bằng kháng thể đánh dấu huỳnh quang phát hiện vi sinh vật mục tiêu với tính chuyên biệt cao.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 9; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-29",
+          "hoi": "Các phương pháp đo hoạt tính truyền thống thường là ex situ, nghĩa là gì?",
+          "dap_an": [
+            "Thu mẫu rồi xác định hoạt tính trong phòng thí nghiệm",
+            "Hoạt tính được đo ngay trong vi môi trường tự nhiên",
+            "Hoạt tính được tính bằng mô hình máy tính",
+            "Hoạt tính chỉ đo trên chủng thuần đã định danh"
+          ],
+          "giai_thich": "Phương pháp ex situ là thu mẫu, bảo quản và xác định hoạt tính tại phòng thí nghiệm, khác với in situ đo ngay trong môi trường.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 10; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-30",
+          "hoi": "Khi dùng đồng vị phóng xạ đo hoạt tính in situ, đối chứng tế bào chết dùng để làm gì?",
+          "dap_an": [
+            "Loại bỏ hoạt tính phi sinh vật",
+            "Tăng độ nhạy của phép đo lên gấp đôi",
+            "Xác định tổng số tế bào trong mẫu",
+            "Đo nồng độ oxy hòa tan"
+          ],
+          "giai_thich": "Đối chứng tế bào chết (killed cell control) dùng để loại bỏ hoạt tính do phản ứng phi sinh vật gây ra.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 10; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-31",
+          "hoi": "Vi điện cực được dùng trong sinh thái học vi sinh vật để làm gì?",
+          "dap_an": [
+            "Theo dõi biến đổi hóa học trong vi môi trường",
+            "Tách tế bào mục tiêu ra khỏi quần xã",
+            "Khuếch đại gen mục tiêu từ mẫu tự nhiên",
+            "Đo tổng sinh khối khô của quần thể"
+          ],
+          "giai_thich": "Vi điện cực pH, oxygen, N2O, CO2, H2, H2S di chuyển theo các bước nhỏ nhờ micromanipulator để theo dõi biến đổi hóa học trong vi môi trường.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 10; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-32",
+          "hoi": "Kỹ thuật ISRT cho phép xác định điều gì?",
+          "dap_an": [
+            "Vi sinh vật nào đang biểu hiện gen",
+            "Tổng số tế bào sống và chết trong mẫu",
+            "Tỷ số đồng vị bền của carbon trong đá cổ",
+            "Nồng độ oxy hòa tan trong nước"
+          ],
+          "giai_thich": "ISRT lai in situ mRNA bằng primer chuyên biệt, phiên mã ngược tạo cDNA, khuếch đại và lai mẫu dò huỳnh quang, cho biết vi sinh vật nào đang biểu hiện gen.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 10; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-33",
+          "hoi": "Hiệu ứng phân đoạn đồng vị (isotope fractionation) là gì?",
+          "dap_an": [
+            "Phản ứng sinh hóa ưu tiên dùng đồng vị nhẹ",
+            "Đồng vị nặng bị phân rã nhanh hơn đồng vị nhẹ",
+            "Đồng vị bền bị chuyển thành đồng vị phóng xạ trong tế bào",
+            "Tế bào tích lũy đồng vị nặng trong sản phẩm"
+          ],
+          "giai_thich": "Phản ứng sinh hóa ưa dùng đồng vị nhẹ, làm giảm tỷ lệ tương đối của đồng vị nặng trong sản phẩm.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 10; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-34",
+          "hoi": "Các đồng vị bền thường dùng trong sinh thái học vi sinh vật là gì?",
+          "dap_an": [
+            "13C, 34S và 18O",
+            "14C, 32P và 35S",
+            "3H, 125I và 131I",
+            "15N, 60Co và 137Cs"
+          ],
+          "giai_thich": "Slide nêu các đồng vị bền dùng trong nghiên cứu sinh thái học vi sinh vật là 13C, 34S và 18O.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 10; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-35",
+          "hoi": "Yếu tố nào ảnh hưởng mạnh nhất đến lượng oxy trong đất và qua đó đến hoạt tính vi sinh vật?",
+          "dap_an": [
+            "Độ ẩm",
+            "Độ mặn",
+            "Cường độ ánh sáng",
+            "Áp suất khí quyển"
+          ],
+          "giai_thich": "Độ ẩm ảnh hưởng mạnh: đất ráo nước có nồng độ oxy khuếch tán cao, đất nhiều nước thường thành môi trường kỵ khí.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 11; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-36",
+          "hoi": "Chất dinh dưỡng giới hạn trong môi trường đất thường là chất nào?",
+          "dap_an": [
+            "Các chất vô cơ, đặc biệt là P và N",
+            "Các chất hữu cơ chứa carbon",
+            "Các ion kim loại nặng",
+            "Oxy phân tử hòa tan"
+          ],
+          "giai_thich": "Chất dinh dưỡng giới hạn trong đất thường là chất vô cơ, đặc biệt là P và N; chất hữu cơ tập trung ở bề mặt hạt đất và quanh rễ.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 11; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-37",
+          "hoi": "Ở mẫu đất độ sâu 1.500 m, chất cho và chất nhận điện tử của vi khuẩn kỵ khí là gì?",
+          "dap_an": [
+            "Chất cho là H2, chất nhận là CO2 và SO4 2-",
+            "Chất cho là O2, chất nhận là NO3-",
+            "Chất cho là CH4, chất nhận là H2O",
+            "Chất cho là Fe3+, chất nhận là H2S"
+          ],
+          "giai_thich": "Ở tầng sâu, chất cho điện tử là H2 (từ phản ứng giữa H2O và FeO), chất nhận là CO2 và sulfate.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 11; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-38",
+          "hoi": "BOD trong môi trường nước biểu thị điều gì?",
+          "dap_an": [
+            "Lượng chất hữu cơ tan",
+            "Tổng số tế bào vi sinh vật sống",
+            "Nồng độ nitrate và phosphate",
+            "Độ mặn của nước"
+          ],
+          "giai_thich": "BOD (biochemical oxygen demand) biểu thị lượng chất hữu cơ tan; nồng độ oxy tan tỷ lệ nghịch với nồng độ chất hữu cơ tan.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 12; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-39",
+          "hoi": "Hiện tượng nở hoa của tảo trong ao hồ chủ yếu do yếu tố nào?",
+          "dap_an": [
+            "NO3- và PO4 3- tăng cao",
+            "Nhiệt độ nước giảm đột ngột",
+            "Nồng độ H2S tăng cao",
+            "Áp suất thủy tĩnh tăng"
+          ],
+          "giai_thich": "Các chất vô cơ như NO3-, PO4 3- làm tảo phát triển bùng nổ, ảnh hưởng đến oxy hòa tan.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 12; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-40",
+          "hoi": "Vi sinh vật ưa áp (barophilic) có đặc điểm nào?",
+          "dap_an": [
+            "Tăng trưởng tối ưu ở khoảng 400 atm",
+            "Chỉ tăng trưởng được ở áp suất 1 atm",
+            "Tăng trưởng tối ưu ở 700 đến 800 atm",
+            "Chết ngay khi áp suất vượt 100 atm"
+          ],
+          "giai_thich": "Ưa áp tăng trưởng tối ưu ở 400 atm; chịu áp sống được từ áp suất thường đến 300 atm; ưa áp cực đoan tối ưu ở 700 đến 800 atm.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 12; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-41",
+          "hoi": "Áp suất cao ảnh hưởng thế nào đến enzyme và màng của vi sinh vật biển sâu?",
+          "dap_an": [
+            "Giảm hoạt tính enzyme, tăng acid béo không bão hòa",
+            "Tăng ái lực của enzyme với cơ chất và làm màng cứng lại",
+            "Không ảnh hưởng đến enzyme, chỉ ảnh hưởng đến DNA",
+            "Làm mất hoàn toàn các protein màng"
+          ],
+          "giai_thich": "Áp suất cao làm giảm hoạt tính enzyme do giảm ái lực với cơ chất, làm tăng acid béo không bão hòa và cảm ứng tổng hợp porin OmpH.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 12; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-42",
+          "hoi": "Ở khe thủy nhiệt, sinh vật sản xuất sơ cấp là nhóm nào?",
+          "dap_an": [
+            "Vi khuẩn hóa năng vô cơ",
+            "Tảo lam quang hợp sinh oxy",
+            "Vi khuẩn tía quang hợp không sinh oxy",
+            "Nấm sợi phân hủy chất hữu cơ"
+          ],
+          "giai_thich": "Ở khe thủy nhiệt không có ánh sáng, sinh vật sản xuất là vi khuẩn hóa năng vô cơ có khả năng cố định CO2.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 12; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-43",
+          "hoi": "Trong cộng sinh giữa vi khuẩn Thiovulum và trùn Pogonophora, vai trò của mỗi bên là gì?",
+          "dap_an": [
+            "Trùn thu O2 và khoáng, vi khuẩn cấp dưỡng chất",
+            "Trùn cung cấp chất hữu cơ, vi khuẩn cung cấp O2",
+            "Vi khuẩn ký sinh và gây hại cho trùn",
+            "Cả hai cùng cạnh tranh nguồn H2S"
+          ],
+          "giai_thich": "Trùn khổng lồ Pogonophora thu thập và cung cấp O2, khoáng chất cho vi khuẩn trong dưỡng thể, vi khuẩn cung cấp dưỡng chất cho trùn.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 12; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-44",
+          "hoi": "Trong chu trình carbon, bước chuyển hóa quan trọng nhất là gì?",
+          "dap_an": [
+            "Cố định CO2 bởi vi sinh vật quang năng",
+            "Phân hủy kỵ khí chất hữu cơ thành CH4",
+            "Oxy hóa CH4 thành CO2",
+            "Hô hấp hiếu khí của sinh vật dị dưỡng"
+          ],
+          "giai_thich": "Cố định CO2 là bước quan trọng nhất vì tạo chất hữu cơ mới và luân chuyển C từ khí quyển sang sinh khối.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 13; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-45",
+          "hoi": "Trình tự các bước phân hủy kỵ khí chất hữu cơ là gì?",
+          "dap_an": [
+            "Thủy phân, lên men sơ cấp, cộng dưỡng, tạo CH4",
+            "Lên men sơ cấp, thủy phân, tạo CH4, cộng dưỡng",
+            "Tạo CH4, thủy phân, lên men, cộng dưỡng",
+            "Cộng dưỡng, tạo CH4, thủy phân, lên men"
+          ],
+          "giai_thich": "Phân hủy kỵ khí gồm thủy phân đại phân tử thành đơn phân, lên men sơ cấp tạo H2, CO2, cồn, acid béo, chuyển hóa cộng dưỡng rồi tạo CH4.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 13; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-46",
+          "hoi": "Trong môi trường kỵ khí có sulfate, nhóm nào chiếm ưu thế trong cạnh tranh tiêu thụ H2?",
+          "dap_an": [
+            "Vi khuẩn khử sulfate",
+            "Vi khuẩn sinh methane",
+            "Vi khuẩn sinh acetate đồng hình",
+            "Vi khuẩn quang hợp không sinh oxy"
+          ],
+          "giai_thich": "Trong môi trường có sulfate, vi khuẩn khử sulfate chiếm ưu thế; không có sulfate thì methanogen hoặc homoacetogen cạnh tranh nhau.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 13; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-47",
+          "hoi": "Theo slide, methanogen và homoacetogen chiếm ưu thế ở môi trường nào?",
+          "dap_an": [
+            "Methanogen ở dạ dày động vật nhai lại, homoacetogen ở ruột mối",
+            "Methanogen ở ruột mối, homoacetogen ở dạ dày động vật nhai lại",
+            "Cả hai đều chiếm ưu thế trong trầm tích biển có sulfate",
+            "Cả hai chỉ chiếm ưu thế trong đất ráo nước"
+          ],
+          "giai_thich": "Trong môi trường không có sulfate, methanogen chiếm ưu thế ở dạ dày động vật nhai lại, còn homoacetogen chiếm ưu thế ở ruột mối.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 13; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-48",
+          "hoi": "Quá trình nitrate hóa là gì?",
+          "dap_an": [
+            "NH3 bị oxy hóa thành NO2- rồi NO3-",
+            "NO3- bị khử thành N2 bởi vi sinh vật kỵ khí",
+            "N2 được chuyển thành NH3 bởi nitrogenase",
+            "N hữu cơ bị phân hủy thành NH3"
+          ],
+          "giai_thich": "Nitrate hóa là oxy hóa NH3 thành NO2- rồi NO3-; khử NO3- thành N2 là phản nitrate hóa.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 14; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-49",
+          "hoi": "Vì sao NO3- dễ gây thất thoát đạm trong đất hơn NH4+?",
+          "dap_an": [
+            "Vì NO3- tan tốt nên dễ bị rửa trôi",
+            "Vì NO3- bay hơi nhanh ở nhiệt độ thường",
+            "Vì NO3- bị cây trồng từ chối hấp thu",
+            "Vì NH4+ bị phân hủy ngay thành N2"
+          ],
+          "giai_thich": "NO3- tan tốt trong nước nên dễ bị rửa trôi; NH4+ tồn tại bền trong điều kiện kỵ khí và hấp phụ mạnh bởi hạt đất, ít tan.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 14; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-50",
+          "hoi": "Phản nitrate hóa có tác động hai mặt nào?",
+          "dap_an": [
+            "Thất thoát đạm nhưng giảm NO3- trong nước",
+            "Làm giàu đạm cho đất nhưng gây phú dưỡng nước",
+            "Tăng NO3- trong nước nhưng tăng năng suất cây trồng",
+            "Tăng NH4+ trong đất nhưng gây độc cho cây"
+          ],
+          "giai_thich": "Phản nitrate hóa khử NO3- thành N2 nên làm mất đạm trong đất, nhưng giảm NO3- trong nước nên cản trở hiện tượng nở hoa của tảo.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 14; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-51",
+          "hoi": "H2S trong chu trình lưu huỳnh được tạo ra từ những nguồn nào?",
+          "dap_an": [
+            "Khử sulfate và phân hủy amino acid chứa SH",
+            "Oxy hóa S0 bởi vi khuẩn hiếu khí",
+            "Phản ứng quang hóa của SO4 2- dưới ánh sáng",
+            "Khử Fe3+ bởi vi khuẩn kỵ khí"
+          ],
+          "giai_thich": "H2S được tạo ra bởi sự khử sulfate và bởi phân hủy các amino acid chứa nhóm SH, trong môi trường kỵ khí có sulfate và chất hữu cơ.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 15; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-52",
+          "hoi": "Vì sao sự oxy hóa lưu huỳnh bởi vi sinh vật làm giảm pH môi trường?",
+          "dap_an": [
+            "Vì tạo ra SO4 2- và H+",
+            "Vì tạo ra H2S bay hơi",
+            "Vì tiêu thụ hết ion OH- trong nước",
+            "Vì tạo ra CaSO4 kết tủa"
+          ],
+          "giai_thich": "Oxy hóa lưu huỳnh bởi vi sinh vật tạo thành SO4 2- và H+, làm giảm pH.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 15; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-53",
+          "hoi": "Hiện tượng nước rỉ chứa acid ở các mỏ khoáng liên quan đến vi khuẩn nào?",
+          "dap_an": [
+            "Thiobacillus ferrooxidans",
+            "Desulfovibrio desulfuricans",
+            "Nitrosomonas europaea",
+            "Methanobacterium formicicum"
+          ],
+          "giai_thich": "Pyrite FeS2 bị oxy hóa thành Fe2+ và H2SO4; Thiobacillus ferrooxidans oxy hóa Fe2+ thành Fe3+, Fe3+ lại phản ứng với FeS2, gây ô nhiễm acid.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 15; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-54",
+          "hoi": "Dạng thủy ngân nào có độc tính cao nhất và tích tụ trong chuỗi thực phẩm?",
+          "dap_an": [
+            "CH3Hg+",
+            "Hg0",
+            "HgS",
+            "Hg2+"
+          ],
+          "giai_thich": "CH3Hg+ (methyl thủy ngân) có độc tính cao nhất và được tích tụ trong chuỗi thực phẩm.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 15; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-55",
+          "hoi": "Cơ chế kháng độc tính thủy ngân ở Pseudomonas aeruginosa là gì?",
+          "dap_an": [
+            "Operon mer trên plasmid khử Hg2+ thành Hg0",
+            "Bơm CH3Hg+ ra ngoài bằng protein màng ABC",
+            "Kết tủa Hg2+ thành HgS trong tế bào chất",
+            "Methyl hóa Hg0 thành CH3HgCH3 trong nhân"
+          ],
+          "giai_thich": "Plasmid mang operon mer, sản phẩm Hg2+-reductase khử Hg2+ thành Hg0, Hg0 thăng hoa khỏi tế bào.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 15; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-56",
+          "hoi": "Chất dị sinh (xenobiotics) là gì?",
+          "dap_an": [
+            "Hợp chất tổng hợp hóa học thải vào môi trường",
+            "Các chất hữu cơ tự nhiên do vi sinh vật tiết ra",
+            "Các ion kim loại nặng có sẵn trong đá mẹ",
+            "Các khí nhà kính do núi lửa phóng thích"
+          ],
+          "giai_thich": "Chất dị sinh là hợp chất tổng hợp hóa học được phóng thích lượng lớn vào môi trường, ví dụ thuốc trừ sâu, thuốc diệt cỏ.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 16; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-57",
+          "hoi": "Trong khử chlor kỵ khí, thuốc trừ sâu chứa chlor đóng vai trò gì?",
+          "dap_an": [
+            "Chất nhận điện tử",
+            "Chất cho điện tử",
+            "Chất xúc tác phản ứng",
+            "Nguồn nitrogen cho tế bào"
+          ],
+          "giai_thich": "Trong khử chlor kỵ khí, chất cho điện tử là acetate, formate hay H2, còn chất nhận điện tử là thuốc trừ sâu chứa chlor.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 16; slide Ch 6-HoangMod"
+        },
+        {
+          "id": "c6-58",
+          "hoi": "Vì sao khử chlor kỵ khí quan trọng hơn khử chlor hiếu khí trong tự nhiên?",
+          "dap_an": [
+            "Vì môi trường có xu thế trở nên không có oxy",
+            "Vì vi khuẩn hiếu khí không có enzyme oxygenase",
+            "Vì chlor chỉ tan trong môi trường kỵ khí",
+            "Vì khử chlor hiếu khí tạo ra sản phẩm độc hơn"
+          ],
+          "giai_thich": "Trong tự nhiên khử chlor kỵ khí có vai trò quan trọng hơn do xu thế hình thành môi trường không có oxy.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 16; slide Ch 6-HoangMod"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "nhom": "Bài giảng",
+      "ten": "Chương 7 - Vi sinh vật gây bệnh ở người",
+      "cau": [
+        {
+          "id": "c7-01",
+          "hoi": "Ký sinh (parasitism) được định nghĩa thế nào?",
+          "dap_an": [
+            "Tăng trưởng ở sinh vật khác, không lợi hoặc làm hại",
+            "Sự tăng trưởng của hai sinh vật cùng có lợi",
+            "Sự tồn tại của vi sinh vật ngoài cơ thể vật chủ",
+            "Sự phân hủy xác sinh vật chết bởi vi sinh vật"
+          ],
+          "giai_thich": "Ký sinh là sự tăng trưởng của một vi sinh vật ở sinh vật khác mà không mang lại ích lợi hoặc làm hại cho vật chủ.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 1; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-02",
+          "hoi": "Sự xâm nhập của vi sinh vật vào vật chủ thường bắt đầu ở đâu?",
+          "dap_an": [
+            "Ở các màng nhầy",
+            "Ở lớp sừng của da",
+            "Ở tủy xương",
+            "Ở hạch bạch huyết"
+          ],
+          "giai_thich": "Khả năng xâm nhập của vi sinh vật vào vật chủ thường bắt đầu ở các màng nhầy.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 1; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-03",
+          "hoi": "Hệ vi sinh vật tự nhiên ở da chủ yếu gồm nhóm nào và vì sao số lượng hạn chế?",
+          "dap_an": [
+            "Chủ yếu Gram dương, vì da có độ ẩm thấp và pH acid",
+            "Chủ yếu Gram âm, vì da có độ ẩm cao và pH kiềm",
+            "Chủ yếu nấm men, vì da giàu lipid",
+            "Chủ yếu vi khuẩn kỵ khí, vì da thiếu oxy"
+          ],
+          "giai_thich": "Da có độ ẩm thấp và pH acid; hệ vi sinh chủ yếu là vi khuẩn Gram dương, tập trung ở nơi ẩm như tuyến mồ hôi, tuyến nhờn.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 1; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-04",
+          "hoi": "Cơ chế gây sâu răng của Streptococcus mutans và S. sobrinus là gì?",
+          "dap_an": [
+            "Tạo mảng bám rồi vi khuẩn lactic tạo acid",
+            "Tiết enzyme collagenase phá hủy men răng trực tiếp",
+            "Tạo nội độc tố gây viêm tủy răng",
+            "Tiêu thụ hết calcium trong nước bọt"
+          ],
+          "giai_thich": "Hai loài này tạo glycocalyx giúp bám bề mặt răng tạo mảng bám, làm cạn kiệt oxy; vi khuẩn lactic tạo acid hữu cơ hạ pH làm tan calcium phosphate của răng.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 1; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-05",
+          "hoi": "Nhược độc (attenuation) nghĩa là gì?",
+          "dap_an": [
+            "Sự giảm hoặc mất khả năng gây bệnh của vi sinh vật",
+            "Sự tăng khả năng xâm nhiễm của vi sinh vật",
+            "Sự mất khả năng tăng trưởng trên môi trường nuôi cấy",
+            "Sự biến đổi từ Gram âm thành Gram dương"
+          ],
+          "giai_thich": "Nhược độc là sự giảm hoặc mất khả năng gây bệnh của vi sinh vật.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 2; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-06",
+          "hoi": "Thuật ngữ nào chỉ sự sinh sản của vi sinh vật gây bệnh sau khi gắn được lên mô của vật chủ?",
+          "dap_an": [
+            "Tạo khuẩn lạc (colonization)",
+            "Xâm nhiễm (invasion)",
+            "Lây nhiễm (infection)",
+            "Sinh độc tố (toxigenicity)"
+          ],
+          "giai_thich": "Tạo khuẩn lạc là sự sinh sản của vi sinh vật gây bệnh sau khi gắn được lên mô của vật chủ.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 2; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-07",
+          "hoi": "Mức ác tính (virulence) của một ký sinh vật là tổng hợp của hai yếu tố nào?",
+          "dap_an": [
+            "Tính xâm nhiễm và khả năng sinh độc tố",
+            "Tốc độ tăng trưởng và khả năng tạo bào tử",
+            "Khả năng kháng kháng sinh và tính khả nạp",
+            "Kích thước tế bào và số lượng plasmid"
+          ],
+          "giai_thich": "Mức gây bệnh và mức ác tính là khả năng gây bệnh, tổng hợp của tính xâm nhiễm và sinh độc tố.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 2; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-08",
+          "hoi": "Neisseria gonorrhoeae chỉ gắn lên biểu mô đường niệu sinh dục ở người là ví dụ của điều gì?",
+          "dap_an": [
+            "Tính chuyên biệt mô khi gắn",
+            "Khả năng sinh ngoại độc tố chuyên biệt",
+            "Hiện tượng nhược độc tự nhiên",
+            "Cơ chế trung hòa độc tính thực bào"
+          ],
+          "giai_thich": "Đây là ví dụ về chuyên biệt mô: vi sinh vật gắn chuyên biệt lên một loại biểu mô nhất định.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 3; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-09",
+          "hoi": "Enzyme hyaluronidase giúp vi sinh vật gây bệnh bằng cách nào?",
+          "dap_an": [
+            "Thủy phân hyaluronic acid giữa các tế bào",
+            "Làm tan cục fibrin bao quanh ổ nhiễm",
+            "Thủy phân collagen làm tan mô",
+            "Phá hủy màng lysosome của thực bào"
+          ],
+          "giai_thich": "Hyaluronidase thủy phân keo hyaluronic acid giữa các tế bào, giúp vi sinh vật khuếch tán vào nhiều tế bào của mô.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 3; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-10",
+          "hoi": "Streptokinase hỗ trợ sự lan nhiễm bằng cách nào?",
+          "dap_an": [
+            "Thủy phân cục fibrin quanh nơi xâm nhiễm",
+            "Phân hủy collagen của mô liên kết",
+            "Thủy phân lipid của màng tế bào chủ",
+            "Trung hòa các phân tử oxy có độc tính"
+          ],
+          "giai_thich": "Streptokinase thủy phân các cục fibrin bao quanh nơi tế bào xâm nhiễm và tạo khuẩn lạc, giúp vi sinh vật lan rộng.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 3; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-11",
+          "hoi": "Nội độc tố có bản chất hóa học là gì và có ở nhóm vi khuẩn nào?",
+          "dap_an": [
+            "Lipopolysaccharide, chỉ có ở vi khuẩn Gram âm",
+            "Protein, có ở cả Gram âm và Gram dương",
+            "Peptidoglycan, chỉ có ở vi khuẩn Gram dương",
+            "Glycoprotein, chỉ có ở vi khuẩn cổ"
+          ],
+          "giai_thich": "Nội độc tố là lipopolysaccharide (phần lipid A) của màng ngoài, bền nhiệt, chỉ có ở vi khuẩn Gram âm.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 4; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-12",
+          "hoi": "So sánh độ bền nhiệt của ngoại độc tố và nội độc tố?",
+          "dap_an": [
+            "Ngoại độc tố không bền nhiệt",
+            "Cả hai đều bền nhiệt",
+            "Ngoại độc tố bền nhiệt, nội độc tố không bền nhiệt",
+            "Cả hai đều bị phá hủy ở 37 độ C"
+          ],
+          "giai_thich": "Ngoại độc tố là protein nên không bền nhiệt; nội độc tố là lipopolysaccharide nên bền nhiệt.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 4; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-13",
+          "hoi": "Tính toxoid chỉ có ở loại độc tố nào và có ý nghĩa gì?",
+          "dap_an": [
+            "Chỉ ở ngoại độc tố: mất độc tính, còn tính kháng nguyên",
+            "Chỉ ở nội độc tố: nhiệt độ cao làm mất độc tính nhưng giữ tính kháng nguyên",
+            "Ở cả hai loại, giúp tạo kháng thể trung hòa",
+            "Chỉ ở nội độc tố, giúp gây sốt nhẹ khi tiêm"
+          ],
+          "giai_thich": "Formaldehyde trung hòa độc tính của ngoại độc tố nhưng toxoid vẫn có tính kháng nguyên, nhờ đó dùng làm vắc xin; nội độc tố không có tính này.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 4; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-14",
+          "hoi": "Về khả năng gây sốt, hai loại độc tố khác nhau thế nào?",
+          "dap_an": [
+            "Nội độc tố gây sốt, ngoại độc tố không",
+            "Ngoại độc tố gây sốt, nội độc tố không gây sốt",
+            "Cả hai đều gây sốt mạnh",
+            "Cả hai đều không gây sốt"
+          ],
+          "giai_thich": "Theo bảng so sánh, ngoại độc tố không gây sốt còn nội độc tố gây sốt.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 4; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-15",
+          "hoi": "Cơ chế gây bệnh của độc tố bạch hầu là gì?",
+          "dap_an": [
+            "Đoạn A gắn ADP vào EF-2 làm ngừng dịch mã",
+            "Đoạn A hoạt hóa adenylate cyclase làm tăng cAMP",
+            "Đoạn A ngăn phóng thích acetylcholine ở đầu dây thần kinh",
+            "Đoạn A thủy phân phosphatidylcholine của màng"
+          ],
+          "giai_thich": "Độc tố bạch hầu thuộc loại A-B: đoạn A gắn cộng hóa trị ADP vào EF-2 làm ngừng dịch mã.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 5; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-16",
+          "hoi": "Gen tox mã hóa độc tố bạch hầu nằm ở đâu?",
+          "dap_an": [
+            "Trên bộ gen của phage",
+            "Trên plasmid R của vi khuẩn",
+            "Trên nhiễm sắc thể của Corynebacterium diphtheriae",
+            "Trên transposon Tn10"
+          ],
+          "giai_thich": "Độc tố được mã hóa bởi gen tox trên bộ gen của phage; C. diphtheriae trở nên gây bệnh khi bị nhiễm phage này.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 5; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-17",
+          "hoi": "Sắt ảnh hưởng thế nào đến việc tạo độc tố bạch hầu?",
+          "dap_an": [
+            "Fe hoạt hóa repressor nên ức chế tạo độc tố",
+            "Fe hoạt hóa phiên mã gen tox làm tăng độc tố",
+            "Fe gắn trực tiếp vào độc tố làm nó bền hơn",
+            "Fe không ảnh hưởng đến việc tạo độc tố"
+          ],
+          "giai_thich": "Fe ức chế sự tạo thành diphtheria toxin bằng cách hoạt hóa repressor điều hòa phiên mã của gen tox.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 5; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-18",
+          "hoi": "Độc tố uốn ván gây liệt co cứng theo cơ chế nào?",
+          "dap_an": [
+            "Ngăn phóng thích glycine là chất ức chế",
+            "Ngăn phóng thích acetylcholine ở đầu dây thần kinh vận động",
+            "Phá hủy trực tiếp sợi cơ vân",
+            "Làm tan màng tế bào thần kinh bằng perforin"
+          ],
+          "giai_thich": "Độc tố uốn ván của Clostridium tetani ngăn sự phóng thích glycine, làm acetylcholine phóng thích liên tục nên cơ co liên tục, gây liệt co cứng.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 5; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-19",
+          "hoi": "Độc tố botulinum khác độc tố uốn ván ở điểm nào?",
+          "dap_an": [
+            "Botulinum ngăn phóng thích acetylcholine, liệt giãn",
+            "Botulinum gây liệt co cứng, còn uốn ván gây liệt mềm",
+            "Botulinum là nội độc tố, uốn ván là ngoại độc tố",
+            "Botulinum chỉ tác động lên ruột non"
+          ],
+          "giai_thich": "Botulinum gắn đầu dây thần kinh vận động, ngăn phóng thích acetylcholine nên gây liệt cơ giãn; uốn ván gây liệt co cứng.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 5; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-20",
+          "hoi": "Độc tố tả gồm bao nhiêu tiểu phần và đích của tiểu phần nhận diện là gì?",
+          "dap_an": [
+            "Một tiểu phần A, năm tiểu phần B, đích là GM1",
+            "Năm tiểu phần A và một tiểu phần B, đích là receptor CD4",
+            "Hai tiểu phần A và hai tiểu phần B, đích là EF-2",
+            "Một tiểu phần A và một tiểu phần B, đích là ganglioside thần kinh"
+          ],
+          "giai_thich": "Độc tố tả gồm một tiểu phần chức năng A và 5 tiểu phần nhận diện B, có đích là GM1 glycolipid trên biểu mô ruột non.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 5; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-21",
+          "hoi": "Streptococcus pneumoniae gây bệnh chủ yếu nhờ yếu tố nào?",
+          "dap_an": [
+            "Khả năng tạo màng bao ngăn cản sự thực bào",
+            "Khả năng tiết ngoại độc tố thần kinh",
+            "Nội độc tố lipid A rất mạnh",
+            "Enzyme streptokinase làm tan fibrin"
+          ],
+          "giai_thich": "S. pneumoniae gây bệnh nhờ khả năng tạo màng bao ngăn cản sự thực bào để tăng trưởng mạnh trong mô phổi.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-22",
+          "hoi": "Clostridium tetani là ví dụ về kiểu ác tính nào?",
+          "dap_an": [
+            "Không xâm nhiễm nhưng tạo ngoại độc tố",
+            "Chỉ xâm nhiễm, không tạo độc tố",
+            "Kết hợp xâm nhiễm và độc tố",
+            "Chỉ gây bệnh bằng cách tạo sinh khối lớn"
+          ],
+          "giai_thich": "C. tetani không xâm nhiễm nhưng tạo ngoại độc tố, khác với Salmonella kết hợp cả xâm nhiễm và độc tố.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-23",
+          "hoi": "LD50 được định nghĩa thế nào?",
+          "dap_an": [
+            "Số tế bào làm chết 50% động vật thử nghiệm",
+            "Nồng độ kháng sinh làm chết 50% vi khuẩn",
+            "Thời gian làm chết 50% tế bào vi khuẩn",
+            "Liều kháng thể trung hòa 50% độc tố"
+          ],
+          "giai_thich": "LD50 (lethal dose) là số tế bào cần để làm chết 50% quần thể động vật chủ thử nghiệm.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-24",
+          "hoi": "LD50 càng nhỏ nghĩa là gì?",
+          "dap_an": [
+            "Tính gây bệnh càng cao",
+            "Tính gây bệnh càng thấp",
+            "Vi sinh vật tăng trưởng càng chậm",
+            "Độc tố càng kém bền nhiệt"
+          ],
+          "giai_thich": "LD50 càng nhỏ thì tính gây bệnh càng cao và ngược lại.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-25",
+          "hoi": "Vai trò của phản ứng viêm trong phòng vệ không chuyên biệt là gì?",
+          "dap_an": [
+            "Tăng lưu lượng máu mang thực bào và tạo khối đông",
+            "Tạo kháng thể chuyên biệt với kháng nguyên",
+            "Hoạt hóa tế bào T độc để diệt tế bào nhiễm",
+            "Làm giảm nhiệt độ cơ thể để ức chế vi khuẩn"
+          ],
+          "giai_thich": "Viêm làm tăng lưu lượng máu, mang thể thực bào đến vùng nhiễm, hình thành khối đông fibrin ngăn lan nhiễm sang bộ phận khác.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 7; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-26",
+          "hoi": "Sốt có tác dụng gì theo slide?",
+          "dap_an": [
+            "Tăng tốc thực bào và đáp ứng kháng thể",
+            "Làm biến tính toàn bộ protein của vi khuẩn",
+            "Giảm nhu cầu oxy của mô bị nhiễm",
+            "Ngăn vi khuẩn gắn lên biểu mô"
+          ],
+          "giai_thich": "Sốt do nội độc tố hoặc chất gây sốt nội sinh từ thể thực bào, có tác dụng tăng tốc quá trình thực bào và đáp ứng của kháng thể.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 7; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-27",
+          "hoi": "Sau khi nuốt vi sinh vật, thực bào thay đổi biến dưỡng thế nào để tiêu diệt chúng?",
+          "dap_an": [
+            "Chuyển sang lên men bằng đường phân, hạ pH",
+            "Chuyển từ lên men sang hô hấp hiếu khí, làm tăng pH",
+            "Ngừng hoàn toàn biến dưỡng để tiết kiệm năng lượng",
+            "Tăng tổng hợp lipid màng để bao vi khuẩn"
+          ],
+          "giai_thich": "Thực bào chuyển sang lên men bằng đường phân, hạ pH, tạo điều kiện tối ưu cho các thành phần lysosome tiêu hóa vi sinh vật.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 7; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-28",
+          "hoi": "Superoxide anion trong thực bào được tạo ra nhờ enzyme nào?",
+          "dap_an": [
+            "NADPH oxidase",
+            "Myeloperoxidase",
+            "Nitric oxide synthase",
+            "Catalase"
+          ],
+          "giai_thich": "O2- được tạo ra bởi sự khử O2 bằng NADPH oxidase; myeloperoxidase xúc tác tạo HOCl.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 7; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-29",
+          "hoi": "Ba đặc tính của đáp ứng miễn dịch thích nghi là gì?",
+          "dap_an": [
+            "Chuyên biệt, nhớ và chịu đựng với chính mình",
+            "Nhanh, không chuyên biệt và không nhớ",
+            "Chuyên biệt, bất hoạt và tự phát",
+            "Nhớ, không chuyên biệt và tự miễn"
+          ],
+          "giai_thich": "Đáp ứng miễn dịch có tính chuyên biệt, khả năng nhớ và khả năng chịu đựng (không phản ứng với kháng nguyên của chính mình).",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 8; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-30",
+          "hoi": "Miễn dịch dịch thể nhắm vào đối tượng nào?",
+          "dap_an": [
+            "Kháng nguyên nằm ngoài tế bào chủ",
+            "Kháng nguyên nằm bên trong tế bào chủ",
+            "Chỉ các tế bào ung thư",
+            "Chỉ virus trong chu trình tiềm tan"
+          ],
+          "giai_thich": "Miễn dịch dịch thể qua trung gian kháng thể, nhằm vào ký sinh và kháng nguyên ngoài tế bào chủ; miễn dịch tế bào nhắm vào kháng nguyên trên hoặc trong tế bào chủ.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 8; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-31",
+          "hoi": "Huyết thanh khác huyết tương ở điểm nào?",
+          "dap_an": [
+            "Dịch còn lại sau khi fibrinogen kết đông",
+            "Huyết thanh còn chứa hồng cầu, huyết tương thì không",
+            "Huyết thanh là máu đã loại bỏ hồng cầu",
+            "Huyết thanh chứa nhiều tiểu cầu hơn huyết tương"
+          ],
+          "giai_thich": "Huyết tương là máu đã loại bỏ tế bào máu; huyết thanh là dịch còn lại sau khi fibrinogen của huyết tương kết đông.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 8; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-32",
+          "hoi": "Hai cơ quan quan trọng nhất trong đáp ứng miễn dịch là gì?",
+          "dap_an": [
+            "Hạch bạch huyết và lách",
+            "Gan và thận",
+            "Tủy xương và tuyến giáp",
+            "Tuyến ức và tuyến yên"
+          ],
+          "giai_thich": "Hạch bạch huyết và lách là hai nơi quan trọng nhất trong đáp ứng miễn dịch.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 8; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-33",
+          "hoi": "Tế bào lympho B và T trưởng thành ở đâu?",
+          "dap_an": [
+            "B ở tủy xương, T ở tuyến ức",
+            "B ở tuyến ức, T ở tủy xương",
+            "Cả hai đều ở lách",
+            "Cả hai đều ở hạch bạch huyết"
+          ],
+          "giai_thich": "Tiền bào lympho trưởng thành trong tủy xương thành lympho bào B hoặc trong tuyến ức thành lympho bào T.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 8; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-34",
+          "hoi": "Tế bào nào diệt tế bào lạ bằng perforin mà không cần kháng nguyên chuyên biệt?",
+          "dap_an": [
+            "Tế bào diệt tự nhiên NK",
+            "Tế bào TC (CD8)",
+            "Tế bào TH1",
+            "Tương bào"
+          ],
+          "giai_thich": "Tế bào NK tiêu diệt tế bào lạ bằng perforin khi tiếp xúc mà không cần kích thích bởi kháng nguyên chuyên biệt.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 12; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-35",
+          "hoi": "Epitope (yếu tố xác định kháng nguyên) trên protein thường dài bao nhiêu amino acid?",
+          "dap_an": [
+            "Khoảng 4 đến 6 amino acid",
+            "Khoảng 20 đến 30 amino acid",
+            "Khoảng 50 amino acid",
+            "Khoảng 100 amino acid"
+          ],
+          "giai_thich": "Epitope là phân đoạn khoảng 4 đến 6 amino acid trên protein tham gia tương tác trực tiếp với kháng thể, TCR, MHC.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 9; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-36",
+          "hoi": "Epitope lập thể (conformational epitope) là gì?",
+          "dap_an": [
+            "Epitope từ các amino acid cách xa trên cấu trúc bậc 1",
+            "Epitope chỉ gồm các amino acid liên tiếp trên chuỗi",
+            "Epitope chỉ xuất hiện sau khi protein bị biến tính",
+            "Epitope nằm trên phân tử đường của màng tế bào"
+          ],
+          "giai_thich": "Epitope lập thể được hình thành từ amino acid ở xa nhau trên cấu trúc bậc 1 nhưng nằm gần nhau trong cấu hình tự nhiên của protein.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 9; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-37",
+          "hoi": "Phần của kháng thể tương tác trực tiếp với epitope gọi là gì?",
+          "dap_an": [
+            "Paratope",
+            "Epitope lập thể",
+            "Đoạn Fc",
+            "Vùng ổn định"
+          ],
+          "giai_thich": "Phần tương tác với epitope trên kháng thể được gọi là paratope.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 9; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-38",
+          "hoi": "Kháng thể nào chiếm tỷ lệ cao nhất trong các globulin miễn dịch?",
+          "dap_an": [
+            "IgG, khoảng 80%",
+            "IgM, khoảng 80%",
+            "IgA, khoảng 50%",
+            "IgE, khoảng 30%"
+          ],
+          "giai_thich": "IgG chiếm 80% Ig với 4 phân nhóm; IgM chiếm 10%.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 10; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-39",
+          "hoi": "Kháng thể nào được tạo ra trước tiên khi có đáp ứng với một kháng nguyên?",
+          "dap_an": [
+            "IgM",
+            "IgG",
+            "IgA",
+            "IgE"
+          ],
+          "giai_thich": "IgM là dạng phức hợp 5 phân tử với 10 vị trí gắn kháng nguyên, được tạo ra trước tiên khi có đáp ứng.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 10; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-40",
+          "hoi": "Kháng thể nào khởi sự các phản ứng dị ứng?",
+          "dap_an": [
+            "IgE",
+            "IgD",
+            "IgA",
+            "IgM"
+          ],
+          "giai_thich": "IgE khởi sự các phản ứng dị ứng; IgA có trong dịch tiết; IgD có trên bề mặt tế bào B.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 10; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-41",
+          "hoi": "Thủy phân IgG bằng papain tạo ra những đoạn nào?",
+          "dap_an": [
+            "Hai đoạn Fab và một đoạn Fc",
+            "Một đoạn Fab và hai đoạn Fc",
+            "Hai chuỗi nặng và hai chuỗi nhẹ riêng biệt",
+            "Ba đoạn Fv giống nhau"
+          ],
+          "giai_thich": "Papain cắt IgG tạo 2 đoạn Fab và 1 đoạn Fc.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 10; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-42",
+          "hoi": "Thuyết gen phân đoạn giải thích điều gì?",
+          "dap_an": [
+            "Tính đa dạng gần như vô hạn của kháng thể",
+            "Cơ chế chọn lọc âm ở tuyến ức",
+            "Cách bổ thể làm tan tế bào vi khuẩn",
+            "Vì sao kháng thể đơn dòng chỉ nhận một epitope"
+          ],
+          "giai_thich": "Mỗi polypeptide của kháng thể, TCR do vài gen mã hóa, tổ hợp khoảng 400 gen; sắp xếp lại khi tế bào B, T phát triển tạo số lượng gen hoạt động rất lớn.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 11; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-43",
+          "hoi": "Theo thuyết chọn lọc dòng, mỗi tế bào B hoặc T mang bao nhiêu loại thụ thể?",
+          "dap_an": [
+            "Một loại thụ thể chuyên biệt với một kháng nguyên nhất định",
+            "Nhiều loại thụ thể cho nhiều kháng nguyên",
+            "Hai loại thụ thể, một cho MHC I và một cho MHC II",
+            "Không mang thụ thể nào cho đến khi gặp kháng nguyên"
+          ],
+          "giai_thich": "Mỗi tế bào B hoặc T chỉ mang một loại thụ thể chuyên biệt; khi gắn kháng nguyên thì phân chia nhanh thành dòng.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 11; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-44",
+          "hoi": "MHC ở người còn được gọi là gì?",
+          "dap_an": [
+            "Kháng nguyên bạch cầu người HLA",
+            "Kháng nguyên O của lipopolysaccharide",
+            "Thụ thể tế bào T",
+            "Protein bổ trợ C3"
+          ],
+          "giai_thich": "Ở người MHC còn được gọi là kháng nguyên bạch cầu người HLA (human leucocyte antigen).",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 11; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-45",
+          "hoi": "MHC nhóm I hiện diện ở đâu?",
+          "dap_an": [
+            "Trên mọi tế bào có nhân",
+            "Chỉ trên tế bào B và đại thực bào",
+            "Chỉ trên tế bào trình diện kháng nguyên APC",
+            "Chỉ trên hồng cầu"
+          ],
+          "giai_thich": "MHC nhóm I hiện diện trên tất cả tế bào có nhân; MHC nhóm II chỉ có trên tế bào B, đại thực bào và APC.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 11; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-46",
+          "hoi": "Kháng nguyên trình diện bởi MHC I có kích thước và vị trí gắn thế nào?",
+          "dap_an": [
+            "Khoảng 10 amino acid, gắn với MHC I tại lưới nội chất",
+            "Khoảng 11 đến 15 amino acid, gắn trong lysosome",
+            "Khoảng 50 amino acid, gắn ở màng tế bào chất",
+            "Khoảng 4 amino acid, gắn trong nhân"
+          ],
+          "giai_thich": "Kháng nguyên khoảng 10 amino acid gắn với MHC I tại lưới nội chất rồi chuyển lên bề mặt tế bào.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 11; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-47",
+          "hoi": "Kết quả của chọn lọc dương và chọn lọc âm ở tuyến ức là gì?",
+          "dap_an": [
+            "Tế bào T nhận kháng nguyên bản thân bị đào thải",
+            "Tế bào T không gắn được MHC được giữ lại",
+            "Toàn bộ tế bào T gắn MHC đều bị tiêu diệt",
+            "Tế bào B được huấn luyện để tạo kháng thể"
+          ],
+          "giai_thich": "Chọn lọc dương giữ tế bào T gắn được MHC; chọn lọc âm loại tế bào T gắn MHC trình diện kháng nguyên của chính cơ thể, nên tế bào tự phản ứng bị đào thải.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 12; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-48",
+          "hoi": "IL-2 có tác dụng gì?",
+          "dap_an": [
+            "Kích thích tế bào TH phân chia thành dòng",
+            "Gắn lên tế bào B kích thích phân hóa thành tương bào",
+            "Ức chế nhân bản của virus trong mọi tế bào",
+            "Phân hủy tế bào ung thư"
+          ],
+          "giai_thich": "IL-2 do TH tiết ra gắn lên chính tế bào TH kích thích phân chia thành dòng; IL-4 gắn lên tế bào B kích thích tạo tương bào.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 12; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-49",
+          "hoi": "Interferon IFN có tác dụng gì?",
+          "dap_an": [
+            "Ức chế sự nhân bản của virus",
+            "Do tế bào T tiết ra, phân hủy tế bào ung thư",
+            "Thu hút thực bào đến chỗ bị nhiễm",
+            "Hoạt hóa hệ thống bổ thể"
+          ],
+          "giai_thich": "IFN alpha và beta do bạch cầu tiết ra, ức chế sự nhân bản của virus trong tất cả tế bào; TNF phân hủy tế bào ung thư; chemokine thu hút thực bào.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 12; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-50",
+          "hoi": "Hệ thống bổ thể gồm bao nhiêu loại protein và hoạt hóa bằng cách nào?",
+          "dap_an": [
+            "11 protein, hoạt hóa bởi phức kháng nguyên",
+            "5 protein, hoạt hóa bởi interferon",
+            "20 protein, hoạt hóa bởi nội độc tố",
+            "3 protein, hoạt hóa bởi perforin"
+          ],
+          "giai_thich": "Hệ thống bổ thể gồm chuỗi có thứ tự 11 loại protein bổ trợ trong huyết thanh, hoạt hóa bởi tương tác kháng nguyên kháng thể.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 12; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-51",
+          "hoi": "Bước 3 trong quá trình hình thành đáp ứng miễn dịch là gì?",
+          "dap_an": [
+            "Kháng thể gắn kháng nguyên để bổ thể gắn vào",
+            "Vi sinh vật gây bệnh bị thực bào",
+            "APC trình diện epitope cho tế bào T",
+            "Tế bào TC diệt tế bào nhiễm bằng perforin"
+          ],
+          "giai_thich": "Bước 1 là thực bào, bước 2 là APC trình diện epitope cho tế bào T, bước 3 là kháng thể đánh dấu kháng nguyên để bổ thể làm tan tế bào.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 13; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-52",
+          "hoi": "Kỹ thuật tạo kháng thể đơn dòng dựa trên việc dung hợp hai loại tế bào nào?",
+          "dap_an": [
+            "Tế bào B và tế bào ung thư tủy xương",
+            "Tế bào T độc với tế bào B nhớ",
+            "Đại thực bào với tế bào ung thư",
+            "Tương bào với tế bào NK"
+          ],
+          "giai_thich": "Kháng thể đơn dòng được tạo bằng dung hợp tế bào B đã gây miễn dịch với tế bào ung thư tủy xương tạo hybridoma.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 14; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-53",
+          "hoi": "Phản ứng ngưng kết kháng nguyên xảy ra khi nào?",
+          "dap_an": [
+            "Khi kháng nguyên không tan kết tụ qua kháng thể",
+            "Khi kháng nguyên tan trong nước tạo thành kết tủa",
+            "Khi kháng thể làm mất hoạt tính sinh học của độc tố",
+            "Khi bổ thể làm tan màng tế bào vi khuẩn"
+          ],
+          "giai_thich": "Phản ứng ngưng kết xảy ra với kháng nguyên là phần tử không tan; kháng nguyên tan tạo phản ứng kết tủa.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 14; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-54",
+          "hoi": "Môi trường chọn lọc trong phân lập bệnh phẩm có đặc điểm gì?",
+          "dap_an": [
+            "Ức chế vi sinh vật tạp nhiễm, không ức chế mục tiêu",
+            "Chứa đủ chất dinh dưỡng cho mọi vi sinh vật phát triển",
+            "Chứa chất chỉ thị màu để phân biệt khuẩn lạc",
+            "Chỉ chứa kháng sinh phổ rộng"
+          ],
+          "giai_thich": "Môi trường chọn lọc chứa hợp chất ức chế vi sinh vật tạp nhiễm hoặc không mong muốn nhưng không ức chế vi sinh vật gây bệnh nghi vấn; môi trường phân biệt mới dùng phản ứng biểu kiến.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 15; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-55",
+          "hoi": "MIC được xác định như thế nào?",
+          "dap_an": [
+            "Tìm nồng độ kháng sinh thấp nhất không có tăng trưởng",
+            "Đo đường kính vòng vô khuẩn quanh đĩa kháng sinh",
+            "Đếm số khuẩn lạc sống sót sau khi xử lý kháng sinh",
+            "Tính liều kháng sinh làm chết 50% chuột thử nghiệm"
+          ],
+          "giai_thich": "MIC là nồng độ ức chế tối thiểu, xác định bằng cách ủ loạt ống nghiệm chứa nồng độ kháng sinh khác nhau và tìm nồng độ thấp nhất không có tăng trưởng; đo vòng vô khuẩn là phương pháp Kirby-Bauer.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 15; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-56",
+          "hoi": "Độ nhạy cao của một xét nghiệm miễn dịch giúp hạn chế điều gì?",
+          "dap_an": [
+            "Kết quả âm tính giả",
+            "Kết quả dương tính giả",
+            "Phản ứng chéo của kháng thể",
+            "Chi phí xét nghiệm"
+          ],
+          "giai_thich": "Tính đặc hiệu cao hạn chế dương tính giả, còn độ nhạy cao hạn chế âm tính giả.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 16; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-57",
+          "hoi": "Ưu điểm của phương pháp nhuộm kháng thể huỳnh quang gián tiếp là gì?",
+          "dap_an": [
+            "Tăng độ nhạy của phản ứng",
+            "Không cần kính hiển vi huỳnh quang",
+            "Chỉ cần một bước ủ duy nhất",
+            "Loại bỏ hoàn toàn phản ứng chéo"
+          ],
+          "giai_thich": "Nhuộm gián tiếp dùng kháng thể sơ cấp rồi kháng thể thứ cấp đánh dấu huỳnh quang, làm tăng độ nhạy và một kháng thể thứ cấp dùng cho nhiều kháng nguyên.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 16; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-58",
+          "hoi": "ELISA gián tiếp được dùng để phát hiện gì?",
+          "dap_an": [
+            "Kháng thể trong huyết thanh người bệnh",
+            "Kháng nguyên trong mẫu bệnh phẩm",
+            "Nội độc tố trong chế phẩm thuốc",
+            "DNA của vi sinh vật gây bệnh"
+          ],
+          "giai_thich": "ELISA trực tiếp phát hiện kháng nguyên trong bệnh phẩm, ELISA gián tiếp phát hiện kháng thể chuyên biệt trong huyết thanh người bệnh.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 16; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-59",
+          "hoi": "Xét nghiệm miễn dịch phóng xạ dùng kháng thể đánh dấu bằng đồng vị nào?",
+          "dap_an": [
+            "125I",
+            "32P",
+            "14C",
+            "35S"
+          ],
+          "giai_thich": "Xét nghiệm miễn dịch phóng xạ dùng kháng thể đánh dấu bằng 125I để đo lượng protein dạng vết như hormone.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 16; slide Ch 7-Mod"
+        },
+        {
+          "id": "c7-60",
+          "hoi": "Vì sao immunoblot thường dùng làm xét nghiệm khẳng định chứ không dùng sàng lọc diện rộng?",
+          "dap_an": [
+            "Vì độ nhạy rất cao nhưng quy trình phức tạp",
+            "Vì độ nhạy thấp nhưng rất rẻ tiền",
+            "Vì chỉ phát hiện được kháng thể chứ không phát hiện kháng nguyên",
+            "Vì cần dùng động vật thí nghiệm"
+          ],
+          "giai_thich": "Immunoblot có độ nhạy và tính chuyên biệt rất cao nhưng quy trình phức tạp, mất thời gian nên dùng để khẳng định.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 16; slide Ch 7-Mod"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "nhom": "Bài giảng",
+      "ten": "Chương 8 - Công nghệ sinh học phân tử vi sinh vật",
+      "cau": [
+        {
+          "id": "c8-01",
+          "hoi": "Nhược điểm chính của phương pháp kính hiển vi khi xét nghiệm vi sinh vật gây bệnh là gì?",
+          "dap_an": [
+            "Độ nhạy thấp, không phân biệt loài giống hình thái",
+            "Không phát hiện được vi sinh vật còn sống",
+            "Đòi hỏi thiết bị rất đắt tiền",
+            "Cho nhiều kết quả dương tính giả do nhiễm chéo"
+          ],
+          "giai_thich": "Kính hiển vi đơn giản và phát hiện trực tiếp nhưng chậm, tốn công, độ nhạy thấp và không phân biệt được hai vi sinh vật có hình thái giống nhau.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-02",
+          "hoi": "Ưu điểm riêng của phương pháp nuôi cấy hoặc nhiễm chuột so với các phương pháp khác là gì?",
+          "dap_an": [
+            "Chỉ phát hiện ký sinh còn sống, đo mức ác tính",
+            "Cho kết quả trong vài giờ",
+            "Không cần phòng thí nghiệm chuyên biệt",
+            "Phân biệt được dạng hoạt động và dạng tiềm tàng"
+          ],
+          "giai_thich": "Nuôi cấy hoặc nhiễm chuột chỉ phát hiện ký sinh còn sống, đồng thời đo được mức ác tính và mức nhiễm của tác nhân.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-03",
+          "hoi": "Hạn chế đặc trưng của phương pháp miễn dịch trong chẩn đoán là gì?",
+          "dap_an": [
+            "Không phân biệt dạng hoạt động, tiềm tàng",
+            "Không thể tự động hóa",
+            "Không áp dụng được cho số lượng mẫu lớn",
+            "Luôn cần tác nhân gây bệnh còn sống"
+          ],
+          "giai_thich": "Phương pháp miễn dịch nhanh, đơn giản, tự động hóa được nhưng có trường hợp kém chuyên biệt và không phân biệt được dạng hoạt động với dạng tiềm tàng.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-04",
+          "hoi": "Trong ELISA, tín hiệu màu được tạo ra nhờ thành phần nào?",
+          "dap_an": [
+            "Enzyme trên kháng thể thứ cấp tạo sản phẩm có màu",
+            "Đồng vị phóng xạ gắn trên kháng thể sơ cấp",
+            "Chất phát huỳnh quang gắn trên kháng nguyên",
+            "Phản ứng kết tủa giữa kháng nguyên và kháng thể"
+          ],
+          "giai_thich": "Kháng thể thứ cấp mang enzyme; enzyme chuyển cơ chất không màu thành sản phẩm có màu, nên màu xuất hiện nghĩa là có protein mục tiêu.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-05",
+          "hoi": "Trong ELISA, sự xuất hiện màu nói lên điều gì?",
+          "dap_an": [
+            "Mẫu có chứa protein mục tiêu",
+            "Mẫu không chứa protein mục tiêu",
+            "Kháng thể sơ cấp bị biến tính",
+            "Enzyme đã bị cơ chất ức chế"
+          ],
+          "giai_thich": "Màu xuất hiện là dấu hiệu kháng thể đã nhận được kháng nguyên mục tiêu, tức mẫu có chứa protein mục tiêu.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-06",
+          "hoi": "Hai nhược điểm của kháng thể đa dòng là gì?",
+          "dap_an": [
+            "Không phân biệt chủng chung epitope, thay đổi theo mẻ",
+            "Không gắn được enzyme và không bền nhiệt",
+            "Chỉ nhận một epitope duy nhất và giá thành quá cao",
+            "Không dùng được cho ELISA và gây quá mẫn cảm"
+          ],
+          "giai_thich": "Kháng thể đa dòng gồm nhiều loại kháng thể nên không phân biệt được các chủng chia sẻ một yếu tố quyết định kháng nguyên, và tỷ lệ mỗi loại thay đổi theo từng mẻ sản xuất.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 2; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-07",
+          "hoi": "Kháng thể đơn dòng khác kháng thể đa dòng ở điểm cơ bản nào?",
+          "dap_an": [
+            "Chỉ một loại kháng thể từ một dòng tế bào B",
+            "Gồm nhiều loại kháng thể nhận nhiều epitope",
+            "Được tạo trực tiếp trong huyết thanh chuột",
+            "Không cần gây miễn dịch cho động vật"
+          ],
+          "giai_thich": "Kháng thể đơn dòng là một loại kháng thể duy nhất sinh ra từ một dòng tế bào B, nhờ đó tăng tính chuyên biệt và độ tin cậy của chế phẩm.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-08",
+          "hoi": "Lai phân tử dựa trên nguyên tắc nào?",
+          "dap_an": [
+            "Bắt cặp bổ sung của hai trình tự đối song song",
+            "Phản ứng kháng nguyên với kháng thể",
+            "Sự khác biệt về khối lượng phân tử của DNA",
+            "Hoạt tính exonuclease của DNA polymerase"
+          ],
+          "giai_thich": "Lai phân tử dựa trên sự bắt cặp bổ sung giữa hai trình tự nucleic acid đối song song.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 3; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-09",
+          "hoi": "Bước rửa sau khi lai mẫu dò có mục đích gì?",
+          "dap_an": [
+            "Loại bỏ mẫu dò không lai",
+            "Làm biến tính DNA trên màng",
+            "Cố định DNA mạch đơn lên màng lai",
+            "Tăng nhiệt độ bắt cặp của mẫu dò"
+          ],
+          "giai_thich": "Sau khi lai, mẫu dò không bắt cặp phải được rửa đi, nếu không tín hiệu nền sẽ che mất vạch lai thật.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 3; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-10",
+          "hoi": "Dạng hiện đại, quy mô lớn của kỹ thuật lai phân tử là gì?",
+          "dap_an": [
+            "DNA chip và DNA microarray",
+            "Multiplex PCR",
+            "Điện di hai chiều",
+            "Ngân hàng tổ hợp phage"
+          ],
+          "giai_thich": "DNA chip và DNA microarray là dạng hiện đại của lai phân tử, cho phép lai hàng loạt trình tự cùng lúc.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 3; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-11",
+          "hoi": "Đồng vị nào thường dùng khi đánh dấu mẫu dò bằng phóng xạ?",
+          "dap_an": [
+            "32P",
+            "125I",
+            "14C",
+            "3H"
+          ],
+          "giai_thich": "Đánh dấu phóng xạ mẫu dò thường dùng 32P và phát hiện bằng phim X quang.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 3; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-12",
+          "hoi": "Một chu kỳ PCR gồm ba bước theo thứ tự nào?",
+          "dap_an": [
+            "Biến tính, bắt cặp mồi, kéo dài",
+            "Bắt cặp mồi, biến tính, kéo dài",
+            "Kéo dài, biến tính, bắt cặp mồi",
+            "Biến tính, kéo dài, bắt cặp mồi"
+          ],
+          "giai_thich": "Mỗi chu kỳ PCR gồm biến tính DNA khuôn, bắt cặp mồi chuyên biệt, rồi kéo dài theo chiều 5'-3'.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-13",
+          "hoi": "Số chu kỳ thường dùng trong một phản ứng PCR là bao nhiêu?",
+          "dap_an": [
+            "20-30 chu kỳ",
+            "3-5 chu kỳ",
+            "60-80 chu kỳ",
+            "100-120 chu kỳ"
+          ],
+          "giai_thich": "Phản ứng PCR thông thường chạy khoảng 20-30 chu kỳ để khuếch đại đoạn gen mục tiêu.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-14",
+          "hoi": "Sản phẩm PCR thường được phát hiện bằng cách nào?",
+          "dap_an": [
+            "Điện di agarose với ethidium bromide",
+            "Lai miễn dịch với kháng thể đơn dòng",
+            "Ly tâm phân đoạn",
+            "Sắc ký trao đổi ion"
+          ],
+          "giai_thich": "Sản phẩm PCR được phát hiện bằng điện di trên gel agarose có ethidium bromide.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-15",
+          "hoi": "Multiplex PCR khác PCR thường ở điểm nào?",
+          "dap_an": [
+            "Khuếch đại đồng thời nhiều gen mục tiêu",
+            "Dùng mồi có trình tự ngẫu nhiên",
+            "Phiên mã ngược RNA trước khi khuếch đại",
+            "Định lượng sản phẩm sau mỗi chu kỳ"
+          ],
+          "giai_thich": "Multiplex PCR dùng nhiều cặp mồi trong cùng một phản ứng nên khuếch đại đồng thời nhiều gen mục tiêu.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-16",
+          "hoi": "Vì sao phải dùng RT-PCR khi chẩn đoán virus có bộ gen RNA?",
+          "dap_an": [
+            "Vì RNA phải được phiên mã ngược thành cDNA trước",
+            "Vì RNA virus có nồng độ quá thấp để điện di",
+            "Vì mồi không bắt cặp được với DNA sợi kép",
+            "Vì RNA virus chỉ nhân lên trong tế bào sống"
+          ],
+          "giai_thich": "DNA polymerase chỉ dùng khuôn DNA, nên RNA phải được phiên mã ngược thành cDNA trước khi PCR; đó là nguyên tắc của RT-PCR cho RNA virus và mRNA.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 4; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-17",
+          "hoi": "Real time PCR cho phép làm điều gì mà PCR thường không làm được?",
+          "dap_an": [
+            "Định lượng sản phẩm sau mỗi chu kỳ",
+            "Khuếch đại nhiều gen cùng lúc",
+            "Khuếch đại trực tiếp từ khuôn RNA",
+            "Phân biệt tế bào sống và tế bào chết"
+          ],
+          "giai_thich": "Real time PCR đo cường độ huỳnh quang sau mỗi chu kỳ nên định lượng được số phân tử sản phẩm.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-18",
+          "hoi": "Kỹ thuật vân tay DNA trong pháp y lai mẫu với loại trình tự nào?",
+          "dap_an": [
+            "4-5 trình tự minisatellite phóng xạ",
+            "Trình tự operon toluene dioxygenase",
+            "Các mồi trình tự ngẫu nhiên",
+            "Trình tự nhận biết của enzyme CvnI"
+          ],
+          "giai_thich": "Vân tay DNA lai bộ vạch điện di với 4-5 trình tự minisatellite đánh dấu phóng xạ rồi đọc trên phim X quang.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-19",
+          "hoi": "Tần suất trùng lặp của kết quả vân tay DNA vào khoảng bao nhiêu?",
+          "dap_an": [
+            "10^-5 đến 10^-8",
+            "10^-1 đến 10^-2",
+            "10^-12 đến 10^-15",
+            "Khoảng 1 phần nghìn"
+          ],
+          "giai_thich": "Tần suất trùng lặp của vân tay DNA khoảng 10^-5 đến 10^-8, đủ nhỏ để dùng trong pháp y.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-20",
+          "hoi": "Kỹ thuật RAPD dùng loại mồi nào?",
+          "dap_an": [
+            "Mồi có trình tự ngẫu nhiên",
+            "Cặp mồi chuyên biệt cho một gen",
+            "Mồi đánh dấu biotin ở đầu 5'",
+            "Mồi gắn đuôi polyT"
+          ],
+          "giai_thich": "RAPD dùng mồi có trình tự ngẫu nhiên để khuếch đại ngẫu nhiên, mỗi bộ mồi cho một tập vạch đặc trưng.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-21",
+          "hoi": "Xét nghiệm DNA tìm đột biến gây bệnh di truyền còn được gọi là gì?",
+          "dap_an": [
+            "Genotyping",
+            "Bioremediation",
+            "Phenotyping",
+            "Hybridoma"
+          ],
+          "giai_thich": "Xét nghiệm DNA tìm đột biến gây bệnh được gọi là genotyping.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-22",
+          "hoi": "Trong bệnh hồng cầu hình liềm, kiểu gen nào biểu hiện bệnh?",
+          "dap_an": [
+            "Đồng hợp tử S/S",
+            "Dị hợp tử A/S",
+            "Đồng hợp tử A/A",
+            "Cả A/S và S/S"
+          ],
+          "giai_thich": "Chỉ kiểu gen đồng hợp tử S/S biểu hiện bệnh; A/A và A/S không bị bệnh.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-23",
+          "hoi": "Enzyme cắt giới hạn dùng để chẩn đoán hồng cầu hình liềm nhận biết trình tự nào ở gen bình thường?",
+          "dap_an": [
+            "CCTGAGG",
+            "CCTGTGG",
+            "GAATTC",
+            "GGATCC"
+          ],
+          "giai_thich": "Enzyme CvnI nhận biết CCTGAGG ở alen bình thường; dạng đột biến có trình tự CCTGTGG nên không bị cắt.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-24",
+          "hoi": "Vì sao đột biến một base trong bệnh hồng cầu liềm có thể phát hiện bằng cắt giới hạn rồi điện di?",
+          "dap_an": [
+            "Vì đột biến làm mất vị trí nhận biết của enzyme",
+            "Vì đột biến làm đoạn PCR dài hơn hẳn",
+            "Vì enzyme chỉ cắt được DNA đột biến",
+            "Vì đột biến làm DNA không bắt cặp với mồi"
+          ],
+          "giai_thich": "Đột biến một base xóa vị trí nhận biết CvnI, nên sau khi cắt và điện di bộ vạch của alen đột biến khác với alen bình thường.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 6; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-25",
+          "hoi": "Trong phương pháp PCR/OLA, đột biến tại base mục tiêu gây ra hệ quả nào?",
+          "dap_an": [
+            "Hai mẫu dò không nối được với nhau",
+            "Mồi không bắt cặp được với khuôn",
+            "Enzyme cắt giới hạn cắt thêm một vị trí",
+            "Streptavidin mất khả năng gắn biotin"
+          ],
+          "giai_thich": "PCR/OLA dùng hai mẫu dò nằm hai phía base đột biến; nếu có đột biến thì hai mẫu dò không nối lại được nên không cho tín hiệu màu.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 6; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-26",
+          "hoi": "Trong PCR/OLA trên đĩa phủ streptavidin, kết quả không màu nghĩa là gì?",
+          "dap_an": [
+            "Mẫu mang dạng đột biến",
+            "Mẫu bình thường",
+            "Phản ứng PCR thất bại",
+            "Mẫu bị nhiễm DNA ngoại lai"
+          ],
+          "giai_thich": "Có màu tương ứng dạng bình thường, không màu tương ứng dạng đột biến vì hai mẫu dò không nối được.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-27",
+          "hoi": "Protein tái tổ hợp nào được dùng điều trị thiếu máu?",
+          "dap_an": [
+            "Erythropoietin",
+            "Insulin",
+            "Somatotropin",
+            "Factor VIII"
+          ],
+          "giai_thich": "Erythropoietin tái tổ hợp được dùng điều trị thiếu máu; insulin dùng cho tiểu đường, somatotropin cho rối loạn tăng trưởng, factor VIII cho bệnh ưa chảy máu.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 7; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-28",
+          "hoi": "Hai yếu tố đông máu tái tổ hợp dùng điều trị bệnh ưa chảy máu A và B là gì?",
+          "dap_an": [
+            "Factor VIII và factor IX",
+            "Interferon alpha và beta",
+            "TNF và interleukin",
+            "SOD và somatotropin"
+          ],
+          "giai_thich": "Factor VIII dùng cho bệnh ưa chảy máu A và factor IX cho bệnh ưa chảy máu B.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 7; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-29",
+          "hoi": "Khi tạo dòng gen từ tế bào eukaryote để sản xuất protein tái tổ hợp, vì sao phải đi qua cDNA?",
+          "dap_an": [
+            "Vì cDNA được tạo từ mRNA nên đã loại bỏ intron",
+            "Vì cDNA bền với enzyme cắt giới hạn hơn",
+            "Vì DNA bộ gen không gắn được vào vector",
+            "Vì cDNA tự động mang promoter của vi khuẩn"
+          ],
+          "giai_thich": "Quy trình ly trích mRNA rồi tạo cDNA cho đoạn mã hóa liên tục, điều cần thiết khi biểu hiện gen eukaryote trong hệ thống không cắt nối intron.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 7; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-30",
+          "hoi": "Vì sao hormone tăng trưởng người hGH tái tổ hợp cần được cải biến bằng đột biến điểm?",
+          "dap_an": [
+            "Vì hGH còn gắn cả receptor prolactin",
+            "Vì hGH bị phân hủy ngay trong máu",
+            "Vì hGH không gắn được receptor của chính nó",
+            "Vì hGH gây quá mẫn cảm do phần Fc"
+          ],
+          "giai_thich": "hGH gắn cả receptor prolactin nên gây tác dụng phụ; người ta dùng đột biến điểm thay vài amino acid liên quan để giảm tác dụng này.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 7; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-31",
+          "hoi": "Vùng nào của kháng thể trực tiếp nhận diện và gắn kháng nguyên?",
+          "dap_an": [
+            "Vùng Fv trong Fab",
+            "Vùng Fc của chuỗi nặng",
+            "Toàn bộ chuỗi nhẹ",
+            "Vùng bản lề giữa hai chuỗi nặng"
+          ],
+          "giai_thich": "Fab nhận diện và gắn kháng nguyên, vùng gắn là Fv chứa ba vùng CDR.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 8; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-32",
+          "hoi": "Vì sao kháng thể chuột dùng cho người gây quá mẫn cảm?",
+          "dap_an": [
+            "Vì phần Fc của chuột có tính kháng nguyên đối với người",
+            "Vì vùng CDR chuột quá chuyên biệt",
+            "Vì kháng thể chuột không gắn được kháng nguyên người",
+            "Vì Fab chuột mang yếu tố quyết định kháng nguyên"
+          ],
+          "giai_thich": "Phần Fc của chuột mang yếu tố quyết định kháng nguyên nên gây quá mẫn cảm khi dùng cho người.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 8; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-33",
+          "hoi": "Trong kháng thể đơn dòng lai, phần có nguồn gốc chuột đảm nhiệm vai trò gì?",
+          "dap_an": [
+            "Quyết định tính chuyên biệt kháng nguyên",
+            "Loại trừ phản ứng quá mẫn cảm",
+            "Gắn receptor của tế bào thực bào",
+            "Tăng thời gian bán hủy trong máu"
+          ],
+          "giai_thich": "Phần chuột quyết định tính chuyên biệt, còn phần người giúp loại trừ quá mẫn cảm.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 8; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-34",
+          "hoi": "Khi tạo kháng thể lai dạng ghép CDR, người ta thiết kế bao nhiêu cặp mồi?",
+          "dap_an": [
+            "6 cặp mồi",
+            "2 cặp mồi cho hai chuỗi",
+            "3 cặp mồi cho ba vùng CDR của chuỗi nặng",
+            "12 cặp mồi cho cả hai chuỗi"
+          ],
+          "giai_thich": "Cần 6 cặp mồi, ba cặp cho ba CDR của chuỗi nặng và ba cặp cho chuỗi nhẹ, mỗi mồi có 12 nucleotide đầu 5' tương ứng vùng hai bên CDR người.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 8; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-35",
+          "hoi": "Vắc xin truyền thống là dạng nào của tác nhân gây bệnh?",
+          "dap_an": [
+            "Dạng bất hoạt hoặc nhược độc",
+            "Chỉ dạng protein tiểu phần tinh chế",
+            "Chỉ đoạn peptide của vùng quyết định kháng nguyên",
+            "Chỉ DNA plasmid mã hóa kháng nguyên"
+          ],
+          "giai_thich": "Vắc xin truyền thống là dạng bất hoạt hoặc nhược độc của tác nhân gây bệnh, được nuôi cấy quy mô lớn rồi xử lý.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 9; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-36",
+          "hoi": "Nguy cơ đặc trưng của vắc xin nhược độc truyền thống là gì?",
+          "dap_an": [
+            "Chủng nhược độc có thể trở lại cường độc",
+            "Chủng nhược độc không gây được đáp ứng miễn dịch",
+            "Chủng nhược độc chỉ bảo quản được ở nhiệt độ phòng",
+            "Chủng nhược độc không nhân lên được trong tế bào"
+          ],
+          "giai_thich": "Chủng nhược độc có thể trở lại cường độc, còn vắc xin bất hoạt không hữu hiệu thì có thể lan truyền bệnh.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 9; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-37",
+          "hoi": "Ưu điểm của vắc xin tiểu phần so với vắc xin truyền thống là gì?",
+          "dap_an": [
+            "Bền, an toàn, thành phần xác định",
+            "Giá thành rẻ hơn nhiều",
+            "Luôn có hoạt tính gây miễn dịch mạnh hơn",
+            "Không cần tinh chế sau khi biểu hiện"
+          ],
+          "giai_thich": "Vắc xin tiểu phần bền, an toàn, thành phần xác định, không lẫn protein tạp hay nucleic acid, nhưng đắt và đôi khi không có hoạt tính.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 10; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-38",
+          "hoi": "Trong vắc xin tiểu phần chống HSV, kháng nguyên được chọn là gì?",
+          "dap_an": [
+            "Glycoprotein vỏ gD",
+            "Protein VP1 của vỏ capsid",
+            "Haemagglutinin bề mặt",
+            "Tiểu phần B của enterotoxin"
+          ],
+          "giai_thich": "Glycoprotein vỏ gD của HSV gây kháng thể trung hòa nên được chọn làm kháng nguyên; gen gD được dòng hóa vào tế bào CHO.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 10; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-39",
+          "hoi": "Dạng gD tan dùng làm vắc xin HSV có ưu điểm nào?",
+          "dap_an": [
+            "Trung hòa cả HSV-1 và HSV-2",
+            "Tự nhân lên trong tế bào vật chủ",
+            "Không cần tinh chế",
+            "Gây đáp ứng tế bào T mạnh hơn virus sống"
+          ],
+          "giai_thich": "gD tan tạo bằng cách bỏ đầu C trung hòa được cả HSV-1 và HSV-2 và không mang bộ gen gây ung thư của virus.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 10; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-40",
+          "hoi": "Vibrio cholerae gây bệnh dịch tả bằng yếu tố nào?",
+          "dap_an": [
+            "Enterotoxin gồm tiểu phần A và B",
+            "Nội độc tố lipopolysaccharide của thành tế bào",
+            "Enzyme collagenase phá hủy niêm mạc ruột",
+            "Glycoprotein gD của vỏ"
+          ],
+          "giai_thich": "V. cholerae gây bệnh bằng enterotoxin gồm một tiểu phần A (A1 độc và A2 nối) cùng năm tiểu phần B.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 11; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-41",
+          "hoi": "Nhược điểm của vắc xin dịch tả dạng chèn gen kháng tetracycline vào vùng A1 là gì?",
+          "dap_an": [
+            "Gen chèn có thể tách ra, vi khuẩn trở lại độc",
+            "Gen chèn làm vi khuẩn không nhân lên được",
+            "Vi khuẩn mất hoàn toàn tính kháng nguyên",
+            "Vắc xin không bảo quản được ở nhiệt độ lạnh"
+          ],
+          "giai_thich": "Gen kháng tetracycline chèn vào A1 có thể tách ra ngẫu nhiên, khi đó vùng A1 hồi phục và vi khuẩn trở lại độc tính.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 11; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-42",
+          "hoi": "Vì sao vắc xin dịch tả dạng 2 ổn định hơn dạng 1?",
+          "dap_an": [
+            "Vì vùng A1 bị mất đoạn nên không hồi phục được",
+            "Vì dạng 2 dùng vi khuẩn đã bất hoạt",
+            "Vì dạng 2 chỉ chứa tiểu phần B tinh chế",
+            "Vì dạng 2 mang thêm gen kháng kháng sinh thứ hai"
+          ],
+          "giai_thich": "Dạng 2 thay vùng A1 bằng một đoạn A1 mất đoạn nhờ tái tổ hợp tương đồng, nên độc tính không thể hồi phục như khi gen chèn tách ra.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 11; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-43",
+          "hoi": "Bioremediation nghĩa là gì?",
+          "dap_an": [
+            "Dùng vi sinh vật để làm sạch môi trường ô nhiễm",
+            "Dùng vi sinh vật sản xuất protein đơn bào",
+            "Dùng enzyme vi sinh vật thủy phân tinh bột",
+            "Dùng vi sinh vật tổng hợp kháng sinh"
+          ],
+          "giai_thich": "Bioremediation là việc dùng vi sinh vật để làm sạch môi trường bị ô nhiễm.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 12; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-44",
+          "hoi": "Plasmid phân hủy chất dị sinh của giống Pseudomonas có đặc điểm nào?",
+          "dap_an": [
+            "Kích thước 50-200 kb, thủy phân hơn 100 hợp chất",
+            "Kích thước dưới 5 kb, mã hóa một enzyme duy nhất",
+            "Chỉ mã hóa enzyme phân hủy cellulose",
+            "Chỉ tồn tại trong tế bào E. coli tái tổ hợp"
+          ],
+          "giai_thich": "Pseudomonas có plasmid 50-200 kb mã hóa enzyme thủy phân hơn 100 hợp chất nhân thơm hoặc chứa halogen.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 12; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-45",
+          "hoi": "Hợp chất nhân thơm được chuyển thành chất trung gian nào trước khi oxy hóa tiếp?",
+          "dap_an": [
+            "Catechol hoặc protocatechuate",
+            "Acetyl-CoA hoặc succinate",
+            "Pyruvate hoặc acetaldehyde",
+            "Cellobiose hoặc cellotriose"
+          ],
+          "giai_thich": "Hợp chất nhân thơm được chuyển thành catechol hoặc protocatechuate, rồi oxy hóa tiếp thành acetyl-CoA và succinate, hoặc pyruvate và acetaldehyde.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 12; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-46",
+          "hoi": "Trong phân hủy hợp chất halogen hóa, nhóm halogen được thay bằng nhóm nào và nhờ enzyme nào?",
+          "dap_an": [
+            "Nhóm hydroxyl, nhờ dioxygenase",
+            "Nhóm amine, nhờ transaminase",
+            "Nhóm methyl, nhờ methyltransferase",
+            "Nhóm phosphate, nhờ kinase"
+          ],
+          "giai_thich": "Nhóm halogen được thay bằng nhóm hydroxyl nhờ enzyme dioxygenase.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 12; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-47",
+          "hoi": "Nhược điểm nào thuộc về các chủng phân hủy chất dị sinh trong tự nhiên?",
+          "dap_an": [
+            "Mỗi chủng chỉ phân hủy một hoặc vài chất",
+            "Chúng chỉ sống được trong phòng thí nghiệm",
+            "Chúng phân hủy mọi hợp chất nhưng tạo sản phẩm độc",
+            "Chúng không mang plasmid phân hủy"
+          ],
+          "giai_thich": "Chủng tự nhiên chỉ phân hủy một hoặc vài chất, bị ức chế khi nồng độ chất dị sinh cao hoặc có chất dị sinh khác, bị hấp phụ lên chất mang và có tốc độ chậm.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 12; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-48",
+          "hoi": "Alpha-amylase thủy phân tinh bột theo cách nào?",
+          "dap_an": [
+            "Cắt ngẫu nhiên liên kết alpha-1,4 ở bên trong mạch",
+            "Cắt liên kết alpha-1,4 lần lượt từ hai đầu mạch",
+            "Cắt cả alpha-1,3, alpha-1,4 và alpha-1,6 tạo glucose",
+            "Chuyển glucose thành fructose"
+          ],
+          "giai_thich": "Alpha-amylase cắt ngẫu nhiên liên kết alpha-1,4 tạo glucose, maltose, maltotriose và alpha-limit dextrin, dùng cho bước dịch hóa.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-49",
+          "hoi": "Enzyme nào được dùng cho bước đường hóa tinh bột?",
+          "dap_an": [
+            "Glucoamylase",
+            "Alpha-amylase",
+            "Beta-amylase",
+            "Glucose isomerase"
+          ],
+          "giai_thich": "Glucoamylase thủy phân alpha-1,3, alpha-1,4 và alpha-1,6 tạo glucose nên được dùng cho bước đường hóa.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-50",
+          "hoi": "Beta-amylase khác alpha-amylase ở điểm nào?",
+          "dap_an": [
+            "Cắt alpha-1,4 từ hai đầu, tạo maltose",
+            "Thủy phân ngẫu nhiên bên trong mạch",
+            "Tạo trực tiếp glucose từ tinh bột",
+            "Chuyển maltose thành fructose"
+          ],
+          "giai_thich": "Beta-amylase cắt liên kết alpha-1,4 từ hai đầu mạch tạo maltose và beta-limit dextrin, khác với alpha-amylase cắt ngẫu nhiên bên trong.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 13; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-51",
+          "hoi": "Glucose isomerase xúc tác phản ứng nào?",
+          "dap_an": [
+            "Chuyển glucose thành fructose",
+            "Chuyển maltose thành glucose",
+            "Chuyển tinh bột thành dextrin",
+            "Chuyển cellobiose thành glucose"
+          ],
+          "giai_thich": "Glucose isomerase chuyển glucose thành fructose.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-52",
+          "hoi": "Lignocellulose gồm những thành phần nào?",
+          "dap_an": [
+            "Lignin, cellulose và hemicellulose",
+            "Cellulose, tinh bột và glycogen",
+            "Lignin, chitin và cellulose",
+            "Xylan, mannan và tinh bột"
+          ],
+          "giai_thich": "Lignocellulose gồm lignin, cellulose và hemicellulose.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 14; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-53",
+          "hoi": "Hemicellulose của gỗ cứng chủ yếu là polymer nào?",
+          "dap_an": [
+            "Xylan",
+            "Mannan",
+            "Arabinogalactan",
+            "Cellobiose"
+          ],
+          "giai_thich": "Xylan là hemicellulose chủ yếu của gỗ cứng, còn mannan là của gỗ mềm.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 14; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-54",
+          "hoi": "Cellulose là loại polymer nào?",
+          "dap_an": [
+            "Homopolymer glucose beta-1,4-glucoside",
+            "Heteropolymer hexose và pentose",
+            "Polymer của phenylpropane",
+            "Polymer glucose nối bằng liên kết alpha-1,4"
+          ],
+          "giai_thich": "Cellulose là homopolymer glucose nối với nhau bằng liên kết beta-1,4-glucoside.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 14; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-55",
+          "hoi": "Lignin có bản chất hóa học nào?",
+          "dap_an": [
+            "Polymer của phenylpropane",
+            "Polymer ngắn của hexose và pentose",
+            "Homopolymer glucose beta-1,4",
+            "Polymer của N-acetylglucosamine"
+          ],
+          "giai_thich": "Lignin là polymer của phenylpropane, liên kết hóa học với hemicellulose và bao quanh sợi cellulose nên cản trở thủy phân.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 14; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-56",
+          "hoi": "Thành phần cellulase nào biến cellobiose và cellotriose thành glucose?",
+          "dap_an": [
+            "Beta-glucosidase, còn gọi cellobiase",
+            "Endoglucanase",
+            "Exoglucanase",
+            "Cellobiohydrolase"
+          ],
+          "giai_thich": "Beta-glucosidase (cellobiase) chuyển cellobiose và cellotriose thành glucose.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 14; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-57",
+          "hoi": "Endoglucanase tác động vào vị trí nào của sợi cellulose?",
+          "dap_an": [
+            "Bên trong vùng vô định hình của sợi",
+            "Hai đầu mạch cellulose",
+            "Chỉ các liên kết alpha-1,6",
+            "Chỉ liên kết giữa lignin và hemicellulose"
+          ],
+          "giai_thich": "Endoglucanase cắt bên trong vùng vô định hình, còn exoglucanase cắt từ hai đầu mạch.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 14; slide Ch 8-Mod"
+        },
+        {
+          "id": "c8-58",
+          "hoi": "Dòng E. coli biểu hiện cellulase được chọn bằng dấu hiệu nào?",
+          "dap_an": [
+            "Vòng phân hủy CMC quanh khuẩn lạc",
+            "Vòng tan máu trên thạch máu",
+            "Màu xanh trên môi trường chứa IPTG",
+            "Khả năng mọc trên môi trường HAT"
+          ],
+          "giai_thich": "Dòng tiết cellulase được chọn nhờ vòng phân hủy CMC; chủng không tiết enzyme thì chọn bằng lai miễn dịch hoặc Southern.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 14; slide Ch 8-Mod"
         }
       ]
     },

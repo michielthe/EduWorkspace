@@ -1,7 +1,7 @@
 {
   "mon": "Hóa đại cương 2",
   "ma_mon": "hoa-dai-cuong-2",
-  "phien_ban": 2,
+  "phien_ban": 3,
   "chuong": [
     {
       "id": "c1",
@@ -19,7 +19,7 @@
           ],
           "giai_thich": "Hệ hở trao đổi cả chất và năng lượng; hệ kín chỉ trao đổi năng lượng; hệ cô lập không trao đổi gì.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.1; slide Chương 1, trang 14"
+          "nguon": "TT Chương 1, mục A.1; slide Chương 1, trang 14"
         },
         {
           "id": "c1-02",
@@ -32,7 +32,7 @@
           ],
           "giai_thich": "Hàm trạng thái chỉ phụ thuộc trạng thái đầu và cuối; nhiệt và công phụ thuộc đường đi nên không phải hàm trạng thái.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.1; slide Chương 1, trang 25"
+          "nguon": "TT Chương 1, mục A.1; slide Chương 1, trang 25"
         },
         {
           "id": "c1-03",
@@ -45,7 +45,7 @@
           ],
           "giai_thich": "Thuộc tính cường độ không phụ thuộc lượng chất (nhiệt độ, áp suất, nồng độ, tỷ trọng); khối lượng, thể tích, nội năng, entropy là khuếch độ.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.1; slide Chương 1, trang 26"
+          "nguon": "TT Chương 1, mục A.1; slide Chương 1, trang 26"
         },
         {
           "id": "c1-04",
@@ -58,7 +58,7 @@
           ],
           "giai_thich": "$w = +150\\ \\mathrm{J}$ (hệ nhận công), $q = -400\\ \\mathrm{J}$ (hệ tỏa nhiệt); $\\Delta U = q + w = -400 + 150 = -250\\ \\mathrm{J}$.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.3; slide Chương 1, trang 43"
+          "nguon": "TT Chương 1, mục A.3; slide Chương 1, trang 43"
         },
         {
           "id": "c1-05",
@@ -71,7 +71,7 @@
           ],
           "giai_thich": "$q = mc\\Delta T = 250 \\times 4{,}18 \\times (85 - 20) = 67925\\ \\mathrm{J} \\approx 67{,}9\\ \\mathrm{kJ}$. Dùng $T_{f}$ thay cho $\\Delta T$ là sai.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.2; slide Chương 1, trang 32"
+          "nguon": "TT Chương 1, mục A.2; slide Chương 1, trang 32"
         },
         {
           "id": "c1-06",
@@ -84,7 +84,7 @@
           ],
           "giai_thich": "$n = 2500/200{,}59 = 12{,}46\\ \\mathrm{mol}$; $q = nC\\Delta T = 12{,}46 \\times 28{,}0 \\times 14{,}0 = 4886\\ \\mathrm{J} \\approx 4{,}89\\ \\mathrm{kJ}$. Nhiệt dung mol phải nhân với số mol, không phải khối lượng (g).",
           "kho": true,
-          "nguon": "TT Chương 1, mục 1.2; slide Chương 1, trang 38"
+          "nguon": "TT Chương 1, mục A.2; slide Chương 1, trang 38"
         },
         {
           "id": "c1-07",
@@ -97,7 +97,7 @@
           ],
           "giai_thich": "$m_{Cu}c_{Cu}(95 - T) = m_{w}c_{w}(T - 20)$ cho $T = (200 \\times 4{,}18 \\times 20 + 100 \\times 0{,}38 \\times 95)/(200 \\times 4{,}18 + 100 \\times 0{,}38) \\approx 23{,}3$ độ C. Phải có trọng số $mc$ (nhiệt dung) của từng chất.",
           "kho": true,
-          "nguon": "TT Chương 1, mục 1.2; slide Chương 1, trang 38"
+          "nguon": "TT Chương 1, mục A.2; slide Chương 1, trang 38"
         },
         {
           "id": "c1-08",
@@ -110,7 +110,7 @@
           ],
           "giai_thich": "$q_p = \\Delta U + P\\Delta V = \\Delta H$. Còn $q_v = \\Delta U$ ở thể tích không đổi.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.3.2; slide Chương 1, trang 48"
+          "nguon": "TT Chương 1, mục A.3; slide Chương 1, trang 48"
         },
         {
           "id": "c1-09",
@@ -123,7 +123,7 @@
           ],
           "giai_thich": "Thể tích không đổi nên $w = -P\\Delta V = 0$, do đó $q_v = \\Delta U$.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.4.2; slide Chương 1, trang 59"
+          "nguon": "TT Chương 1, mục A.4; slide Chương 1, trang 59"
         },
         {
           "id": "c1-10",
@@ -136,7 +136,7 @@
           ],
           "giai_thich": "$\\Delta n_{g} = 0 - 3 = -3$; $\\Delta U = \\Delta H - \\Delta n RT = -571{,}6 + 3 \\times 8{,}314 \\times 298{,}15/1000 \\approx -564{,}2\\ \\mathrm{kJ}$.",
           "kho": true,
-          "nguon": "TT Chương 1, mục 1.4.7; slide Chương 1, trang 75"
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1, trang 75"
         },
         {
           "id": "c1-11",
@@ -149,7 +149,7 @@
           ],
           "giai_thich": "$\\Delta H = \\Delta U + \\Delta n_{g}RT$, nên hai đại lượng bằng nhau khi $\\Delta n_{g} = 0$ (hoặc chỉ có pha lỏng, rắn thì xấp xỉ bằng nhau).",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.4.7; slide Chương 1, trang 75"
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1, trang 75"
         },
         {
           "id": "c1-12",
@@ -162,7 +162,7 @@
           ],
           "giai_thich": "Đẳng nhiệt: $\\Delta U = 0$ và $w = -nRT\\ln(V_2/V_1) = -8{,}314 \\times 300 \\times \\ln 2 \\approx -1729\\ \\mathrm{J}$ (hệ sinh công nên $w < 0$, $q = -w > 0$).",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.3.2; slide Chương 1, trang 49"
+          "nguon": "TT Chương 1, mục A.3; slide Chương 1, trang 49"
         },
         {
           "id": "c1-13",
@@ -175,7 +175,7 @@
           ],
           "giai_thich": "Đoạn nhiệt: $q = 0$ nên $\\Delta U = w$. Hệ sinh công thì $w = -300\\ \\mathrm{J}$, do đó nội năng giảm.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.3.2; slide Chương 1, trang 51"
+          "nguon": "TT Chương 1, mục A.3; slide Chương 1, trang 51"
         },
         {
           "id": "c1-14",
@@ -188,7 +188,7 @@
           ],
           "giai_thich": "Sinh nhiệt chuẩn bằng 0 với đơn chất ở dạng bền nhất ở điều kiện chuẩn: brom bền nhất ở dạng lỏng. Brom khí, kim cương (so với graphite) và ozon (so với $\\mathrm{O_2}$) đều có $\\Delta H^\\circ_f \\neq 0$.",
           "kho": true,
-          "nguon": "TT Chương 1, mục 1.4.4; slide Chương 1, trang 66"
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1, trang 66"
         },
         {
           "id": "c1-15",
@@ -201,7 +201,7 @@
           ],
           "giai_thich": "Lấy phương trình thứ nhất trừ phương trình thứ hai: $\\Delta H = -393{,}5 - (-283{,}0) = -110{,}5\\ \\mathrm{kJ}$ (đảo chiều phương trình thì đổi dấu $\\Delta H$).",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.4.3; slide Chương 1, trang 64"
+          "nguon": "TT Chương 1, mục A.4; slide Chương 1, trang 64"
         },
         {
           "id": "c1-16",
@@ -214,7 +214,7 @@
           ],
           "giai_thich": "$\\Delta H^\\circ = \\sum \\Delta H^\\circ_f(sp) - \\sum \\Delta H^\\circ_f(tc) = [3(-393{,}5) + 4(-285{,}8)] - (-103{,}85) = -2219{,}85\\ \\mathrm{kJ}$ ($\\mathrm{O_2}$ là đơn chất nên bằng $0$).",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.4.4; slide Chương 1, trang 67"
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1, trang 67"
         },
         {
           "id": "c1-17",
@@ -227,7 +227,7 @@
           ],
           "giai_thich": "$\\Delta H = \\sum E(\\mathrm{break}) - \\sum E(\\mathrm{form}) = (413 + 243) - (346 + 432) = -122\\ \\mathrm{kJ}$. Đứt liên kết thu nhiệt (cộng), tạo liên kết tỏa nhiệt (trừ).",
           "kho": true,
-          "nguon": "TT Chương 1, mục 1.4.6; slide Chương 1, trang 72"
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1, trang 72"
         },
         {
           "id": "c1-18",
@@ -240,7 +240,7 @@
           ],
           "giai_thich": "$q = C\\Delta T = 4{,}90 \\times 5{,}20 = 25{,}5\\ \\mathrm{kJ}$ cho $n = 1{,}013/152{,}15 = 6{,}66 \\cdot 10^{-3}\\ \\mathrm{mol}$; $\\Delta H_c = -q/n \\approx -3827\\ \\mathrm{kJ/mol}$ (tỏa nhiệt nên âm; phải quy về 1 mol).",
           "kho": true,
-          "nguon": "TT Chương 1, mục 1.4.5; slide Chương 1, trang 70"
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1, trang 70"
         },
         {
           "id": "c1-19",
@@ -253,7 +253,7 @@
           ],
           "giai_thich": "$q_{rxn} = -C_{nlk}\\Delta T = -9{,}96 \\times 9{,}22 = -91{,}8\\ \\mathrm{kJ}$ cho $0{,}326\\ \\mathrm{mol}$, tức $-91{,}8/0{,}326 \\approx -282\\ \\mathrm{kJ/mol}$ (nhiệt tỏa ra nên âm).",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.4.2; slide Chương 1, trang 60"
+          "nguon": "TT Chương 1, mục A.4; slide Chương 1, trang 60"
         },
         {
           "id": "c1-20",
@@ -266,7 +266,7 @@
           ],
           "giai_thich": "Quy ước theo hệ: hệ nhận công thì $w > 0$ (khí bị nén); hệ tỏa nhiệt thì $q < 0$.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.2.4; slide Chương 1, trang 35"
+          "nguon": "TT Chương 1, mục A.2; slide Chương 1, trang 35"
         },
         {
           "id": "c1-21",
@@ -279,7 +279,7 @@
           ],
           "giai_thich": "Thiêu nhiệt là enthalpy khi 1 mol chất cháy hoàn toàn; luôn âm. Sản phẩm cuối của sự cháy ($\\mathrm{CO_2}$, $\\mathrm{H_2O}$) không cháy tiếp nên thiêu nhiệt bằng $0$.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.4.5; slide Chương 1, trang 69"
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1, trang 69"
         },
         {
           "id": "c1-22",
@@ -292,7 +292,7 @@
           ],
           "giai_thich": "Rắn $\\to$ lỏng $\\to$ hơi đều thu nhiệt ($\\Delta H > 0$): thăng hoa $\\mathrm{I_2}$ thu $62{,}24\\ \\mathrm{kJ/mol}$. Ngưng tụ, đông đặc và cháy đều tỏa nhiệt.",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.4.6; slide Chương 1, trang 73"
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1, trang 73"
         },
         {
           "id": "c1-23",
@@ -305,7 +305,7 @@
           ],
           "giai_thich": "Đẳng áp: $q_p = \\Delta H = nC_p\\Delta T$ với $C_p = C_v + R = 3{,}5R$; $q = 3{,}5 \\times 8{,}314 \\times 100 \\approx 2910\\ \\mathrm{J}$. Dùng $C_v$ chỉ cho $\\Delta U$.",
           "kho": true,
-          "nguon": "TT Chương 1, mục 1.3.2; slide Chương 1, trang 52"
+          "nguon": "TT Chương 1, mục A.3; slide Chương 1, trang 52"
         },
         {
           "id": "c1-24",
@@ -318,7 +318,7 @@
           ],
           "giai_thich": "$w = -P\\Delta V = -1 \\times (40 - 20) = -20\\ \\mathrm{L\\cdot atm} \\approx -2{,}03\\ \\mathrm{kJ}$ (hệ sinh công nên âm).",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.3.2; slide Chương 1, trang 52"
+          "nguon": "TT Chương 1, mục A.3; slide Chương 1, trang 52"
         },
         {
           "id": "c1-25",
@@ -331,7 +331,84 @@
           ],
           "giai_thich": "Cộng hai phương trình thì $\\mathrm{NO}$ triệt tiêu: $\\Delta H = 180{,}5 + (-114{,}1) = +66{,}4\\ \\mathrm{kJ}$ (phản ứng thu nhiệt).",
           "kho": false,
-          "nguon": "TT Chương 1, mục 1.4.3; slide Chương 1, trang 63"
+          "nguon": "TT Chương 1, mục A.4; slide Chương 1, trang 63"
+        },
+        {
+          "id": "c1-26",
+          "hoi": "Giản đồ enthalpy ở hình dưới cho biết phản ứng",
+          "dap_an": [
+            "thu nhiệt, $\\Delta H > 0$",
+            "tỏa nhiệt, $\\Delta H < 0$",
+            "thu nhiệt, $\\Delta H < 0$",
+            "tỏa nhiệt, $\\Delta H > 0$"
+          ],
+          "giai_thich": "Sản phẩm nằm cao hơn tác chất nên hệ phải nhận nhiệt: $\\Delta H = H_{sp} - H_{tc} > 0$, phản ứng thu nhiệt. Tỏa nhiệt thì sản phẩm nằm thấp hơn và $\\Delta H$ âm.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục A.4; slide Chương 1",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c1-gian-do-enthalpy.svg",
+            "chu_thich": "Trục dọc là enthalpy H; vạch dưới là tác chất, vạch trên là sản phẩm."
+          }
+        },
+        {
+          "id": "c1-27",
+          "hoi": "Dựa vào chu trình Hess ở hình dưới, $\\Delta H$ của phản ứng $\\mathrm{S(r)} + \\tfrac{3}{2}\\mathrm{O_2} \\to \\mathrm{SO_3(k)}$ là",
+          "dap_an": [
+            "$-395{,}7\\ \\mathrm{kJ}$",
+            "$-197{,}9\\ \\mathrm{kJ}$",
+            "$+395{,}7\\ \\mathrm{kJ}$",
+            "$-494{,}6\\ \\mathrm{kJ}$"
+          ],
+          "giai_thich": "Đi theo đường vòng qua $\\mathrm{SO_2}$: $\\Delta H = \\Delta H_1 + \\Delta H_2 = -296{,}8 + (-98{,}9) = -395{,}7\\ \\mathrm{kJ}$. Lấy hiệu hai giá trị cho $-197{,}9$; nhân đôi $\\Delta H_2$ cho $-494{,}6$ là sai vì phản ứng thứ hai chỉ dùng $1$ mol $\\mathrm{SO_2}$.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục A.5",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c1-chu-trinh-hess.svg",
+            "chu_thich": "Mũi tên là chiều phản ứng; số trên mũi tên là ΔH của bước đó."
+          }
+        },
+        {
+          "id": "c1-28",
+          "hoi": "Cho thiêu nhiệt chuẩn ($\\mathrm{kJ/mol}$): $\\mathrm{C_2H_4(k)}$ $-1411$; $\\mathrm{H_2(k)}$ $-285{,}8$; $\\mathrm{C_2H_6(k)}$ $-1560$. $\\Delta H^\\circ$ của $\\mathrm{C_2H_4} + \\mathrm{H_2} \\to \\mathrm{C_2H_6}$ là",
+          "dap_an": [
+            "$-136{,}8\\ \\mathrm{kJ}$",
+            "$+136{,}8\\ \\mathrm{kJ}$",
+            "$-3256{,}8\\ \\mathrm{kJ}$",
+            "$-1696{,}8\\ \\mathrm{kJ}$"
+          ],
+          "giai_thich": "Với thiêu nhiệt lấy tác chất trừ sản phẩm: $\\Delta H^\\circ = (-1411 - 285{,}8) - (-1560) = -136{,}8\\ \\mathrm{kJ}$. Lấy sản phẩm trừ tác chất (như sinh nhiệt) cho $+136{,}8$, cộng tất cả cho $-3256{,}8$, quên trừ sản phẩm cho $-1696{,}8$.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục A.5; slide Chương 1"
+        },
+        {
+          "id": "c1-29",
+          "hoi": "Nhiệt cần để làm nóng chảy hoàn toàn $36{,}0\\ \\mathrm{g}$ nước đá ở $0\\ ^\\circ\\mathrm{C}$ ($\\Delta H_{fus} = 6{,}01\\ \\mathrm{kJ/mol}$, $M = 18{,}0\\ \\mathrm{g/mol}$) là",
+          "dap_an": [
+            "$12{,}0\\ \\mathrm{kJ}$",
+            "$216\\ \\mathrm{kJ}$",
+            "$6{,}01\\ \\mathrm{kJ}$",
+            "$3{,}0\\ \\mathrm{kJ}$"
+          ],
+          "giai_thich": "$n = 36{,}0/18{,}0 = 2{,}00\\ \\mathrm{mol}$, $q = n\\,\\Delta H_{fus} = 2{,}00 \\times 6{,}01 = 12{,}0\\ \\mathrm{kJ}$. Nhân với số gam cho $216$; lấy $\\Delta H_{fus}$ của $1$ mol cho $6{,}01$.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục A.5"
+        },
+        {
+          "id": "c1-30",
+          "hoi": "Khí trong xi lanh ở hình dưới giãn nở chống áp suất ngoài không đổi. Công $w$ của khí là ($1\\ \\mathrm{L \\cdot atm} = 101{,}3\\ \\mathrm{J}$)",
+          "dap_an": [
+            "$-456\\ \\mathrm{J}$",
+            "$+456\\ \\mathrm{J}$",
+            "$-4{,}5\\ \\mathrm{J}$",
+            "$-760\\ \\mathrm{J}$"
+          ],
+          "giai_thich": "$w = -P_{ngoài}\\Delta V = -1{,}5 \\times (5{,}0 - 2{,}0) = -4{,}5\\ \\mathrm{L \\cdot atm} = -456\\ \\mathrm{J}$; khí giãn nên sinh công, $w$ âm. Quên đổi đơn vị cho $-4{,}5$; dùng $V_2$ thay cho $\\Delta V$ cho $-760$.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục A.2",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c1-xi-lanh.svg",
+            "chu_thich": "Pit-tông dịch lên khi khí giãn; áp suất ngoài giữ 1,5 atm suốt quá trình."
+          }
         }
       ]
     },
@@ -351,7 +428,7 @@
           ],
           "giai_thich": "Theo $S = k\\ln W$, với $W = 1$ thì $S = 0$. Đây là nguyên lý III nhiệt động học.",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.1; slide Chương 2, trang 17"
+          "nguon": "TT Chương 2, mục A.2; slide Chương 2, trang 17"
         },
         {
           "id": "c2-02",
@@ -364,7 +441,7 @@
           ],
           "giai_thich": "Số mol khí giảm từ $4$ xuống $2$ nên mức độ hỗn loạn giảm, $\\Delta S^\\circ < 0$. Ba phản ứng còn lại làm tăng số mol khí hoặc chuyển lỏng thành khí.",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.3; slide Chương 2, trang 18"
+          "nguon": "TT Chương 2, mục A.4; slide Chương 2, trang 18"
         },
         {
           "id": "c2-03",
@@ -377,7 +454,7 @@
           ],
           "giai_thich": "Khí có $S^\\circ$ lớn hơn lỏng và rắn rất nhiều ($\\mathrm{CO_2}$ khoảng $214\\ \\mathrm{J/mol\\,K}$, $\\mathrm{H_2O(l)}$ khoảng $70$, $\\mathrm{NaCl}$ khoảng $72$, kim cương khoảng $2{,}4$).",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.3; slide Chương 2, trang 18"
+          "nguon": "TT Chương 2, mục A.4; slide Chương 2, trang 18"
         },
         {
           "id": "c2-04",
@@ -390,7 +467,7 @@
           ],
           "giai_thich": "$\\Delta S_{mt} = -q/T = -6000/283{,}15 = -21{,}19\\ \\mathrm{J/K}$; $\\Delta S_{univ} = 22{,}1 + (-21{,}19) \\approx 0{,}91\\ \\mathrm{J/K} > 0$ nên quá trình tự xảy ra.",
           "kho": true,
-          "nguon": "TT Chương 2, mục 2.2; slide Chương 2, trang 15"
+          "nguon": "TT Chương 2, mục A.3; slide Chương 2, trang 15"
         },
         {
           "id": "c2-05",
@@ -403,7 +480,7 @@
           ],
           "giai_thich": "$\\Delta S_{mt} = -6000/263{,}15 = -22{,}8\\ \\mathrm{J/K}$ nên $\\Delta S_{univ} = 22{,}1 - 22{,}8 \\approx -0{,}7\\ \\mathrm{J/K} < 0$: nước đá không tự tan ở nhiệt độ này.",
           "kho": true,
-          "nguon": "TT Chương 2, mục 2.2; slide Chương 2, trang 15"
+          "nguon": "TT Chương 2, mục A.3; slide Chương 2, trang 15"
         },
         {
           "id": "c2-06",
@@ -416,7 +493,7 @@
           ],
           "giai_thich": "$\\Delta S_{mt} = q_{mt}/T = +50\\,000/298 \\approx 168\\ \\mathrm{J/K}$ (môi trường nhận nhiệt nên entropy tăng).",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.2; slide Chương 2, trang 21"
+          "nguon": "TT Chương 2, mục A.3; slide Chương 2, trang 21"
         },
         {
           "id": "c2-07",
@@ -429,7 +506,7 @@
           ],
           "giai_thich": "Chuyển pha thuận nghịch: $\\Delta S = \\Delta H/T = 6010/273{,}15 \\approx 22\\ \\mathrm{J/K}$ (đổi $\\mathrm{kJ}$ sang $\\mathrm{J}$ trước khi chia).",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.1; slide Chương 2, trang 12"
+          "nguon": "TT Chương 2, mục A.2; slide Chương 2, trang 12"
         },
         {
           "id": "c2-08",
@@ -442,7 +519,7 @@
           ],
           "giai_thich": "$\\Delta S^\\circ = 2(192{,}5) - [191{,}6 + 3(130{,}7)] = 385{,}0 - 583{,}7 = -198{,}7\\ \\mathrm{J/K}$. Phải nhân hệ số tỉ lượng cho từng chất.",
           "kho": true,
-          "nguon": "TT Chương 2, mục 2.3; slide Chương 2, trang 19"
+          "nguon": "TT Chương 2, mục A.4; slide Chương 2, trang 19"
         },
         {
           "id": "c2-09",
@@ -455,7 +532,7 @@
           ],
           "giai_thich": "$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ = -92{,}2 - 298{,}15 \\times (-0{,}1987) \\approx -33\\ \\mathrm{kJ}$. Phải đổi $\\Delta S$ sang $\\mathrm{kJ/K}$ và giữ đúng dấu của $-T\\Delta S$.",
           "kho": true,
-          "nguon": "TT Chương 2, mục 2.4; slide Chương 2, trang 22"
+          "nguon": "TT Chương 2, mục A.5; slide Chương 2, trang 22"
         },
         {
           "id": "c2-10",
@@ -468,7 +545,7 @@
           ],
           "giai_thich": "$T^* = \\Delta H/\\Delta S = (-92200)/(-198{,}7) \\approx 464\\ \\mathrm{K}$. Vì $\\Delta H, \\Delta S < 0$ nên phản ứng tự xảy ra ở $T < T^*$.",
           "kho": true,
-          "nguon": "TT Chương 2, mục 2.4; slide Chương 2, trang 24"
+          "nguon": "TT Chương 2, mục A.5; slide Chương 2, trang 24"
         },
         {
           "id": "c2-11",
@@ -481,7 +558,7 @@
           ],
           "giai_thich": "$\\Delta G = \\Delta H - T\\Delta S$ với $\\Delta H < 0$ và $-T\\Delta S > 0$: ở $T$ thấp số hạng $\\Delta H$ chi phối nên $\\Delta G < 0$, ở $T$ cao $-T\\Delta S$ chi phối nên $\\Delta G > 0$ (ví dụ $\\mathrm{CaO + CO_2 \\to CaCO_3}$).",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.4; slide Chương 2, trang 24"
+          "nguon": "TT Chương 2, mục A.5; slide Chương 2, trang 24"
         },
         {
           "id": "c2-12",
@@ -494,7 +571,7 @@
           ],
           "giai_thich": "$\\Delta G < 0$ khi $T > \\Delta H/\\Delta S = 178300/160{,}5 \\approx 1111\\ \\mathrm{K}$ (cả $\\Delta H$ và $\\Delta S$ đều dương nên phản ứng tự xảy ra ở nhiệt độ cao).",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.4; slide Chương 2, trang 25"
+          "nguon": "TT Chương 2, mục A.5; slide Chương 2, trang 25"
         },
         {
           "id": "c2-13",
@@ -507,7 +584,7 @@
           ],
           "giai_thich": "$\\Delta G = \\Delta H - T\\Delta S = 20{,}0 - 500 \\times 0{,}0500 = -5{,}0\\ \\mathrm{kJ} < 0$ nên phản ứng tự xảy ra ở $500\\ \\mathrm{K}$ (ở $298\\ \\mathrm{K}$ thì $\\Delta G = +5{,}1\\ \\mathrm{kJ}$).",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.4; slide Chương 2, trang 22"
+          "nguon": "TT Chương 2, mục A.5; slide Chương 2, trang 22"
         },
         {
           "id": "c2-14",
@@ -520,7 +597,7 @@
           ],
           "giai_thich": "$\\Delta G^\\circ = -RT\\ln K$: $\\Delta G^\\circ < 0$ cho $\\ln K > 0$ nên $K > 1$; $\\Delta G^\\circ = 0$ cho $K = 1$; $\\Delta G^\\circ > 0$ cho $K < 1$.",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.5; slide Chương 2, trang 28"
+          "nguon": "TT Chương 2, mục A.6; slide Chương 2, trang 28"
         },
         {
           "id": "c2-15",
@@ -533,7 +610,7 @@
           ],
           "giai_thich": "$\\ln K = -\\Delta G^\\circ/(RT) = 33000/(8{,}314 \\times 298{,}15) \\approx 13{,}3$ nên $K \\approx 5{,}9 \\cdot 10^{5}$. Nghịch đảo ứng với $\\Delta G^\\circ > 0$; dùng $\\log$ thay $\\ln$ là sai.",
           "kho": true,
-          "nguon": "TT Chương 2, mục 2.5; slide Chương 2, trang 28"
+          "nguon": "TT Chương 2, mục A.6; slide Chương 2, trang 28"
         },
         {
           "id": "c2-16",
@@ -546,7 +623,7 @@
           ],
           "giai_thich": "$\\Delta G = \\Delta G^\\circ + RT\\ln Q = -33{,}0 + 8{,}314 \\times 298{,}15 \\times \\ln 10/1000 \\approx -27{,}2\\ \\mathrm{kJ}$. $Q < K$ nên $\\Delta G < 0$, phản ứng đi theo chiều thuận.",
           "kho": true,
-          "nguon": "TT Chương 2, mục 2.5; slide Chương 2, trang 28"
+          "nguon": "TT Chương 2, mục A.6; slide Chương 2, trang 28"
         },
         {
           "id": "c2-17",
@@ -559,7 +636,7 @@
           ],
           "giai_thich": "Tại cân bằng $\\Delta G = 0$ và $Q = K$, nên $\\Delta G^\\circ = -RT\\ln K$ (không nhất thiết bằng $0$).",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.4; slide Chương 2, trang 23"
+          "nguon": "TT Chương 2, mục A.5; slide Chương 2, trang 23"
         },
         {
           "id": "c2-18",
@@ -572,7 +649,7 @@
           ],
           "giai_thich": "$\\Delta G^\\circ = 2(-371{,}1) - [2(-300{,}1) + 0] = -142{,}0\\ \\mathrm{kJ}$. $\\Delta G^\\circ_f$ của đơn chất $\\mathrm{O_2}$ bằng $0$; cần nhân hệ số tỉ lượng.",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.5; slide Chương 2, trang 26"
+          "nguon": "TT Chương 2, mục A.6; slide Chương 2, trang 26"
         },
         {
           "id": "c2-19",
@@ -585,7 +662,7 @@
           ],
           "giai_thich": "Ngưng tụ làm các phân tử mất tự do chuyển động nên số vi trạng thái giảm; hòa tan, nóng chảy và giãn nở đều làm tăng entropy.",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.1; slide Chương 2, trang 16"
+          "nguon": "TT Chương 2, mục A.2; slide Chương 2, trang 16"
         },
         {
           "id": "c2-20",
@@ -598,7 +675,7 @@
           ],
           "giai_thich": "$\\Delta G_{sys} = -T\\Delta S_{univ}$ nên $\\Delta S_{univ} = 30000/300 = +100\\ \\mathrm{J/K}$ (dương, phù hợp quá trình tự xảy ra).",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.4; slide Chương 2, trang 22"
+          "nguon": "TT Chương 2, mục A.5; slide Chương 2, trang 22"
         },
         {
           "id": "c2-21",
@@ -611,7 +688,7 @@
           ],
           "giai_thich": "Thuận nghịch: $\\Delta S_{univ} = 0$; bất thuận nghịch (tự xảy ra): $\\Delta S_{univ} > 0$.",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.2; slide Chương 2, trang 14"
+          "nguon": "TT Chương 2, mục A.3; slide Chương 2, trang 14"
         },
         {
           "id": "c2-22",
@@ -624,7 +701,123 @@
           ],
           "giai_thich": "$\\Delta S = \\Delta H_{vap}/T = 40700/373{,}15 \\approx 109\\ \\mathrm{J/K}$, lớn hơn nhiều so với nóng chảy vì khí có nhiều vi trạng thái hơn lỏng.",
           "kho": false,
-          "nguon": "TT Chương 2, mục 2.1; slide Chương 2, trang 13"
+          "nguon": "TT Chương 2, mục A.2; slide Chương 2, trang 13"
+        },
+        {
+          "id": "c2-23",
+          "hoi": "Đồ thị $\\Delta G$ theo $T$ của một phản ứng như hình dưới (coi $\\Delta H$, $\\Delta S$ không đổi). Dấu của $\\Delta H$ và $\\Delta S$ là",
+          "dap_an": [
+            "$\\Delta H < 0$, $\\Delta S < 0$",
+            "$\\Delta H > 0$, $\\Delta S > 0$",
+            "$\\Delta H < 0$, $\\Delta S > 0$",
+            "$\\Delta H > 0$, $\\Delta S < 0$"
+          ],
+          "giai_thich": "$\\Delta G = \\Delta H - T\\Delta S$ là đường thẳng: cắt trục tung tại $\\Delta H = -40\\ \\mathrm{kJ} < 0$, độ dốc $-\\Delta S > 0$ nên $\\Delta S < 0$. Phản ứng tự xảy ra khi $T < 400\\ \\mathrm{K}$, đúng kiểu cả hai cùng âm.",
+          "kho": true,
+          "nguon": "TT Chương 2, mục A.5",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c2-delta-g-theo-t.svg",
+            "chu_thich": "Đường thẳng là ΔG (kJ) theo nhiệt độ T (K)."
+          }
+        },
+        {
+          "id": "c2-24",
+          "hoi": "Đồ thị $S^\\circ$ theo $T$ của một chất ở hình dưới có hai đoạn dựng đứng tại $T_1$ và $T_2$. Đoạn tại $T_2$ cao hơn hẳn vì",
+          "dap_an": [
+            "sự sôi: khí nhiều vi trạng thái hơn hẳn",
+            "sự nóng chảy: rắn thành lỏng",
+            "entropy giảm vì chất ngưng tụ",
+            "nhiệt dung tăng đột ngột"
+          ],
+          "giai_thich": "Theo $S = k\\ln W$, chuyển từ lỏng sang khí làm số vi trạng thái tăng mạnh nhất nên bước nhảy khi sôi ($T_2$) lớn hơn bước nhảy khi nóng chảy ($T_1$). Vùng (I) là rắn, (II) là lỏng, (III) là khí.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục A.2",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c2-entropy-theo-t.svg",
+            "chu_thich": "(I), (II), (III) là ba vùng pha; nét đứt là bước nhảy entropy khi chuyển pha."
+          }
+        },
+        {
+          "id": "c2-25",
+          "hoi": "Ở $298\\ \\mathrm{K}$, entropy mol chuẩn $S^\\circ$ của đơn chất $\\mathrm{O_2(k)}$",
+          "dap_an": [
+            "khác 0, khoảng $205\\ \\mathrm{J/(mol\\,K)}$",
+            "bằng 0 vì là đơn chất bền",
+            "bằng 0 vì ở trạng thái chuẩn",
+            "âm vì phân tử khí rất trật tự"
+          ],
+          "giai_thich": "Khác với $\\Delta H^\\circ_f$, entropy $S^\\circ$ là giá trị tuyệt đối tính từ $0\\ \\mathrm{K}$ (nguyên lý III), nên mọi chất ở $298\\ \\mathrm{K}$ đều có $S^\\circ > 0$, kể cả đơn chất.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục A.4"
+        },
+        {
+          "id": "c2-26",
+          "hoi": "Ở nhiệt độ và áp suất không đổi, nếu thương số phản ứng $Q$ nhỏ hơn hằng số cân bằng $K$ thì",
+          "dap_an": [
+            "$\\Delta G < 0$, đi chiều thuận",
+            "$\\Delta G > 0$, đi chiều nghịch",
+            "$\\Delta G = 0$, hệ đang cân bằng",
+            "$\\Delta G^\\circ$ đổi dấu theo $Q$"
+          ],
+          "giai_thich": "$\\Delta G = \\Delta G^\\circ + RT\\ln Q = RT\\ln(Q/K)$. Với $Q < K$ thì $\\ln(Q/K) < 0$ nên $\\Delta G < 0$, phản ứng tự đi theo chiều thuận đến khi $Q = K$.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục A.6"
+        },
+        {
+          "id": "c2-27",
+          "hoi": "Phản ứng có $\\Delta H = +40{,}0\\ \\mathrm{kJ}$ và $\\Delta S = +100\\ \\mathrm{J/K}$ (coi không đổi). Phản ứng tự xảy ra khi",
+          "dap_an": [
+            "$T > 400\\ \\mathrm{K}$",
+            "$T < 400\\ \\mathrm{K}$",
+            "$T > 0{,}4\\ \\mathrm{K}$",
+            "ở mọi nhiệt độ"
+          ],
+          "giai_thich": "$\\Delta H$, $\\Delta S$ cùng dương nên $\\Delta G < 0$ khi $T > T^* = \\Delta H/\\Delta S = 40000/100 = 400\\ \\mathrm{K}$. Quên đổi kJ sang J cho $0{,}4\\ \\mathrm{K}$.",
+          "kho": true,
+          "nguon": "TT Chương 2, mục A.5"
+        },
+        {
+          "id": "c2-28",
+          "hoi": "Quá trình nào sau đây làm entropy của hệ tăng?",
+          "dap_an": [
+            "Hòa tan NaCl rắn vào nước",
+            "Nước lỏng đóng băng",
+            "$\\mathrm{N_2(k)} + 3\\mathrm{H_2(k)} \\to 2\\mathrm{NH_3(k)}$",
+            "Nén khí đẳng nhiệt vào thể tích nhỏ hơn"
+          ],
+          "giai_thich": "Hòa tan làm các ion phân tán, mất trật tự hơn nên $\\Delta S > 0$. Đóng băng, giảm số mol khí và nén khí đều làm hệ trật tự hơn, $\\Delta S < 0$.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục A.2"
+        },
+        {
+          "id": "c2-29",
+          "hoi": "Phản ứng kim cương chuyển thành graphite có $\\Delta G^\\circ < 0$ nhưng thực tế xảy ra cực kỳ chậm. Điều này cho thấy",
+          "dap_an": [
+            "nhiệt động không cho biết tốc độ phản ứng",
+            "phép tính $\\Delta G^\\circ$ đã sai dấu",
+            "phản ứng cần $\\Delta G^\\circ > 0$ mới xảy ra",
+            "kim cương có entropy lớn hơn graphite"
+          ],
+          "giai_thich": "$\\Delta G < 0$ chỉ nói phản ứng có thể tự xảy ra; tốc độ phụ thuộc năng lượng hoạt hóa (động hóa học). Kim cương có $S^\\circ$ nhỏ hơn graphite.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục A.5"
+        },
+        {
+          "id": "c2-30",
+          "hoi": "Đường cong ở hình dưới là năng lượng tự do $G$ của hệ theo tiến trình phản ứng. Tại điểm M",
+          "dap_an": [
+            "cân bằng: $\\Delta G = 0$, $Q = K$",
+            "phản ứng đã xảy ra hoàn toàn",
+            "$\\Delta G^\\circ = 0$ và $K = 1$",
+            "tốc độ phản ứng thuận lớn nhất"
+          ],
+          "giai_thich": "$G$ của hệ đạt cực tiểu tại cân bằng: ở đó $\\Delta G = 0$ và $Q = K$. Bên trái M ($Q < K$) phản ứng đi thuận, bên phải M ($Q > K$) đi nghịch. M không nằm ở đầu sản phẩm nên phản ứng không hoàn toàn.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục A.6",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c2-g-tien-trinh.svg",
+            "chu_thich": "Trục ngang đi từ tác chất nguyên chất (trái) đến sản phẩm nguyên chất (phải)."
+          }
         }
       ]
     },
@@ -644,7 +837,7 @@
           ],
           "giai_thich": "Tác chất giảm nên có dấu trừ để $v > 0$, và chia cho hệ số tỉ lượng để mọi chất cho cùng một giá trị $v$: $v = -\\dfrac{\\Delta[\\mathrm{A}]}{a\\Delta t} = \\dfrac{\\Delta[\\mathrm{C}]}{c\\Delta t}$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 10"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 10"
         },
         {
           "id": "c3-02",
@@ -657,7 +850,7 @@
           ],
           "giai_thich": "$v = \\dfrac{\\Delta[\\mathrm{O_2}]}{3\\Delta t} = -\\dfrac{\\Delta[\\mathrm{O_3}]}{2\\Delta t}$ nên $-\\Delta[\\mathrm{O_3}]/\\Delta t = \\dfrac{2}{3} \\times 6{,}0 \\cdot 10^{-5} = 4{,}0 \\cdot 10^{-5}\\ \\mathrm{M/s}$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 8"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 8"
         },
         {
           "id": "c3-03",
@@ -670,7 +863,7 @@
           ],
           "giai_thich": "$v = 2{,}1 \\cdot 10^{-7}\\ \\mathrm{M/s}$ (chia $4{,}2 \\cdot 10^{-7}$ cho $2$); $\\mathrm{NO_2}$ có hệ số $4$ nên tốc độ hình thành là $4 \\times 2{,}1 \\cdot 10^{-7} = 8{,}4 \\cdot 10^{-7}\\ \\mathrm{M/s}$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 9"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 9"
         },
         {
           "id": "c3-04",
@@ -683,7 +876,7 @@
           ],
           "giai_thich": "$-\\Delta[\\mathrm{N_2}]/\\Delta t = 0{,}050/0{,}100 = 0{,}500\\ \\mathrm{M/s}$; $\\mathrm{NO}$ có hệ số $2$ nên tốc độ hình thành gấp đôi: $1{,}00\\ \\mathrm{M/s}$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 11"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 11"
         },
         {
           "id": "c3-05",
@@ -696,7 +889,7 @@
           ],
           "giai_thich": "$v_{tb} = -\\Delta[\\mathrm{C}]/\\Delta t = (0{,}1000 - 0{,}0905)/50{,}0 = 1{,}9 \\cdot 10^{-4}\\ \\mathrm{M/s}$ (dương theo định nghĩa tốc độ).",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 5"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 5"
         },
         {
           "id": "c3-06",
@@ -709,7 +902,7 @@
           ],
           "giai_thich": "Bậc phản ứng là số mũ trong phương trình động học và chỉ xác định từ thí nghiệm (trừ phản ứng sơ cấp, khi bậc bằng phân tử số).",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 22"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 22"
         },
         {
           "id": "c3-07",
@@ -722,7 +915,7 @@
           ],
           "giai_thich": "Bậc chung bằng tổng các số mũ trong phương trình động học: $1 + 1 + 2 = 4$, khác tổng hệ số tỉ lượng ($1 + 5 + 6 = 12$).",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 24"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 24"
         },
         {
           "id": "c3-08",
@@ -735,7 +928,7 @@
           ],
           "giai_thich": "$2^n \\approx 3{,}94 \\approx 4$ nên $n = 2$. Bậc riêng không phải hệ số tỉ lượng ($1$) của $\\mathrm{C_2O_4^{2-}}$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 23"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 23"
         },
         {
           "id": "c3-09",
@@ -748,7 +941,7 @@
           ],
           "giai_thich": "$2^a = 4$ nên $a = 2$; $3^b = 3$ nên $b = 1$; $C$ không ảnh hưởng nên bậc $0$. Vậy $v = k[\\mathrm{A}]^2[\\mathrm{B}]$ (bậc chung $3$).",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 57"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 57"
         },
         {
           "id": "c3-10",
@@ -761,7 +954,7 @@
           ],
           "giai_thich": "$k = v/([\\mathrm{A}][\\mathrm{B}]^2) = 2{,}0 \\cdot 10^{-3}/(0{,}10 \\times 0{,}10^2) = 2{,}0\\ \\mathrm{M^{-2}\\,s^{-1}}$; $v = 2{,}0 \\times 0{,}30 \\times 0{,}20^2 = 0{,}024\\ \\mathrm{M/s}$. Phải giữ đúng bậc $2$ theo $\\mathrm{B}$.",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 21"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 21"
         },
         {
           "id": "c3-11",
@@ -774,7 +967,7 @@
           ],
           "giai_thich": "Bậc $1$: $t_{1/2} = \\ln 2/k = 0{,}693/(2{,}8 \\cdot 10^{-7}) \\approx 2{,}5 \\cdot 10^{6}\\ \\mathrm{s}$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 29"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 29"
         },
         {
           "id": "c3-12",
@@ -787,7 +980,7 @@
           ],
           "giai_thich": "$\\ln([\\mathrm{A}]/[\\mathrm{A}]_0) = -kt = -0{,}0231 \\times 100 = -2{,}31$ nên tỉ lệ còn lại $= e^{-2{,}31} \\approx 0{,}0993$ (khoảng $9{,}9\\%$).",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 27"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 27"
         },
         {
           "id": "c3-13",
@@ -800,7 +993,7 @@
           ],
           "giai_thich": "$12{,}5\\% = (1/2)^3$ nên cần $3$ chu kỳ bán hủy: $3 \\times 30{,}0 = 90{,}0\\ \\mathrm{min}$. Với bậc $1$, $t_{1/2}$ không phụ thuộc nồng độ đầu.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 28"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 28"
         },
         {
           "id": "c3-14",
@@ -813,7 +1006,7 @@
           ],
           "giai_thich": "$\\dfrac{1}{[\\mathrm{A}]} = \\dfrac{1}{[\\mathrm{A}]_0} + kt = 5{,}0 + 0{,}50 \\times 30 = 20\\ \\mathrm{M^{-1}}$ nên $[\\mathrm{A}] = 0{,}050\\ \\mathrm{M}$.",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 30"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 30"
         },
         {
           "id": "c3-15",
@@ -826,7 +1019,7 @@
           ],
           "giai_thich": "Bậc $2$: $t_{1/2} = 1/(k[\\mathrm{A}]_0)$ tỉ lệ nghịch với $[\\mathrm{A}]_0$. Chỉ bậc $1$ mới có $t_{1/2}$ không đổi; bậc $0$ thì tỉ lệ thuận.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 32"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 32"
         },
         {
           "id": "c3-16",
@@ -839,7 +1032,7 @@
           ],
           "giai_thich": "$[\\mathrm{A}]_t = [\\mathrm{A}]_0 - kt = 0$ nên $t = [\\mathrm{A}]_0/k = 0{,}50/(2{,}0 \\cdot 10^{-3}) = 250\\ \\mathrm{s}$, gấp đôi $t_{1/2} = [\\mathrm{A}]_0/2k = 125\\ \\mathrm{s}$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 34"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 34"
         },
         {
           "id": "c3-17",
@@ -852,7 +1045,7 @@
           ],
           "giai_thich": "Bậc $2$: $1/[\\mathrm{A}]_t = 1/[\\mathrm{A}]_0 + kt$, độ dốc $+k$. Bậc $1$ thẳng với $\\ln[\\mathrm{A}]$ theo $t$, bậc $0$ thẳng với $[\\mathrm{A}]$ theo $t$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 30"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 30"
         },
         {
           "id": "c3-18",
@@ -865,7 +1058,7 @@
           ],
           "giai_thich": "$v = k[\\mathrm{A}]^2$ có đơn vị $\\mathrm{M\\,s^{-1}}$ nên $k$ có đơn vị $\\mathrm{M^{-1}\\,s^{-1}}$ (bậc $1$: $\\mathrm{s^{-1}}$; bậc $0$: $\\mathrm{M\\,s^{-1}}$).",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 30"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 30"
         },
         {
           "id": "c3-19",
@@ -878,7 +1071,7 @@
           ],
           "giai_thich": "$v_2/v_1 = \\gamma^{\\Delta t/10} = 3^{(60-20)/10} = 3^4 = 81$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.3; slide Chương 3, trang 37"
+          "nguon": "TT Chương 3, mục A.4; slide Chương 3, trang 37"
         },
         {
           "id": "c3-20",
@@ -891,7 +1084,7 @@
           ],
           "giai_thich": "Tốc độ tăng $3^4 = 81$ lần nên thời gian giảm $81$ lần: $240\\ \\mathrm{min}/81 \\approx 2{,}96\\ \\mathrm{min}$ (không đổi $4{,}0\\ \\mathrm{h}$ sang min thì dễ nhầm đơn vị).",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.3; slide Chương 3, trang 37"
+          "nguon": "TT Chương 3, mục A.4; slide Chương 3, trang 37"
         },
         {
           "id": "c3-21",
@@ -904,7 +1097,7 @@
           ],
           "giai_thich": "$E_a = R\\ln(k_2/k_1)/(1/T_1 - 1/T_2) = 8{,}314 \\times \\ln 4/(1/300 - 1/320) \\approx 55323\\ \\mathrm{J/mol} \\approx 55{,}3\\ \\mathrm{kJ/mol}$.",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.3; slide Chương 3, trang 47"
+          "nguon": "TT Chương 3, mục A.4; slide Chương 3, trang 47"
         },
         {
           "id": "c3-22",
@@ -917,7 +1110,7 @@
           ],
           "giai_thich": "$\\ln(k_2/k_1) = (E_a/R)(1/T_1 - 1/T_2) = (86500/8{,}314)(1/522 - 1/437) \\approx -3{,}88$; $k_2 = 2{,}21 \\cdot 10^3 \\times e^{-3{,}88} \\approx 45{,}8\\ \\mathrm{s^{-1}}$ (nhiệt độ giảm nên $k$ giảm).",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.3; slide Chương 3, trang 49"
+          "nguon": "TT Chương 3, mục A.4; slide Chương 3, trang 49"
         },
         {
           "id": "c3-23",
@@ -930,7 +1123,7 @@
           ],
           "giai_thich": "$\\ln k = \\ln A - \\dfrac{E_a}{R}\\cdot\\dfrac{1}{T}$, nên độ dốc là $-E_a/R$ và tung độ gốc là $\\ln A$.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.3; slide Chương 3, trang 47"
+          "nguon": "TT Chương 3, mục A.4; slide Chương 3, trang 47"
         },
         {
           "id": "c3-24",
@@ -943,7 +1136,7 @@
           ],
           "giai_thich": "Xúc tác tạo hợp chất trung gian và hạ $E_a$; nó không đổi $\\Delta H$, $\\Delta G$ hay $K$ (chỉ đưa hệ đến cân bằng nhanh hơn).",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.5; slide Chương 3, trang 64"
+          "nguon": "TT Chương 3, mục A.6; slide Chương 3, trang 64"
         },
         {
           "id": "c3-25",
@@ -956,7 +1149,7 @@
           ],
           "giai_thich": "F sinh ra ở (a) rồi mất đi ở (b) nên là chất trung gian (không phải xúc tác vì không có mặt ban đầu). Phương trình động học khớp với tốc độ của (a), nên (a) là giai đoạn chậm.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.4; slide Chương 3, trang 61"
+          "nguon": "TT Chương 3, mục A.5; slide Chương 3, trang 61"
         },
         {
           "id": "c3-26",
@@ -969,7 +1162,7 @@
           ],
           "giai_thich": "Giai đoạn chậm: $v = k_2[\\mathrm{N_2O_2}][\\mathrm{O_2}]$; chất trung gian không được có trong phương trình động học, thay $[\\mathrm{N_2O_2}] = K[\\mathrm{NO}]^2$ cho $v = k_2K[\\mathrm{NO}]^2[\\mathrm{O_2}]$.",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.4; slide Chương 3, trang 55"
+          "nguon": "TT Chương 3, mục A.5; slide Chương 3, trang 55"
         },
         {
           "id": "c3-27",
@@ -982,7 +1175,7 @@
           ],
           "giai_thich": "Bậc là tổng số mũ trong phương trình động học, tìm bằng thực nghiệm, có thể là $0$ hoặc phân số; nó không nhất thiết bằng tổng hệ số tỉ lượng (ví dụ $1 + 5 + 6 = 12$ nhưng bậc là $4$).",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.1; slide Chương 3, trang 56"
+          "nguon": "TT Chương 3, mục A.1 và A.2; slide Chương 3, trang 56"
         },
         {
           "id": "c3-28",
@@ -995,7 +1188,7 @@
           ],
           "giai_thich": "Xúc tác hạ $E_a$; nén hệ tăng nồng độ (số va chạm); tăng nhiệt độ làm nhiều phân tử có năng lượng lớn hơn $E_a$. Giảm áp suất hay giảm nhiệt độ làm phản ứng chậm đi.",
           "kho": false,
-          "nguon": "TT Chương 3, mục 3.4; slide Chương 3, trang 58"
+          "nguon": "TT Chương 3, mục A.5; slide Chương 3, trang 58"
         },
         {
           "id": "c3-29",
@@ -1008,7 +1201,24 @@
           ],
           "giai_thich": "Giả bậc $1$: $k' = k[\\mathrm{B}] = 0{,}10 \\times 2{,}0 = 0{,}20\\ \\mathrm{s^{-1}}$, $t_{1/2} = \\ln 2/k' \\approx 3{,}47\\ \\mathrm{s}$.",
           "kho": true,
-          "nguon": "TT Chương 3, mục 3.2; slide Chương 3, trang 33"
+          "nguon": "TT Chương 3, mục A.3; slide Chương 3, trang 33"
+        },
+        {
+          "id": "c3-30",
+          "hoi": "Giản đồ năng lượng ở hình dưới vẽ cùng một phản ứng theo hai đường (1) và (2). Nhận xét đúng là",
+          "dap_an": [
+            "(2) có xúc tác, $\\Delta H$ không đổi",
+            "(2) có xúc tác, $\\Delta H$ giảm",
+            "(1) có xúc tác vì đỉnh cao hơn",
+            "xúc tác làm phản ứng thu nhiệt"
+          ],
+          "giai_thich": "Xúc tác mở đường đi có đỉnh thấp hơn (giảm $E_a$) nên đường nét đứt (2) là có xúc tác, $E_a$ thấp hơn. Mức tác chất và sản phẩm giữ nguyên nên $\\Delta H$ không đổi; phản ứng vẫn tỏa nhiệt.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục A.4 và A.6",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c3-xuc-tac.svg",
+            "chu_thich": "Trục dọc là năng lượng; (1) nét liền, (2) nét đứt."
+          }
         }
       ]
     },
@@ -1028,7 +1238,7 @@
           ],
           "giai_thich": "Cân bằng hóa học là cân bằng động: $v_t = v_n$ nên nồng độ không đổi theo thời gian dù hai phản ứng vẫn xảy ra. Nồng độ hai bên không nhất thiết bằng nhau; điều kiện cân bằng là $k_t[A] = k_n[B]$, tức $[B]/[A] = k_t/k_n$ chứ $k_t$ không cần bằng $k_n$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.1; slide Chương 4, trang 3"
+          "nguon": "TT Chương 4, mục A.1; slide Chương 4, trang 3"
         },
         {
           "id": "c4-02",
@@ -1041,7 +1251,7 @@
           ],
           "giai_thich": "Nồng độ chất rắn (và lỏng tinh khiết) là hằng số nên được gộp vào $K_c$ và không viết trong biểu thức. Chỉ còn khí $\\mathrm{CO_2}$, nên $K_c = [\\mathrm{CO_2}]$ và $K_p = P_{\\mathrm{CO_2}}$, không phụ thuộc lượng $\\mathrm{CaO}$ hay $\\mathrm{CaCO_3}$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, Cân bằng dị thể; slide Chương 4, trang 16"
+          "nguon": "TT Chương 4, mục A.2; slide Chương 4, trang 16"
         },
         {
           "id": "c4-03",
@@ -1054,7 +1264,7 @@
           ],
           "giai_thich": "Dùng $K_p = K_c(RT)^{\\Delta n}$ với $\\Delta n$ là hiệu số mol khí sản phẩm trừ tác chất: $\\Delta n = 2 - (2+1) = -1$, nên $K_p = K_c(RT)^{-1}$. Chỉ khi $\\Delta n = 0$ thì $K_p = K_c$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, Hằng số cân bằng và áp suất; slide Chương 4, trang 9"
+          "nguon": "TT Chương 4, mục A.2; slide Chương 4, trang 9"
         },
         {
           "id": "c4-04",
@@ -1067,7 +1277,7 @@
           ],
           "giai_thich": "$\\Delta n = 2 - 4 = -2$, $T = 473\\ \\mathrm{K}$. $K_c = K_p/(RT)^{\\Delta n} = K_p(RT)^2 = 4{,}3 \\cdot 10^{-4} \\times (0{,}08206 \\times 473)^2 \\approx 0{,}65$. Chia thay vì nhân (nhầm dấu của $\\Delta n$) cho kết quả rất nhỏ.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3 (Ví dụ 2); slide Chương 4, trang 17"
+          "nguon": "TT Chương 4, mục A.3; slide Chương 4, trang 17"
         },
         {
           "id": "c4-05",
@@ -1080,7 +1290,7 @@
           ],
           "giai_thich": "Phản ứng đảo có hằng số nghịch đảo: $K' = 1/K = 1/0{,}211 \\approx 4{,}74$. Bình phương chỉ dùng khi nhân hệ số phản ứng lên 2.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, Mối liên hệ của hằng số cân bằng; slide Chương 4, trang 11"
+          "nguon": "TT Chương 4, mục A.2; slide Chương 4, trang 11"
         },
         {
           "id": "c4-06",
@@ -1093,7 +1303,7 @@
           ],
           "giai_thich": "Nhân hệ số phản ứng lên $n$ lần thì $K$ lũy thừa $n$: $K(2) = [K(1)]^2 = 5^2 = 25$. Nhân với 2 ($10$) và lấy căn ($2{,}24$) là các nhầm lẫn thường gặp; $0{,}04 = 1/25$ ứng với phản ứng đảo.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, Mối liên hệ của hằng số cân bằng; slide Chương 4, trang 12"
+          "nguon": "TT Chương 4, mục A.2; slide Chương 4, trang 12"
         },
         {
           "id": "c4-07",
@@ -1106,7 +1316,7 @@
           ],
           "giai_thich": "Phản ứng cần tìm bằng (3) trừ (2), nên $K_c(1) = K_c(3)/K_c(2) = 4{,}7 \\cdot 10^{-31}/2{,}7 \\cdot 10^{-18} \\approx 1{,}7 \\cdot 10^{-13}$. Nhân hai hằng số chỉ dùng khi cộng hai phản ứng.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.2 (Ví dụ); slide Chương 4, trang 14"
+          "nguon": "TT Chương 4, mục A.2; slide Chương 4, trang 14"
         },
         {
           "id": "c4-08",
@@ -1119,7 +1329,7 @@
           ],
           "giai_thich": "$Q_c = [\\mathrm{HI}]^2/([\\mathrm{H_2}][\\mathrm{I_2}]) = 1{,}98^2/(0{,}243 \\times 0{,}146) \\approx 111$, lớn hơn $K_c = 54{,}3$. Khi $Q > K$ phản ứng đi chiều nghịch, HI phân hủy tạo $\\mathrm{H_2}$ và $\\mathrm{I_2}$ cho đến khi $Q = K$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3, Dự đoán chiều phản ứng; slide Chương 4, trang 20"
+          "nguon": "TT Chương 4, mục A.3; slide Chương 4, trang 20"
         },
         {
           "id": "c4-09",
@@ -1132,7 +1342,7 @@
           ],
           "giai_thich": "$Q_c = 0{,}0224^2/(0{,}00623 \\times 0{,}00414) \\approx 19{,}5 < 54{,}3$ nên sản phẩm còn thiếu, phản ứng đi chiều thuận. Lấy nghịch đảo thương số là lỗi hay gặp khi viết tử/mẫu ngược.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3 (Ví dụ 3); slide Chương 4, trang 22"
+          "nguon": "TT Chương 4, mục A.4; slide Chương 4, trang 22"
         },
         {
           "id": "c4-10",
@@ -1145,7 +1355,7 @@
           ],
           "giai_thich": "Đặt $x$ là lượng $\\mathrm{H_2}$ phản ứng: $[\\mathrm{HI}] = 2x$, $[\\mathrm{H_2}] = [\\mathrm{I_2}] = 0{,}5 - x$. Lấy căn $K_c$: $2x/(0{,}5-x) = \\sqrt{54{,}3} = 7{,}37$ nên $x \\approx 0{,}393\\ \\mathrm{M}$ và $[\\mathrm{HI}] = 2x \\approx 0{,}787\\ \\mathrm{M}$. Giá trị $x$ là lượng phản ứng chứ chưa phải $[\\mathrm{HI}]$; $0{,}107$ là nồng độ mỗi chất đầu còn lại.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.3, Nồng độ lúc cân bằng; slide Chương 4, trang 30"
+          "nguon": "TT Chương 4, mục A.4; slide Chương 4, trang 30"
         },
         {
           "id": "c4-11",
@@ -1158,7 +1368,7 @@
           ],
           "giai_thich": "Bảng ICE: $K_c = x^2/(0{,}100 - x) = 0{,}0454$ dẫn đến $x^2 + 0{,}0454x - 0{,}00454 = 0$, nghiệm dương $x \\approx 0{,}0484\\ \\mathrm{M}$, độ phân li $x/0{,}100 \\approx 48{,}4\\ \\%$. Bỏ $x$ ở mẫu số (gần đúng $x \\approx \\sqrt{K_c c_0} = 0{,}0674$) cho $67{,}4\\ \\%$ là sai vì $K_c$ không đủ nhỏ.",
           "kho": true,
-          "nguon": "TT Chương 4, Phần III, Bài 1; slide Chương 4, trang 30"
+          "nguon": "TT Chương 4, phần C; slide Chương 4, trang 30"
         },
         {
           "id": "c4-12",
@@ -1171,7 +1381,7 @@
           ],
           "giai_thich": "$\\Delta G^\\circ = -RT\\ln K$ nên $\\ln K = 198500/(8{,}314 \\times 298) = 80{,}1$ và $K = e^{80{,}1} \\approx 6{,}1 \\cdot 10^{34}$. Đổi dấu cho $K$ rất nhỏ; dùng $\\log_{10}$ thay cho $\\ln$ cho giá trị quá lớn.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.3, Từ đại lượng nhiệt động; slide Chương 4, trang 28"
+          "nguon": "TT Chương 4, mục A.3; slide Chương 4, trang 28"
         },
         {
           "id": "c4-13",
@@ -1184,7 +1394,7 @@
           ],
           "giai_thich": "Từ $\\ln K = -\\Delta G^\\circ/(RT)$: $\\Delta G^\\circ > 0$ cho $\\ln K < 0$ nên $K < 1$. $\\Delta G = 0$ tại cân bằng nhưng $\\Delta G^\\circ$ (trạng thái chuẩn) khác $\\Delta G$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3, Liên hệ giữa cân bằng và năng lượng tự do; slide Chương 4, trang 23"
+          "nguon": "TT Chương 4, mục A.3; slide Chương 4, trang 23"
         },
         {
           "id": "c4-14",
@@ -1197,7 +1407,7 @@
           ],
           "giai_thich": "$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ = -92{,}2 - 298 \\times (-0{,}1987) = -33\\ \\mathrm{kJ}$ (đổi $\\Delta S$ sang kJ/K). $\\ln K = 33000/(8{,}314 \\times 298)$ nên $K_p \\approx 6{,}1 \\cdot 10^{5}$. Đổi dấu $\\Delta G^\\circ$ cho $K$ rất nhỏ; bỏ qua số hạng $T\\Delta S$ hoặc nhầm dấu của nó cho kết quả lệch hẳn.",
           "kho": false,
-          "nguon": "TT Chương 4, Phần III, Bài 3; slide Chương 4, trang 27"
+          "nguon": "TT Chương 4, phần C; slide Chương 4, trang 27"
         },
         {
           "id": "c4-15",
@@ -1210,7 +1420,7 @@
           ],
           "giai_thich": "$\\ln(K_2/K_1) = -\\dfrac{\\Delta H^\\circ}{R}\\left(\\dfrac{1}{T_2} - \\dfrac{1}{T_1}\\right) = \\dfrac{92200}{8{,}314}\\left(\\dfrac{1}{673} - \\dfrac{1}{298}\\right) = -20{,}74$ nên $K_2 \\approx 6 \\cdot 10^{-4}$. Phản ứng tỏa nhiệt nên $K$ giảm khi tăng nhiệt độ; đổi dấu cho $K$ tăng sai chiều.",
           "kho": true,
-          "nguon": "TT Chương 4, Phần III, Bài 4; slide Chương 4, trang 27"
+          "nguon": "TT Chương 4, phần C; slide Chương 4, trang 27"
         },
         {
           "id": "c4-16",
@@ -1223,7 +1433,7 @@
           ],
           "giai_thich": "Thêm tác chất làm hệ chống lại bằng cách tiêu thụ nó: cân bằng chuyển sang phải, $\\mathrm{H_2S}$ bị tiêu thụ (giảm) còn $\\mathrm{H_2O}$ tạo thêm (tăng).",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4, Ảnh hưởng của nồng độ; slide Chương 4, trang 34"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 34"
         },
         {
           "id": "c4-17",
@@ -1236,7 +1446,7 @@
           ],
           "giai_thich": "Nồng độ chất rắn tinh khiết là hằng số, nên thêm hay bớt rắn không đổi $Q$ và không làm dịch chuyển cân bằng; $K = [\\mathrm{H_2O}]^2/([\\mathrm{H_2S}]^2[\\mathrm{O_2}])$ không chứa $\\mathrm{S}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.4, Ảnh hưởng của nồng độ; slide Chương 4, trang 34"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 34"
         },
         {
           "id": "c4-18",
@@ -1249,7 +1459,7 @@
           ],
           "giai_thich": "Bỏ chất rắn $\\mathrm{S}$, hệ số làm số mũ: tử là sản phẩm khí $[\\mathrm{H_2O}]^2$, mẫu là $[\\mathrm{H_2S}]^2[\\mathrm{O_2}]$. Viết ngược tử/mẫu hoặc quên số mũ là lỗi thường gặp.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.2; slide Chương 4, trang 6"
+          "nguon": "TT Chương 4, mục A.2; slide Chương 4, trang 6"
         },
         {
           "id": "c4-19",
@@ -1262,7 +1472,7 @@
           ],
           "giai_thich": "Vế trái có $1$ mol khí, vế phải có $2$ mol khí. Tăng áp suất dịch cân bằng về phía số mol khí ít hơn, tức sang trái; $K$ chỉ phụ thuộc nhiệt độ nên không đổi.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4, Ảnh hưởng của áp suất; slide Chương 4, trang 38"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 38"
         },
         {
           "id": "c4-20",
@@ -1275,7 +1485,7 @@
           ],
           "giai_thich": "Chỉ khi tổng số mol khí hai vế bằng nhau ($\\Delta n_{khi} = 0$) thì áp suất không ảnh hưởng: $\\mathrm{H_2 + F_2 \\rightleftharpoons 2HF}$ có $2 = 2$. Ba phản ứng còn lại có $\\Delta n = -2$, $+1$, $-1$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4, Ảnh hưởng của áp suất; slide Chương 4, trang 37"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 37"
         },
         {
           "id": "c4-21",
@@ -1288,7 +1498,7 @@
           ],
           "giai_thich": "Tăng nhiệt độ ưu tiên chiều thu nhiệt. Phản ứng thuận có $\\Delta H^\\circ < 0$ (tỏa nhiệt) nên chiều nghịch thu nhiệt, cân bằng sang trái và $K$ giảm. Nhiệt độ là yếu tố duy nhất làm thay đổi $K$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4, Ảnh hưởng của nhiệt độ; slide Chương 4, trang 40"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 40"
         },
         {
           "id": "c4-22",
@@ -1301,7 +1511,7 @@
           ],
           "giai_thich": "Chỉ phản ứng thu nhiệt ($\\Delta H^\\circ > 0$) chuyển sang phải khi tăng nhiệt độ. Ba phản ứng còn lại tỏa nhiệt nên chuyển sang trái.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4, Ảnh hưởng của nhiệt độ; slide Chương 4, trang 40"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 40"
         },
         {
           "id": "c4-23",
@@ -1314,7 +1524,7 @@
           ],
           "giai_thich": "Xúc tác giảm năng lượng hoạt hóa của cả phản ứng thuận và nghịch như nhau nên chỉ rút ngắn thời gian đạt cân bằng; không đổi $K$ và không đổi thành phần tại cân bằng.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4, Hiệu ứng của chất xúc tác; slide Chương 4, trang 41"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 41"
         },
         {
           "id": "c4-24",
@@ -1327,7 +1537,7 @@
           ],
           "giai_thich": "Ở thể tích không đổi, khí trơ không đổi nồng độ hay áp suất riêng phần của các chất trong cân bằng, nên $Q$ vẫn bằng $K$. Áp suất tổng tăng không phải là yếu tố tác động lên cân bằng trong trường hợp này.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.4, Ảnh hưởng của áp suất; slide Chương 4, trang 37"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 37"
         },
         {
           "id": "c4-25",
@@ -1340,7 +1550,7 @@
           ],
           "giai_thich": "Chỉ nhiệt độ làm thay đổi $K$ (thông qua $\\ln K = -\\Delta H^\\circ/RT + \\Delta S^\\circ/R$). Nồng độ, áp suất chỉ làm dịch chuyển cân bằng (đổi $Q$ so với $K$), còn xúc tác không đổi $K$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4; slide Chương 4, trang 37"
+          "nguon": "TT Chương 4, mục A.5; slide Chương 4, trang 37"
         },
         {
           "id": "c4-26",
@@ -1353,7 +1563,7 @@
           ],
           "giai_thich": "Với $\\Delta H^\\circ < 0$, phương trình van't Hoff cho $K$ giảm khi $T$ tăng (cân bằng dịch sang chiều thu nhiệt, tức chiều nghịch).",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3; slide Chương 4, trang 27"
+          "nguon": "TT Chương 4, mục A.3; slide Chương 4, trang 27"
         },
         {
           "id": "c4-27",
@@ -1366,7 +1576,7 @@
           ],
           "giai_thich": "$K \\gg 1$ nghĩa là cân bằng nghiêng về sản phẩm, $K \\ll 1$ nghiêng về tác chất. $K$ là đại lượng nhiệt động, không phản ánh tốc độ phản ứng (động học).",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, Giá trị của hằng số cân bằng; slide Chương 4, trang 10"
+          "nguon": "TT Chương 4, mục A.2; slide Chương 4, trang 10"
         },
         {
           "id": "c4-28",
@@ -1379,7 +1589,7 @@
           ],
           "giai_thich": "$\\Delta n = (4 + 6) - (4 + 5) = +1$ nên $K_p = K_c(RT)^{+1}$. Lấy hệ số một vế ($10$) thay vì hiệu số, hoặc đổi dấu, là lỗi thường gặp.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2; slide Chương 4, trang 9"
+          "nguon": "TT Chương 4, mục A.2; slide Chương 4, trang 9"
         },
         {
           "id": "c4-29",
@@ -1392,7 +1602,24 @@
           ],
           "giai_thich": "$K_p = P_{\\mathrm{CO_2}}$ và $K_c = [\\mathrm{CO_2}]$, với $\\Delta n = +1$: $K_c = K_p/(RT) = 0{,}236/(0{,}08206 \\times 1073) \\approx 2{,}68 \\cdot 10^{-3}$. Nhân với $RT$ thay vì chia hay dùng $T$ theo $^\\circ\\mathrm{C}$ đều cho kết quả sai.",
           "kho": true,
-          "nguon": "TT Chương 4, Phần III, Bài 7; slide Chương 4, trang 16"
+          "nguon": "TT Chương 4, phần C; slide Chương 4, trang 16"
+        },
+        {
+          "id": "c4-30",
+          "hoi": "Hệ $\\mathrm{N_2(k)} + 3\\mathrm{H_2(k)} \\rightleftharpoons 2\\mathrm{NH_3(k)}$ đang cân bằng; tại $t_1$ người ta thêm một chất vào bình (hình dưới, X, Y, Z là ba chất của hệ). Chất được thêm vào và chiều dịch chuyển là",
+          "dap_an": [
+            "X là $\\mathrm{H_2}$, cân bằng chuyển theo chiều thuận",
+            "X là $\\mathrm{NH_3}$, cân bằng chuyển theo chiều nghịch",
+            "Z là $\\mathrm{NH_3}$ được thêm vào, chiều nghịch",
+            "X là $\\mathrm{N_2}$, cân bằng không dịch chuyển"
+          ],
+          "giai_thich": "Chất được thêm là chất có nồng độ vọt lên tại $t_1$ (X). Sau đó X và Y cùng giảm, Z tăng, nên X, Y là tác chất và Z là $\\mathrm{NH_3}$: cân bằng chuyển theo chiều thuận. X giảm nhiều hơn Y (hệ số 3 so với 1) nên X là $\\mathrm{H_2}$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục A.5",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c4-them-chat.svg",
+            "chu_thich": "Nồng độ ba chất X, Y, Z theo thời gian; t₁ là lúc thêm chất."
+          }
         }
       ]
     },
@@ -1412,7 +1639,7 @@
           ],
           "giai_thich": "$K_a = x^2/(0{,}01 - x)$ cho $x = [\\mathrm{H^+}] \\approx 4{,}15 \\cdot 10^{-4}$, pH $= 3{,}38$, độ phân li $\\alpha \\approx 4{,}15\\ \\%$. pH $=2$ là coi acid yếu phân li hoàn toàn; $14-\\mathrm{pH}$ là pOH.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.3; slide Chương 5, trang 24"
+          "nguon": "TT Chương 5, mục A.4; slide Chương 5, trang 24"
         },
         {
           "id": "c5-02",
@@ -1425,7 +1652,7 @@
           ],
           "giai_thich": "Theo định luật pha loãng Ostwald, $\\alpha \\approx \\sqrt{K_a/C}$ khi $\\alpha$ nhỏ, nên $C$ giảm 10 lần thì $\\alpha$ tăng khoảng $\\sqrt{10} \\approx 3{,}16$ lần, nhưng $[\\mathrm{H^+}]$ vẫn giảm.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.3; slide Chương 5, trang 25"
+          "nguon": "TT Chương 5, mục A.4; slide Chương 5, trang 25"
         },
         {
           "id": "c5-03",
@@ -1438,7 +1665,7 @@
           ],
           "giai_thich": "$\\mathrm{NH_4^+}$ là acid liên hợp: $K_a = K_w/K_b = 5{,}56 \\cdot 10^{-10}$. $[\\mathrm{H^+}] \\approx \\sqrt{K_a C} = 5{,}27 \\cdot 10^{-6}$, pH $\\approx 5{,}28$. Muối của base yếu và acid mạnh cho môi trường acid; $14-\\mathrm{pH}$ là pOH.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.4; slide Chương 5, trang 29"
+          "nguon": "TT Chương 5, mục A.4; slide Chương 5, trang 29"
         },
         {
           "id": "c5-04",
@@ -1451,7 +1678,7 @@
           ],
           "giai_thich": "Anion $\\mathrm{CH_3COO^-}$ là base liên hợp của acid yếu nên thủy phân tạo $\\mathrm{OH^-}$. $\\mathrm{NH_4Cl}$ cho môi trường acid; $\\mathrm{NaCl}$ và $\\mathrm{KNO_3}$ (từ acid và base mạnh) trung tính.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.4; slide Chương 5, trang 28"
+          "nguon": "TT Chương 5, mục A.4; slide Chương 5, trang 28"
         },
         {
           "id": "c5-05",
@@ -1464,7 +1691,7 @@
           ],
           "giai_thich": "Henderson–Hasselbalch: $\\mathrm{pH} = \\mathrm{p}K_a + \\log([\\mathrm{A^-}]/[\\mathrm{HA}]) = 4{,}74 + \\log 1 = 4{,}74$. $9{,}26$ là $14 - \\mathrm{p}K_a$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.5; slide Chương 5, trang 33"
+          "nguon": "TT Chương 5, mục A.5; slide Chương 5, trang 33"
         },
         {
           "id": "c5-06",
@@ -1477,7 +1704,7 @@
           ],
           "giai_thich": "HCl phản ứng với $\\mathrm{CH_3COO^-}$ tạo $\\mathrm{CH_3COOH}$: muối còn $0{,}09$, acid thành $0{,}11$. $\\mathrm{pH} = 4{,}74 + \\log(0{,}09/0{,}11) \\approx 4{,}65$. Đổi tỉ số hoặc cộng thay vì trừ cho $4{,}83$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.5; slide Chương 5, trang 34"
+          "nguon": "TT Chương 5, mục A.5; slide Chương 5, trang 34"
         },
         {
           "id": "c5-07",
@@ -1490,7 +1717,7 @@
           ],
           "giai_thich": "$7{,}4 = 7{,}21 + \\log(\\text{base}/\\text{acid})$ nên tỉ số $= 10^{0{,}19} \\approx 1{,}55$. Đảo tỉ số cho $0{,}646$.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.5; slide Chương 5, trang 36"
+          "nguon": "TT Chương 5, mục A.5; slide Chương 5, trang 36"
         },
         {
           "id": "c5-08",
@@ -1503,7 +1730,7 @@
           ],
           "giai_thich": "Khả năng đệm cực đại khi $[\\mathrm{A^-}] = [\\mathrm{HA}]$, tức $\\mathrm{pH} = \\mathrm{p}K_a$; vùng đệm hiệu quả là $\\mathrm{p}K_a \\pm 1$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.5; slide Chương 5, trang 35"
+          "nguon": "TT Chương 5, mục A.5; slide Chương 5, trang 35"
         },
         {
           "id": "c5-09",
@@ -1516,7 +1743,7 @@
           ],
           "giai_thich": "Độ tan tỉ lệ thuận với áp suất riêng phần của khí: $C = k_H P$, nên $P$ gấp đôi thì $C$ gấp đôi.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.1; slide Chương 5, trang 5"
+          "nguon": "TT Chương 5, mục A.2; slide Chương 5, trang 5"
         },
         {
           "id": "c5-10",
@@ -1529,7 +1756,7 @@
           ],
           "giai_thich": "$n_{glu} = 0{,}0999$, $n_{H_2O} = 5{,}551$, $x_{H_2O} = 0{,}9823$. $P = x_{H_2O}P^\\circ \\approx 23{,}34\\ \\mathrm{mmHg}$, thấp hơn nước nguyên chất. Chất tan không bay hơi làm giảm áp suất hơi.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.2; slide Chương 5, trang 9"
+          "nguon": "TT Chương 5, mục A.3; slide Chương 5, trang 9"
         },
         {
           "id": "c5-11",
@@ -1542,7 +1769,7 @@
           ],
           "giai_thich": "$\\Delta T_b = K_b m = 0{,}512 \\times 0{,}5 = 0{,}256$ nên $T_b = 100{,}3\\ ^\\circ\\mathrm{C}$. Chất tan không bay hơi làm nhiệt độ sôi tăng.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.2; slide Chương 5, trang 11"
+          "nguon": "TT Chương 5, mục A.3; slide Chương 5, trang 11"
         },
         {
           "id": "c5-12",
@@ -1555,7 +1782,7 @@
           ],
           "giai_thich": "$\\Delta T_f = iK_f m = 2 \\times 1{,}86 \\times 0{,}1 = 0{,}372$, nên điểm đông đặc $= -0{,}372\\ ^\\circ\\mathrm{C}$. Quên hệ số $i$ cho $-0{,}186$.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.2; slide Chương 5, trang 12"
+          "nguon": "TT Chương 5, mục A.3; slide Chương 5, trang 12"
         },
         {
           "id": "c5-13",
@@ -1568,7 +1795,7 @@
           ],
           "giai_thich": "$\\Pi = CRT = 0{,}2 \\times 0{,}08206 \\times 298 \\approx 4{,}89\\ \\mathrm{atm}$ (dùng $T$ theo kelvin). Dùng $25$ thay vì $298\\ \\mathrm{K}$ cho kết quả sai nhiều.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.2; slide Chương 5, trang 14"
+          "nguon": "TT Chương 5, mục A.3; slide Chương 5, trang 14"
         },
         {
           "id": "c5-14",
@@ -1581,7 +1808,7 @@
           ],
           "giai_thich": "$Q = [\\mathrm{Pb^{2+}}][\\mathrm{I^-}]^2 = 10^{-3} \\times (10^{-3})^2 = 1 \\cdot 10^{-9} < 7{,}1 \\cdot 10^{-9}$: dung dịch chưa bão hòa, không kết tủa. Nhớ bình phương nồng độ $\\mathrm{I^-}$ theo hệ số.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.6; slide Chương 5, trang 42"
+          "nguon": "TT Chương 5, mục A.8; slide Chương 5, trang 42"
         },
         {
           "id": "c5-15",
@@ -1594,7 +1821,7 @@
           ],
           "giai_thich": "$S = \\sqrt{K_{sp}} = 1{,}34 \\cdot 10^{-5}\\ \\mathrm{mol/L}$ nên $S = 1{,}34 \\cdot 10^{-5} \\times 143{,}32 \\approx 1{,}92 \\cdot 10^{-3}\\ \\mathrm{g/L}$ (slide ghi $1{,}87 \\cdot 10^{-3}$, chênh do làm tròn). Quên đổi sang g/L cho $1{,}34 \\cdot 10^{-5}$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.6; slide Chương 5, trang 44"
+          "nguon": "TT Chương 5, mục A.8; slide Chương 5, trang 44"
         },
         {
           "id": "c5-16",
@@ -1607,7 +1834,7 @@
           ],
           "giai_thich": "Hiệu ứng ion chung: $[\\mathrm{Cl^-}] = S$, $[\\mathrm{Ag^+}] \\approx 0{,}1$ nên $S = K_{sp}/0{,}1 = 1{,}8 \\cdot 10^{-9}\\ \\mathrm{M}$, nhỏ hơn nhiều so với trong nước.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.6; slide Chương 5, trang 45"
+          "nguon": "TT Chương 5, mục A.8; slide Chương 5, trang 45"
         },
         {
           "id": "c5-17",
@@ -1620,7 +1847,7 @@
           ],
           "giai_thich": "$K_{sp} = [\\mathrm{Ag^+}]^2[\\mathrm{CrO_4^{2-}}] = (2S)^2 S = 4S^3$ nên $S = (K_{sp}/4)^{1/3} \\approx 6{,}5 \\cdot 10^{-5}\\ \\mathrm{M}$. $\\sqrt{K_{sp}}$ chỉ đúng cho muối $1\\!:\\!1$.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.6; slide Chương 5, trang 46"
+          "nguon": "TT Chương 5, mục A.8; slide Chương 5, trang 46"
         },
         {
           "id": "c5-18",
@@ -1633,7 +1860,7 @@
           ],
           "giai_thich": "$\\mathrm{Ag^+}$ tạo phức bền với $\\mathrm{NH_3}$, kéo cân bằng hòa tan sang phải. $K_{sp}$ chỉ đổi theo nhiệt độ.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.7; slide Chương 5, trang 49"
+          "nguon": "TT Chương 5, mục A.8; slide Chương 5, trang 49"
         },
         {
           "id": "c5-19",
@@ -1646,7 +1873,7 @@
           ],
           "giai_thich": "Cặp liên hợp hơn kém nhau đúng một $\\mathrm{H^+}$: $\\mathrm{NH_4^+}$ cho $\\mathrm{H^+}$ thành $\\mathrm{NH_3}$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.1; slide Chương 5, trang 3"
+          "nguon": "TT Chương 5, mục A.4; slide Chương 5, trang 3"
         },
         {
           "id": "c5-20",
@@ -1659,7 +1886,7 @@
           ],
           "giai_thich": "$\\mathrm{pOH} = 3$ nên $\\mathrm{pH} = 14 - 3 = 11$ (vì $K_w = 10^{-14}$). Nhầm với $\\mathrm{pOH}$ cho $3$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.1; slide Chương 5, trang 4"
+          "nguon": "TT Chương 5, mục A.4; slide Chương 5, trang 4"
         },
         {
           "id": "c5-21",
@@ -1672,7 +1899,7 @@
           ],
           "giai_thich": "Tại điểm tương đương chỉ còn $\\mathrm{CH_3COO^-}$ là base yếu nên pH $\\approx 8{,}7$. pH $= \\mathrm{p}K_a$ tại điểm nửa tương đương, không phải tại điểm tương đương.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.8; slide Chương 5, trang 54"
+          "nguon": "TT Chương 5, mục A.6; slide Chương 5, trang 54"
         },
         {
           "id": "c5-22",
@@ -1685,7 +1912,7 @@
           ],
           "giai_thich": "Khi một nửa acid đã đổi thành base liên hợp thì $[\\mathrm{A^-}] = [\\mathrm{HA}]$ nên $\\mathrm{pH} = \\mathrm{p}K_a + \\log 1 = \\mathrm{p}K_a$ (ví dụ $4{,}74$ với acid acetic).",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.8; slide Chương 5, trang 53"
+          "nguon": "TT Chương 5, mục A.6; slide Chương 5, trang 53"
         },
         {
           "id": "c5-23",
@@ -1698,7 +1925,7 @@
           ],
           "giai_thich": "$[\\mathrm{H^+}] = 10^{-4}$ nên $[\\mathrm{OH^-}] = K_w/[\\mathrm{H^+}] = 10^{-14}/10^{-4} = 10^{-10}\\ \\mathrm{M}$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.1; slide Chương 5, trang 4"
+          "nguon": "TT Chương 5, mục A.4; slide Chương 5, trang 4"
         },
         {
           "id": "c5-24",
@@ -1711,7 +1938,7 @@
           ],
           "giai_thich": "$K_b = x^2/(0{,}1 - x)$ cho $[\\mathrm{OH^-}] = x \\approx 1{,}33 \\cdot 10^{-3}$, $\\mathrm{pOH} = 2{,}88$ và pH $= 14 - \\mathrm{pOH} \\approx 11{,}1$. Quên đổi pOH sang pH cho $2{,}88$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.3; slide Chương 5, trang 26"
+          "nguon": "TT Chương 5, mục A.4; slide Chương 5, trang 26"
         },
         {
           "id": "c5-25",
@@ -1724,7 +1951,7 @@
           ],
           "giai_thich": "$\\mathrm{AgCl}$ kết tủa khi $[\\mathrm{Ag^+}][\\mathrm{Cl^-}] > K_{sp}$, nên $[\\mathrm{Ag^+}] > 1{,}8 \\cdot 10^{-10}/0{,}01 = 1{,}8 \\cdot 10^{-8}\\ \\mathrm{M}$.",
           "kho": false,
-          "nguon": "TT Chương 5, mục 5.6; slide Chương 5, trang 43"
+          "nguon": "TT Chương 5, mục A.8; slide Chương 5, trang 43"
         },
         {
           "id": "c5-26",
@@ -1737,7 +1964,67 @@
           ],
           "giai_thich": "$\\mathrm{Cl^-}$ thêm vào đẩy cân bằng $\\mathrm{AgCl(s) \\rightleftharpoons Ag^+ + Cl^-}$ sang trái nên AgCl kết tủa thêm; $K_{sp}$ không đổi ở nhiệt độ cố định.",
           "kho": true,
-          "nguon": "TT Chương 5, mục 5.6; slide Chương 5, trang 45"
+          "nguon": "TT Chương 5, mục A.8; slide Chương 5, trang 45"
+        },
+        {
+          "id": "c5-27",
+          "hoi": "Hình dưới là đường chuẩn độ $25\\ \\mathrm{mL}$ acid yếu HA $0{,}1\\ \\mathrm{M}$ bằng NaOH $0{,}1\\ \\mathrm{M}$. Giá trị $\\mathrm{p}K_a$ của HA gần nhất là",
+          "dap_an": [
+            "$4{,}7$",
+            "$8{,}7$",
+            "$2{,}9$",
+            "$7{,}0$"
+          ],
+          "giai_thich": "Điểm tương đương ở $25\\ \\mathrm{mL}$, nên nửa tương đương ở $12{,}5\\ \\mathrm{mL}$ và tại đó $[\\mathrm{HA}] = [\\mathrm{A^-}]$, pH $= \\mathrm{p}K_a \\approx 4{,}7$. Giá trị $8{,}7$ là pH tại điểm tương đương, $2{,}9$ là pH ban đầu.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục A.6",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c5-chuan-do-acid-yeu.svg",
+            "chu_thich": "Trục ngang là thể tích NaOH đã thêm (mL), trục dọc là pH."
+          }
+        },
+        {
+          "id": "c5-28",
+          "hoi": "Hình dưới là hai đường chuẩn độ HCl và $\\mathrm{CH_3COOH}$ (cùng $0{,}1\\ \\mathrm{M}$, $25\\ \\mathrm{mL}$) bằng NaOH $0{,}1\\ \\mathrm{M}$. Nhận xét đúng là",
+          "dap_an": [
+            "(1) là $\\mathrm{CH_3COOH}$: pH tương đương > 7",
+            "(1) là HCl vì bước nhảy ngắn hơn",
+            "(2) là $\\mathrm{CH_3COOH}$ vì pH đầu thấp hơn",
+            "hai acid có cùng pH tương đương"
+          ],
+          "giai_thich": "Acid yếu phân li ít nên pH ban đầu cao (khoảng $2{,}9$ so với $1$ của HCl), có vùng đệm, và tại điểm tương đương chỉ còn $\\mathrm{CH_3COO^-}$ (base yếu) nên pH khoảng $8{,}7$. Với HCl, pH tương đương bằng $7$ và bước nhảy dài hơn.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục A.6",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c5-hai-duong-chuan-do.svg",
+            "chu_thich": "Đường (1) xanh, đường (2) đỏ; cùng điểm tương đương ở 25 mL."
+          }
+        },
+        {
+          "id": "c5-29",
+          "hoi": "Hồng cầu ngâm trong dung dịch NaCl $0{,}5\\%$ sẽ",
+          "dap_an": [
+            "trương lên rồi vỡ (thiểu trương)",
+            "co lại vì dung dịch ưu trương",
+            "giữ nguyên vì dung dịch đẳng trương",
+            "co lại vì NaCl đi vào tế bào"
+          ],
+          "giai_thich": "Dịch trong hồng cầu đẳng trương với NaCl khoảng $0{,}92\\%$. Dung dịch $0{,}5\\%$ loãng hơn (thiểu trương) nên nước thẩm thấu vào tế bào, làm hồng cầu trương và vỡ.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục A.3"
+        },
+        {
+          "id": "c5-30",
+          "hoi": "Một dung dịch hai chất lỏng A và B có lực hút A–B mạnh hơn A–A và B–B. So với định luật Raoult, áp suất hơi của dung dịch",
+          "dap_an": [
+            "thấp hơn (sai lệch âm)",
+            "cao hơn (sai lệch dương)",
+            "đúng bằng giá trị Raoult",
+            "luôn bằng áp suất hơi của chất dễ bay hơi hơn"
+          ],
+          "giai_thich": "Lực A–B mạnh giữ phân tử trong pha lỏng, ít bay hơi hơn nên áp suất hơi thấp hơn Raoult (sai lệch âm, $\\Delta H_{ht} < 0$). Lực A–B yếu hơn mới cho sai lệch dương.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục A.3"
         }
       ]
     },
@@ -1757,7 +2044,7 @@
           ],
           "giai_thich": "Ở pin Galvani, anode là nơi xảy ra oxi hóa, electron đi ra mạch ngoài nên là cực âm; cathode xảy ra khử, là cực dương. (Ở bình điện phân, dấu hai cực đảo lại.)",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1; slide Chương 6, trang 4"
+          "nguon": "TT Chương 6, mục A.1; slide Chương 6, trang 4"
         },
         {
           "id": "c6-02",
@@ -1770,7 +2057,7 @@
           ],
           "giai_thich": "$E^\\circ_{pin} = E^\\circ_{cathode} - E^\\circ_{anode} = 0{,}34 - (-0{,}76) = 1{,}1\\ \\mathrm{V}$. Không nhân hệ số vào $E^\\circ$ vì đây là đại lượng cường độ.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2; slide Chương 6, trang 12"
+          "nguon": "TT Chương 6, mục A.2; slide Chương 6, trang 12"
         },
         {
           "id": "c6-03",
@@ -1783,7 +2070,7 @@
           ],
           "giai_thich": "$E^\\circ$ càng lớn thì dạng oxi hóa càng mạnh, dạng khử càng yếu. $\\mathrm{Ag^+}$ oxi hóa $\\mathrm{Zn}$ thành $\\mathrm{Zn^{2+}}$, $E^\\circ_{pin} = 0{,}80 + 0{,}76 = 1{,}56\\ \\mathrm{V} > 0$.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2; slide Chương 6, trang 14"
+          "nguon": "TT Chương 6, mục A.2; slide Chương 6, trang 14"
         },
         {
           "id": "c6-04",
@@ -1796,7 +2083,7 @@
           ],
           "giai_thich": "$\\Delta G^\\circ = -nFE^\\circ = -2 \\times 96485 \\times 1{,}10 \\approx -2{,}123 \\cdot 10^{5}\\ \\mathrm{J} = -212{,}3\\ \\mathrm{kJ}$. Quên $n$ cho $-106$; $\\Delta G^\\circ < 0$ khi $E^\\circ > 0$ (phản ứng tự diễn ra).",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.3; slide Chương 6, trang 21"
+          "nguon": "TT Chương 6, mục A.3; slide Chương 6, trang 21"
         },
         {
           "id": "c6-05",
@@ -1809,7 +2096,7 @@
           ],
           "giai_thich": "$E^\\circ = 0{,}80 - 0{,}34 = 0{,}46\\ \\mathrm{V}$. $\\log K = nE^\\circ/0{,}05916 = 2 \\times 0{,}46/0{,}05916 = 15{,}55$ nên $K \\approx 3{,}6 \\cdot 10^{15}$. Bỏ $n$ cho $K$ nhỏ hơn rất nhiều.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.3; slide Chương 6, trang 23"
+          "nguon": "TT Chương 6, mục A.3; slide Chương 6, trang 23"
         },
         {
           "id": "c6-06",
@@ -1822,7 +2109,7 @@
           ],
           "giai_thich": "$Q = [\\mathrm{Zn^{2+}}]/[\\mathrm{Cu^{2+}}] = 1/0{,}001 = 10^3$. Nernst: $E = E^\\circ - \\dfrac{0{,}05916}{n}\\log Q = 1{,}10 - 0{,}02958 \\times 3 \\approx 1{,}01\\ \\mathrm{V}$. Pha loãng $\\mathrm{Cu^{2+}}$ (tác chất) làm $E$ giảm.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.4; slide Chương 6, trang 28"
+          "nguon": "TT Chương 6, mục A.4; slide Chương 6, trang 28"
         },
         {
           "id": "c6-07",
@@ -1835,7 +2122,7 @@
           ],
           "giai_thich": "$\\dfrac{RT}{F} \\times 2{,}303 = \\dfrac{8{,}314 \\times 298 \\times 2{,}303}{96485} \\approx 0{,}05916\\ \\mathrm{V}$; $n$ vẫn xuất hiện ở mẫu.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.4; slide Chương 6, trang 27"
+          "nguon": "TT Chương 6, mục A.4; slide Chương 6, trang 27"
         },
         {
           "id": "c6-08",
@@ -1848,7 +2135,7 @@
           ],
           "giai_thich": "$E = 0 - \\dfrac{0{,}05916}{2}\\log\\dfrac{1}{[\\mathrm{H^+}]^2} = -0{,}05916\\ \\mathrm{pH} = -0{,}05916 \\times 3 \\approx -0{,}177\\ \\mathrm{V}$ (theo thang điện cực hydro chuẩn).",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.4; slide Chương 6, trang 30"
+          "nguon": "TT Chương 6, mục A.4; slide Chương 6, trang 30"
         },
         {
           "id": "c6-09",
@@ -1861,7 +2148,7 @@
           ],
           "giai_thich": "Hai nửa pin cùng cặp nên $E^\\circ = 0$. Chỉ chênh nồng độ: $E = 0{,}05916\\log(1/0{,}01) = 0{,}118\\ \\mathrm{V}$; $\\mathrm{Ag^+}$ đậm đặc bị khử (cathode), cực loãng bị oxi hóa.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.4; slide Chương 6, trang 31"
+          "nguon": "TT Chương 6, mục A.4; slide Chương 6, trang 31"
         },
         {
           "id": "c6-10",
@@ -1874,7 +2161,7 @@
           ],
           "giai_thich": "Điện phân cưỡng bức bằng nguồn ngoài: cathode nối cực âm nguồn, xảy ra khử; anode nối cực dương, xảy ra oxi hóa. Luôn đúng: cathode là khử.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.5; slide Chương 6, trang 36"
+          "nguon": "TT Chương 6, mục A.6; slide Chương 6, trang 36"
         },
         {
           "id": "c6-11",
@@ -1887,7 +2174,7 @@
           ],
           "giai_thich": "$q = It = 1{,}5 \\times 1800 = 2700\\ \\mathrm{C}$, $n_e = q/F = 0{,}02798$, $m = n_e \\times 107{,}87/1 \\approx 3{,}02\\ \\mathrm{g}$ (Ag$^+$ nhận $1\\ e^-$). Quên đổi phút ra giây cho kết quả nhỏ 60 lần.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.5; slide Chương 6, trang 39"
+          "nguon": "TT Chương 6, mục A.6; slide Chương 6, trang 39"
         },
         {
           "id": "c6-12",
@@ -1900,7 +2187,7 @@
           ],
           "giai_thich": "$q = 2 \\times 3600 = 7200\\ \\mathrm{C}$, $n_e = 0{,}07462$, $n_{Cu} = n_e/2$, $m = 2{,}37\\ \\mathrm{g}$ (Cu$^{2+}$ nhận $2\\ e^-$). Quên chia $2$ cho kết quả gấp đôi.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.5; slide Chương 6, trang 40"
+          "nguon": "TT Chương 6, mục A.6; slide Chương 6, trang 40"
         },
         {
           "id": "c6-13",
@@ -1913,7 +2200,7 @@
           ],
           "giai_thich": "$2\\mathrm{Cl^-} \\rightarrow \\mathrm{Cl_2} + 2e^-$ nên $n_e = 2 \\times 0{,}0933$, $t = n_e F/I = 3601\\ \\mathrm{s} \\approx 60\\ \\mathrm{min}$.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.5; slide Chương 6, trang 41"
+          "nguon": "TT Chương 6, mục A.6; slide Chương 6, trang 41"
         },
         {
           "id": "c6-14",
@@ -1926,7 +2213,7 @@
           ],
           "giai_thich": "Chỉ kim loại có $E^\\circ$ thấp hơn cặp $\\mathrm{Cu^{2+}/Cu}$ mới bị $\\mathrm{Cu^{2+}}$ oxi hóa. Các kim loại còn lại có $E^\\circ$ cao hơn nên không phản ứng.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2; slide Chương 6, trang 15"
+          "nguon": "TT Chương 6, mục A.2; slide Chương 6, trang 15"
         },
         {
           "id": "c6-15",
@@ -1939,7 +2226,7 @@
           ],
           "giai_thich": "$E^\\circ_{pin} = 1{,}33 - 0{,}77 = 0{,}56\\ \\mathrm{V}$; $\\log K = nE^\\circ/0{,}05916 = 6 \\times 0{,}56/0{,}05916 \\approx 56{,}8$. Phải dùng $n = 6$ electron trao đổi (không phải hệ số $\\mathrm{Cr_2O_7^{2-}}$).",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.3 (Ví dụ); slide Chương 6, trang 24"
+          "nguon": "TT Chương 6, mục A.3; slide Chương 6, trang 24"
         },
         {
           "id": "c6-16",
@@ -1952,7 +2239,7 @@
           ],
           "giai_thich": "Từ $\\Delta G^\\circ = -nFE^\\circ = -RT\\ln K$: $E^\\circ > 0 \\Leftrightarrow \\Delta G^\\circ < 0 \\Leftrightarrow K > 1$.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.3; slide Chương 6, trang 22"
+          "nguon": "TT Chương 6, mục A.3; slide Chương 6, trang 22"
         },
         {
           "id": "c6-17",
@@ -1965,7 +2252,7 @@
           ],
           "giai_thich": "Dạng oxi hóa có $E^\\circ$ càng lớn thì càng dễ bị khử, nên là chất oxi hóa càng mạnh: $1{,}51\\ \\mathrm{V}$ của $\\mathrm{MnO_4^-}$ là cao nhất.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2; slide Chương 6, trang 14"
+          "nguon": "TT Chương 6, mục A.2; slide Chương 6, trang 14"
         },
         {
           "id": "c6-18",
@@ -1978,7 +2265,7 @@
           ],
           "giai_thich": "Electron chạy qua dây dẫn ngoài; cầu muối cho ion di chuyển để cân bằng điện tích tích tụ ở hai nửa pin và khép kín mạch.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.1; slide Chương 6, trang 6"
+          "nguon": "TT Chương 6, mục A.1; slide Chương 6, trang 6"
         },
         {
           "id": "c6-19",
@@ -1991,7 +2278,7 @@
           ],
           "giai_thich": "Theo Nernst, $Q$ tăng dần trong lúc phóng điện cho tới $Q = K$, lúc đó $E = 0$ và $\\Delta G = 0$ (pin \"hết\").",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.4; slide Chương 6, trang 29"
+          "nguon": "TT Chương 6, mục A.4; slide Chương 6, trang 29"
         },
         {
           "id": "c6-20",
@@ -2004,7 +2291,7 @@
           ],
           "giai_thich": "Ni bị oxi hóa (anode), Ag$^+$ bị khử (cathode): $E^\\circ = 0{,}80 - (-0{,}28) = 1{,}08\\ \\mathrm{V}$. Cân bằng electron cần $2\\ \\mathrm{Ag^+}$ cho mỗi Ni; không nhân hệ số vào $E^\\circ$.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.2; slide Chương 6, trang 13"
+          "nguon": "TT Chương 6, mục A.2; slide Chương 6, trang 13"
         },
         {
           "id": "c6-21",
@@ -2017,7 +2304,7 @@
           ],
           "giai_thich": "Anion $\\mathrm{SO_4^{2-}}$ không bị oxi hóa trong nước; ở anode là $2\\mathrm{H_2O} \\rightarrow \\mathrm{O_2} + 4\\mathrm{H^+} + 4e^-$. Cu tạo ra ở cathode.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.5; slide Chương 6, trang 37"
+          "nguon": "TT Chương 6, mục A.6; slide Chương 6, trang 37"
         },
         {
           "id": "c6-22",
@@ -2030,7 +2317,7 @@
           ],
           "giai_thich": "$\\log K = nE^\\circ/0{,}05916 = 0{,}30/0{,}05916 = 5{,}07$ nên $K \\approx 1{,}2 \\cdot 10^{5}$.",
           "kho": false,
-          "nguon": "TT Chương 6, mục 6.3; slide Chương 6, trang 23"
+          "nguon": "TT Chương 6, mục A.3; slide Chương 6, trang 23"
         },
         {
           "id": "c6-23",
@@ -2043,7 +2330,110 @@
           ],
           "giai_thich": "$E = 0 \\Leftrightarrow \\Delta G = -nFE = 0 \\Leftrightarrow Q = K$. $E^\\circ$ có thể vẫn khác $0$.",
           "kho": true,
-          "nguon": "TT Chương 6, mục 6.4; slide Chương 6, trang 29"
+          "nguon": "TT Chương 6, mục A.4; slide Chương 6, trang 29"
+        },
+        {
+          "id": "c6-24",
+          "hoi": "Pin ở hình dưới ($E^\\circ$: $\\mathrm{Mg^{2+}/Mg} = -2{,}37\\ \\mathrm{V}$; $\\mathrm{Ag^+/Ag} = +0{,}80\\ \\mathrm{V}$). Nhận xét đúng là",
+          "dap_an": [
+            "Mg là cực âm, e⁻ đi từ Mg sang Ag",
+            "Ag là cực âm, e⁻ đi từ Ag sang Mg",
+            "Mg là catod vì Mg bị oxy hóa",
+            "$E^\\circ_{pin} = -1{,}57\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "Cặp có $E^\\circ$ thấp hơn (Mg) là anod: $\\mathrm{Mg \\to Mg^{2+} + 2e^-}$, cực âm, electron chạy ở mạch ngoài sang Ag. $E^\\circ_{pin} = 0{,}80 - (-2{,}37) = 3{,}17\\ \\mathrm{V}$; cộng hai số có dấu sẽ ra $-1{,}57$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục A.2 và A.3",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c6-pin-mg-ag.svg",
+            "chu_thich": "Hai cốc nối bằng cầu muối KNO₃; V là vôn kế ở mạch ngoài."
+          }
+        },
+        {
+          "id": "c6-25",
+          "hoi": "Khi pin ở hình dưới hoạt động, ion $\\mathrm{NO_3^-}$ trong cầu muối di chuyển về phía",
+          "dap_an": [
+            "cốc chứa điện cực Mg",
+            "cốc chứa điện cực Ag",
+            "đứng yên trong cầu muối",
+            "bám lên điện cực Ag"
+          ],
+          "giai_thich": "Ở cốc Mg, ion $\\mathrm{Mg^{2+}}$ sinh ra làm dư điện tích dương, nên anion $\\mathrm{NO_3^-}$ đi về cốc Mg (anod) để trung hòa; cation $\\mathrm{K^+}$ đi về cốc Ag (catod), nơi $\\mathrm{Ag^+}$ bị khử.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục A.2",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c6-pin-mg-ag.svg",
+            "chu_thich": "Hai cốc nối bằng cầu muối KNO₃; V là vôn kế ở mạch ngoài."
+          }
+        },
+        {
+          "id": "c6-26",
+          "hoi": "Trong phản ứng $2\\mathrm{MnO_4^-} + 5\\mathrm{C_2O_4^{2-}} + 16\\mathrm{H^+} \\to 2\\mathrm{Mn^{2+}} + 10\\mathrm{CO_2} + 8\\mathrm{H_2O}$, số electron trao đổi $n$ là",
+          "dap_an": [
+            "$10$",
+            "$5$",
+            "$2$",
+            "$16$"
+          ],
+          "giai_thich": "Mỗi $\\mathrm{MnO_4^-}$ nhận $5e^-$ (Mn từ $+7$ xuống $+2$), có 2 ion nên nhận $10e^-$; 5 ion $\\mathrm{C_2O_4^{2-}}$ mỗi ion nhường $2e^-$, cũng là $10e^-$. Số $16$ là hệ số của $\\mathrm{H^+}$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục A.1; slide Chương 6"
+        },
+        {
+          "id": "c6-27",
+          "hoi": "Điện phân dung dịch NaCl như hình dưới (điện cực trơ). Khí thoát ra ở điện cực (B) là",
+          "dap_an": [
+            "$\\mathrm{H_2}$",
+            "$\\mathrm{Cl_2}$",
+            "$\\mathrm{O_2}$",
+            "Không có khí, chỉ có Na bám vào"
+          ],
+          "giai_thich": "Điện cực (B) nối cực âm của nguồn nên là catod, nơi nước bị khử: $2\\mathrm{H_2O} + 2e^- \\to \\mathrm{H_2} + 2\\mathrm{OH^-}$. $\\mathrm{Cl_2}$ thoát ra ở anod (A); $\\mathrm{Na^+}$ khó bị khử hơn nước nên không có Na.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục A.6",
+          "hinh": {
+            "file": "hinh/cau-hoi/hoa-dai-cuong-2/c6-dien-phan-nacl.svg",
+            "chu_thich": "Điện cực (A) nối cực dương, (B) nối cực âm của nguồn điện."
+          }
+        },
+        {
+          "id": "c6-28",
+          "hoi": "Để bảo vệ ống thép chôn dưới đất bằng phương pháp anod hy sinh, nên nối ống với khối kim loại nào?",
+          "dap_an": [
+            "Mg",
+            "Cu",
+            "Ag",
+            "Pb"
+          ],
+          "giai_thich": "Kim loại hy sinh phải hoạt động hơn Fe ($E^\\circ$ âm hơn $-0{,}44\\ \\mathrm{V}$) để bị oxy hóa thay cho sắt: Mg có $E^\\circ = -2{,}37\\ \\mathrm{V}$. Cu, Ag, Pb có $E^\\circ$ cao hơn Fe nên lại làm sắt bị ăn mòn nhanh hơn.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục A.5"
+        },
+        {
+          "id": "c6-29",
+          "hoi": "Acquy chì có $E^\\circ$ catod ($\\mathrm{PbO_2/PbSO_4}$) $= 1{,}685\\ \\mathrm{V}$ và anod ($\\mathrm{PbSO_4/Pb}$) $= -0{,}356\\ \\mathrm{V}$. Sức điện động của acquy là",
+          "dap_an": [
+            "$2{,}041\\ \\mathrm{V}$",
+            "$1{,}329\\ \\mathrm{V}$",
+            "$-2{,}041\\ \\mathrm{V}$",
+            "$1{,}021\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "$E = E_{catod} - E_{anod} = 1{,}685 - (-0{,}356) = 2{,}041\\ \\mathrm{V}$. Cộng hai số có dấu cho $1{,}329$; chia đôi theo số electron cho $1{,}021$ là sai vì $E$ không phụ thuộc hệ số.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục A.5; slide Chương 6"
+        },
+        {
+          "id": "c6-30",
+          "hoi": "Pin nồng độ $\\mathrm{Ag|Ag^+}$(AgCl bão hòa)$\\mathrm{||Ag^+(0{,}100\\ M)|Ag}$ ở $298\\ \\mathrm{K}$, biết $K_{sp}(\\mathrm{AgCl}) = 1{,}8 \\cdot 10^{-10}$. Sức điện động của pin gần nhất là",
+          "dap_an": [
+            "$0{,}229\\ \\mathrm{V}$",
+            "$0{,}458\\ \\mathrm{V}$",
+            "$0{,}059\\ \\mathrm{V}$",
+            "$0{,}517\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "Bên bão hòa: $[\\mathrm{Ag^+}] = \\sqrt{K_{sp}} = 1{,}34 \\cdot 10^{-5}\\ \\mathrm{M}$ (anod, loãng). $E = 0{,}0592\\log(0{,}100/1{,}34 \\cdot 10^{-5}) = 0{,}229\\ \\mathrm{V}$. Dùng thẳng $K_{sp}$ làm nồng độ cho $0{,}517$; nhân đôi do nhầm $n = 2$ ngược chiều cho $0{,}458$.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục A.4; slide Chương 6"
         }
       ]
     }

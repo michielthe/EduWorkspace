@@ -5259,6 +5259,1758 @@
      "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "nhom": "Phần 4 - Du lịch, sự kiện và đời sống",
+   "ten": "Bài 13 - Du lịch và sân bay",
+   "ly_thuyet": {
+    "meo_toeic": [
+     "**board** + phương tiện không cần giới từ (board the plane); **on board** / **aboard** là đang ở trên tàu, máy bay.",
+     "**luggage** và **baggage** không đếm được: nói **a piece of luggage**, không nói a luggage hay luggages.",
+     "**fare** là giá vé phương tiện (bus fare, airfare); **fee** là phí dịch vụ; **fine** là tiền phạt.",
+     "**aisle** đọc /aɪl/ (chữ s câm), giống **isle** (đảo nhỏ).",
+     "**book** = **reserve**: book a flight, make a reservation; **fully booked** là kín chỗ."
+    ]
+   },
+   "tu_vung": [
+    {
+     "tu": "itinerary",
+     "loai": "n",
+     "ipa": "/aɪˈtɪnəreri/",
+     "nghia": "lịch trình chuyến đi",
+     "vi_du": "Your travel itinerary has been sent to your e-mail.",
+     "vi_du_nghia": "Lịch trình chuyến đi đã được gửi vào hộp thư của bạn."
+    },
+    {
+     "tu": "boarding pass",
+     "loai": "n",
+     "ipa": "/ˈbɔːrdɪŋ pæs/",
+     "nghia": "thẻ lên máy bay",
+     "vi_du": "Please show your boarding pass at the gate.",
+     "vi_du_nghia": "Vui lòng xuất trình thẻ lên máy bay tại cửa ra."
+    },
+    {
+     "tu": "departure",
+     "loai": "n",
+     "ipa": "/dɪˈpɑːrtʃər/",
+     "nghia": "sự khởi hành",
+     "vi_du": "The departure time has been changed to 3 p.m.",
+     "vi_du_nghia": "Giờ khởi hành đã được đổi thành 3 giờ chiều."
+    },
+    {
+     "tu": "arrival",
+     "loai": "n",
+     "ipa": "/əˈraɪvəl/",
+     "nghia": "sự đến nơi",
+     "vi_du": "Flight arrival times are shown on the screen.",
+     "vi_du_nghia": "Giờ đến của các chuyến bay hiển thị trên màn hình."
+    },
+    {
+     "tu": "destination",
+     "loai": "n",
+     "ipa": "/ˌdestɪˈneɪʃən/",
+     "nghia": "điểm đến",
+     "vi_du": "Da Nang is a popular tourist destination.",
+     "vi_du_nghia": "Đà Nẵng là điểm đến du lịch được ưa chuộng."
+    },
+    {
+     "tu": "luggage",
+     "loai": "n",
+     "ipa": "/ˈlʌɡɪdʒ/",
+     "nghia": "hành lý",
+     "vi_du": "Each passenger may bring two pieces of luggage.",
+     "vi_du_nghia": "Mỗi hành khách được mang hai kiện hành lý."
+    },
+    {
+     "tu": "baggage claim",
+     "loai": "n",
+     "ipa": "/ˈbæɡɪdʒ kleɪm/",
+     "nghia": "khu nhận hành lý",
+     "vi_du": "Please collect your bags at baggage claim.",
+     "vi_du_nghia": "Vui lòng nhận túi ở khu nhận hành lý."
+    },
+    {
+     "tu": "carry-on",
+     "loai": "adj, n",
+     "ipa": "/ˈkæri ɑːn/",
+     "nghia": "(hành lý) xách tay",
+     "vi_du": "Carry-on bags must fit in the overhead bin.",
+     "vi_du_nghia": "Túi xách tay phải vừa ngăn để đồ phía trên."
+    },
+    {
+     "tu": "gate",
+     "loai": "n",
+     "ipa": "/ɡeɪt/",
+     "nghia": "cửa ra máy bay",
+     "vi_du": "The flight to Tokyo will depart from Gate 12.",
+     "vi_du_nghia": "Chuyến bay đi Tokyo sẽ khởi hành từ cửa số 12."
+    },
+    {
+     "tu": "layover",
+     "loai": "n",
+     "ipa": "/ˈleɪoʊvər/",
+     "nghia": "thời gian dừng chờ nối chuyến",
+     "vi_du": "We have a three-hour layover in Singapore.",
+     "vi_du_nghia": "Chúng tôi có ba tiếng chờ nối chuyến ở Singapore."
+    },
+    {
+     "tu": "round-trip",
+     "loai": "adj",
+     "ipa": "/ˌraʊnd ˈtrɪp/",
+     "nghia": "khứ hồi",
+     "vi_du": "A round-trip ticket costs 350 dollars.",
+     "vi_du_nghia": "Một vé khứ hồi giá 350 đô la."
+    },
+    {
+     "tu": "fare",
+     "loai": "n",
+     "ipa": "/fer/",
+     "nghia": "giá vé (xe, tàu, máy bay)",
+     "vi_du": "Bus fares will increase next month.",
+     "vi_du_nghia": "Giá vé xe buýt sẽ tăng vào tháng sau."
+    },
+    {
+     "tu": "reservation",
+     "loai": "n",
+     "ipa": "/ˌrezərˈveɪʃən/",
+     "nghia": "sự đặt chỗ",
+     "vi_du": "I'd like to make a reservation for two nights.",
+     "vi_du_nghia": "Tôi muốn đặt phòng hai đêm."
+    },
+    {
+     "tu": "book",
+     "loai": "v",
+     "ipa": "/bʊk/",
+     "nghia": "đặt (vé, phòng)",
+     "vi_du": "I booked a flight to Hanoi for next Friday.",
+     "vi_du_nghia": "Tôi đã đặt chuyến bay đi Hà Nội vào thứ Sáu tới."
+    },
+    {
+     "tu": "passport",
+     "loai": "n",
+     "ipa": "/ˈpæspɔːrt/",
+     "nghia": "hộ chiếu",
+     "vi_du": "Your passport must be valid for at least six months.",
+     "vi_du_nghia": "Hộ chiếu của bạn phải còn hạn ít nhất sáu tháng."
+    },
+    {
+     "tu": "customs",
+     "loai": "n",
+     "ipa": "/ˈkʌstəmz/",
+     "nghia": "hải quan",
+     "vi_du": "All passengers must go through customs after landing.",
+     "vi_du_nghia": "Mọi hành khách phải qua hải quan sau khi hạ cánh."
+    },
+    {
+     "tu": "aisle",
+     "loai": "n",
+     "ipa": "/aɪl/",
+     "nghia": "lối đi (giữa các hàng ghế)",
+     "vi_du": "Would you prefer a window seat or an aisle seat?",
+     "vi_du_nghia": "Bạn muốn ghế cạnh cửa sổ hay ghế cạnh lối đi?"
+    },
+    {
+     "tu": "board",
+     "loai": "v",
+     "ipa": "/bɔːrd/",
+     "nghia": "lên (máy bay, tàu, xe)",
+     "vi_du": "Passengers may now board the plane.",
+     "vi_du_nghia": "Hành khách bây giờ có thể lên máy bay."
+    },
+    {
+     "tu": "cancel",
+     "loai": "v",
+     "ipa": "/ˈkænsəl/",
+     "nghia": "hủy",
+     "vi_du": "Several flights were canceled because of the storm.",
+     "vi_du_nghia": "Nhiều chuyến bay đã bị hủy vì bão."
+    },
+    {
+     "tu": "check in",
+     "loai": "phr",
+     "ipa": "/tʃek ˈɪn/",
+     "nghia": "làm thủ tục (lên máy bay, nhận phòng)",
+     "vi_du": "Please check in at least two hours before your flight.",
+     "vi_du_nghia": "Vui lòng làm thủ tục ít nhất hai tiếng trước giờ bay."
+    }
+   ],
+   "cau": [
+    {
+     "id": "c13-01",
+     "hoi": "Please have your passport and ------- ready when you reach the gate.",
+     "dap_an": [
+      "boarding pass",
+      "boarding school",
+      "boarding house",
+      "boarding area"
+     ],
+     "giai_thich": "Boarding pass là thẻ lên máy bay, cần xuất trình ở cửa ra. Boarding school là trường nội trú, boarding house là nhà trọ, boarding area là khu chờ lên máy bay (một nơi chốn, không \"chuẩn bị sẵn\" được).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-02",
+     "hoi": "Ms. Choi's travel ------- includes three days in Tokyo and two days in Osaka.",
+     "dap_an": [
+      "itinerary",
+      "inventory",
+      "itinerant",
+      "interval"
+     ],
+     "giai_thich": "Itinerary là lịch trình chuyến đi. Inventory là hàng tồn kho, itinerant là tính từ (lưu động, đi rong), interval là khoảng thời gian giữa hai việc.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-03",
+     "hoi": "Passengers may now ------- Flight 207 to Bangkok.",
+     "dap_an": [
+      "board",
+      "aboard",
+      "abroad",
+      "broad"
+     ],
+     "giai_thich": "Sau may cần động từ nguyên mẫu: board a flight là lên máy bay. Aboard là giới từ, trạng từ (đang ở trên tàu, máy bay), abroad là ở nước ngoài, broad là rộng.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-04",
+     "hoi": "Each passenger is allowed one piece of carry-on -------.",
+     "dap_an": [
+      "luggage",
+      "luxury",
+      "league",
+      "lounge"
+     ],
+     "giai_thich": "A piece of carry-on luggage là một kiện hành lý xách tay. Luxury là sự xa xỉ, league là liên đoàn, lounge là phòng chờ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-05",
+     "hoi": "Because of heavy snow, all flights to Chicago have been -------.",
+     "dap_an": [
+      "canceled",
+      "concealed",
+      "consoled",
+      "compiled"
+     ],
+     "giai_thich": "Flights have been canceled là các chuyến bay đã bị hủy. Concealed là bị che giấu, consoled là được an ủi, compiled là được biên soạn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-06",
+     "hoi": "After landing, international passengers must go through ------- before leaving the airport.",
+     "dap_an": [
+      "customs",
+      "customers",
+      "costumes",
+      "custody"
+     ],
+     "giai_thich": "Go through customs là làm thủ tục hải quan. Customers là khách hàng (nhìn rất giống), costumes là trang phục, custody là sự giam giữ hoặc quyền nuôi con.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-07",
+     "hoi": "I'd like a seat next to the ------- so that I can get up easily during the flight.",
+     "dap_an": [
+      "aisle",
+      "window",
+      "isle",
+      "wing"
+     ],
+     "giai_thich": "Ghế cạnh lối đi (aisle) giúp đứng dậy dễ. Ghế cạnh cửa sổ (window) phải đi qua người khác; isle là hòn đảo nhỏ (đọc giống aisle); wing là cánh máy bay.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-08",
+     "hoi": "Flight 315 is scheduled to ------- at 6:40 p.m. from Gate 5.",
+     "dap_an": [
+      "depart",
+      "departure",
+      "department",
+      "deport"
+     ],
+     "giai_thich": "Be scheduled to + động từ nguyên mẫu: depart (khởi hành). Departure là danh từ, department là phòng ban, deport là trục xuất.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-09",
+     "hoi": "The estimated time of ------- in London is 7:15 a.m. local time.",
+     "dap_an": [
+      "arrival",
+      "arrive",
+      "arrived",
+      "approval"
+     ],
+     "giai_thich": "Time of arrival là giờ đến; sau of cần danh từ arrival. Arrive là động từ, arrived là quá khứ, approval là sự chấp thuận.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-10",
+     "hoi": "Bali is one of the most popular holiday ------- in Asia.",
+     "dap_an": [
+      "destinations",
+      "destinies",
+      "destructions",
+      "designations"
+     ],
+     "giai_thich": "Holiday destinations là điểm đến du lịch. Destinies là số phận, destructions là sự phá hủy, designations là sự chỉ định hoặc chức danh.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-11",
+     "hoi": "We have a two-hour ------- in Doha before our connecting flight to Paris.",
+     "dap_an": [
+      "layover",
+      "leftover",
+      "makeover",
+      "takeover"
+     ],
+     "giai_thich": "Layover là thời gian dừng chờ nối chuyến. Leftover là đồ ăn thừa, makeover là sự thay đổi diện mạo, takeover là sự thâu tóm công ty.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-12",
+     "hoi": "A ------- ticket is usually cheaper than two one-way tickets.",
+     "dap_an": [
+      "round-trip",
+      "roundabout",
+      "turnaround",
+      "all-round"
+     ],
+     "giai_thich": "Round-trip ticket là vé khứ hồi, thường rẻ hơn mua hai vé một chiều. Roundabout là vòng xoay hoặc vòng vo, turnaround là sự xoay chuyển, all-round là toàn diện.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-13",
+     "hoi": "Air ------- usually rise during the holiday season.",
+     "dap_an": [
+      "fares",
+      "fairs",
+      "fires",
+      "fears"
+     ],
+     "giai_thich": "Airfares là giá vé máy bay, thường tăng mùa lễ. Fairs là hội chợ (đọc giống hệt fares), fires là đám cháy, fears là nỗi sợ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-14",
+     "hoi": "I'd like to make a ------- for a flight to Hanoi on May 3.",
+     "dap_an": [
+      "reservation",
+      "reserve",
+      "reservoir",
+      "resolution"
+     ],
+     "giai_thich": "Make a reservation là đặt chỗ; sau a cần danh từ. Reserve chủ yếu là động từ (danh từ thì nghĩa là khu bảo tồn, quỹ dự trữ), reservoir là hồ chứa nước, resolution là nghị quyết hoặc độ phân giải.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-15",
+     "hoi": "You can ------- hotel rooms and flights on our travel website.",
+     "dap_an": [
+      "book",
+      "borrow",
+      "bake",
+      "boast"
+     ],
+     "giai_thich": "Book a room, a flight là đặt phòng, đặt vé. Borrow là mượn, bake là nướng, boast là khoe khoang.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-16",
+     "hoi": "Your ------- must be valid for at least six months from the date of entry.",
+     "dap_an": [
+      "passport",
+      "password",
+      "passage",
+      "passenger"
+     ],
+     "giai_thich": "Passport là hộ chiếu, phải còn hạn khi nhập cảnh. Password là mật khẩu, passage là lối đi hoặc đoạn văn, passenger là hành khách.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-17",
+     "hoi": "Passengers can collect their checked bags at ------- on the ground floor.",
+     "dap_an": [
+      "baggage claim",
+      "baggage allowance",
+      "baggage tag",
+      "baggage fee"
+     ],
+     "giai_thich": "Baggage claim là khu nhận hành lý ký gửi. Baggage allowance là mức hành lý được mang, baggage tag là thẻ hành lý, baggage fee là phí hành lý; chỉ baggage claim là một nơi để nhận túi.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-18",
+     "hoi": "Please ------- at the airline counter at least two hours before your flight.",
+     "dap_an": [
+      "check in",
+      "check out",
+      "check up",
+      "check over"
+     ],
+     "giai_thich": "Check in là làm thủ tục ở quầy hãng bay. Check out là trả phòng hoặc thanh toán, check up (on) là kiểm tra tình hình, check over là kiểm tra kỹ một vật.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-19",
+     "hoi": "Từ \"carry-on\" trong cụm \"carry-on bag\" có nghĩa là gì?",
+     "dap_an": [
+      "xách tay mang lên máy bay",
+      "ký gửi dưới khoang hàng",
+      "bị thất lạc",
+      "quá cân"
+     ],
+     "giai_thich": "Carry-on bag là túi xách tay mang lên khoang hành khách. Hành lý ký gửi là checked baggage, thất lạc là lost, quá cân là overweight.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-20",
+     "hoi": "The hotel is fully ------- for the holiday weekend, so we will have to stay somewhere else.",
+     "dap_an": [
+      "booked",
+      "booking",
+      "book",
+      "bookish"
+     ],
+     "giai_thich": "Fully booked là kín chỗ; sau is fully cần phân từ booked. Booking là danh từ, book là động từ nguyên mẫu, bookish là thích đọc sách.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "nhom": "Phần 4 - Du lịch, sự kiện và đời sống",
+   "ten": "Bài 14 - Khách sạn và nhà hàng",
+   "ly_thuyet": {
+    "meo_toeic": [
+     "**complimentary** (miễn phí, tặng kèm) khác **complementary** (bổ sung cho nhau): đọc gần như giống nhau.",
+     "**dessert** /dɪˈzɜːrt/ (món tráng miệng, hai chữ s) khác **desert** /ˈdezərt/ (sa mạc).",
+     "**suite** /swiːt/ (phòng hạng sang) khác **suit** /suːt/ (bộ com-lê; hợp với).",
+     "**cater** là lo đồ ăn cho sự kiện; **caterer** là đơn vị nấu ăn thuê; **catering** là dịch vụ ăn uống.",
+     "**chef** /ʃef/ là đầu bếp, **chief** /tʃiːf/ là người đứng đầu."
+    ]
+   },
+   "tu_vung": [
+    {
+     "tu": "accommodation",
+     "loai": "n",
+     "ipa": "/əˌkɑːməˈdeɪʃən/",
+     "nghia": "chỗ ở",
+     "vi_du": "The price includes flights and accommodation.",
+     "vi_du_nghia": "Giá đã gồm vé máy bay và chỗ ở."
+    },
+    {
+     "tu": "front desk",
+     "loai": "n",
+     "ipa": "/ˌfrʌnt ˈdesk/",
+     "nghia": "quầy lễ tân (khách sạn)",
+     "vi_du": "Please leave your key at the front desk.",
+     "vi_du_nghia": "Vui lòng để chìa khóa ở quầy lễ tân."
+    },
+    {
+     "tu": "amenities",
+     "loai": "n",
+     "ipa": "/əˈmenətiz/",
+     "nghia": "tiện nghi",
+     "vi_du": "The hotel's amenities include a pool and a gym.",
+     "vi_du_nghia": "Tiện nghi của khách sạn gồm hồ bơi và phòng tập."
+    },
+    {
+     "tu": "complimentary",
+     "loai": "adj",
+     "ipa": "/ˌkɑːmplɪˈmentəri/",
+     "nghia": "miễn phí (tặng kèm)",
+     "vi_du": "Guests receive a complimentary breakfast.",
+     "vi_du_nghia": "Khách được tặng bữa sáng miễn phí."
+    },
+    {
+     "tu": "suite",
+     "loai": "n",
+     "ipa": "/swiːt/",
+     "nghia": "phòng hạng sang (nhiều gian)",
+     "vi_du": "The president stayed in the hotel's largest suite.",
+     "vi_du_nghia": "Ngài chủ tịch ở phòng hạng sang lớn nhất của khách sạn."
+    },
+    {
+     "tu": "housekeeping",
+     "loai": "n",
+     "ipa": "/ˈhaʊskiːpɪŋ/",
+     "nghia": "bộ phận dọn phòng",
+     "vi_du": "Please call housekeeping for extra towels.",
+     "vi_du_nghia": "Hãy gọi bộ phận dọn phòng để lấy thêm khăn."
+    },
+    {
+     "tu": "reserve",
+     "loai": "v",
+     "ipa": "/rɪˈzɜːrv/",
+     "nghia": "đặt trước",
+     "vi_du": "We reserved a table by the window.",
+     "vi_du_nghia": "Chúng tôi đã đặt trước một bàn cạnh cửa sổ."
+    },
+    {
+     "tu": "cuisine",
+     "loai": "n",
+     "ipa": "/kwɪˈziːn/",
+     "nghia": "ẩm thực (phong cách nấu)",
+     "vi_du": "The restaurant serves traditional Thai cuisine.",
+     "vi_du_nghia": "Nhà hàng phục vụ ẩm thực Thái truyền thống."
+    },
+    {
+     "tu": "appetizer",
+     "loai": "n",
+     "ipa": "/ˈæpɪtaɪzər/",
+     "nghia": "món khai vị",
+     "vi_du": "We ordered spring rolls as an appetizer.",
+     "vi_du_nghia": "Chúng tôi gọi chả giò làm món khai vị."
+    },
+    {
+     "tu": "entrée",
+     "loai": "n",
+     "ipa": "/ˈɑːntreɪ/",
+     "nghia": "món chính (tiếng Anh Mỹ)",
+     "vi_du": "All entrées are served with rice or salad.",
+     "vi_du_nghia": "Mọi món chính đều kèm cơm hoặc salad."
+    },
+    {
+     "tu": "beverage",
+     "loai": "n",
+     "ipa": "/ˈbevərɪdʒ/",
+     "nghia": "đồ uống",
+     "vi_du": "Hot and cold beverages are available in the lobby.",
+     "vi_du_nghia": "Đồ uống nóng và lạnh có sẵn ở sảnh."
+    },
+    {
+     "tu": "dessert",
+     "loai": "n",
+     "ipa": "/dɪˈzɜːrt/",
+     "nghia": "món tráng miệng",
+     "vi_du": "Would you like to see the dessert menu?",
+     "vi_du_nghia": "Quý khách có muốn xem thực đơn tráng miệng không?"
+    },
+    {
+     "tu": "chef",
+     "loai": "n",
+     "ipa": "/ʃef/",
+     "nghia": "đầu bếp",
+     "vi_du": "The chef prepares a special dish every evening.",
+     "vi_du_nghia": "Đầu bếp chuẩn bị một món đặc biệt mỗi tối."
+    },
+    {
+     "tu": "diner",
+     "loai": "n",
+     "ipa": "/ˈdaɪnər/",
+     "nghia": "thực khách; quán ăn bình dân",
+     "vi_du": "The restaurant can seat up to 80 diners.",
+     "vi_du_nghia": "Nhà hàng có thể phục vụ tối đa 80 thực khách."
+    },
+    {
+     "tu": "bill",
+     "loai": "n",
+     "ipa": "/bɪl/",
+     "nghia": "hóa đơn (nhà hàng, điện nước)",
+     "vi_du": "Could we have the bill, please?",
+     "vi_du_nghia": "Cho chúng tôi xin hóa đơn được không?"
+    },
+    {
+     "tu": "tip",
+     "loai": "n",
+     "ipa": "/tɪp/",
+     "nghia": "tiền boa",
+     "vi_du": "It is common to leave a 15 percent tip in the United States.",
+     "vi_du_nghia": "Ở Mỹ, để lại 15 phần trăm tiền boa là chuyện bình thường."
+    },
+    {
+     "tu": "cater",
+     "loai": "v",
+     "ipa": "/ˈkeɪtər/",
+     "nghia": "cung cấp đồ ăn (cho sự kiện)",
+     "vi_du": "A local restaurant will cater the company party.",
+     "vi_du_nghia": "Một nhà hàng địa phương sẽ lo đồ ăn cho tiệc công ty."
+    },
+    {
+     "tu": "patron",
+     "loai": "n",
+     "ipa": "/ˈpeɪtrən/",
+     "nghia": "khách hàng, khách quen",
+     "vi_du": "Patrons are asked not to smoke inside the restaurant.",
+     "vi_du_nghia": "Quý khách vui lòng không hút thuốc trong nhà hàng."
+    },
+    {
+     "tu": "room service",
+     "loai": "n",
+     "ipa": "/ˈruːm sɜːrvɪs/",
+     "nghia": "dịch vụ mang đồ ăn lên phòng",
+     "vi_du": "I ordered breakfast from room service.",
+     "vi_du_nghia": "Tôi đã gọi bữa sáng qua dịch vụ phục vụ tại phòng."
+    },
+    {
+     "tu": "dine",
+     "loai": "v",
+     "ipa": "/daɪn/",
+     "nghia": "dùng bữa (tối)",
+     "vi_du": "We dined at a small Italian restaurant.",
+     "vi_du_nghia": "Chúng tôi dùng bữa tối ở một nhà hàng Ý nhỏ."
+    }
+   ],
+   "cau": [
+    {
+     "id": "c14-01",
+     "hoi": "All rooms come with a ------- breakfast, so guests do not have to pay extra.",
+     "dap_an": [
+      "complimentary",
+      "complementary",
+      "compulsory",
+      "competitive"
+     ],
+     "giai_thich": "Complimentary là miễn phí, tặng kèm, khớp với \"không phải trả thêm\". Complementary là bổ sung cho nhau (đọc giống hệt), compulsory là bắt buộc, competitive là cạnh tranh.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-02",
+     "hoi": "The hotel's ------- include a fitness center, a spa, and an outdoor pool.",
+     "dap_an": [
+      "amenities",
+      "amendments",
+      "ammunition",
+      "enmities"
+     ],
+     "giai_thich": "Amenities là tiện nghi như phòng gym, spa, hồ bơi. Amendments là các điều sửa đổi (luật), ammunition là đạn dược, enmities là mối thù hằn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-03",
+     "hoi": "If you need extra towels, please call -------.",
+     "dap_an": [
+      "housekeeping",
+      "housewarming",
+      "household",
+      "housing"
+     ],
+     "giai_thich": "Housekeeping là bộ phận dọn phòng, nơi cấp thêm khăn. Housewarming là tiệc tân gia, household là hộ gia đình, housing là nhà ở nói chung.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-04",
+     "hoi": "Please return your room key to the ------- when you check out.",
+     "dap_an": [
+      "front desk",
+      "front door",
+      "front page",
+      "front row"
+     ],
+     "giai_thich": "Front desk là quầy lễ tân, nơi trả chìa khóa khi trả phòng. Front door là cửa trước, front page là trang nhất, front row là hàng ghế đầu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-05",
+     "hoi": "The restaurant is famous for its authentic Vietnamese -------.",
+     "dap_an": [
+      "cuisine",
+      "cousin",
+      "cushion",
+      "caution"
+     ],
+     "giai_thich": "Cuisine là ẩm thực, phong cách nấu ăn. Cousin là anh chị em họ, cushion là gối tựa, caution là sự thận trọng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-06",
+     "hoi": "We'd like the salad as an ------- and the grilled fish as a main course.",
+     "dap_an": [
+      "appetizer",
+      "appetite",
+      "appliance",
+      "apprentice"
+     ],
+     "giai_thich": "Appetizer là món khai vị, đối lập với main course. Appetite là sự thèm ăn (cùng gốc nên dễ nhầm), appliance là thiết bị gia dụng, apprentice là người học việc.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-07",
+     "hoi": "Would anyone like to see the ------- menu? We have chocolate cake and fresh fruit.",
+     "dap_an": [
+      "dessert",
+      "desert",
+      "deserve",
+      "design"
+     ],
+     "giai_thich": "Dessert là món tráng miệng như bánh, trái cây. Desert là sa mạc (chỉ khác một chữ s), deserve là xứng đáng, design là thiết kế.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-08",
+     "hoi": "Hot and cold ------- are served free of charge in the lobby.",
+     "dap_an": [
+      "beverages",
+      "leverages",
+      "averages",
+      "coverages"
+     ],
+     "giai_thich": "Beverages là đồ uống. Leverages là đòn bẩy, averages là mức trung bình, coverages là phạm vi đưa tin hoặc bảo hiểm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-09",
+     "hoi": "Mr. Kato asked the waiter to bring the ------- so that he could pay.",
+     "dap_an": [
+      "bill",
+      "bell",
+      "bull",
+      "ball"
+     ],
+     "giai_thich": "Bring the bill là mang hóa đơn ra để thanh toán. Bell là cái chuông, bull là bò đực, ball là quả bóng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-10",
+     "hoi": "A local company will ------- the lunch for the sales conference.",
+     "dap_an": [
+      "cater",
+      "crater",
+      "cattle",
+      "cutter"
+     ],
+     "giai_thich": "Cater a lunch là lo đồ ăn cho bữa trưa của sự kiện. Crater là miệng núi lửa, cattle là gia súc, cutter là dụng cụ cắt.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-11",
+     "hoi": "The new restaurant can serve up to 120 ------- at a time.",
+     "dap_an": [
+      "diners",
+      "dining",
+      "dines",
+      "dined"
+     ],
+     "giai_thich": "Sau số đếm 120 cần danh từ số nhiều chỉ người: diners (thực khách). Dining là việc ăn uống, dines và dined là động từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-12",
+     "hoi": "In the United States, it is customary to leave a 15 to 20 percent ------- for the server.",
+     "dap_an": [
+      "tip",
+      "tap",
+      "top",
+      "type"
+     ],
+     "giai_thich": "Tip là tiền boa cho người phục vụ. Tap là vòi nước, top là đỉnh, type là kiểu loại.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-13",
+     "hoi": "The presidential ------- has two bedrooms, a living room, and a private balcony.",
+     "dap_an": [
+      "suite",
+      "suit",
+      "sweet",
+      "suitcase"
+     ],
+     "giai_thich": "Suite /swiːt/ là phòng hạng sang nhiều gian. Suit là bộ com-lê, sweet là ngọt (đọc giống suite), suitcase là va li.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-14",
+     "hoi": "I'd like to ------- a table for six at 7:30 tonight.",
+     "dap_an": [
+      "reserve",
+      "preserve",
+      "deserve",
+      "conserve"
+     ],
+     "giai_thich": "Reserve a table là đặt bàn trước. Preserve là bảo quản, deserve là xứng đáng, conserve là tiết kiệm, bảo tồn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-15",
+     "hoi": "------- are reminded that the restaurant closes at 10 p.m.",
+     "dap_an": [
+      "Patrons",
+      "Patterns",
+      "Patrols",
+      "Patriots"
+     ],
+     "giai_thich": "Patrons là khách hàng của nhà hàng, cửa hàng; câu thông báo cho khách giờ đóng cửa. Patterns là hoa văn, mẫu; patrols là đội tuần tra; patriots là người yêu nước.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-16",
+     "hoi": "Each ------- comes with soup and a choice of rice or noodles.",
+     "dap_an": [
+      "entrée",
+      "entry",
+      "entrance",
+      "entrant"
+     ],
+     "giai_thich": "Entrée (tiếng Anh Mỹ) là món chính, đi kèm súp và cơm hoặc mì. Entry là sự đi vào hoặc mục từ, entrance là lối vào, entrant là người dự thi.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-17",
+     "hoi": "Guests can order meals from ------- 24 hours a day and eat in their rooms.",
+     "dap_an": [
+      "room service",
+      "room rate",
+      "room key",
+      "room divider"
+     ],
+     "giai_thich": "Room service là dịch vụ mang đồ ăn lên phòng. Room rate là giá phòng, room key là chìa khóa phòng, room divider là vách ngăn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-18",
+     "hoi": "Từ \"accommodation\" có nghĩa là gì?",
+     "dap_an": [
+      "chỗ ở",
+      "phương tiện đi lại",
+      "bữa ăn trọn gói",
+      "tiện nghi"
+     ],
+     "giai_thich": "Accommodation là chỗ ở như khách sạn, nhà nghỉ (viết hai chữ c, hai chữ m). Phương tiện đi lại là transportation, tiện nghi là amenities.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-19",
+     "hoi": "The hotel offers guests the chance to ------- on its rooftop terrace with a view of the city.",
+     "dap_an": [
+      "dine",
+      "dye",
+      "die",
+      "deny"
+     ],
+     "giai_thich": "Dine là dùng bữa. Dye là nhuộm, die là chết, deny là phủ nhận.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-20",
+     "hoi": "The famous ------- trained in Paris before opening a restaurant in Hanoi.",
+     "dap_an": [
+      "chef",
+      "chief",
+      "cheap",
+      "chic"
+     ],
+     "giai_thich": "Chef /ʃef/ là đầu bếp, hợp với việc học nghề ở Paris rồi mở nhà hàng. Chief /tʃiːf/ là người đứng đầu, cheap là rẻ, chic là sang trọng.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "nhom": "Phần 4 - Du lịch, sự kiện và đời sống",
+   "ten": "Bài 15 - Sự kiện và hội nghị",
+   "ly_thuyet": {
+    "meo_toeic": [
+     "**register for** + sự kiện (register for the workshop); **registration fee** là phí đăng ký.",
+     "**host** là đăng cai: host a conference; **hold** cũng là tổ chức, hay gặp ở bị động **be held** (The event will be held in May).",
+     "**admission** là sự vào cửa hoặc phí vào cửa: **free admission**, **admission fee**.",
+     "**trade show** = **trade fair**: hội chợ thương mại; **booth** = **stand**: gian hàng.",
+     "**award** là giải thưởng chính thức (win an award); **reward** là phần thưởng đền đáp công sức."
+    ]
+   },
+   "tu_vung": [
+    {
+     "tu": "convention",
+     "loai": "n",
+     "ipa": "/kənˈvenʃən/",
+     "nghia": "hội nghị lớn; quy ước",
+     "vi_du": "The annual sales convention will be held in Las Vegas.",
+     "vi_du_nghia": "Hội nghị bán hàng thường niên sẽ được tổ chức ở Las Vegas."
+    },
+    {
+     "tu": "venue",
+     "loai": "n",
+     "ipa": "/ˈvenjuː/",
+     "nghia": "địa điểm tổ chức",
+     "vi_du": "The venue for the concert has been changed.",
+     "vi_du_nghia": "Địa điểm tổ chức buổi hòa nhạc đã được thay đổi."
+    },
+    {
+     "tu": "register",
+     "loai": "v",
+     "ipa": "/ˈredʒɪstər/",
+     "nghia": "đăng ký",
+     "vi_du": "Please register for the seminar by May 1.",
+     "vi_du_nghia": "Vui lòng đăng ký hội thảo trước ngày 1 tháng Năm."
+    },
+    {
+     "tu": "registration",
+     "loai": "n",
+     "ipa": "/ˌredʒɪˈstreɪʃən/",
+     "nghia": "sự đăng ký",
+     "vi_du": "Registration opens at 8 a.m. in the main lobby.",
+     "vi_du_nghia": "Quầy đăng ký mở lúc 8 giờ sáng ở sảnh chính."
+    },
+    {
+     "tu": "keynote speaker",
+     "loai": "n",
+     "ipa": "/ˈkiːnoʊt ˈspiːkər/",
+     "nghia": "diễn giả chính",
+     "vi_du": "The keynote speaker is a famous economist.",
+     "vi_du_nghia": "Diễn giả chính là một nhà kinh tế học nổi tiếng."
+    },
+    {
+     "tu": "banquet",
+     "loai": "n",
+     "ipa": "/ˈbæŋkwɪt/",
+     "nghia": "yến tiệc, tiệc lớn",
+     "vi_du": "An awards banquet will be held on the final evening.",
+     "vi_du_nghia": "Tiệc trao giải sẽ diễn ra vào buổi tối cuối cùng."
+    },
+    {
+     "tu": "exhibition",
+     "loai": "n",
+     "ipa": "/ˌeksɪˈbɪʃən/",
+     "nghia": "cuộc triển lãm",
+     "vi_du": "The art exhibition runs until the end of March.",
+     "vi_du_nghia": "Triển lãm nghệ thuật kéo dài đến cuối tháng Ba."
+    },
+    {
+     "tu": "trade show",
+     "loai": "n",
+     "ipa": "/ˈtreɪd ʃoʊ/",
+     "nghia": "hội chợ thương mại",
+     "vi_du": "We will introduce our new products at the trade show.",
+     "vi_du_nghia": "Chúng tôi sẽ giới thiệu sản phẩm mới tại hội chợ thương mại."
+    },
+    {
+     "tu": "booth",
+     "loai": "n",
+     "ipa": "/buːθ/",
+     "nghia": "gian hàng",
+     "vi_du": "Please visit our booth in Hall B.",
+     "vi_du_nghia": "Mời bạn ghé gian hàng của chúng tôi ở Sảnh B."
+    },
+    {
+     "tu": "sponsor",
+     "loai": "n, v",
+     "ipa": "/ˈspɑːnsər/",
+     "nghia": "nhà tài trợ; tài trợ",
+     "vi_du": "The event is sponsored by a local bank.",
+     "vi_du_nghia": "Sự kiện được một ngân hàng địa phương tài trợ."
+    },
+    {
+     "tu": "organizer",
+     "loai": "n",
+     "ipa": "/ˈɔːrɡənaɪzər/",
+     "nghia": "người tổ chức, ban tổ chức",
+     "vi_du": "The organizers expect more than 2,000 visitors.",
+     "vi_du_nghia": "Ban tổ chức dự kiến hơn 2.000 khách tham quan."
+    },
+    {
+     "tu": "host",
+     "loai": "v, n",
+     "ipa": "/hoʊst/",
+     "nghia": "đăng cai, tổ chức; chủ nhà",
+     "vi_du": "Our company will host the conference this year.",
+     "vi_du_nghia": "Công ty chúng tôi sẽ đăng cai hội nghị năm nay."
+    },
+    {
+     "tu": "celebrate",
+     "loai": "v",
+     "ipa": "/ˈselɪbreɪt/",
+     "nghia": "kỷ niệm, ăn mừng",
+     "vi_du": "The firm is celebrating its 50th anniversary.",
+     "vi_du_nghia": "Công ty đang kỷ niệm 50 năm thành lập."
+    },
+    {
+     "tu": "anniversary",
+     "loai": "n",
+     "ipa": "/ˌænɪˈvɜːrsəri/",
+     "nghia": "ngày kỷ niệm (năm tròn)",
+     "vi_du": "The hotel will hold a party for its tenth anniversary.",
+     "vi_du_nghia": "Khách sạn sẽ tổ chức tiệc mừng kỷ niệm 10 năm."
+    },
+    {
+     "tu": "award",
+     "loai": "n, v",
+     "ipa": "/əˈwɔːrd/",
+     "nghia": "giải thưởng; trao (giải)",
+     "vi_du": "Ms. Lee won an award for her research.",
+     "vi_du_nghia": "Cô Lee đã giành giải thưởng cho công trình nghiên cứu."
+    },
+    {
+     "tu": "ceremony",
+     "loai": "n",
+     "ipa": "/ˈserəmoʊni/",
+     "nghia": "buổi lễ",
+     "vi_du": "The opening ceremony starts at 9 a.m.",
+     "vi_du_nghia": "Lễ khai mạc bắt đầu lúc 9 giờ sáng."
+    },
+    {
+     "tu": "admission",
+     "loai": "n",
+     "ipa": "/ədˈmɪʃən/",
+     "nghia": "sự vào cửa; phí vào cửa",
+     "vi_du": "Admission to the museum is free on Sundays.",
+     "vi_du_nghia": "Vào cửa bảo tàng miễn phí vào Chủ nhật."
+    },
+    {
+     "tu": "invitation",
+     "loai": "n",
+     "ipa": "/ˌɪnvɪˈteɪʃən/",
+     "nghia": "lời mời, thiệp mời",
+     "vi_du": "Thank you for your invitation to the opening.",
+     "vi_du_nghia": "Cảm ơn bạn đã mời tôi dự buổi khai trương."
+    },
+    {
+     "tu": "seating",
+     "loai": "n",
+     "ipa": "/ˈsiːtɪŋ/",
+     "nghia": "chỗ ngồi; cách xếp chỗ ngồi",
+     "vi_du": "Seating is limited, so please arrive early.",
+     "vi_du_nghia": "Chỗ ngồi có hạn nên vui lòng đến sớm."
+    },
+    {
+     "tu": "upcoming",
+     "loai": "adj",
+     "ipa": "/ˈʌpkʌmɪŋ/",
+     "nghia": "sắp tới",
+     "vi_du": "Details of the upcoming conference will be sent next week.",
+     "vi_du_nghia": "Thông tin về hội nghị sắp tới sẽ được gửi vào tuần sau."
+    }
+   ],
+   "cau": [
+    {
+     "id": "c15-01",
+     "hoi": "The ------- for this year's conference is the Grand Plaza Hotel.",
+     "dap_an": [
+      "venue",
+      "avenue",
+      "revenue",
+      "menu"
+     ],
+     "giai_thich": "Venue là địa điểm tổ chức sự kiện. Avenue là đại lộ, revenue là doanh thu, menu là thực đơn; ba từ này có phần đuôi giống venue nên dễ nhầm.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-02",
+     "hoi": "Participants must ------- for the workshop online by Friday.",
+     "dap_an": [
+      "register",
+      "resister",
+      "registry",
+      "registrar"
+     ],
+     "giai_thich": "Register for là đăng ký tham gia; sau must cần động từ. Resister là người chống đối, registry là sổ, cơ quan đăng ký; registrar là người phụ trách đăng ký (đều là danh từ).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-03",
+     "hoi": "------- for the conference costs 150 dollars, which includes lunch on both days.",
+     "dap_an": [
+      "Registration",
+      "Register",
+      "Registered",
+      "Registrar"
+     ],
+     "giai_thich": "Chủ ngữ cần danh từ chỉ việc đăng ký: Registration (phí đăng ký là 150 đô la). Register là động từ, registered là phân từ, registrar là người phụ trách đăng ký (người thì không \"costs 150 dollars\").",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-04",
+     "hoi": "Dr. Allen, a well-known economist, will be the ------- speaker at this year's forum.",
+     "dap_an": [
+      "keynote",
+      "keyboard",
+      "keyhole",
+      "keystone"
+     ],
+     "giai_thich": "Keynote speaker là diễn giả chính của sự kiện. Keyboard là bàn phím, keyhole là lỗ khóa, keystone là đá đỉnh vòm hoặc nền tảng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-05",
+     "hoi": "More than 300 companies will display their products at the ------- next week.",
+     "dap_an": [
+      "trade show",
+      "talk show",
+      "game show",
+      "quiz show"
+     ],
+     "giai_thich": "Trade show là hội chợ thương mại, nơi các công ty trưng bày sản phẩm. Talk show, game show và quiz show là các chương trình truyền hình.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-06",
+     "hoi": "Please visit our ------- in Hall C to try our new coffee machine.",
+     "dap_an": [
+      "booth",
+      "boot",
+      "bath",
+      "both"
+     ],
+     "giai_thich": "Booth là gian hàng ở hội chợ. Boot là chiếc ủng, bath là bồn tắm, both là cả hai.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-07",
+     "hoi": "The charity concert is ------- by several local businesses.",
+     "dap_an": [
+      "sponsored",
+      "responded",
+      "spoiled",
+      "spotted"
+     ],
+     "giai_thich": "Be sponsored by là được tài trợ bởi. Responded là đã trả lời (respond to), spoiled là bị làm hỏng, spotted là bị phát hiện.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-08",
+     "hoi": "The event ------- expect about 5,000 visitors over the three days.",
+     "dap_an": [
+      "organizers",
+      "organize",
+      "organized",
+      "organizing"
+     ],
+     "giai_thich": "Chủ ngữ số nhiều chỉ người cho động từ expect: organizers (ban tổ chức). Organize là động từ, organized và organizing là phân từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-09",
+     "hoi": "Our city will ------- the international film festival for the first time this year.",
+     "dap_an": [
+      "host",
+      "hose",
+      "ghost",
+      "post"
+     ],
+     "giai_thich": "Host a festival là đăng cai lễ hội. Hose là ống nước, ghost là con ma, post là đăng bài, gửi thư.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-10",
+     "hoi": "The company held a party to ------- its 25th anniversary.",
+     "dap_an": [
+      "celebrate",
+      "celebrity",
+      "calibrate",
+      "cerebrate"
+     ],
+     "giai_thich": "Celebrate an anniversary là kỷ niệm năm thành lập. Celebrity là người nổi tiếng (danh từ), calibrate là hiệu chỉnh máy đo, cerebrate là suy nghĩ (từ hiếm).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-11",
+     "hoi": "Ms. Grant received an ------- for Employee of the Year at the annual dinner.",
+     "dap_an": [
+      "award",
+      "reward",
+      "aware",
+      "ward"
+     ],
+     "giai_thich": "Award là giải thưởng chính thức như danh hiệu Nhân viên của năm, và đi được với an. Reward là phần thưởng đền đáp (và phải dùng a reward), aware là tính từ (nhận thức được), ward là khu, phòng bệnh.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-12",
+     "hoi": "The opening ------- will begin at 9 a.m. with a speech by the mayor.",
+     "dap_an": [
+      "ceremony",
+      "ceremonial",
+      "harmony",
+      "testimony"
+     ],
+     "giai_thich": "Opening ceremony là lễ khai mạc. Ceremonial là tính từ (thuộc nghi lễ), harmony là sự hòa hợp, testimony là lời khai.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-13",
+     "hoi": "------- to the exhibition is free for students with a valid ID.",
+     "dap_an": [
+      "Admission",
+      "Admit",
+      "Admirable",
+      "Adoption"
+     ],
+     "giai_thich": "Admission to là sự vào cửa; free admission là vào cửa miễn phí. Admit là động từ, admirable là đáng ngưỡng mộ, adoption là sự nhận nuôi hoặc áp dụng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-14",
+     "hoi": "Thank you for your kind ------- to the product launch party. I would be glad to attend.",
+     "dap_an": [
+      "invitation",
+      "invention",
+      "investigation",
+      "inflation"
+     ],
+     "giai_thich": "Invitation to là lời mời dự sự kiện. Invention là phát minh, investigation là cuộc điều tra, inflation là lạm phát.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-15",
+     "hoi": "------- is limited to 200 people, so please reserve your seat early.",
+     "dap_an": [
+      "Seating",
+      "Setting",
+      "Seated",
+      "Sitter"
+     ],
+     "giai_thich": "Seating là chỗ ngồi, sức chứa chỗ ngồi, hợp với \"reserve your seat early\". Setting là bối cảnh hoặc sự cài đặt, seated là tính từ (đã ngồi), sitter là người trông trẻ hoặc người ngồi làm mẫu.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-16",
+     "hoi": "Please check our website for information about ------- events.",
+     "dap_an": [
+      "upcoming",
+      "incoming",
+      "oncoming",
+      "outgoing"
+     ],
+     "giai_thich": "Upcoming events là các sự kiện sắp diễn ra. Incoming là đang gửi đến (cuộc gọi, thư), oncoming là đang lao tới (xe cộ), outgoing là đi ra hoặc sắp mãn nhiệm.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-17",
+     "hoi": "The company's 10th ------- party will be held at a hotel by the river.",
+     "dap_an": [
+      "anniversary",
+      "adversary",
+      "annuity",
+      "anatomy"
+     ],
+     "giai_thich": "Anniversary party là tiệc kỷ niệm năm tròn. Adversary là đối thủ, annuity là niên kim, anatomy là giải phẫu học.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-18",
+     "hoi": "Từ \"banquet\" có nghĩa là gì?",
+     "dap_an": [
+      "yến tiệc, tiệc lớn",
+      "ngân hàng",
+      "băng ghế dài",
+      "bó hoa"
+     ],
+     "giai_thich": "Banquet là bữa tiệc lớn, trang trọng (awards banquet là tiệc trao giải). Ngân hàng là bank, băng ghế là bench, bó hoa là bouquet (viết khá giống banquet).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-19",
+     "hoi": "Từ nào có nghĩa \"cuộc triển lãm\"?",
+     "dap_an": [
+      "exhibition",
+      "exhaustion",
+      "expedition",
+      "exhalation"
+     ],
+     "giai_thich": "Exhibition là cuộc triển lãm. Exhaustion là sự kiệt sức, expedition là chuyến thám hiểm, exhalation là sự thở ra.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-20",
+     "hoi": "The annual sales ------- brings together more than 1,000 sales representatives from around the world.",
+     "dap_an": [
+      "convention",
+      "convenience",
+      "conversion",
+      "contention"
+     ],
+     "giai_thich": "Convention là hội nghị lớn của một ngành hoặc tổ chức, quy tụ hàng nghìn người. Convenience là sự tiện lợi, conversion là sự chuyển đổi, contention là sự tranh cãi.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "nhom": "Phần 4 - Du lịch, sự kiện và đời sống",
+   "ten": "Bài 16 - Đời sống: nhà ở, đi lại, sức khỏe",
+   "ly_thuyet": {
+    "meo_toeic": [
+     "**landlord** là chủ nhà cho thuê, **tenant** là người thuê; **rent** vừa là tiền thuê vừa là động từ thuê.",
+     "**sign a lease** là ký hợp đồng thuê; **lease** hay dùng cho nhà, văn phòng, xe thuê dài hạn.",
+     "**make / schedule an appointment** (đặt lịch hẹn), **cancel / reschedule an appointment** (hủy, dời lịch hẹn).",
+     "**fill a prescription** là lấy thuốc theo đơn ở hiệu thuốc (pharmacy); người bán thuốc là **pharmacist**.",
+     "**commute** là đi lại giữa nhà và chỗ làm hằng ngày; người đi là **commuter**."
+    ]
+   },
+   "tu_vung": [
+    {
+     "tu": "rent",
+     "loai": "n, v",
+     "ipa": "/rent/",
+     "nghia": "tiền thuê; thuê",
+     "vi_du": "The rent is due on the first day of each month.",
+     "vi_du_nghia": "Tiền thuê phải trả vào ngày đầu mỗi tháng."
+    },
+    {
+     "tu": "tenant",
+     "loai": "n",
+     "ipa": "/ˈtenənt/",
+     "nghia": "người thuê nhà",
+     "vi_du": "The landlord has found a new tenant for the apartment.",
+     "vi_du_nghia": "Chủ nhà đã tìm được người thuê mới cho căn hộ."
+    },
+    {
+     "tu": "landlord",
+     "loai": "n",
+     "ipa": "/ˈlændlɔːrd/",
+     "nghia": "chủ nhà (cho thuê)",
+     "vi_du": "Please contact your landlord if the heater breaks.",
+     "vi_du_nghia": "Hãy liên hệ chủ nhà nếu máy sưởi hỏng."
+    },
+    {
+     "tu": "lease",
+     "loai": "n, v",
+     "ipa": "/liːs/",
+     "nghia": "hợp đồng thuê; cho thuê, thuê",
+     "vi_du": "We signed a one-year lease on the office.",
+     "vi_du_nghia": "Chúng tôi đã ký hợp đồng thuê văn phòng một năm."
+    },
+    {
+     "tu": "property",
+     "loai": "n",
+     "ipa": "/ˈprɑːpərti/",
+     "nghia": "bất động sản; tài sản",
+     "vi_du": "The property is located near the train station.",
+     "vi_du_nghia": "Bất động sản này nằm gần ga tàu."
+    },
+    {
+     "tu": "utilities",
+     "loai": "n",
+     "ipa": "/juːˈtɪlətiz/",
+     "nghia": "các dịch vụ điện, nước, ga",
+     "vi_du": "The rent does not include utilities.",
+     "vi_du_nghia": "Tiền thuê chưa bao gồm điện, nước, ga."
+    },
+    {
+     "tu": "renovate",
+     "loai": "v",
+     "ipa": "/ˈrenəveɪt/",
+     "nghia": "cải tạo, sửa sang",
+     "vi_du": "The old building will be renovated next year.",
+     "vi_du_nghia": "Tòa nhà cũ sẽ được cải tạo vào năm sau."
+    },
+    {
+     "tu": "spacious",
+     "loai": "adj",
+     "ipa": "/ˈspeɪʃəs/",
+     "nghia": "rộng rãi",
+     "vi_du": "The apartment has a spacious living room.",
+     "vi_du_nghia": "Căn hộ có phòng khách rộng rãi."
+    },
+    {
+     "tu": "commute",
+     "loai": "v, n",
+     "ipa": "/kəˈmjuːt/",
+     "nghia": "đi làm hằng ngày; quãng đường đi làm",
+     "vi_du": "Many employees commute to work by train.",
+     "vi_du_nghia": "Nhiều nhân viên đi làm bằng tàu."
+    },
+    {
+     "tu": "public transportation",
+     "loai": "n",
+     "ipa": "/ˈpʌblɪk ˌtrænspərˈteɪʃən/",
+     "nghia": "phương tiện công cộng",
+     "vi_du": "The hotel is easy to reach by public transportation.",
+     "vi_du_nghia": "Khách sạn dễ đến bằng phương tiện công cộng."
+    },
+    {
+     "tu": "traffic congestion",
+     "loai": "n",
+     "ipa": "/ˈtræfɪk kənˈdʒestʃən/",
+     "nghia": "tắc nghẽn giao thông",
+     "vi_du": "The new subway line will reduce traffic congestion.",
+     "vi_du_nghia": "Tuyến tàu điện ngầm mới sẽ giảm tắc nghẽn giao thông."
+    },
+    {
+     "tu": "detour",
+     "loai": "n",
+     "ipa": "/ˈdiːtʊr/",
+     "nghia": "đường vòng",
+     "vi_du": "Because of road work, drivers must take a detour.",
+     "vi_du_nghia": "Vì sửa đường, tài xế phải đi đường vòng."
+    },
+    {
+     "tu": "pedestrian",
+     "loai": "n",
+     "ipa": "/pəˈdestriən/",
+     "nghia": "người đi bộ",
+     "vi_du": "This street is open only to pedestrians on weekends.",
+     "vi_du_nghia": "Con phố này chỉ dành cho người đi bộ vào cuối tuần."
+    },
+    {
+     "tu": "appointment",
+     "loai": "n",
+     "ipa": "/əˈpɔɪntmənt/",
+     "nghia": "cuộc hẹn",
+     "vi_du": "I have a dental appointment at 3 p.m.",
+     "vi_du_nghia": "Tôi có hẹn khám răng lúc 3 giờ chiều."
+    },
+    {
+     "tu": "prescription",
+     "loai": "n",
+     "ipa": "/prɪˈskrɪpʃən/",
+     "nghia": "đơn thuốc",
+     "vi_du": "The doctor gave me a prescription for some medicine.",
+     "vi_du_nghia": "Bác sĩ đã kê cho tôi một đơn thuốc."
+    },
+    {
+     "tu": "pharmacy",
+     "loai": "n",
+     "ipa": "/ˈfɑːrməsi/",
+     "nghia": "hiệu thuốc",
+     "vi_du": "The pharmacy is open 24 hours a day.",
+     "vi_du_nghia": "Hiệu thuốc mở cửa 24 giờ."
+    },
+    {
+     "tu": "insurance",
+     "loai": "n",
+     "ipa": "/ɪnˈʃʊrəns/",
+     "nghia": "bảo hiểm",
+     "vi_du": "Does your insurance cover dental care?",
+     "vi_du_nghia": "Bảo hiểm của bạn có chi trả chăm sóc răng không?"
+    },
+    {
+     "tu": "checkup",
+     "loai": "n",
+     "ipa": "/ˈtʃekʌp/",
+     "nghia": "buổi khám sức khỏe tổng quát",
+     "vi_du": "Employees get a free medical checkup every year.",
+     "vi_du_nghia": "Nhân viên được khám sức khỏe miễn phí mỗi năm."
+    },
+    {
+     "tu": "symptom",
+     "loai": "n",
+     "ipa": "/ˈsɪmptəm/",
+     "nghia": "triệu chứng",
+     "vi_du": "Common symptoms of the flu include fever and headache.",
+     "vi_du_nghia": "Triệu chứng thường gặp của cúm gồm sốt và đau đầu."
+    },
+    {
+     "tu": "clinic",
+     "loai": "n",
+     "ipa": "/ˈklɪnɪk/",
+     "nghia": "phòng khám",
+     "vi_du": "The clinic is closed on Sundays.",
+     "vi_du_nghia": "Phòng khám đóng cửa vào Chủ nhật."
+    }
+   ],
+   "cau": [
+    {
+     "id": "c16-01",
+     "hoi": "The monthly ------- for the apartment is 600 dollars, not including utilities.",
+     "dap_an": [
+      "rent",
+      "rant",
+      "rest",
+      "rend"
+     ],
+     "giai_thich": "Rent là tiền thuê nhà. Rant là lời nói huyên thuyên, giận dữ; rest là sự nghỉ ngơi hoặc phần còn lại; rend là xé toạc.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-02",
+     "hoi": "The ------- called the landlord because the kitchen sink was leaking.",
+     "dap_an": [
+      "tenant",
+      "tenet",
+      "tenor",
+      "tennis"
+     ],
+     "giai_thich": "Tenant là người thuê nhà, người gọi chủ nhà báo hỏng hóc. Tenet là nguyên lý, tenor là giọng nam cao, tennis là quần vợt.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-03",
+     "hoi": "We signed a two-year ------- for our new office space downtown.",
+     "dap_an": [
+      "lease",
+      "leash",
+      "least",
+      "lens"
+     ],
+     "giai_thich": "Sign a lease là ký hợp đồng thuê. Leash là dây xích chó, least là ít nhất, lens là thấu kính.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-04",
+     "hoi": "The rent includes all -------, such as water, electricity, and gas.",
+     "dap_an": [
+      "utilities",
+      "utensils",
+      "usages",
+      "utterances"
+     ],
+     "giai_thich": "Utilities là các dịch vụ điện, nước, ga. Utensils là dụng cụ nhà bếp (cũng có trong nhà nên dễ chọn nhầm), usages là cách dùng, utterances là lời nói.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-05",
+     "hoi": "The old train station will be ------- and turned into a shopping center.",
+     "dap_an": [
+      "renovated",
+      "innovated",
+      "reiterated",
+      "nominated"
+     ],
+     "giai_thich": "Renovate a building là cải tạo tòa nhà. Innovated là đổi mới, sáng tạo cái mới; reiterated là nhắc lại; nominated là được đề cử.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-06",
+     "hoi": "The new apartment is very -------, with three large bedrooms and a big kitchen.",
+     "dap_an": [
+      "spacious",
+      "specious",
+      "spatial",
+      "spicy"
+     ],
+     "giai_thich": "Spacious là rộng rãi, khớp với ba phòng ngủ lớn. Specious là có vẻ đúng nhưng thật ra sai (viết rất giống), spatial là thuộc về không gian (spatial skills), spicy là cay.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-07",
+     "hoi": "Mr. Park ------- to work by bus, which takes about forty minutes each way.",
+     "dap_an": [
+      "commutes",
+      "computes",
+      "commits",
+      "commands"
+     ],
+     "giai_thich": "Commute to work là đi làm hằng ngày. Computes là tính toán, commits là cam kết hoặc phạm (lỗi), commands là ra lệnh.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-08",
+     "hoi": "The city is building a new subway line to reduce traffic -------.",
+     "dap_an": [
+      "congestion",
+      "congestive",
+      "suggestion",
+      "digestion"
+     ],
+     "giai_thich": "Traffic congestion là tắc nghẽn giao thông. Congestive là tính từ (thuật ngữ y khoa), suggestion là gợi ý, digestion là sự tiêu hóa.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-09",
+     "hoi": "Because Main Street is closed for repairs, drivers should follow the ------- signs.",
+     "dap_an": [
+      "detour",
+      "detail",
+      "deter",
+      "devour"
+     ],
+     "giai_thich": "Detour signs là biển chỉ đường vòng khi đường bị đóng. Detail là chi tiết, deter là ngăn cản, devour là ăn ngấu nghiến.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-10",
+     "hoi": "This bridge is open only to ------- and cyclists; cars are not allowed.",
+     "dap_an": [
+      "pedestrians",
+      "pediatricians",
+      "pedestals",
+      "peddlers"
+     ],
+     "giai_thich": "Pedestrians là người đi bộ, cùng nhóm với người đi xe đạp. Pediatricians là bác sĩ nhi khoa, pedestals là bệ tượng, peddlers là người bán rong.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-11",
+     "hoi": "I'd like to make an ------- with Dr. Kim for next Tuesday.",
+     "dap_an": [
+      "appointment",
+      "appointee",
+      "apartment",
+      "appointing"
+     ],
+     "giai_thich": "Make an appointment là đặt lịch hẹn. Appointee là người được bổ nhiệm, apartment là căn hộ, appointing là V-ing.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-12",
+     "hoi": "You need a ------- from your doctor to buy this medicine.",
+     "dap_an": [
+      "prescription",
+      "description",
+      "subscription",
+      "inscription"
+     ],
+     "giai_thich": "Prescription là đơn thuốc của bác sĩ. Description là sự mô tả, subscription là sự đăng ký dài hạn (báo, dịch vụ), inscription là dòng chữ khắc.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-13",
+     "hoi": "The ------- on the corner sells medicine and basic health products.",
+     "dap_an": [
+      "pharmacy",
+      "bakery",
+      "laundry",
+      "library"
+     ],
+     "giai_thich": "Pharmacy là hiệu thuốc, nơi bán thuốc. Bakery là tiệm bánh, laundry là tiệm giặt, library là thư viện.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-14",
+     "hoi": "Our company provides health ------- for all full-time employees.",
+     "dap_an": [
+      "insurance",
+      "insistence",
+      "instance",
+      "intrusion"
+     ],
+     "giai_thich": "Health insurance là bảo hiểm y tế. Insistence là sự khăng khăng, instance là trường hợp, ví dụ; intrusion là sự xâm phạm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-15",
+     "hoi": "Doctors recommend a medical ------- at least once a year.",
+     "dap_an": [
+      "checkup",
+      "check-in",
+      "checkout",
+      "checkpoint"
+     ],
+     "giai_thich": "Medical checkup là khám sức khỏe tổng quát. Check-in là làm thủ tục, checkout là thanh toán hoặc trả phòng, checkpoint là trạm kiểm soát.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-16",
+     "hoi": "If you have ------- such as a fever or a cough, please stay home and rest.",
+     "dap_an": [
+      "symptoms",
+      "systems",
+      "symbols",
+      "sympathy"
+     ],
+     "giai_thich": "Symptoms là triệu chứng như sốt, ho. Systems là hệ thống, symbols là biểu tượng, sympathy là sự thông cảm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-17",
+     "hoi": "The ------- on Elm Street offers free flu shots for seniors.",
+     "dap_an": [
+      "clinic",
+      "cynic",
+      "click",
+      "clink"
+     ],
+     "giai_thich": "Clinic là phòng khám, nơi tiêm phòng cúm. Cynic là người hoài nghi, click là cú nhấp chuột, clink là tiếng leng keng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-18",
+     "hoi": "Từ \"landlord\" có nghĩa là gì?",
+     "dap_an": [
+      "chủ nhà cho thuê",
+      "người thuê nhà",
+      "người môi giới bất động sản",
+      "thợ sửa nhà"
+     ],
+     "giai_thich": "Landlord là người sở hữu nhà và cho thuê. Người thuê là tenant, người môi giới là real estate agent, thợ sửa nhà là repairman.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-19",
+     "hoi": "The ------- value of the building has doubled over the past ten years.",
+     "dap_an": [
+      "property",
+      "proper",
+      "properly",
+      "propriety"
+     ],
+     "giai_thich": "Property value là giá trị bất động sản; danh từ property đứng trước bổ nghĩa cho value. Proper là tính từ (đúng đắn), properly là trạng từ, propriety là sự đúng mực.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-20",
+     "hoi": "Moving closer to the office has made Ms. Tan's daily ------- much shorter.",
+     "dap_an": [
+      "commute",
+      "commuter",
+      "community",
+      "communication"
+     ],
+     "giai_thich": "Daily commute là quãng đường đi làm hằng ngày, thứ có thể \"ngắn hơn\". Commuter là người đi làm xa (người thì không ngắn đi), community là cộng đồng, communication là sự giao tiếp.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    }
+   ]
   }
  ]
 }

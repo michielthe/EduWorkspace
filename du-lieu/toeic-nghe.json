@@ -1,0 +1,1752 @@
+{
+ "mon": "TOEIC - Nghe",
+ "ma_mon": "toeic-nghe",
+ "phien_ban": 1,
+ "chuong": [
+  {
+   "id": "c3",
+   "nhom": "Part 2 - Hỏi đáp",
+   "ten": "Bài 3 - Câu hỏi Wh-",
+   "ly_thuyet": {
+    "y_chinh": "Part 2 có 25 câu: nghe một câu hỏi hoặc câu nói rồi chọn 1 trong 3 câu đáp. Đề không in chữ, nên phải bắt được từ để hỏi ở đầu câu.",
+    "muc": [
+     {
+      "tieu_de": "Từ để hỏi và kiểu câu trả lời đúng",
+      "dong": [
+       "**Where** → nơi chốn: In the cabinet, Next to the copier, On the third floor",
+       "**When / What time** → thời gian: By Friday, At 2:30, Next week",
+       "**Who / Whose** → người, chức danh, phòng ban: Ms. Rivera, The HR department, Daniel's",
+       "**Why** → lý do: There was a problem..., To save money, Because...",
+       "**How** → cách thức (Take the bus); **How much / many / long** → giá, số lượng, thời lượng",
+       "**What / Which** → sự vật, lựa chọn: The one near the airport"
+      ]
+     },
+     {
+      "tieu_de": "Bẫy thường gặp",
+      "dong": [
+       "Trả lời **Yes/No** cho câu hỏi Wh- gần như luôn sai",
+       "Lặp lại từ hoặc từ phát âm giống trong câu hỏi (printer / printed, close / closer)",
+       "Đúng chủ đề nhưng sai loại thông tin (hỏi Where mà đáp thời gian)",
+       "**How was...?** hỏi cảm nhận, không hỏi phương tiện (By plane là bẫy)"
+      ]
+     },
+     {
+      "tieu_de": "Câu trả lời gián tiếp (câu khó)",
+      "dong": [
+       "I wasn't at that meeting → không biết",
+       "Haven't you received my e-mail? → đã gửi rồi",
+       "The IT team is still testing it → chưa có lịch"
+      ]
+     }
+    ],
+    "meo_toeic": [
+     "Nghe thật kỹ 2-3 từ đầu câu hỏi, đó là nửa đáp án.",
+     "Loại trừ trước: bỏ câu Yes/No và câu lặp âm, rồi chọn trong phần còn lại."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c3-01",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-01.mp3",
+      "loi": [
+       "W: Where did you put the new printer paper?",
+       "M: (A) In the cabinet next to the copier.",
+       "M: (B) About five hundred sheets.",
+       "M: (C) Yes, I printed it this morning."
+      ]
+     },
+     "dap_an": [
+      "In the cabinet next to the copier.",
+      "Yes, I printed it this morning.",
+      "About five hundred sheets."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Where hỏi nơi để giấy in, nên “In the cabinet next to the copier” là câu đáp đúng. “Yes, I printed it this morning” sai vì câu hỏi Wh- không đáp bằng Yes và chỉ lặp âm print; “About five hundred sheets” trả lời số lượng (How many).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-02",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-02.mp3",
+      "loi": [
+       "M: When is the marketing report due?",
+       "W: (A) Yes, it's a long report.",
+       "W: (B) By the end of the week.",
+       "W: (C) In the marketing department."
+      ]
+     },
+     "dap_an": [
+      "By the end of the week.",
+      "In the marketing department.",
+      "Yes, it's a long report."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "When hỏi thời hạn nộp báo cáo; “By the end of the week” cho mốc thời gian. “In the marketing department” trả lời nơi chốn và lặp từ marketing; “Yes, it's a long report” dùng Yes cho câu hỏi Wh-.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-03",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-03.mp3",
+      "loi": [
+       "W: Who's going to lead the training session tomorrow?",
+       "M: (A) It lasts about two hours.",
+       "M: (B) In Conference Room B.",
+       "M: (C) Ms. Rivera from Human Resources."
+      ]
+     },
+     "dap_an": [
+      "Ms. Rivera from Human Resources.",
+      "In Conference Room B.",
+      "It lasts about two hours."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Who hỏi người dẫn buổi đào tạo; “Ms. Rivera from Human Resources” nêu tên người. Hai câu kia trả lời nơi chốn (Where) và thời lượng (How long).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-04",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-04.mp3",
+      "loi": [
+       "M: Why was the shipment delayed?",
+       "W: (A) It was sent to the main office.",
+       "W: (B) Last Tuesday afternoon.",
+       "W: (C) There was a problem at the warehouse."
+      ]
+     },
+     "dap_an": [
+      "There was a problem at the warehouse.",
+      "It was sent to the main office.",
+      "Last Tuesday afternoon."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Why hỏi lý do giao hàng trễ; “There was a problem at the warehouse” nêu nguyên nhân. “It was sent to the main office” nói nơi gửi đến, “Last Tuesday afternoon” nói thời gian, đều không phải lý do.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-05",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-05.mp3",
+      "loi": [
+       "W: How do I get to the convention center from here?",
+       "M: (A) Take the number 12 bus.",
+       "M: (B) The convention starts on Monday.",
+       "M: (C) It holds over two thousand people."
+      ]
+     },
+     "dap_an": [
+      "Take the number 12 bus.",
+      "It holds over two thousand people.",
+      "The convention starts on Monday."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How do I get to... hỏi cách đi đến đâu đó; “Take the number 12 bus” chỉ phương tiện. “It holds over two thousand people” nói sức chứa, “The convention starts on Monday” nói thời gian và lặp từ convention.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-06",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-06.mp3",
+      "loi": [
+       "M: What time does the cafeteria close?",
+       "W: (A) It's closer to the lobby.",
+       "W: (B) At 2:30, I think.",
+       "W: (C) I'd like a sandwich, please."
+      ]
+     },
+     "dap_an": [
+      "At 2:30, I think.",
+      "I'd like a sandwich, please.",
+      "It's closer to the lobby."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "What time hỏi giờ đóng cửa; “At 2:30, I think” cho giờ cụ thể. “It's closer to the lobby” là bẫy âm close/closer; “I'd like a sandwich” chỉ liên tưởng đến căng tin.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-07",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-07.mp3",
+      "loi": [
+       "W: Which hotel are you staying at in Chicago?",
+       "M: (A) The one near the airport.",
+       "M: (B) Yes, I stayed there last year.",
+       "M: (C) For three nights."
+      ]
+     },
+     "dap_an": [
+      "The one near the airport.",
+      "For three nights.",
+      "Yes, I stayed there last year."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Which hỏi chọn khách sạn nào; “The one near the airport” xác định khách sạn bằng “the one”. “For three nights” trả lời How long; “Yes, I stayed there...” dùng Yes cho câu hỏi Wh-.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-08",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-08.mp3",
+      "loi": [
+       "M: How much does it cost to rent a car for a week?",
+       "W: (A) The rental office is downstairs.",
+       "W: (B) About 300 dollars, including insurance.",
+       "W: (C) Seven days a week."
+      ]
+     },
+     "dap_an": [
+      "About 300 dollars, including insurance.",
+      "Seven days a week.",
+      "The rental office is downstairs."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How much hỏi giá; “About 300 dollars, including insurance” cho số tiền. “Seven days a week” lặp từ week, “The rental office is downstairs” lặp ý rent và trả lời nơi chốn.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-09",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-09.mp3",
+      "loi": [
+       "W: Whose turn is it to order office supplies?",
+       "M: (A) Some pens and folders.",
+       "M: (B) Turn left at the corner.",
+       "M: (C) I think it's Daniel's."
+      ]
+     },
+     "dap_an": [
+      "I think it's Daniel's.",
+      "Some pens and folders.",
+      "Turn left at the corner."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Whose hỏi đến lượt của ai; “I think it's Daniel's” dùng sở hữu cách để chỉ người. “Some pens and folders” trả lời What; “Turn left at the corner” là bẫy lặp từ turn với nghĩa khác (rẽ).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-10",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-10.mp3",
+      "loi": [
+       "M: How long will the renovation take?",
+       "W: (A) The lobby and the cafeteria.",
+       "W: (B) About three months.",
+       "W: (C) It's a very long hallway."
+      ]
+     },
+     "dap_an": [
+      "About three months.",
+      "The lobby and the cafeteria.",
+      "It's a very long hallway."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How long hỏi thời lượng; “About three months” trả lời đúng loại thông tin. “The lobby and the cafeteria” trả lời phần nào được sửa (What), “It's a very long hallway” lặp từ long.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-11",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-11.mp3",
+      "loi": [
+       "W: Where can I find the updated client list?",
+       "M: (A) Haven't you received my e-mail?",
+       "M: (B) We've found a new client.",
+       "M: (C) I'll update you later."
+      ]
+     },
+     "dap_an": [
+      "Haven't you received my e-mail?",
+      "I'll update you later.",
+      "We've found a new client."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp: hỏi ngược “Bạn chưa nhận email của tôi à?” ngụ ý danh sách đã được gửi qua email, tức là nó nằm trong hộp thư. “I'll update you later” và “We've found a new client” chỉ lặp từ update, find, client.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-12",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-12.mp3",
+      "loi": [
+       "M: When will the new software be installed?",
+       "W: (A) It's a very useful program.",
+       "W: (B) On every computer in the office.",
+       "W: (C) The IT team is still testing it."
+      ]
+     },
+     "dap_an": [
+      "The IT team is still testing it.",
+      "On every computer in the office.",
+      "It's a very useful program."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp: “Bộ phận IT vẫn đang thử” ngụ ý chưa biết ngày cài. “On every computer in the office” trả lời cài ở đâu, “It's a very useful program” chỉ nhận xét về phần mềm.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-13",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-13.mp3",
+      "loi": [
+       "W: Who approved the budget for the conference?",
+       "M: (A) It'll be held in Singapore.",
+       "M: (B) About ten thousand dollars.",
+       "M: (C) I wasn't at that meeting."
+      ]
+     },
+     "dap_an": [
+      "I wasn't at that meeting.",
+      "About ten thousand dollars.",
+      "It'll be held in Singapore."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp “Tôi không dự cuộc họp đó” nghĩa là người nói không biết ai duyệt, một kiểu đáp rất hay gặp ở Part 2. Số tiền và địa điểm hội nghị chỉ liên quan chủ đề, không trả lời Who.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-14",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-14.mp3",
+      "loi": [
+       "M: Why is the parking lot closed today?",
+       "W: (A) It's being repaved.",
+       "W: (B) Close to the main entrance.",
+       "W: (C) From nine to five."
+      ]
+     },
+     "dap_an": [
+      "It's being repaved.",
+      "Close to the main entrance.",
+      "From nine to five."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Why hỏi lý do bãi đỗ xe đóng; “It's being repaved” (đang được trải lại mặt đường) nêu lý do. “Close to the main entrance” là bẫy closed/close, “From nine to five” trả lời thời gian.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-15",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-15.mp3",
+      "loi": [
+       "W: How was your trip to the Tokyo office?",
+       "M: (A) By plane.",
+       "M: (B) Very productive, thanks.",
+       "M: (C) It's on the fifth floor."
+      ]
+     },
+     "dap_an": [
+      "Very productive, thanks.",
+      "By plane.",
+      "It's on the fifth floor."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How was...? hỏi chuyến đi thế nào (cảm nhận, kết quả), nên “Very productive, thanks” là đúng. “By plane” là bẫy vì trả lời cách đi lại (How did you get there?); “It's on the fifth floor” nói vị trí văn phòng.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-16",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-16.mp3",
+      "loi": [
+       "M: What did the client think of our proposal?",
+       "W: (A) I think so, too.",
+       "W: (B) She wants a few changes to the price.",
+       "W: (C) We proposed it last month."
+      ]
+     },
+     "dap_an": [
+      "She wants a few changes to the price.",
+      "I think so, too.",
+      "We proposed it last month."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "What did the client think hỏi ý kiến khách hàng; “She wants a few changes to the price” nói khách muốn sửa giá. “I think so, too” chỉ lặp từ think, “We proposed it last month” lặp âm proposal/proposed và trả lời thời gian.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-17",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-17.mp3",
+      "loi": [
+       "W: Where's the closest place to get coffee around here?",
+       "M: (A) It closes at six.",
+       "M: (B) Two sugars, please.",
+       "M: (C) There's a café across the street."
+      ]
+     },
+     "dap_an": [
+      "There's a café across the street.",
+      "Two sugars, please.",
+      "It closes at six."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Where hỏi chỗ mua cà phê gần nhất; “There's a café across the street” chỉ nơi. “Two sugars, please” chỉ liên tưởng cà phê, “It closes at six” là bẫy closest/closes và trả lời thời gian.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-18",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-18.mp3",
+      "loi": [
+       "M: Who should I call about the broken air conditioner?",
+       "W: (A) Maintenance has already been notified.",
+       "W: (B) It's cooler in the morning.",
+       "W: (C) I'll call you back later."
+      ]
+     },
+     "dap_an": [
+      "Maintenance has already been notified.",
+      "It's cooler in the morning.",
+      "I'll call you back later."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp: “Bộ phận bảo trì đã được báo rồi” ngụ ý không cần gọi ai nữa, và cũng cho biết đúng bộ phận phụ trách. “It's cooler in the morning” liên tưởng máy lạnh, “I'll call you back later” lặp từ call.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-19",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-19.mp3",
+      "loi": [
+       "W: How many people signed up for the workshop?",
+       "M: (A) Please sign here.",
+       "M: (B) Just over forty so far.",
+       "M: (C) It's a two-day workshop."
+      ]
+     },
+     "dap_an": [
+      "Just over forty so far.",
+      "Please sign here.",
+      "It's a two-day workshop."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How many hỏi số người đăng ký; “Just over forty so far” cho con số. “Please sign here” lặp âm sign, “It's a two-day workshop” nói thời lượng và lặp từ workshop.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c3-20",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-20.mp3",
+      "loi": [
+       "M: Which of these designs do you prefer for the logo?",
+       "W: (A) Actually, I like them both.",
+       "W: (B) The company's name is on it.",
+       "W: (C) It was designed last year."
+      ]
+     },
+     "dap_an": [
+      "Actually, I like them both.",
+      "It was designed last year.",
+      "The company's name is on it."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Which hỏi chọn mẫu nào; “Actually, I like them both” là kiểu đáp không chọn hẳn một bên nhưng vẫn trả lời đúng câu hỏi về sở thích. “It was designed last year” lặp âm design, “The company's name is on it” chỉ mô tả logo.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "nhom": "Part 2 - Hỏi đáp",
+   "ten": "Bài 4 - Câu hỏi Yes/No, câu hỏi đuôi và câu hỏi lựa chọn",
+   "ly_thuyet": {
+    "y_chinh": "Câu hỏi bắt đầu bằng trợ động từ (Is, Do, Have, Can, Will...), câu hỏi đuôi (..., isn't it?) và câu hỏi lựa chọn (A or B?). Câu đáp đúng thường không có chữ Yes/No.",
+    "muc": [
+     {
+      "tieu_de": "Câu hỏi Yes/No",
+      "dong": [
+       "Đáp án có thể có Yes/No kèm thông tin: No, it's been moved to Friday",
+       "Hay gặp hơn là bỏ Yes/No: Almost, I just need to add a chart",
+       "Câu đáp gián tiếp: Do you know if Mr. Park has arrived? → His car is in the parking lot"
+      ]
+     },
+     {
+      "tieu_de": "Câu hỏi đuôi và câu hỏi phủ định",
+      "dong": [
+       "Isn't the new manager starting next week? = The new manager is starting next week, right?",
+       "Bỏ qua phần phủ định, chỉ xét nội dung: đúng thì Yes, sai thì No",
+       "Câu hỏi đuôi hay đáp bằng thông tin bổ sung: Yes, on the Hamilton project"
+      ]
+     },
+     {
+      "tieu_de": "Câu hỏi lựa chọn (A or B?)",
+      "dong": [
+       "Đáp **Yes/No** cho câu hỏi lựa chọn là sai",
+       "Đáp án đúng: chọn một bên (The aisle, please), cả hai, không bên nào (Either is fine), hoặc một lựa chọn thứ ba",
+       "Câu đáp gián tiếp: inside or on the patio? → It's a little cold for the patio (chọn inside)"
+      ]
+     }
+    ],
+    "meo_toeic": [
+     "Nghe xem câu hỏi có chữ “or” không: có thì loại ngay câu đáp bắt đầu bằng Yes/No.",
+     "Câu hỏi phủ định đừng dịch từng chữ, cứ xem như câu hỏi khẳng định."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c4-01",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-01.mp3",
+      "loi": [
+       "W: Have you finished the sales presentation?",
+       "M: (A) Almost, I just need to add a chart.",
+       "M: (B) It was a great present.",
+       "M: (C) The sales were higher than expected."
+      ]
+     },
+     "dap_an": [
+      "Almost, I just need to add a chart.",
+      "The sales were higher than expected.",
+      "It was a great present."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi đã làm xong bài thuyết trình chưa; “Almost, I just need to add a chart” trả lời là gần xong. Câu về doanh số lặp từ sales, “It was a great present” là bẫy âm presentation/present.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-02",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-02.mp3",
+      "loi": [
+       "M: Is the meeting still scheduled for Thursday?",
+       "W: (A) A weekly staff meeting.",
+       "W: (B) I met him on Thursday.",
+       "W: (C) No, it's been moved to Friday."
+      ]
+     },
+     "dap_an": [
+      "No, it's been moved to Friday.",
+      "A weekly staff meeting.",
+      "I met him on Thursday."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi cuộc họp còn vào thứ Năm không; “No, it's been moved to Friday” trả lời No kèm thông tin mới. “A weekly staff meeting” lặp từ meeting, “I met him on Thursday” lặp âm met và từ Thursday.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-03",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-03.mp3",
+      "loi": [
+       "W: Did you remember to lock the front door?",
+       "M: (A) It's in front of the building.",
+       "M: (B) Yes, I checked it twice.",
+       "M: (C) I don't remember his name."
+      ]
+     },
+     "dap_an": [
+      "Yes, I checked it twice.",
+      "I don't remember his name.",
+      "It's in front of the building."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi đã nhớ khóa cửa chưa; “Yes, I checked it twice” trả lời đúng. “I don't remember his name” lặp từ remember, “It's in front of the building” lặp âm front.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-04",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-04.mp3",
+      "loi": [
+       "M: Should we hire a caterer for the party?",
+       "W: (A) Higher than last year.",
+       "W: (B) The party was last night.",
+       "W: (C) That's a good idea."
+      ]
+     },
+     "dap_an": [
+      "That's a good idea.",
+      "Higher than last year.",
+      "The party was last night."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi có nên thuê dịch vụ tiệc không; “That's a good idea” đồng ý. “Higher than last year” là bẫy âm hire/higher, “The party was last night” sai thì (bữa tiệc chưa diễn ra).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-05",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-05.mp3",
+      "loi": [
+       "W: Are you taking the train or driving to the conference?",
+       "M: (A) I'll probably drive.",
+       "M: (B) The training starts at nine.",
+       "M: (C) Yes, I'm taking it."
+      ]
+     },
+     "dap_an": [
+      "I'll probably drive.",
+      "Yes, I'm taking it.",
+      "The training starts at nine."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi lựa chọn tàu hay tự lái; “I'll probably drive” chọn một bên. “Yes, I'm taking it” sai vì không đáp Yes cho câu hỏi lựa chọn; “The training starts at nine” là bẫy âm train/training.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-06",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-06.mp3",
+      "loi": [
+       "M: Would you like the window seat or the aisle seat?",
+       "W: (A) Please have a seat.",
+       "W: (B) The aisle, please.",
+       "W: (C) Yes, I would."
+      ]
+     },
+     "dap_an": [
+      "The aisle, please.",
+      "Yes, I would.",
+      "Please have a seat."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi lựa chọn ghế cạnh cửa sổ hay cạnh lối đi; “The aisle, please” chọn một bên. “Yes, I would” sai kiểu đáp, “Please have a seat” chỉ lặp từ seat.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-07",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-07.mp3",
+      "loi": [
+       "W: Do you want to meet in the morning or after lunch?",
+       "M: (A) I had a big lunch.",
+       "M: (B) Either is fine with me.",
+       "M: (C) We met last week."
+      ]
+     },
+     "dap_an": [
+      "Either is fine with me.",
+      "I had a big lunch.",
+      "We met last week."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi lựa chọn có thể đáp “bên nào cũng được”: “Either is fine with me”. “I had a big lunch” lặp từ lunch, “We met last week” lặp âm meet/met và nói về quá khứ.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-08",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-08.mp3",
+      "loi": [
+       "M: You've worked with Ms. Chen before, haven't you?",
+       "W: (A) I'll walk there before work.",
+       "W: (B) Before nine o'clock.",
+       "W: (C) Yes, on the Hamilton project."
+      ]
+     },
+     "dap_an": [
+      "Yes, on the Hamilton project.",
+      "I'll walk there before work.",
+      "Before nine o'clock."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi đuôi xác nhận đã làm việc với cô Chen; “Yes, on the Hamilton project” xác nhận và nói dự án nào. Hai câu kia lặp âm worked/walk/work và từ before.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-09",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-09.mp3",
+      "loi": [
+       "W: The printer on this floor isn't working again, is it?",
+       "M: (A) No, a technician is coming at noon.",
+       "M: (B) Print two copies, please.",
+       "M: (C) On the third floor."
+      ]
+     },
+     "dap_an": [
+      "No, a technician is coming at noon.",
+      "Print two copies, please.",
+      "On the third floor."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi đuôi về máy in hỏng; “No, a technician is coming at noon” xác nhận máy không chạy và có thợ đến sửa. “Print two copies” lặp âm print, “On the third floor” lặp từ floor.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-10",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-10.mp3",
+      "loi": [
+       "M: Isn't the new manager starting next week?",
+       "W: (A) Next to the manager's office.",
+       "W: (B) Actually, she started yesterday.",
+       "W: (C) The car won't start."
+      ]
+     },
+     "dap_an": [
+      "Actually, she started yesterday.",
+      "The car won't start.",
+      "Next to the manager's office."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi phủ định = “Quản lý mới bắt đầu tuần sau phải không?”; “Actually, she started yesterday” sửa lại thông tin. “The car won't start” lặp từ start với nghĩa khác, “Next to the manager's office” lặp next và manager.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-11",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-11.mp3",
+      "loi": [
+       "W: Is there a pharmacy near the hotel?",
+       "M: (A) The hotel restaurant opens at six.",
+       "M: (B) I'm staying for two nights.",
+       "M: (C) Yes, just around the corner."
+      ]
+     },
+     "dap_an": [
+      "Yes, just around the corner.",
+      "I'm staying for two nights.",
+      "The hotel restaurant opens at six."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi có nhà thuốc gần khách sạn không; “Yes, just around the corner” trả lời có và chỉ vị trí. Hai câu kia chỉ liên quan đến khách sạn.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-12",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-12.mp3",
+      "loi": [
+       "M: Did the clients like the new design?",
+       "W: (A) They seemed very pleased.",
+       "W: (B) I'd like one, too.",
+       "W: (C) It's a new client."
+      ]
+     },
+     "dap_an": [
+      "They seemed very pleased.",
+      "I'd like one, too.",
+      "It's a new client."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi khách hàng có thích thiết kế mới không; “They seemed very pleased” trả lời gián tiếp là có. “I'd like one, too” lặp từ like, “It's a new client” lặp new và client.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-13",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-13.mp3",
+      "loi": [
+       "W: Will the store be open on the holiday?",
+       "M: (A) Only until noon.",
+       "M: (B) I'm going on holiday next month.",
+       "M: (C) Please open the window."
+      ]
+     },
+     "dap_an": [
+      "Only until noon.",
+      "I'm going on holiday next month.",
+      "Please open the window."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "“Only until noon” ngụ ý có mở cửa nhưng chỉ đến trưa, câu đáp không cần Yes. “I'm going on holiday” lặp từ holiday với nghĩa kỳ nghỉ riêng, “Please open the window” lặp từ open.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-14",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-14.mp3",
+      "loi": [
+       "M: Do you know if Mr. Park has arrived yet?",
+       "W: (A) Yes, I know the way.",
+       "W: (B) His car is in the parking lot.",
+       "W: (C) It arrives at gate 7."
+      ]
+     },
+     "dap_an": [
+      "His car is in the parking lot.",
+      "Yes, I know the way.",
+      "It arrives at gate 7."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp: xe của ông Park đã ở bãi đỗ nên suy ra ông ấy đã đến. “Yes, I know the way” bám vào chữ know, “It arrives at gate 7” lặp âm arrive và nói về chuyến bay.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-15",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-15.mp3",
+      "loi": [
+       "W: Should I print the agenda or just e-mail it?",
+       "M: (A) The meeting went well.",
+       "M: (B) Yes, it's on the agenda.",
+       "M: (C) E-mail is fine."
+      ]
+     },
+     "dap_an": [
+      "E-mail is fine.",
+      "Yes, it's on the agenda.",
+      "The meeting went well."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi lựa chọn in hay gửi email; “E-mail is fine” chọn một bên. “Yes, it's on the agenda” vừa đáp Yes vừa lặp từ agenda, “The meeting went well” nói chuyện đã qua.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-16",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-16.mp3",
+      "loi": [
+       "M: Haven't you seen the new budget figures?",
+       "W: (A) I saw him yesterday.",
+       "W: (B) The budget meeting is at three.",
+       "W: (C) Not yet, are they ready?"
+      ]
+     },
+     "dap_an": [
+      "Not yet, are they ready?",
+      "I saw him yesterday.",
+      "The budget meeting is at three."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi phủ định = “Bạn đã xem số liệu ngân sách mới chưa?”; “Not yet, are they ready?” trả lời chưa và hỏi lại. “I saw him yesterday” lặp âm seen/saw nhưng nói về người, câu kia lặp từ budget.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-17",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-17.mp3",
+      "loi": [
+       "W: Is it going to rain this afternoon?",
+       "M: (A) I'll take the train.",
+       "M: (B) The forecast says it will.",
+       "M: (C) In the afternoon session."
+      ]
+     },
+     "dap_an": [
+      "The forecast says it will.",
+      "I'll take the train.",
+      "In the afternoon session."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi chiều nay có mưa không; “The forecast says it will” trả lời dựa trên dự báo. “I'll take the train” là bẫy âm rain/train, “In the afternoon session” lặp từ afternoon.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-18",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-18.mp3",
+      "loi": [
+       "M: You're coming to the retirement party, aren't you?",
+       "W: (A) I wouldn't miss it.",
+       "W: (B) Yes, it was a nice party.",
+       "W: (C) He worked here for thirty years."
+      ]
+     },
+     "dap_an": [
+      "I wouldn't miss it.",
+      "He worked here for thirty years.",
+      "Yes, it was a nice party."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "“I wouldn't miss it” (tôi nhất định không bỏ lỡ) là cách nói “có, chắc chắn đến”. “He worked here for thirty years” chỉ liên tưởng người nghỉ hưu, “Yes, it was a nice party” sai thì vì bữa tiệc chưa diễn ra.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-19",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-19.mp3",
+      "loi": [
+       "W: Do you prefer to sit inside or on the patio?",
+       "M: (A) It's a little cold for the patio.",
+       "M: (B) Yes, I'd prefer that.",
+       "M: (C) A table for four, please."
+      ]
+     },
+     "dap_an": [
+      "It's a little cold for the patio.",
+      "Yes, I'd prefer that.",
+      "A table for four, please."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp cho câu hỏi lựa chọn: “ngoài hiên hơi lạnh” nghĩa là chọn ngồi trong nhà. “Yes, I'd prefer that” đáp Yes cho câu hỏi lựa chọn, “A table for four” nói số người chứ không chọn chỗ.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c4-20",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-20.mp3",
+      "loi": [
+       "M: Has the conference room been cleaned?",
+       "W: (A) A clean copy of the report.",
+       "W: (B) Yes, the conference was great.",
+       "W: (C) The staff are working on it now."
+      ]
+     },
+     "dap_an": [
+      "The staff are working on it now.",
+      "A clean copy of the report.",
+      "Yes, the conference was great."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi phòng họp đã dọn chưa; “The staff are working on it now” ngụ ý đang dọn, chưa xong. “A clean copy” lặp âm clean, “Yes, the conference was great” lặp từ conference và nói về sự kiện.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "nhom": "Part 2 - Hỏi đáp",
+   "ten": "Bài 5 - Đề nghị, yêu cầu và câu trần thuật",
+   "ly_thuyet": {
+    "y_chinh": "Không phải câu nào ở Part 2 cũng là câu hỏi lấy thông tin: có lời nhờ, lời mời, lời gợi ý và câu kể. Câu đáp đúng là phản ứng tự nhiên với lời nói đó.",
+    "muc": [
+     {
+      "tieu_de": "Nhận diện",
+      "dong": [
+       "Nhờ, yêu cầu: Could you / Can you / Would you mind / Please ...",
+       "Gợi ý: Why don't we / How about / Let's / Shall we / You should ...",
+       "Đề nghị giúp: Would you like me to / Do you want me to / Can I get you ...",
+       "Câu kể: nêu vấn đề hoặc nhận xét (The elevator is out of order again.)"
+      ]
+     },
+     {
+      "tieu_de": "Câu đáp đúng thường gặp",
+      "dong": [
+       "Đồng ý: Sure / Sounds good / That's a good idea / I'll be sure to",
+       "Từ chối lịch sự kèm lý do: That's OK, I've already called a taxi",
+       "**Would you mind ...?** → đồng ý là “Not at all” / “No problem”",
+       "Câu kể nêu vấn đề → đáp bằng cách xử lý: Then we'll have to take the stairs"
+      ]
+     },
+     {
+      "tieu_de": "Bẫy",
+      "dong": [
+       "Why don't we ...? là lời gợi ý, đáp bằng Because ... là sai",
+       "How about ...? là gợi ý, không hỏi How long / How much",
+       "Từ lặp hoặc gần âm: fill / full, order (gọi món) / order (thứ tự)"
+      ]
+     }
+    ],
+    "meo_toeic": [
+     "Hãy tự hỏi: nếu mình là người nghe trong tình huống đó, mình sẽ nói gì? Câu nào nghe tự nhiên nhất là đáp án."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c5-01",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-01.mp3",
+      "loi": [
+       "W: Could you help me move these chairs?",
+       "M: (A) Sure, where do you want them?",
+       "M: (B) We're moving next month.",
+       "M: (C) They're very comfortable."
+      ]
+     },
+     "dap_an": [
+      "Sure, where do you want them?",
+      "They're very comfortable.",
+      "We're moving next month."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời nhờ khiêng ghế; “Sure, where do you want them?” đồng ý và hỏi đặt ở đâu. “They're very comfortable” chỉ nhận xét về ghế, “We're moving next month” lặp từ move với nghĩa chuyển nhà.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-02",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-02.mp3",
+      "loi": [
+       "M: Why don't we order lunch from the new Thai restaurant?",
+       "W: (A) In alphabetical order.",
+       "W: (B) Because it was closed.",
+       "W: (C) Sounds good to me."
+      ]
+     },
+     "dap_an": [
+      "Sounds good to me.",
+      "Because it was closed.",
+      "In alphabetical order."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Why don't we... là lời gợi ý, nên đáp đồng ý “Sounds good to me”. “Because it was closed” bị bẫy vì coi Why là hỏi lý do; “In alphabetical order” lặp từ order với nghĩa thứ tự.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-03",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-03.mp3",
+      "loi": [
+       "W: Would you like me to make copies of the handout?",
+       "M: (A) A cup of coffee, please.",
+       "M: (B) Thanks, that would be helpful.",
+       "M: (C) She handed it out yesterday."
+      ]
+     },
+     "dap_an": [
+      "Thanks, that would be helpful.",
+      "A cup of coffee, please.",
+      "She handed it out yesterday."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời đề nghị giúp photo tài liệu; “Thanks, that would be helpful” nhận lời. “A cup of coffee” là bẫy âm copies/coffee, “She handed it out yesterday” lặp âm handout/handed out.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-04",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-04.mp3",
+      "loi": [
+       "M: Let's review the contract before the meeting.",
+       "W: (A) The review was very positive.",
+       "W: (B) OK, I'll bring a copy.",
+       "W: (C) It was a three-year contract."
+      ]
+     },
+     "dap_an": [
+      "OK, I'll bring a copy.",
+      "The review was very positive.",
+      "It was a three-year contract."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Let's... là lời rủ cùng làm; “OK, I'll bring a copy” đồng ý và nói sẽ mang bản hợp đồng. “The review was very positive” lặp từ review với nghĩa bài nhận xét, “It was a three-year contract” chỉ mô tả hợp đồng.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-05",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-05.mp3",
+      "loi": [
+       "W: Please remember to turn off the lights when you leave.",
+       "M: (A) I'll be sure to.",
+       "M: (B) The lights are very bright.",
+       "M: (C) I'm leaving on Monday."
+      ]
+     },
+     "dap_an": [
+      "I'll be sure to.",
+      "The lights are very bright.",
+      "I'm leaving on Monday."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời nhắc tắt đèn; “I'll be sure to” (tôi nhất định sẽ làm) là câu đáp tự nhiên. Hai câu kia chỉ lặp từ lights và leave.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-06",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-06.mp3",
+      "loi": [
+       "M: Can I get you something to drink?",
+       "W: (A) It's on the second shelf.",
+       "W: (B) Yes, I drank it already.",
+       "W: (C) Just some water, thanks."
+      ]
+     },
+     "dap_an": [
+      "Just some water, thanks.",
+      "Yes, I drank it already.",
+      "It's on the second shelf."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời mời đồ uống; “Just some water, thanks” nhận lời và nói muốn gì. “Yes, I drank it already” lặp âm drink/drank, “It's on the second shelf” hiểu nhầm get là lấy đồ.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-07",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-07.mp3",
+      "loi": [
+       "W: How about holding the workshop in the main hall?",
+       "M: (A) About two hours long.",
+       "M: (B) Is it big enough?",
+       "M: (C) I'll hold the door for you."
+      ]
+     },
+     "dap_an": [
+      "Is it big enough?",
+      "I'll hold the door for you.",
+      "About two hours long."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How about... là lời gợi ý; đáp bằng câu hỏi lại “Is it big enough?” (hội trường có đủ rộng không) là phản ứng hợp lý. “I'll hold the door” lặp từ hold, “About two hours long” bị bẫy vì coi How là hỏi thời lượng.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-08",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-08.mp3",
+      "loi": [
+       "M: I can't find my security badge anywhere.",
+       "W: (A) It's a great find.",
+       "W: (B) The security guard was very helpful.",
+       "W: (C) Did you check your coat pocket?"
+      ]
+     },
+     "dap_an": [
+      "Did you check your coat pocket?",
+      "The security guard was very helpful.",
+      "It's a great find."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu kể nêu vấn đề mất thẻ; câu đáp hợp lý là gợi ý tìm chỗ khác: “Did you check your coat pocket?”. Hai câu kia chỉ lặp từ security và find.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-09",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-09.mp3",
+      "loi": [
+       "W: The elevator is out of order again.",
+       "M: (A) Then we'll have to take the stairs.",
+       "M: (B) I'll order some more.",
+       "M: (C) On the eighth floor."
+      ]
+     },
+     "dap_an": [
+      "Then we'll have to take the stairs.",
+      "I'll order some more.",
+      "On the eighth floor."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu kể báo thang máy hỏng; “Then we'll have to take the stairs” là cách xử lý tự nhiên. “I'll order some more” lặp từ order với nghĩa đặt hàng, “On the eighth floor” chỉ liên tưởng thang máy.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-10",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-10.mp3",
+      "loi": [
+       "M: Would you mind closing the window?",
+       "W: (A) Not at all.",
+       "W: (B) Yes, the window seat.",
+       "W: (C) It's close to the station."
+      ]
+     },
+     "dap_an": [
+      "Not at all.",
+      "It's close to the station.",
+      "Yes, the window seat."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Would you mind...? nghĩa đen là “Bạn có phiền...?”, nên đồng ý giúp thì đáp “Not at all” (không phiền gì). “It's close to the station” là bẫy closing/close, câu còn lại lặp từ window.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-11",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-11.mp3",
+      "loi": [
+       "W: Let me know if you need any help with the report.",
+       "M: (A) I didn't know that.",
+       "M: (B) Thanks, I appreciate it.",
+       "M: (C) It reports on sales trends."
+      ]
+     },
+     "dap_an": [
+      "Thanks, I appreciate it.",
+      "I didn't know that.",
+      "It reports on sales trends."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời ngỏ ý giúp đỡ; “Thanks, I appreciate it” cảm ơn. “I didn't know that” lặp từ know, “It reports on sales trends” lặp từ report.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-12",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-12.mp3",
+      "loi": [
+       "M: We should ask for a discount on this order.",
+       "W: (A) It's on the counter.",
+       "W: (B) No, I didn't ask him.",
+       "W: (C) Good idea, it's a large order."
+      ]
+     },
+     "dap_an": [
+      "Good idea, it's a large order.",
+      "It's on the counter.",
+      "No, I didn't ask him."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời gợi ý xin giảm giá; “Good idea, it's a large order” đồng ý và nêu lý do. “It's on the counter” là bẫy âm discount/counter, “No, I didn't ask him” lặp từ ask.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-13",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-13.mp3",
+      "loi": [
+       "W: Could you show me how to use the new scanner?",
+       "M: (A) The show starts at eight.",
+       "M: (B) I'm busy now, but maybe after lunch.",
+       "M: (C) Yes, it's brand new."
+      ]
+     },
+     "dap_an": [
+      "I'm busy now, but maybe after lunch.",
+      "The show starts at eight.",
+      "Yes, it's brand new."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời nhờ hướng dẫn; “I'm busy now, but maybe after lunch” là từ chối tạm, hẹn lúc khác, vẫn đáp đúng lời nhờ. “The show starts at eight” lặp từ show với nghĩa buổi diễn, “Yes, it's brand new” lặp từ new.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-14",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-14.mp3",
+      "loi": [
+       "M: I'd like to book a table for four for Saturday evening.",
+       "W: (A) I've read that book.",
+       "W: (B) The table is made of oak.",
+       "W: (C) Certainly, what time would you like?"
+      ]
+     },
+     "dap_an": [
+      "Certainly, what time would you like?",
+      "I've read that book.",
+      "The table is made of oak."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Khách muốn đặt bàn; nhân viên đáp “Certainly, what time would you like?” và hỏi giờ. “I've read that book” lặp từ book với nghĩa cuốn sách, “The table is made of oak” lặp từ table.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-15",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-15.mp3",
+      "loi": [
+       "W: You should try the new fitness center downtown.",
+       "M: (A) I've been meaning to.",
+       "M: (B) It fits perfectly.",
+       "M: (C) In the center of the room."
+      ]
+     },
+     "dap_an": [
+      "I've been meaning to.",
+      "It fits perfectly.",
+      "In the center of the room."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời khuyên nên thử phòng tập mới; “I've been meaning to” (tôi cũng định đi lâu rồi) là câu đáp tự nhiên dù không có Yes. “It fits perfectly” là bẫy âm fitness/fits, câu còn lại lặp từ center.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-16",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-16.mp3",
+      "loi": [
+       "M: Do you want me to drive you to the airport?",
+       "W: (A) He drives a blue car.",
+       "W: (B) That's OK, I've already called a taxi.",
+       "W: (C) The airport is very busy."
+      ]
+     },
+     "dap_an": [
+      "That's OK, I've already called a taxi.",
+      "He drives a blue car.",
+      "The airport is very busy."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời đề nghị chở ra sân bay; “That's OK, I've already called a taxi” từ chối lịch sự kèm lý do. “He drives a blue car” lặp từ drive, “The airport is very busy” lặp từ airport.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-17",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-17.mp3",
+      "loi": [
+       "W: Please fill out this form before your appointment.",
+       "M: (A) Do you have a pen I could borrow?",
+       "M: (B) It was a formal dinner.",
+       "M: (C) I'm full, thanks."
+      ]
+     },
+     "dap_an": [
+      "Do you have a pen I could borrow?",
+      "It was a formal dinner.",
+      "I'm full, thanks."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời yêu cầu điền phiếu; hỏi mượn bút “Do you have a pen I could borrow?” là phản ứng tự nhiên. “It was a formal dinner” là bẫy âm form/formal, “I'm full, thanks” là bẫy âm fill/full.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-18",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-18.mp3",
+      "loi": [
+       "M: The quarterly sales figures look great.",
+       "W: (A) Every three months.",
+       "W: (B) On sale until Friday.",
+       "W: (C) Yes, the new ad campaign really helped."
+      ]
+     },
+     "dap_an": [
+      "Yes, the new ad campaign really helped.",
+      "Every three months.",
+      "On sale until Friday."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu nhận xét doanh số quý tốt; “Yes, the new ad campaign really helped” đồng tình và nêu lý do. “Every three months” chỉ giải nghĩa quarterly, “On sale until Friday” là bẫy âm sales/sale.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-19",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-19.mp3",
+      "loi": [
+       "W: Why don't you take tomorrow off?",
+       "M: (A) The plane takes off at noon.",
+       "M: (B) Because I took it yesterday.",
+       "M: (C) I might, if the project is finished."
+      ]
+     },
+     "dap_an": [
+      "I might, if the project is finished.",
+      "Because I took it yesterday.",
+      "The plane takes off at noon."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Why don't you... là lời khuyên nghỉ một ngày; “I might, if the project is finished” trả lời có thể. “Because...” bị bẫy coi là câu hỏi lý do, “The plane takes off at noon” lặp cụm take off với nghĩa cất cánh.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c5-20",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-20.mp3",
+      "loi": [
+       "M: We're running low on paper for the copier.",
+       "W: (A) He runs every morning.",
+       "W: (B) I'll order more this afternoon.",
+       "W: (C) Make ten copies, please."
+      ]
+     },
+     "dap_an": [
+      "I'll order more this afternoon.",
+      "He runs every morning.",
+      "Make ten copies, please."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu kể báo sắp hết giấy; “I'll order more this afternoon” là cách xử lý. “He runs every morning” lặp âm running/runs, “Make ten copies” lặp âm copier/copies.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    }
+   ]
+  }
+ ]
+}

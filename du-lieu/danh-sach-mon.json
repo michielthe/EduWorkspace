@@ -1,5 +1,5 @@
 {
-  "phien_ban": 2,
+  "phien_ban": 3,
   "mon": [
     {
       "ma_mon": "mang-may-tinh",
@@ -566,6 +566,30 @@
           "file": "tai-lieu/kinh-te-quoc-te/tt-chuong-06-di-chuyen-nguon-luc-quoc-te.pdf"
         }
       ]
+    },
+    {
+      "ma_mon": "toeic-ngu-phap",
+      "ten": "TOEIC - Ngữ pháp",
+      "khu": "toeic",
+      "icon": "hinh/mon/toeic-ngu-phap.svg",
+      "file_cau_hoi": "du-lieu/toeic-ngu-phap.json",
+      "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-tu-vung",
+      "ten": "TOEIC - Từ vựng",
+      "khu": "toeic",
+      "icon": "hinh/mon/toeic-tu-vung.svg",
+      "file_cau_hoi": "du-lieu/toeic-tu-vung.json",
+      "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-nghe",
+      "ten": "TOEIC - Nghe",
+      "khu": "toeic",
+      "icon": "hinh/mon/toeic-nghe.svg",
+      "file_cau_hoi": "du-lieu/toeic-nghe.json",
+      "tai_lieu": []
     }
   ]
 }

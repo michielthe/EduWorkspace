@@ -38,7 +38,7 @@
     ],
     "meo_toeic": [
      "Gặp câu có động từ lạ mà ảnh không có hành động đó thì loại ngay.",
-     "Đáp án đúng hay dùng từ khái quát: apple → a piece of fruit, cart → hand truck."
+     "Đáp án đúng hay dùng từ khái quát: apple → a piece of fruit, chairs, desks → furniture."
     ]
    },
    "cau": [
@@ -2222,7 +2222,7 @@
     },
     {
      "id": "c5-08",
-     "hoi": "What does the man mean when he says, “That's cutting it close”?",
+     "hoi": "What does the first man mean when he says, “That's cutting it close”?",
      "nghe": {
       "file": "am-thanh/toeic-nghe/c5-doan-03.mp3",
       "loi": [

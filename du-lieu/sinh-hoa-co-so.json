@@ -1,7 +1,7 @@
 {
   "mon": "Sinh hóa cơ sở",
   "ma_mon": "sinh-hoa-co-so",
-  "phien_ban": 3,
+  "phien_ban": 4,
   "chuong": [
     {
       "id": "c1",
@@ -7279,6 +7279,403 @@
           "giai_thich": "Micelle khuếch tán vào thành ruột, hình thành chylomicron, được vận chuyển trong mạch bạch huyết.",
           "kho": true,
           "nguon": "TT Bài tập ôn Chương 1-4, bài 28; slide bài tập, trang 94"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "nhom": "Bài tập",
+      "ten": "Bài tập - Quang phosphoryl hóa",
+      "cau": [
+        {
+          "id": "c9-01",
+          "hoi": "Quang phosphoryl hóa diễn ra ở cấu trúc nào của lục lạp?",
+          "dap_an": [
+            "Màng thylakoid",
+            "Màng trong lục lạp",
+            "Chất nền stroma",
+            "Màng ngoài lục lạp"
+          ],
+          "giai_thich": "Các phức hệ PS II, PQ, Cyt b$_6$f, PS I và ATP synthase đều nằm trên màng thylakoid.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục A"
+        },
+        {
+          "id": "c9-02",
+          "hoi": "Trong pha sáng, H$^+$ được tích lũy nhiều nhất ở khoang nào?",
+          "dap_an": [
+            "Lòng thylakoid",
+            "Stroma",
+            "Khoang giữa hai màng lục lạp",
+            "Tế bào chất"
+          ],
+          "giai_thich": "Tách nước và Cyt b$_6$f đưa H$^+$ vào lòng thylakoid nên [H$^+$] ở đây cao (pH khoảng 5), stroma thấp (pH khoảng 8).",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục A.2; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-03",
+          "hoi": "Trung tâm phản ứng của quang hệ II là sắc tố nào?",
+          "dap_an": [
+            "P680",
+            "P700",
+            "P870",
+            "Diệp lục b"
+          ],
+          "giai_thich": "PS II có tâm P680, PS I có tâm P700; P870 là của vi khuẩn tía.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục B"
+        },
+        {
+          "id": "c9-04",
+          "hoi": "Electron được dùng để bù cho P680$^+$ lấy từ đâu?",
+          "dap_an": [
+            "Phân tử nước",
+            "Plastocyanin",
+            "Ferredoxin",
+            "NADPH"
+          ],
+          "giai_thich": "P680$^+$ là chất oxy hóa rất mạnh, lấy e$^-$ từ nước qua phức hệ giải phóng O$_2$.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 2; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-05",
+          "hoi": "O$_2$ giải phóng trong quang hợp có nguồn gốc từ chất nào?",
+          "dap_an": [
+            "H$_2$O",
+            "CO$_2$",
+            "Glucose",
+            "NADPH"
+          ],
+          "giai_thich": "O$_2$ sinh ra khi tách nước ở PS II; CO$_2$ được khử trong chu trình Calvin chứ không tạo O$_2$.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 2"
+        },
+        {
+          "id": "c9-06",
+          "hoi": "Chất mang electron nào di động trong lớp lipid của màng thylakoid, nối PS II với Cyt b$_6$f?",
+          "dap_an": [
+            "Plastoquinone (PQ)",
+            "Plastocyanin (PC)",
+            "Ferredoxin (Fd)",
+            "Cytochrome c"
+          ],
+          "giai_thich": "PQ tan trong lipid, nhận 2e$^-$ + 2H$^+$ thành PQH$_2$ rồi di chuyển sang Cyt b$_6$f. PC và Fd là protein tan ở hai phía màng.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục B"
+        },
+        {
+          "id": "c9-07",
+          "hoi": "Plastocyanin (PC) có đặc điểm nào?",
+          "dap_an": [
+            "Protein chứa Cu, ở lòng thylakoid",
+            "Protein Fe–S, ở phía stroma",
+            "Quinone tan trong lipid màng",
+            "Enzyme chứa FAD ở stroma"
+          ],
+          "giai_thich": "PC chứa đồng, nằm ở lòng thylakoid, chở e$^-$ từ Cyt b$_6$f sang PS I. Fe–S là ferredoxin, FAD là NADP$^+$ reductase.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục B"
+        },
+        {
+          "id": "c9-08",
+          "hoi": "Electron rời PS I được chuyển tiếp ngay cho chất nào?",
+          "dap_an": [
+            "Ferredoxin (Fd)",
+            "Plastocyanin (PC)",
+            "Plastoquinone (PQ)",
+            "Cytochrome b$_6$f"
+          ],
+          "giai_thich": "Thứ tự sau PS I: Fd rồi NADP$^+$ reductase. PC đứng trước PS I.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-09",
+          "hoi": "Enzyme nào trực tiếp tạo NADPH trong pha sáng?",
+          "dap_an": [
+            "NADP$^+$ reductase",
+            "ATP synthase",
+            "Rubisco",
+            "NADH dehydrogenase"
+          ],
+          "giai_thich": "NADP$^+$ reductase (FNR) nhận e$^-$ từ Fd: NADP$^+$ + 2e$^-$ + H$^+$ → NADPH.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 5"
+        },
+        {
+          "id": "c9-10",
+          "hoi": "ATP được tạo ra ở khoang nào của lục lạp?",
+          "dap_an": [
+            "Stroma",
+            "Lòng thylakoid",
+            "Khoang giữa hai màng",
+            "Trong lớp lipid màng"
+          ],
+          "giai_thich": "Núm xúc tác CF$_1$ của ATP synthase hướng ra stroma, nên ATP sinh ra ở stroma, đúng chỗ chu trình Calvin dùng.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 4; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-11",
+          "hoi": "Khi ATP synthase tạo ATP, H$^+$ di chuyển theo chiều nào?",
+          "dap_an": [
+            "Từ lòng thylakoid ra stroma",
+            "Từ stroma vào lòng thylakoid",
+            "Từ stroma ra tế bào chất",
+            "Từ lòng thylakoid ra tế bào chất"
+          ],
+          "giai_thich": "H$^+$ chảy xuôi gradient từ nơi [H$^+$] cao (lòng) ra nơi [H$^+$] thấp (stroma) qua kênh CF$_0$.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 4"
+        },
+        {
+          "id": "c9-12",
+          "hoi": "Cơ chế tạo ATP nhờ dòng H$^+$ qua ATP synthase gọi là gì?",
+          "dap_an": [
+            "Hóa thẩm",
+            "Phosphoryl hóa mức cơ chất",
+            "Vận chuyển chủ động thứ cấp",
+            "Khuếch tán tăng cường"
+          ],
+          "giai_thich": "Hóa thẩm (chemiosmosis): chuỗi chuyền e$^-$ tạo gradient H$^+$, gradient này cấp năng lượng cho ATP synthase. Lục lạp và ty thể đều dùng cơ chế này.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục A.1"
+        },
+        {
+          "id": "c9-13",
+          "hoi": "Các sản phẩm của pha sáng được chuyển sang chu trình Calvin là gì?",
+          "dap_an": [
+            "ATP và NADPH",
+            "ATP và O$_2$",
+            "NADPH và O$_2$",
+            "ADP và NADP$^+$"
+          ],
+          "giai_thich": "O$_2$ thải ra ngoài; ATP và NADPH dùng để khử CO$_2$ thành đường. ADP và NADP$^+$ thì quay ngược về pha sáng.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục A.1; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-14",
+          "hoi": "Quá trình tách 2 phân tử H$_2$O tạo ra những gì?",
+          "dap_an": [
+            "4 e$^-$, 4 H$^+$ và 1 O$_2$",
+            "2 e$^-$, 2 H$^+$ và 1 O$_2$",
+            "4 e$^-$, 2 H$^+$ và 2 O$_2$",
+            "2 e$^-$, 4 H$^+$ và 1 O$_2$"
+          ],
+          "giai_thich": "2H$_2$O → 4e$^-$ + 4H$^+$ + O$_2$; mỗi H$_2$O cho 2e$^-$, 2H$^+$ và ½O$_2$.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 2"
+        },
+        {
+          "id": "c9-15",
+          "hoi": "Quang phosphoryl hóa vòng chỉ có sự tham gia của thành phần nào sau đây?",
+          "dap_an": [
+            "PS I, Fd, Cyt b$_6$f, PC",
+            "PS II, PQ, Cyt b$_6$f, PC",
+            "PS II, PS I, Fd, NADP$^+$ reductase",
+            "PS I, Fd, NADP$^+$ reductase"
+          ],
+          "giai_thich": "Kiểu vòng: e$^-$ từ PS I qua Fd quay về PQ/Cyt b$_6$f, qua PC trở lại PS I; không có PS II và không đến NADP$^+$.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục E"
+        },
+        {
+          "id": "c9-16",
+          "hoi": "So với kiểu không vòng, quang phosphoryl hóa vòng KHÔNG tạo ra chất nào?",
+          "dap_an": [
+            "NADPH và O$_2$",
+            "ATP và O$_2$",
+            "ATP và NADPH",
+            "Chỉ không tạo ATP"
+          ],
+          "giai_thich": "Kiểu vòng chỉ tạo ATP; không tách nước nên không có O$_2$, e$^-$ quay về P700 nên không khử NADP$^+$.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục E"
+        },
+        {
+          "id": "c9-17",
+          "hoi": "Trong sơ đồ Z, electron được năng lượng ánh sáng nâng lên mấy lần?",
+          "dap_an": [
+            "2 lần, ở PS II và PS I",
+            "1 lần, ở PS II",
+            "1 lần, ở PS I",
+            "3 lần, ở PS II, Cyt b$_6$f và PS I"
+          ],
+          "giai_thich": "Photon kích thích P680 thành P680* và P700 thành P700*; giữa hai lần e$^-$ đi xuống dốc qua PQ, Cyt b$_6$f, PC.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục D"
+        },
+        {
+          "id": "c9-18",
+          "hoi": "Đoạn nào trên chuỗi chuyền e$^-$ cung cấp năng lượng để bơm H$^+$ vào lòng thylakoid?",
+          "dap_an": [
+            "PQ → Cyt b$_6$f → PC",
+            "Fd → NADP$^+$ reductase",
+            "H$_2$O → PS II",
+            "PS I → Fd"
+          ],
+          "giai_thich": "Từ PQ qua Cyt b$_6$f tới PC, e$^-$ đi xuống dốc năng lượng; Cyt b$_6$f dùng phần năng lượng này bơm H$^+$.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 3"
+        },
+        {
+          "id": "c9-19",
+          "hoi": "Ty thể tương đương với lòng thylakoid của lục lạp là khoang nào?",
+          "dap_an": [
+            "Khoang gian màng",
+            "Chất nền (matrix)",
+            "Màng trong ty thể",
+            "Tế bào chất"
+          ],
+          "giai_thich": "Cả hai đều là nơi H$^+$ được bơm vào, [H$^+$] cao. Stroma thì tương đương chất nền ty thể.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục A.1; Campbell trang 200"
+        },
+        {
+          "id": "c9-20",
+          "hoi": "Điểm nào là KHÁC BIỆT giữa quang phosphoryl hóa và phosphoryl hóa oxy hóa?",
+          "dap_an": [
+            "Lục lạp tạo O$_2$, ty thể dùng O$_2$",
+            "Chỉ ty thể dùng ATP synthase",
+            "Chỉ lục lạp tạo gradient H$^+$",
+            "Chỉ ty thể có chuỗi chuyền e$^-$"
+          ],
+          "giai_thich": "Hai quá trình cùng dùng chuỗi chuyền e$^-$, gradient H$^+$ và ATP synthase; khác ở nguồn năng lượng, nguồn e$^-$ và vai trò của O$_2$.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục E"
+        },
+        {
+          "id": "c9-21",
+          "hoi": "Hình Campbell hỏi 3 bước tạo gradient H$^+$ qua màng thylakoid. Bước nào KHÔNG nằm trong 3 bước đó?",
+          "dap_an": [
+            "H$^+$ đi qua ATP synthase",
+            "Tách nước ở PS II",
+            "PQ/Cyt b$_6$f bơm H$^+$",
+            "NADP$^+$ reductase tạo NADPH"
+          ],
+          "giai_thich": "Tách nước và Cyt b$_6$f thêm H$^+$ vào lòng, tạo NADPH lấy H$^+$ khỏi stroma. ATP synthase thì tiêu dùng gradient.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục D; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-22",
+          "hoi": "Phản ứng tạo NADPH góp phần vào gradient H$^+$ bằng cách nào?",
+          "dap_an": [
+            "Lấy H$^+$ khỏi stroma, làm pH stroma tăng",
+            "Bơm H$^+$ vào lòng thylakoid",
+            "Thả H$^+$ vào stroma, làm pH stroma giảm",
+            "Lấy H$^+$ khỏi lòng thylakoid"
+          ],
+          "giai_thich": "NADP$^+$ + 2e$^-$ + H$^+$ → NADPH xảy ra ở stroma và tiêu thụ H$^+$ ở đó, nên [H$^+$] stroma giảm.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 5; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-23",
+          "hoi": "Vì sao P680$^+$ lấy được electron từ nước mà các chất khác trong tế bào không làm được?",
+          "dap_an": [
+            "P680$^+$ là chất oxy hóa mạnh nhất trong sinh học",
+            "P680$^+$ là chất khử mạnh nhất trong sinh học",
+            "Nước bị ánh sáng phân li trực tiếp",
+            "P680$^+$ nhận e$^-$ từ PQ chứ không từ nước"
+          ],
+          "giai_thich": "Nước giữ e$^-$ rất chặt; chỉ P680$^+$ có ái lực e$^-$ đủ lớn (thế khử dương cao) để kéo e$^-$ ra, nhờ cụm Mn$_4$CaO$_5$.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 1"
+        },
+        {
+          "id": "c9-24",
+          "hoi": "Theo chu trình Q, khi 4 e$^-$ (từ 2 H$_2$O) đi qua Cyt b$_6$f thì có bao nhiêu H$^+$ được đưa vào lòng thylakoid ở bước này?",
+          "dap_an": [
+            "8",
+            "4",
+            "2",
+            "12"
+          ],
+          "giai_thich": "Mỗi 2e$^-$ đưa 4H$^+$ vào lòng, nên 4e$^-$ đưa 8H$^+$. Cộng 4H$^+$ từ tách nước thì tổng là 12.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục D, tỉ lượng; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-25",
+          "hoi": "Nếu ATP synthase lục lạp cần khoảng 14 H$^+$ cho 3 ATP, một phân tử O$_2$ được giải phóng (12 H$^+$ vào lòng) tương ứng khoảng bao nhiêu ATP?",
+          "dap_an": [
+            "Khoảng 2,6 ATP",
+            "Khoảng 3,0 ATP",
+            "Khoảng 4,0 ATP",
+            "Khoảng 1,3 ATP"
+          ],
+          "giai_thich": "12 × 3/14 ≈ 2,57 ATP. Dùng 4 H$^+$/ATP sẽ ra 3,0; nhầm chỉ tính 6 H$^+$ ra 1,3.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục D, tỉ lượng"
+        },
+        {
+          "id": "c9-26",
+          "hoi": "Vì sao thực vật cần thêm quang phosphoryl hóa vòng bên cạnh kiểu không vòng?",
+          "dap_an": [
+            "Kiểu không vòng thiếu ATP so với NADPH",
+            "Kiểu không vòng không tạo được ATP",
+            "Chu trình Calvin cần NADPH nhiều hơn ATP",
+            "Kiểu vòng giúp tạo thêm O$_2$"
+          ],
+          "giai_thich": "Calvin cần 3 ATP : 2 NADPH (1,5) cho mỗi CO$_2$, còn kiểu không vòng cho khoảng 1,3; kiểu vòng bù phần ATP thiếu mà không tạo NADPH.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục D, E"
+        },
+        {
+          "id": "c9-27",
+          "hoi": "Chất ức chế DCMU chặn chuyển e$^-$ từ PS II sang PQ. Khi đó, điều nào xảy ra trước tiên?",
+          "dap_an": [
+            "Ngừng giải phóng O$_2$ và ngừng tạo NADPH",
+            "Vẫn tạo NADPH nhưng không tạo O$_2$",
+            "Vẫn giải phóng O$_2$ nhưng không tạo ATP",
+            "Tăng tạo ATP qua kiểu không vòng"
+          ],
+          "giai_thich": "e$^-$ ứ ở PS II nên nước không được tách tiếp (hết O$_2$) và không có e$^-$ đi tới NADP$^+$ (hết NADPH). Chỉ còn kiểu vòng quanh PS I có thể tạo chút ATP.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, E"
+        },
+        {
+          "id": "c9-28",
+          "hoi": "Nếu thêm chất làm màng thylakoid thấm tự do H$^+$ (chất tách cặp) vào lục lạp đang được chiếu sáng, kết quả nào đúng?",
+          "dap_an": [
+            "Vẫn chuyền e$^-$ nhưng gần như không tạo ATP",
+            "Ngừng chuyền e$^-$ và ngừng giải phóng O$_2$",
+            "Tạo nhiều ATP hơn do H$^+$ qua màng nhanh hơn",
+            "Ngừng tạo NADPH nhưng vẫn tạo ATP"
+          ],
+          "giai_thich": "Chất tách cặp xóa gradient H$^+$ mà không chặn dòng e$^-$, nên NADPH và O$_2$ vẫn tạo, còn ATP synthase mất động lực.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C, bước 4"
+        },
+        {
+          "id": "c9-29",
+          "hoi": "Trong hình Campbell, electron đi theo trình tự nào từ nước tới NADPH?",
+          "dap_an": [
+            "H$_2$O → PS II → Pq → Cytochrome → Pc → PS I → Fd → NADP$^+$ reductase",
+            "H$_2$O → PS I → Pc → Cytochrome → Pq → PS II → Fd → NADP$^+$ reductase",
+            "H$_2$O → PS II → Pc → Cytochrome → Pq → PS I → Fd → NADP$^+$ reductase",
+            "H$_2$O → PS II → Fd → Pq → Cytochrome → Pc → PS I → NADP$^+$ reductase"
+          ],
+          "giai_thich": "Mũi tên vàng trong hình: PS II đến Pq, phức hệ cytochrome, Pc, PS I, Fd rồi NADP$^+$ reductase. PS II hoạt động trước PS I dù đánh số sau.",
+          "kho": false,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục C; Campbell Fig. 10.17"
+        },
+        {
+          "id": "c9-30",
+          "hoi": "Khi lục lạp được chiếu sáng, chênh lệch pH giữa lòng thylakoid và stroma vào khoảng bao nhiêu?",
+          "dap_an": [
+            "Khoảng 3 đơn vị pH",
+            "Khoảng 0,5 đơn vị pH",
+            "Khoảng 7 đơn vị pH",
+            "Gần như bằng 0"
+          ],
+          "giai_thich": "pH lòng khoảng 5, stroma khoảng 8; chênh khoảng 3 đơn vị, tức [H$^+$] chênh khoảng 1000 lần.",
+          "kho": true,
+          "nguon": "TT Bài tập Quang phosphoryl hóa, mục A.2"
         }
       ]
     }

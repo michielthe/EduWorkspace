@@ -13,6 +13,8 @@
   var MARK_OK = '<svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   var MARK_BAD = '<svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>';
   var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>';
+  var BOOK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.3 9.5 4.3 12 6c2.5-1.7 5.5-1.7 8-.5V19c-2.5-1.2-5.5-1.2-8 .5-2.5-1.7-5.5-1.7-8-.5z"/><path d="M12 6v13.5"/></svg>';
+  var SPEAK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
   var PDF_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h4"/></svg>';
   var main = document.getElementById("noi-dung");
 
@@ -111,6 +113,51 @@
     var code = s.slice(i + 1).replace(/^\s*\n/, "").replace(/\s+$/, "");
     return rich(s.slice(0, i)) + '<pre class="code"><code>' + esc(code) + "</code></pre>";
   }
+  /* TOEIC Nghe (trường "nghe": {"file", "loi": [dòng lời thoại]}): thanh phát của trình duyệt và nút tốc độ (nhớ trên máy).
+     Lời thoại chỉ hiện sau khi đã chọn đáp án. */
+  var RATES = [0.75, 1, 1.25];
+  function audioRate() { var r = load("toc-do-nghe"); return RATES.indexOf(r) >= 0 ? r : 1; }
+  function qaudio(q) {
+    var g = q.nghe, r = audioRate();
+    if (!g || !g.file) return "";
+    return '<div class="qaudio"><audio controls preload="metadata" src="' + esc(g.file) + '">Trình duyệt không phát được âm thanh.</audio>'
+      + '<div class="chips speed" role="group" aria-label="Tốc độ đọc">' + RATES.map(function (x) {
+        return '<button class="chip' + (x === r ? " on" : "") + '" data-rate="' + x + '" aria-pressed="' + (x === r) + '">' + String(x).replace(".", ",") + "×</button>";
+      }).join("") + "</div></div>";
+  }
+  function loiHTML(q, open) {
+    var g = q.nghe;
+    if (!g || !g.loi || !g.loi.length) return "";
+    return '<details class="loi"' + (open ? " open" : "") + "><summary>Lời thoại</summary>" + g.loi.map(function (l) {
+      var m = /^([A-Za-z][\w ]{0,12}):\s*(.*)$/.exec(l);
+      return "<p>" + (m ? "<b>" + esc(m[1]) + ":</b> " + bold(m[2]) : bold(l)) + "</p>";
+    }).join("") + "</details>";
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-rate]"); if (!b) return;
+    var r = +b.getAttribute("data-rate"); store("toc-do-nghe", r);
+    document.querySelectorAll("audio").forEach(function (a) { a.playbackRate = r; });
+    document.querySelectorAll("[data-rate]").forEach(function (c) { var on = +c.getAttribute("data-rate") === r; c.classList.toggle("on", on); c.setAttribute("aria-pressed", on); });
+  });
+  /* Phát một audio thì dừng các audio khác; tốc độ lấy theo lựa chọn đã nhớ. */
+  document.addEventListener("play", function (e) {
+    if (e.target.tagName !== "AUDIO") return;
+    e.target.playbackRate = audioRate();
+    document.querySelectorAll("audio").forEach(function (a) { if (a !== e.target) a.pause(); });
+  }, true);
+  /* Chữ in đậm **...** trong lý thuyết, từ vựng, giải thích TOEIC. */
+  function bold(s) { return rich(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }
+  /* Đọc tiếng Anh bằng giọng có sẵn của trình duyệt (từ vựng, ví dụ). */
+  var CAN_SPEAK = !!(window.speechSynthesis && window.SpeechSynthesisUtterance);
+  function speak(t) {
+    if (!CAN_SPEAK) return;
+    var u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().filter(function (x) { return /^en[-_]US/i.test(x.lang); })[0];
+    u.lang = "en-US"; u.rate = 0.9; if (v) u.voice = v;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }
+  function speakBtn(t) { return CAN_SPEAK ? '<button class="speak" data-speak="' + esc(t) + '" title="Nghe đọc" aria-label="Nghe đọc: ' + esc(t) + '">' + SPEAK_ICON + "</button>" : ""; }
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest("[data-speak]"); if (b) speak(b.getAttribute("data-speak")); });
+
   /* Vẽ một màn hình. Chỉ chạy hiệu ứng vào trang khi đổi sang màn hình khác. Rời màn làm bài thì dừng đồng hồ. */
   function render(html, viewName) {
     var v = viewName || "";
@@ -154,9 +201,13 @@
   }
   function chapShort(ch) { return ch.ten.replace(/^Chương\s+(?=Thực tập)/, "").replace(/^(Chương|Bài|Tuần|PerfectEN)\s*\d+(?:[-.]\d+)?(?:\s+[A-ZĐ]{2,4})?\s*-\s*/, ""); }
   function chapPos(d, ch) { return d.chuong.indexOf(ch) + 1; }
-  /* khu: "hien-tai" = môn của người dùng, "tong" = môn của người khác. Thiếu thì là "hien-tai". */
-  function khuOf(m) { return m && m.khu === "tong" ? "tong" : "hien-tai"; }
+  /* khu: "hien-tai" = môn của người dùng, "tong" = môn của người khác, "toeic" = ôn TOEIC (môn = mục, chương = bài). Thiếu thì là "hien-tai". */
+  var KHU = { "hien-tai": { hash: "#trac-nghiem", ten: "Trắc nghiệm môn học", mo_ta: "Chọn môn để xem các chương." },
+    tong: { hash: "#trac-nghiem-tong", ten: "Trắc nghiệm Tổng", mo_ta: "Tổng hợp các môn học khác nhau. Chọn môn để xem các chương." },
+    toeic: { hash: "#toeic", ten: "Ôn TOEIC", mo_ta: "Ngữ pháp, từ vựng và nghe. Mỗi mục chia thành phần và bài; bài nào cũng có lý thuyết và trắc nghiệm." } };
+  function khuOf(m) { return m && KHU[m.khu] ? m.khu : "hien-tai"; }
   function khuOfCode(ma) { return khuOf(findSubject(ma)); }
+  function unitOf(ma) { return khuOfCode(ma) === "toeic" ? "bài" : "chương"; }
   function initials(t) { var w = t.split(/\s+/).filter(function (x) { return /[A-Za-zÀ-ỹ0-9]/.test(x); }); return w.length > 1 ? (w[0][0] + w[1][0]).toUpperCase() : t.slice(0, 3).toUpperCase(); }
   /* Biểu tượng môn: trường "icon" trong danh-sach-mon.json. File .svg (hình nét một màu) được tô theo màu của web,
      ảnh khác (.png, .jpg, .webp) hiện nguyên màu. Không có thì hiện chữ viết tắt. */
@@ -252,7 +303,7 @@
   }
 
   /* ---------- Điều hướng ---------- */
-  var ROUTES = { "trang-chu": home, "trac-nghiem": function () { quizRoute("hien-tai"); }, "trac-nghiem-tong": function () { quizRoute("tong"); },
+  var ROUTES = { "trang-chu": home, "trac-nghiem": function () { quizRoute("hien-tai"); }, "trac-nghiem-tong": function () { quizRoute("tong"); }, "toeic": function () { quizRoute("toeic"); },
     "tai-lieu": docs, "so-on-tap": function () { notebook(false); }, "lich-su": historyView };
   function route() {
     var r = (location.hash || "").replace("#", "");
@@ -293,7 +344,7 @@
             nC++; nQ += c.cau.length;
             c.cau.forEach(function (q) {
               if (q.kho) nHard++;
-              if (!q.hinh && q.hoi.length < 120 && !/[$\n]/.test(q.hoi + q.dap_an.join("")) && q.dap_an.every(function (a) { return a.length <= 70; }))
+              if (!q.hinh && !q.nghe && q.hoi.length < 120 && !/[$\n]/.test(q.hoi + q.dap_an.join("")) && q.dap_an.every(function (a) { return a.length <= 70; }))
                 pool.push({ q: q, m: withQ[i], d: d, ch: c });
             });
           });
@@ -338,7 +389,7 @@
           + "</div></section>"
 
           + '<section class="h-sec"><div class="h-sec-head"><span class="eyebrow">Các môn đang có</span><h2>' + withQ.length + " môn, " + nQ.toLocaleString("vi-VN") + " câu hỏi</h2></div>";
-        [["hien-tai", "Môn học kỳ này", "Trắc nghiệm"], ["tong", "Môn học khác", "Trắc nghiệm Tổng"]].forEach(function (g, gi) {
+        [["hien-tai", "Môn học kỳ này", "Trắc nghiệm"], ["tong", "Môn học khác", "Trắc nghiệm Tổng"], ["toeic", "Ôn TOEIC", "TOEIC"]].forEach(function (g, gi) {
           var ms = withQ.filter(function (m) { return khuOf(m) === g[0]; });
           if (!ms.length) return;
           var cols = ms.length <= 5 ? ms.length : Math.ceil(ms.length / Math.ceil(ms.length / 5));   /* chia đều hàng, không để ô lẻ */
@@ -347,7 +398,7 @@
             var d = list[withQ.indexOf(m)], n = 0, c = 0;
             if (d) d.chuong.forEach(function (ch) { if (ch.cau.length) { c++; n += ch.cau.length; } });
             h += '<button class="h-subj" style="--c:' + wire(i + gi) + '" data-open="' + esc(m.ma_mon) + '">' + subjectBadge(m)
-              + '<span class="h-subj-body"><b>' + esc(m.ten) + "</b><span>" + c + " chương · " + n + " câu</span></span></button>";
+              + '<span class="h-subj-body"><b>' + esc(m.ten) + "</b><span>" + c + " " + unitOf(m.ma_mon) + " · " + n + " câu</span></span></button>";
           });
           h += "</div></div>";
         });
@@ -361,7 +412,7 @@
           b.addEventListener("click", function () {
             var m = findSubject(b.getAttribute("data-open")), k = khuOf(m);
             quiz = { view: "chuong", mon: m.ma_mon, khu: k };
-            location.hash = k === "tong" ? "#trac-nghiem-tong" : "#trac-nghiem";
+            location.hash = KHU[k].hash;
           });
         });
         wireSample(sample);
@@ -409,9 +460,9 @@
           b.classList.add(x.order[p] === 0 ? "right" : p === pos ? "wrong" : "dim");
         });
         document.getElementById("h-sample-foot").innerHTML = '<span class="verdict ' + (ok ? "ans-ok" : "ans-bad") + '">' + (ok ? "Chính xác!" : "Chưa đúng.") + "</span>"
-          + '<button class="link-btn" id="h-sample-go">Làm cả chương này</button>';
+          + '<button class="link-btn" id="h-sample-go">Làm cả ' + unitOf(x.m.ma_mon) + " này</button>";
         document.getElementById("h-sample-go").onclick = function () {
-          var k = khuOf(x.m); quiz = { view: "chuong", mon: x.m.ma_mon, khu: k }; location.hash = k === "tong" ? "#trac-nghiem-tong" : "#trac-nghiem";
+          var k = khuOf(x.m); quiz = { view: "chuong", mon: x.m.ma_mon, khu: k }; location.hash = KHU[k].hash;
         };
       });
     });
@@ -431,11 +482,10 @@
   }
 
   function subjectsView(khu) {
-    khu = khu === "tong" ? "tong" : "hien-tai";
+    khu = KHU[khu] ? khu : "hien-tai";
     quiz = { view: "mon", khu: khu };
     var list = registry.mon.filter(function (m) { return khuOf(m) === khu; });
-    var h = '<div class="stack"><h1>' + (khu === "tong" ? "Trắc nghiệm Tổng" : "Trắc nghiệm môn học") + '</h1><p class="muted">'
-      + (khu === "tong" ? "Tổng hợp các môn học khác nhau. Chọn môn để xem các chương." : "Chọn môn để xem các chương.") + '</p></div><div class="panel list">';
+    var h = '<div class="stack"><h1>' + KHU[khu].ten + '</h1><p class="muted">' + KHU[khu].mo_ta + '</p></div><div class="panel list">';
     if (!list.length) h += '<div class="item" aria-disabled="true"><span class="item-body"><span class="item-meta">Chưa có môn nào</span></span></div>';
     list.forEach(function (m, i) {
       var ok = !!m.file_cau_hoi;
@@ -453,7 +503,7 @@
     list.filter(function (m) { return m.file_cau_hoi; }).forEach(function (m) {
       getSubject(m).then(function (d) {
         var n = 0, c = 0; d.chuong.forEach(function (ch) { if (ch.cau.length) { c++; n += ch.cau.length; } });
-        var el = main.querySelector('[data-meta="' + m.ma_mon + '"]'); if (el) el.textContent = c + " chương, " + n + " câu";
+        var el = main.querySelector('[data-meta="' + m.ma_mon + '"]'); if (el) el.textContent = c + " " + unitOf(m.ma_mon) + ", " + n + " câu";
       }).catch(function (e) {
         var el = main.querySelector('[data-meta="' + m.ma_mon + '"]'); if (el) el.textContent = "Lỗi tải câu hỏi: " + (e.message || e);
       });
@@ -472,16 +522,16 @@
         if (!g) { g = { name: ch.nhom || "Khác", items: [] }; groups.push(g); }
         g.items.push(ch);
       });
-      var ex = examProgress(d);
-      var h = '<div class="crumbs"><button class="link-btn" id="ve-mon">Tất cả môn</button><span>/</span><span>' + esc(d.mon) + "</span></div>"
-        + '<div class="stack"><h1>' + esc(d.mon) + '</h1><p class="muted">Chọn một chương để làm bài, hoặc thi thử nhiều chương.</p></div>'
+      var ex = examProgress(d), u = unitOf(ma);
+      var h = '<div class="crumbs"><button class="link-btn" id="ve-mon">' + (khu === "toeic" ? "Ôn TOEIC" : "Tất cả môn") + '</button><span>/</span><span>' + esc(d.mon) + "</span></div>"
+        + '<div class="stack"><h1>' + esc(d.mon) + '</h1><p class="muted">Chọn một ' + u + " để làm bài" + (khu === "toeic" ? ", bấm Lý thuyết để đọc trước" : "") + ", hoặc thi thử nhiều " + u + ".</p></div>"
         + '<button class="panel exam-entry" id="thi-thu"><span class="exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span>'
         + '<span class="item-body"><span class="item-name">Thi thử</span><span class="item-meta">'
-        + (ex ? '<span class="resume">Đang làm dở: ' + esc(ex.title) + (ex.mode === "that" ? ", còn " + clock(ex.exam.left) : "") + "</span>" : "Chọn chương, số câu và thời gian. Nửa câu thường, nửa câu khó.")
+        + (ex ? '<span class="resume">Đang làm dở: ' + esc(ex.title) + (ex.mode === "that" ? ", còn " + clock(ex.exam.left) : "") + "</span>" : "Chọn " + u + ", số câu và thời gian. Nửa câu thường, nửa câu khó.")
         + '</span></span><span class="item-go">' + (ex ? "Làm tiếp" : "Thiết lập") + "</span></button>"
         + '<label class="panel toggle" for="xao-tron"><input type="checkbox" id="xao-tron"' + (shuffleOn ? " checked" : "") + ">"
         + '<span class="switch" aria-hidden="true"></span><span class="toggle-text"><b>Xáo trộn thứ tự câu hỏi</b>'
-        + '<span class="small muted">Áp dụng khi bắt đầu một lượt mới. Thứ tự đáp án luôn được đảo.</span></span></label>';
+        + '<span class="small muted">Áp dụng khi bắt đầu một lượt mới. ' + (khu === "toeic" ? "Thứ tự đáp án được đảo, trừ câu nghe Part 1-2 (giữ đúng thứ tự đọc trong audio)." : "Thứ tự đáp án luôn được đảo.") + '</span></span></label>';
       groups.forEach(function (g, gi) {
         h += '<section class="stack"><div class="section-title" style="--c:' + wire(gi * 2) + '">' + esc(g.name) + '</div><div class="panel list">';
         g.items.forEach(function (ch) {
@@ -496,11 +546,12 @@
             meta += ". Lần trước: " + last.dung + "/" + last.tong + " câu đúng";
             meter = '<span class="meter"><i style="width:' + (last.dung * 100 / last.tong) + '%"></i></span>';
           }
-          var cdocs = docsOfChapter(m, ch.id);
-          h += '<div class="item-row' + (cdocs.length ? " has-doc" : "") + '"><button class="item" style="--c:' + wire(idx++) + '" data-ch="' + esc(ch.id) + '"' + (n ? "" : " disabled") + ">"
+          var cdocs = docsOfChapter(m, ch.id), lt = ch.ly_thuyet || (ch.tu_vung && ch.tu_vung.length);
+          h += '<div class="item-row' + (cdocs.length || lt ? " has-doc" : "") + '"><button class="item" style="--c:' + wire(idx++) + '" data-ch="' + esc(ch.id) + '"' + (n ? "" : " disabled") + ">"
             + '<span class="badge">' + esc(chapLabel(ch, chapPos(d, ch))) + "</span>"
             + '<span class="item-body"><span class="item-name">' + esc(chapShort(ch)) + '</span><span class="item-meta">' + meta + "</span>" + meter + "</span>"
             + (n ? '<span class="item-go">' + (prog ? "Làm tiếp" : "Làm bài") + "</span>" : "") + "</button>";
+          if (lt) h += '<button class="doc-chip" data-lt="' + esc(ch.id) + '" title="Đọc lý thuyết bài này">' + BOOK_ICON + "<span>Lý thuyết</span></button>";
           cdocs.forEach(function (t) {
             h += '<a class="doc-chip" href="' + esc(t.file) + '" target="_blank" rel="noopener" title="Mở tóm tắt: ' + esc(t.ten) + '">' + PDF_ICON + "<span>Tóm tắt</span></a>";
           });
@@ -513,12 +564,10 @@
       document.getElementById("thi-thu").onclick = function () { examSetup(ma); top(); };
       document.getElementById("xao-tron").addEventListener("change", function (e) { store("xao-tron", e.target.checked); });
       main.querySelectorAll(".item[data-ch]").forEach(function (b) {
-        b.addEventListener("click", function () {
-          var ch = findChapter(d, b.getAttribute("data-ch"));
-          var prog = validProgress(d, ch);
-          if (prog) resumeView(d, ch, prog); else start(d, ch);
-          top();
-        });
+        b.addEventListener("click", function () { openChapter(d, findChapter(d, b.getAttribute("data-ch"))); top(); });
+      });
+      main.querySelectorAll("[data-lt]").forEach(function (b) {
+        b.addEventListener("click", function () { lessonView(d, findChapter(d, b.getAttribute("data-lt"))); top(); });
       });
     }).catch(function (e) {
       render('<div class="crumbs"><button class="link-btn" id="ve-mon">Tất cả môn</button></div>' + errorBox(e), "err");
@@ -538,11 +587,13 @@
     if (s.kind === "thi") { o.kind = "thi"; o.mode = s.mode; o.title = s.title; o.exam = s.exam; }
     store(s.key, o);
   }
+  /* Thứ tự đáp án đã lưu còn hợp với câu hiện tại không (câu bị sửa số đáp án hoặc thu_tu thì bỏ câu đó khỏi bài dở). */
+  function orderOk(q, o) { return !!o && o.length === q.dap_an.length && (!q.thu_tu || o.join() === q.thu_tu.join()); }
   function validProgress(d, ch) {
     var p = load(progKey(d, ch));
     if (!p || !Array.isArray(p.ids) || !p.ids.length) return null;
-    var byId = {}; ch.cau.forEach(function (q) { byId[q.id] = true; });
-    var keep = p.ids.map(function (id, i) { return byId[id] ? i : -1; }).filter(function (i) { return i >= 0; });
+    var byId = {}; ch.cau.forEach(function (q) { byId[q.id] = q; });
+    var keep = p.ids.map(function (id, i) { return byId[id] && orderOk(byId[id], p.orders[i]) ? i : -1; }).filter(function (i) { return i >= 0; });
     if (!keep.length) return null;
     if (keep.length !== p.ids.length) {
       p.ids = keep.map(function (i) { return p.ids[i]; });
@@ -561,7 +612,7 @@
   function examProgress(d) {
     var p = load(examKey(d));
     if (!p || p.kind !== "thi" || !Array.isArray(p.ids)) return null;
-    var byId = questionIndex(d), keep = p.ids.map(function (id, i) { return byId[id] ? i : -1; }).filter(function (i) { return i >= 0; });
+    var byId = questionIndex(d), keep = p.ids.map(function (id, i) { return byId[id] && orderOk(byId[id].q, p.orders[i]) ? i : -1; }).filter(function (i) { return i >= 0; });
     if (!keep.length) return null;
     p.ids = keep.map(function (i) { return p.ids[i]; }); p.orders = keep.map(function (i) { return p.orders[i]; }); p.picks = keep.map(function (i) { return p.picks[i]; });
     p.cur = Math.min(p.cur, p.ids.length - 1);
@@ -593,12 +644,64 @@
     document.getElementById("lam-lai").onclick = function () { store(progKey(d, ch), null); start(d, ch); };
   }
 
+  function openChapter(d, ch) { var prog = validProgress(d, ch); if (prog) resumeView(d, ch, prog); else start(d, ch); }
+  /* Thứ tự đáp án hiện ra: "thu_tu" cố định (TOEIC Part 1-2, lựa chọn được đọc trong audio) hoặc đảo ngẫu nhiên. */
+  function orderOf(q) { return q.thu_tu ? q.thu_tu.slice() : shuffle(q.dap_an.map(function (a, i) { return i; })); }
+  /* Trang lý thuyết của một bài (TOEIC): trường "ly_thuyet" {y_chinh, muc[{tieu_de, dong}], vi_du[{en, vi}], meo_toeic}
+     và "tu_vung" [{tu, loai, ipa, nghia, vi_du, vi_du_nghia}]. Có chế độ che nghĩa để tự kiểm tra. */
+  function lessonView(d, ch) {
+    quiz = { view: "chuong", mon: d.ma_mon, khu: khuOfCode(d.ma_mon) };
+    var lt = ch.ly_thuyet || {}, tv = ch.tu_vung || [], n = ch.cau.length, prog = n ? validProgress(d, ch) : null;
+    function list(a) { return "<ul>" + a.map(function (x) { return "<li>" + bold(x) + "</li>"; }).join("") + "</ul>"; }
+    function plain(t) { return String(t).replace(/\*\*/g, ""); }
+    var h = '<div class="crumbs"><button class="link-btn" id="ve-chuong">' + esc(d.mon) + "</button><span>/</span><span>" + esc(chapShort(ch)) + "</span></div>"
+      + '<div class="stack lt-head"><span class="eyebrow">' + esc(ch.nhom || "") + "</span><h1>" + esc(ch.ten) + "</h1>" + (lt.y_chinh ? '<p class="lt-lead">' + bold(lt.y_chinh) + "</p>" : "") + "</div>";
+    (lt.muc || []).forEach(function (m, i) {
+      h += '<section class="panel lt-sec" style="--c:' + wire(i) + '"><h2>' + esc(m.tieu_de) + "</h2>" + list(m.dong || []) + "</section>";
+    });
+    if (lt.vi_du && lt.vi_du.length) {
+      h += '<section class="panel lt-sec" style="--c:' + wire((lt.muc || []).length) + '"><h2>Ví dụ</h2><ul class="lt-vd">' + lt.vi_du.map(function (v) {
+        return '<li><span class="lt-en">' + bold(v.en) + speakBtn(plain(v.en)) + "</span>" + (v.vi ? '<span class="muted">' + bold(v.vi) + "</span>" : "") + "</li>";
+      }).join("") + "</ul></section>";
+    }
+    if (lt.meo_toeic && lt.meo_toeic.length) h += '<section class="panel lt-sec lt-tip"><h2>Mẹo TOEIC</h2>' + list(lt.meo_toeic) + "</section>";
+    if (tv.length) {
+      h += '<section class="stack"><div class="lt-vocab-head"><h2>Từ vựng <span class="muted small">' + tv.length + " từ</span></h2>"
+        + '<label class="chip" for="che-nghia"><input type="checkbox" id="che-nghia"> Che nghĩa</label></div>'
+        + '<p class="small muted" id="che-goi-y" hidden>Đoán nghĩa trước, rồi bấm vào từ để xem.</p><div class="panel vocab" id="vocab">'
+        + tv.map(function (w) {
+          return '<div class="vc-row" tabindex="0"><div class="vc-word"><b lang="en">' + esc(w.tu) + "</b>" + (w.loai ? '<span class="vc-pos">' + esc(w.loai) + "</span>" : "")
+            + (w.ipa ? '<span class="vc-ipa">' + esc(w.ipa) + "</span>" : "") + speakBtn(w.tu) + "</div>"
+            + '<div class="vc-mean vc-hide">' + bold(w.nghia) + "</div>"
+            + (w.vi_du ? '<div class="vc-ex"><span lang="en">' + bold(w.vi_du) + "</span>" + speakBtn(plain(w.vi_du)) + (w.vi_du_nghia ? '<span class="muted vc-hide">' + bold(w.vi_du_nghia) + "</span>" : "") + "</div>" : "")
+            + "</div>";
+        }).join("") + "</div></section>";
+    }
+    h += '<div class="row-actions">' + (n ? '<button class="btn primary" id="lam-bai">' + (prog ? "Làm tiếp câu " + (prog.cur + 1) + "/" + prog.ids.length : "Làm bài (" + n + " câu)") + "</button>" : "")
+      + '<button class="btn" id="ve-ds">Về danh sách bài</button></div>';
+    render(h, "bai:" + d.ma_mon + ":" + ch.id);
+    document.getElementById("ve-chuong").onclick = document.getElementById("ve-ds").onclick = function () { chapters(d.ma_mon); top(); };
+    var b = document.getElementById("lam-bai"); if (b) b.onclick = function () { openChapter(d, ch); top(); };
+    var che = document.getElementById("che-nghia"), vocab = document.getElementById("vocab");
+    if (che) che.addEventListener("change", function () {
+      vocab.classList.toggle("che", che.checked); che.parentNode.classList.toggle("on", che.checked);
+      document.getElementById("che-goi-y").hidden = !che.checked;
+      vocab.querySelectorAll(".vc-row.mo").forEach(function (r) { r.classList.remove("mo"); });
+    });
+    if (vocab) vocab.addEventListener("click", function (e) {
+      if (e.target.closest("[data-speak]")) return;
+      var r = e.target.closest(".vc-row"); if (r && vocab.classList.contains("che")) r.classList.toggle("mo");
+    });
+    if (vocab) vocab.addEventListener("keydown", function (e) {
+      if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("vc-row") && vocab.classList.contains("che")) { e.target.classList.toggle("mo"); e.preventDefault(); }
+    });
+  }
   function start(d, ch, onlyIds) {
     var qs = onlyIds ? ch.cau.filter(function (q) { return onlyIds.indexOf(q.id) >= 0; }) : ch.cau.slice();
     if (load("xao-tron") === true) qs = shuffle(qs);
     quiz = { view: "quiz", mon: d.ma_mon, khu: khuOfCode(d.ma_mon), s: { d: d, kind: "chuong", ch: ch, title: ch.ten + (onlyIds ? " (làm lại câu sai)" : ""), mode: "luyen",
       cur: 0, retry: !!onlyIds, streak: 0, ms: 0, key: progKey(d, ch),
-      items: qs.map(function (q) { return { q: q, chId: ch.id, order: shuffle([0, 1, 2, 3]), pick: null }; }) } };
+      items: qs.map(function (q) { return { q: q, chId: ch.id, order: orderOf(q), pick: null }; }) } };
     save();
     renderQuiz(0);
   }
@@ -629,10 +732,10 @@
     plan.forEach(function (p) {
       var hard = shuffle(p.ch.cau.filter(function (q) { return q.kho; })).slice(0, p.hard);
       var norm = shuffle(p.ch.cau.filter(function (q) { return !q.kho; })).slice(0, p.norm);
-      hard.concat(norm).forEach(function (q) { items.push({ q: q, chId: p.ch.id, order: shuffle([0, 1, 2, 3]), pick: null }); });
+      hard.concat(norm).forEach(function (q) { items.push({ q: q, chId: p.ch.id, order: orderOf(q), pick: null }); });
     });
     items = shuffle(items);
-    var title = "Thi thử: " + items.length + " câu, " + plan.length + " chương" + (cfg.mode === "that" ? ", " + cfg.minutes + " phút" : "");
+    var title = "Thi thử: " + items.length + " câu, " + plan.length + " " + unitOf(d.ma_mon) + (cfg.mode === "that" ? ", " + cfg.minutes + " phút" : "");
     return { d: d, kind: "thi", title: title, mode: cfg.mode, retry: false, cur: 0, streak: 0, ms: 0, key: examKey(d),
       exam: { chs: cfg.chs, n: cfg.n, minutes: cfg.minutes, left: cfg.minutes * 60 }, items: items };
   }
@@ -642,7 +745,7 @@
     save(); renderQuiz(0); top();
   }
   function startRetryList(d, items, from) {
-    var list = items.map(function (it) { return { q: it.q, chId: it.chId, order: shuffle([0, 1, 2, 3]), pick: null }; });
+    var list = items.map(function (it) { return { q: it.q, chId: it.chId, order: orderOf(it.q), pick: null }; });
     if (load("xao-tron") === true) list = shuffle(list);
     quiz = { view: "quiz", mon: d.ma_mon, khu: khuOfCode(d.ma_mon), s: { d: d, kind: "thi", title: "Thi thử: làm lại " + list.length + " câu sai", mode: "luyen", retry: true,
       cur: 0, streak: 0, ms: 0, key: examKey(d), exam: from.exam, items: list } };
@@ -654,20 +757,20 @@
     quiz = { view: "thi", mon: ma, khu: khuOf(m) };
     render('<p class="loading">Đang tải câu hỏi...</p>', "loading");
     getSubject(m).then(function (d) {
-      var chs = d.chuong.filter(function (c) { return c.cau.length; });
+      var chs = d.chuong.filter(function (c) { return c.cau.length; }), u = unitOf(ma);
       var prev = load("thi-cai-dat:" + ma) || {};
       var cfg = { chs: (prev.chs || []).filter(function (id) { return findChapter(d, id); }), n: prev.n || 30, mode: prev.mode || "that", minutes: prev.minutes || 45 };
       if (!cfg.chs.length) cfg.chs = chs.map(function (c) { return c.id; });
       var ex = examProgress(d);
       var h = '<div class="crumbs"><button class="link-btn" id="ve-chuong">' + esc(d.mon) + '</button><span>/</span><span>Thi thử</span></div>'
-        + '<div class="stack"><h1>Thi thử</h1><p class="muted">Chọn chương, số câu và chế độ. Câu hỏi được chia đều cho các chương, mỗi chương lấy nửa câu thường và nửa câu khó.</p></div>';
+        + '<div class="stack"><h1>Thi thử</h1><p class="muted">Chọn ' + u + ", số câu và chế độ. Câu hỏi được chia đều cho các " + u + ", mỗi " + u + ' lấy nửa câu thường và nửa câu khó.</p></div>';
       if (ex) {
         var done = ex.picks.filter(function (x) { return x !== null; }).length;
         h += '<section class="panel resume-box"><h2>Bài thi đang làm dở</h2><p>' + esc(ex.title) + ". Đã " + (ex.mode === "that" ? "chọn" : "trả lời") + " " + done + "/" + ex.ids.length + " câu"
           + (ex.mode === "that" ? ", còn <b>" + clock(ex.exam.left) + "</b>. Đồng hồ đang dừng." : ".") + "</p>"
           + '<div class="row-actions"><button class="btn primary" id="thi-tiep">Làm tiếp</button><button class="btn" id="thi-bo">Bỏ bài này</button></div></section>';
       }
-      h += '<section class="panel form"><div class="field"><div class="field-head"><b>Chương</b><button class="link-btn" id="chon-het"></button></div><div class="checks">';
+      h += '<section class="panel form"><div class="field"><div class="field-head"><b>' + (u === "bài" ? "Bài" : "Chương") + '</b><button class="link-btn" id="chon-het"></button></div><div class="checks">';
       chs.forEach(function (c) {
         var k = c.cau.filter(function (q) { return q.kho; }).length;
         h += '<label class="check"><input type="checkbox" value="' + esc(c.id) + '"' + (cfg.chs.indexOf(c.id) >= 0 ? " checked" : "") + '><span class="check-box" aria-hidden="true"></span>'
@@ -699,7 +802,7 @@
         document.getElementById("chon-het").textContent = all ? "Bỏ chọn tất cả" : "Chọn tất cả";
         main.querySelectorAll(".chips").forEach(function (g) { var v = document.getElementById(g.getAttribute("data-for")).value; g.querySelectorAll(".chip").forEach(function (c) { c.classList.toggle("on", c.getAttribute("data-v") === String(v)); }); });
         var pl = document.getElementById("plan"), go = document.getElementById("bat-dau");
-        if (!cfg.chs.length) { pl.innerHTML = '<p class="warn">Chọn ít nhất một chương.</p>'; go.disabled = true; return; }
+        if (!cfg.chs.length) { pl.innerHTML = '<p class="warn">Chọn ít nhất một ' + u + ".</p>"; go.disabled = true; return; }
         var plan = examPlan(d, cfg.chs, cfg.n), got = plan.reduce(function (a, p) { return a + p.n; }, 0);
         var hardT = plan.reduce(function (a, p) { return a + p.hard; }, 0);
         var rows = plan.map(function (p) {
@@ -707,7 +810,7 @@
             + (p.short ? ' <span class="note">(thiếu câu khó, đã bù câu thường)</span>' : "") + "</span></li>";
         }).join("");
         pl.innerHTML = "<p><b>Đề gồm " + got + " câu</b> (" + (got - hardT) + " thường, " + hardT + " khó)" + (cfg.mode === "that" ? ", làm trong " + cfg.minutes + " phút" : "") + ".</p>"
-          + (got < cfg.n ? '<p class="warn">Các chương đã chọn chỉ có ' + got + " câu.</p>" : "") + '<ul class="plan-list">' + rows + "</ul>";
+          + (got < cfg.n ? '<p class="warn">Các ' + u + " đã chọn chỉ có " + got + " câu.</p>" : "") + '<ul class="plan-list">' + rows + "</ul>";
         go.disabled = false;
       }
       boxes.forEach(function (b) { b.addEventListener("change", paint); });
@@ -795,7 +898,14 @@
   function explainHTML(it) {
     var q = it.q, ok = it.order[it.pick] === 0;
     return '<div class="explain ' + (ok ? "yes" : "no") + '" role="status"><span class="verdict">' + (ok ? "Chính xác!" : "Chưa đúng. Đáp án đúng là " + KEYS[it.order.indexOf(0)] + ".") + "</span>"
-      + "<span>" + rich(q.giai_thich) + "</span>" + (q.nguon ? '<span class="source">Nguồn: ' + esc(q.nguon) + "</span>" : "") + "</div>";
+      + "<span>" + bold(q.giai_thich) + "</span>" + loiHTML(q, !sameAudioLeft(it)) + (q.nguon ? '<span class="source">Nguồn: ' + esc(q.nguon) + "</span>" : "") + "</div>";
+  }
+  /* Part 3-4: một audio cho nhiều câu, lời thoại mở sẵn sẽ lộ đáp án các câu cùng đoạn chưa làm. */
+  /* Câu có thu_tu (lựa chọn đọc trong audio): ghi kèm chữ cái như audio đọc, vd "(B) ". */
+  function fixedKey(q, dIdx) { return q.thu_tu ? "(" + KEYS[q.thu_tu.indexOf(dIdx)] + ") " : ""; }
+  function sameAudioLeft(it) {
+    var f = it.q.nghe && it.q.nghe.file;
+    return !!f && quiz.s.items.some(function (x) { return x !== it && x.pick === null && x.q.nghe && x.q.nghe.file === f; });
   }
   function chapTag(s, it) {
     if (s.kind !== "thi") return "";
@@ -807,7 +917,7 @@
   function renderQuiz(dir) {
     var s = quiz.s, it = s.items[s.cur], q = it.q, total = s.items.length, ex = isExam(s), picked = it.pick !== null, locked = picked && !ex;
     quiz.view = "quiz";
-    var h = '<div class="quiz-top"><button class="link-btn" id="ve-chuong">' + esc(s.d.mon) + ": các chương</button>"
+    var h = '<div class="quiz-top"><button class="link-btn" id="ve-chuong">' + esc(s.d.mon) + ": các " + unitOf(s.d.ma_mon) + "</button>"
       + '<button class="link-btn" id="nop-bai">Nộp bài</button></div>'
       + '<div class="quiz-head"><div class="stack"><h2>' + esc(s.title) + "</h2>"
       + '<div class="counter" id="counter">' + counterText() + "</div></div>" + (ex ? timerHTML() : streakHTML()) + "</div>"
@@ -818,19 +928,20 @@
     h += '</div></div><article class="panel qcard' + (dir > 0 ? " from-next" : dir < 0 ? " from-prev" : "") + '" id="qcard">'
       + '<div class="qtags"><span class="qnum">Câu <b>' + (s.cur + 1) + "</b></span>" + (q.kho ? '<span class="tag">Khó</span>' : "") + chapTag(s, it)
       + heartBtn(s.d.ma_mon, q.id) + "</div>"
-      + '<div class="qtext">' + qrich(q.hoi) + "</div>" + qfig(q) + '<div class="opts">';
+      + '<div class="qtext">' + qrich(q.hoi) + "</div>" + qaudio(q) + qfig(q) + '<div class="opts">';
+    var hide = q.an_lua_chon && !locked;
     it.order.forEach(function (dIdx, pos) {
       var c = "opt";
       if (locked) c += dIdx === 0 ? " right" : (pos === it.pick ? " wrong" : " dim");
       else if (ex && pos === it.pick) c += " chosen";
-      h += '<button class="' + c + '" data-p="' + pos + '"' + (locked ? " disabled" : "") + (ex ? ' aria-pressed="' + (pos === it.pick) + '"' : "") + '><span class="key">' + KEYS[pos] + '</span><span class="txt">' + rich(q.dap_an[dIdx]) + "</span>"
+      h += '<button class="' + c + '" data-p="' + pos + '"' + (locked ? " disabled" : "") + (ex ? ' aria-pressed="' + (pos === it.pick) + '"' : "") + '><span class="key">' + KEYS[pos] + '</span><span class="txt">' + (hide ? '<span class="muted">Lựa chọn ' + KEYS[pos] + " (nghe trong bài)</span>" : rich(q.dap_an[dIdx])) + "</span>"
         + (ex ? "" : (dIdx === 0 ? MARK_OK : MARK_BAD)) + "</button>";
     });
     var lastBtn = ex ? '<button class="btn primary" id="nop-cuoi">Nộp bài</button>' : '<button class="btn primary" id="xem-kq">Xem kết quả</button>';
     h += "</div>" + (locked ? explainHTML(it) : "") + "</article>"
       + '<div class="nav"><button class="btn" id="truoc"' + (s.cur === 0 ? " disabled" : "") + ">Câu trước</button>"
       + (s.cur === total - 1 ? lastBtn : '<button class="btn primary" id="sau">Câu sau</button>') + "</div>"
-      + '<p class="hint">' + (ex ? "Thi thật: bấm đáp án khác để đổi. Đúng sai và điểm hiện sau khi nộp bài. " : "") + "Phím tắt: A, B, C, D (hoặc 1-4) để chọn; mũi tên trái, phải để chuyển câu.</p>";
+      + '<p class="hint">' + (ex ? "Thi thật: bấm đáp án khác để đổi. Đúng sai và điểm hiện sau khi nộp bài. " : "") + "Phím tắt: " + KEYS.slice(0, it.order.length).join(", ") + " (hoặc 1-" + it.order.length + ") để chọn; mũi tên trái, phải để chuyển câu.</p>";
     render(h, "quiz");
     // Khi xem lại câu đã làm thì không chạy lại hiệu ứng đúng/sai
     if (locked) main.querySelectorAll(".opt").forEach(function (o) { o.style.animation = "none"; o.querySelectorAll("path").forEach(function (p) { p.style.animation = "none"; p.style.strokeDashoffset = "0"; }); });
@@ -859,7 +970,7 @@
   /* Chọn đáp án: cập nhật ngay trên trang (không vẽ lại) để hiệu ứng chạy mượt. */
   function choose(pos) {
     var s = quiz.s, it = s.items[s.cur];
-    if (!main.querySelector(".qcard")) return;
+    if (!main.querySelector(".qcard") || pos >= it.order.length) return;
     if (isExam(s)) {
       /* Thi thật: chỉ ghi lựa chọn, đổi được, chưa cho biết đúng sai */
       it.pick = pos; save();
@@ -880,6 +991,7 @@
       if (it.order[p] === 0) o.classList.add("right");
       else if (p === pos) o.classList.add("wrong");
       else o.classList.add("dim");
+      if (it.q.an_lua_chon) o.querySelector(".txt").innerHTML = rich(it.q.dap_an[it.order[p]]);
     });
     main.querySelector(".opts").insertAdjacentHTML("afterend", explainHTML(it));
     var hop = main.querySelector('.hop[data-i="' + s.cur + '"]');
@@ -922,7 +1034,7 @@
     if (p >= 90) return "Rất tốt, gần như đã thuộc phần này.";
     if (p >= 70) return "Khá chắc rồi. Xem lại vài câu sai là ổn.";
     if (p >= 50) return "Nắm được hơn nửa. Nên làm lại các câu sai.";
-    return "Nên đọc lại bản tóm tắt rồi làm lại.";
+    return unitOf(quiz.s.d.ma_mon) === "bài" ? "Nên đọc lại phần Lý thuyết rồi làm lại." : "Nên đọc lại bản tóm tắt rồi làm lại.";
   }
   function countUp(el, to) {
     if (REDUCED || to === 0) { el.textContent = to; return; }
@@ -952,7 +1064,7 @@
       var c = it.pick === null ? (ex ? "bad" : "") : (it.order[it.pick] === 0 ? "ok" : "bad");
       return '<i class="' + c + '" title="Câu ' + (i + 1) + '" style="animation-delay:' + Math.min(i * 15, 900) + 'ms"></i>';
     }).join("");
-    var h = '<div class="quiz-top"><button class="link-btn" id="ve-chuong">' + esc(s.d.mon) + ": các chương</button></div>"
+    var h = '<div class="quiz-top"><button class="link-btn" id="ve-chuong">' + esc(s.d.mon) + ": các " + unitOf(s.d.ma_mon) + "</button></div>"
       + '<section class="panel score"><h2>' + esc(s.title) + "</h2>"
       + (s.timeUp ? '<p class="warn">Hết giờ, bài đã được nộp tự động.</p>' : "")
       + '<div class="score-num"><b id="so-dung">0</b><span> / ' + total + " câu đúng (" + Math.round(pr) + "%)</span></div>"
@@ -966,7 +1078,7 @@
     if (s.kind === "thi") {
       var by = {};
       s.items.forEach(function (it) { var b = by[it.chId] || (by[it.chId] = { d: 0, t: 0 }); b.t++; if (it.pick !== null && it.order[it.pick] === 0) b.d++; });
-      h += '<div class="stack"><b class="small">Theo chương</b><ul class="by-chap">' + s.d.chuong.filter(function (c) { return by[c.id]; }).map(function (c) {
+      h += '<div class="stack"><b class="small">Theo ' + unitOf(s.d.ma_mon) + '</b><ul class="by-chap">' + s.d.chuong.filter(function (c) { return by[c.id]; }).map(function (c) {
         var b = by[c.id];
         return '<li><span class="badge sm">' + esc(chapLabel(c, chapPos(s.d, c))) + '</span><span class="by-name">' + esc(chapShort(c)) + '</span><span class="by-score">' + b.d + "/" + b.t + '</span><span class="meter"><i style="width:' + (b.d * 100 / b.t) + '%"></i></span></li>';
       }).join("") + "</ul></div>";
@@ -974,14 +1086,14 @@
     h += '<div class="row-actions">'
       + (redo.length ? '<button class="btn primary" id="lai-sai">Làm lại ' + redo.length + " câu sai</button>" : "")
       + (!ex && skip.length ? '<button class="btn' + (redo.length ? "" : " primary") + '" id="lam-tiep">Làm tiếp ' + skip.length + " câu chưa làm</button>" : "")
-      + (s.kind === "thi" ? '<button class="btn" id="thi-lai">Thi lại đề mới</button>' : '<button class="btn" id="lai-het">Làm lại cả chương</button>') + "</div></section>";
+      + (s.kind === "thi" ? '<button class="btn" id="thi-lai">Thi lại đề mới</button>' : '<button class="btn" id="lai-het">Làm lại cả ' + unitOf(s.d.ma_mon) + "</button>") + "</div></section>";
     if (review.length) {
       h += '<section class="stack"><h2>Cần xem lại</h2><div class="review">';
       review.forEach(function (it) {
         var q = it.q, sk = it.pick === null;
-        h += '<div class="panel review-item' + (sk && !ex ? " skip" : "") + '"><div class="review-top"><div class="review-q">' + qrich(q.hoi) + "</div>" + heartBtn(s.d.ma_mon, q.id) + "</div>" + qfig(q)
-          + (sk ? '<div class="small ' + (ex ? "ans-bad" : "muted") + '">' + (ex ? "Bỏ trống (tính là sai)" : "Chưa làm") + "</div>" : '<div class="small ans-bad">Bạn chọn: ' + rich(q.dap_an[it.order[it.pick]]) + "</div>")
-          + '<div class="small ans-ok">Đáp án đúng: ' + rich(q.dap_an[0]) + '</div><div class="small">' + rich(q.giai_thich) + "</div></div>";
+        h += '<div class="panel review-item' + (sk && !ex ? " skip" : "") + '"><div class="review-top"><div class="review-q">' + qrich(q.hoi) + "</div>" + heartBtn(s.d.ma_mon, q.id) + "</div>" + qaudio(q) + qfig(q)
+          + (sk ? '<div class="small ' + (ex ? "ans-bad" : "muted") + '">' + (ex ? "Bỏ trống (tính là sai)" : "Chưa làm") + "</div>" : '<div class="small ans-bad">Bạn chọn: ' + fixedKey(q, it.order[it.pick]) + rich(q.dap_an[it.order[it.pick]]) + "</div>")
+          + '<div class="small ans-ok">Đáp án đúng: ' + fixedKey(q, 0) + rich(q.dap_an[0]) + '</div><div class="small">' + bold(q.giai_thich) + "</div>" + loiHTML(q) + "</div>";
       });
       h += "</div></section>";
     }
@@ -1096,7 +1208,7 @@
       h += '<section class="nb-mon" style="--c:' + wire(gi) + '"><div class="nb-head nb-head-mon"><h2>' + esc(g.m.ten) + '</h2><button class="link-btn danger" data-xoa-mon="' + esc(g.m.ma_mon) + '">Xóa môn</button></div>';
       chs.forEach(function (c) {
         h += '<div class="nb-ch"><div class="nb-head"><h3><span class="badge sm">' + esc(chapLabel(c.ch, chapPos(g.d, c.ch))) + "</span>" + esc(chapShort(c.ch)) + "</h3>"
-          + '<button class="link-btn danger" data-xoa-ch="' + esc(g.m.ma_mon) + "|" + esc(c.ch.id) + '">Xóa chương</button></div><div class="nb-list">';
+          + '<button class="link-btn danger" data-xoa-ch="' + esc(g.m.ma_mon) + "|" + esc(c.ch.id) + '">Xóa ' + unitOf(g.m.ma_mon) + '</button></div><div class="nb-list">';
         (isLuu ? c.luu.map(function (q) { return { q: q, n: wrongCount(g.m.ma_mon, q.id) }; }) : c.sai).forEach(function (x) {
           var q = x.q, key = esc(g.m.ma_mon) + "|" + esc(q.id);
           h += '<article class="panel nb-item"><div class="nb-tags">'
@@ -1104,10 +1216,10 @@
             + '<span class="nb-actions">' + heartBtn(g.m.ma_mon, q.id)
             + (!isLuu ? '<button class="icon-btn" data-bo-sai="' + key + '" title="Bỏ khỏi danh sách hay sai" aria-label="Bỏ khỏi danh sách hay sai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>' : "")
             + "</span></div>"
-            + '<div class="nb-q">' + qrich(q.hoi) + "</div>" + qfig(q)
-            + '<div class="nb-ans"><span class="nb-lbl">Đáp án</span><span class="nb-ans-txt">' + rich(q.dap_an[0]) + "</span></div>"
+            + '<div class="nb-q">' + qrich(q.hoi) + "</div>" + qaudio(q) + qfig(q)
+            + '<div class="nb-ans"><span class="nb-lbl">Đáp án</span><span class="nb-ans-txt">' + fixedKey(q, 0) + rich(q.dap_an[0]) + "</span></div>"
             + '<button class="link-btn nb-toggle" aria-expanded="false">Xem giải thích</button>'
-            + '<div class="nb-gt" hidden><span>' + rich(q.giai_thich) + "</span>" + (q.nguon ? '<span class="source">Nguồn: ' + esc(q.nguon) + "</span>" : "") + "</div></article>";
+            + '<div class="nb-gt" hidden><span>' + bold(q.giai_thich) + "</span>" + loiHTML(q) + (q.nguon ? '<span class="source">Nguồn: ' + esc(q.nguon) + "</span>" : "") + "</div></article>";
         });
         h += "</div></div>";
       });
@@ -1147,8 +1259,9 @@
       b.addEventListener("click", function () {
         var p = b.getAttribute("data-xoa-ch").split("|"), ch = findChapter(subjects[p[0]], p[1]), ids = {};
         ch.cau.forEach(function (q) { ids[q.id] = 1; });
-        modal({ title: "Xóa chương khỏi Sổ ôn tập?", body: BOTH + "chương “" + esc(ch.ten) + "”. Không hoàn tác được.</p>", okText: "Xóa chương", wait: 3, danger: true,
-          onOk: function () { wipe(function (ma, id) { return ma === p[0] && ids[id]; }); toast("Đã xóa chương khỏi Sổ ôn tập."); } });
+        var u = unitOf(p[0]);
+        modal({ title: "Xóa " + u + " khỏi Sổ ôn tập?", body: BOTH + u + " “" + esc(ch.ten) + "”. Không hoàn tác được.</p>", okText: "Xóa " + u, wait: 3, danger: true,
+          onOk: function () { wipe(function (ma, id) { return ma === p[0] && ids[id]; }); toast("Đã xóa " + u + " khỏi Sổ ôn tập."); } });
       });
     });
     main.querySelectorAll("[data-xoa-mon]").forEach(function (b) {
@@ -1185,7 +1298,7 @@
         var p = r.tong ? Math.round(r.dung * 100 / r.tong) : 0, lv = p >= 80 ? "ok" : p >= 50 ? "mid" : "bad";
         h += '<div class="item hist"><span class="hist-time">' + pad2(d.getHours()) + ":" + pad2(d.getMinutes()) + "</span>"
           + '<span class="item-body"><span class="item-name">' + esc(r.mon) + '</span><span class="item-meta">' + esc(r.ten) + "</span>"
-          + '<span class="item-meta"><span class="mode-pill m-' + esc(r.che_do) + '">' + esc(MODE_NAME[r.che_do] || r.che_do) + "</span>" + (r.giay ? " · " + duration(r.giay) : "") + "</span></span>"
+          + '<span class="item-meta"><span class="mode-pill m-' + esc(r.che_do) + '">' + esc(r.che_do === "chuong" && unitOf(r.ma) === "bài" ? "Theo bài" : MODE_NAME[r.che_do] || r.che_do) + "</span>" + (r.giay ? " · " + duration(r.giay) : "") + "</span></span>"
           + '<span class="hist-score"><b>' + r.dung + "/" + r.tong + '</b><span class="pct ' + lv + '">' + p + "%</span></span></div>";
       });
       if (day) h += "</div></section>";

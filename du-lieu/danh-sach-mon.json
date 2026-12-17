@@ -480,6 +480,18 @@
           "loai": "Tóm tắt",
           "chuong": "c7",
           "file": "tai-lieu/sinh-hoa-co-so/tt-bai-tap-on-chuong-01-04.pdf"
+        },
+        {
+          "ten": "Bài tập - Quang phosphoryl hóa",
+          "loai": "Tóm tắt",
+          "chuong": "c9",
+          "file": "tai-lieu/sinh-hoa-co-so/tt-bai-tap-quang-phosphoryl-hoa.pdf"
+        },
+        {
+          "ten": "Mindmap - Quang phosphoryl hóa",
+          "loai": "Mindmap",
+          "chuong": "c9",
+          "file": "tai-lieu/sinh-hoa-co-so/mm-bai-tap-quang-phosphoryl-hoa.pdf"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
  "mon": "TOEIC - Nghe",
  "ma_mon": "toeic-nghe",
- "phien_ban": 1,
+ "phien_ban": 2,
  "chuong": [
   {
    "id": "c1",
@@ -270,6 +270,270 @@
      ],
      "an_lua_chon": true,
      "giai_thich": "Đầu bếp đang thái rau củ trên thớt. Anh vẫn đội mũ đầu bếp (không phải đang tháo ra), không rửa bát và không khuấy nồi.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-08",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-08.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-08.mp3",
+      "loi": [
+       "(A) He's sitting in the front row.",
+       "(B) He's pointing at a screen.",
+       "(C) He's writing on a whiteboard.",
+       "(D) He's turning off a projector."
+      ]
+     },
+     "dap_an": [
+      "He's pointing at a screen.",
+      "He's sitting in the front row.",
+      "He's writing on a whiteboard.",
+      "He's turning off a projector."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2,
+      3
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người đàn ông đứng chỉ tay vào biểu đồ trên màn chiếu. Có bảng trắng phía sau nhưng anh không viết lên đó; anh cũng không ngồi ở hàng ghế đầu hay tắt máy chiếu.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-09",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-09.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-09.mp3",
+      "loi": [
+       "(A) She's sitting on a sofa.",
+       "(B) She's folding up a ladder.",
+       "(C) She's painting a wall.",
+       "(D) She's hanging a picture on a wall."
+      ]
+     },
+     "dap_an": [
+      "She's hanging a picture on a wall.",
+      "She's painting a wall.",
+      "She's sitting on a sofa.",
+      "She's folding up a ladder."
+     ],
+     "thu_tu": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người phụ nữ đứng trên thang, đang treo khung tranh lên tường. Ghế sofa và cái thang có trong ảnh nhưng cô không ngồi trên sofa hay gấp thang lại.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-10",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-10.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-10.mp3",
+      "loi": [
+       "(A) A man is climbing onto a roof.",
+       "(B) A man is washing a window.",
+       "(C) A man is using a paint roller.",
+       "(D) A ladder is being carried across a yard."
+      ]
+     },
+     "dap_an": [
+      "A man is using a paint roller.",
+      "A man is climbing onto a roof.",
+      "A man is washing a window.",
+      "A ladder is being carried across a yard."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người thợ đang dùng con lăn sơn tường ngoài của ngôi nhà. Mái nhà, cửa sổ và thang đều có trong ảnh nhưng không ai leo lên mái, lau cửa sổ hay khiêng thang.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-11",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-11.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-11.mp3",
+      "loi": [
+       "(A) Two people are exchanging business cards.",
+       "(B) Two people are shaking hands.",
+       "(C) A man is putting on a jacket.",
+       "(D) Some people are opening a door."
+      ]
+     },
+     "dap_an": [
+      "Two people are shaking hands.",
+      "Two people are exchanging business cards.",
+      "A man is putting on a jacket.",
+      "Some people are opening a door."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2,
+      3
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Ảnh chụp cận hai bàn tay đang bắt nhau. Không có danh thiếp; hai người đã mặc sẵn áo vest (wearing), không phải đang mặc vào (putting on).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-12",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-12.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-12.mp3",
+      "loi": [
+       "(A) They're looking at some papers.",
+       "(B) They're standing by a window.",
+       "(C) A woman is pouring some coffee.",
+       "(D) Some papers are being thrown away."
+      ]
+     },
+     "dap_an": [
+      "They're looking at some papers.",
+      "They're standing by a window.",
+      "A woman is pouring some coffee.",
+      "Some papers are being thrown away."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Năm người ngồi quanh bàn họp, cùng xem tài liệu giấy. Họ ngồi chứ không đứng cạnh cửa sổ, không ai rót cà phê hay vứt giấy.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-13",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-13.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-13.mp3",
+      "loi": [
+       "(A) Some people are attending a meeting.",
+       "(B) Chairs have been placed around a table.",
+       "(C) The table is covered with documents.",
+       "(D) A screen is being installed."
+      ]
+     },
+     "dap_an": [
+      "Chairs have been placed around a table.",
+      "A screen is being installed.",
+      "Some people are attending a meeting.",
+      "The table is covered with documents."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Phòng họp trống, ghế đã được xếp quanh bàn (has been placed: trạng thái, không cần người). “Is being installed” sai vì không có ai đang lắp màn chiếu; trên bàn cũng không có tài liệu.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-14",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-14.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-14.mp3",
+      "loi": [
+       "(A) A boat is being tied to a dock.",
+       "(B) Some people are riding along a canal.",
+       "(C) Bicycles are parked along a railing.",
+       "(D) Trees are being planted by a path."
+      ]
+     },
+     "dap_an": [
+      "Bicycles are parked along a railing.",
+      "Some people are riding along a canal.",
+      "A boat is being tied to a dock.",
+      "Trees are being planted by a path."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0,
+      3
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Một hàng xe đạp đỗ dọc lan can bên bờ kênh. Ảnh không có người nên mọi câu “is being + V3” (đang được buộc, đang được trồng) đều sai, và cũng không ai đạp xe.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-15",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-15.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-15.mp3",
+      "loi": [
+       "(A) Waves are crashing over a pier.",
+       "(B) Some people are swimming near a pier.",
+       "(C) A sailboat is being painted.",
+       "(D) Boats are docked in a harbor."
+      ]
+     },
+     "dap_an": [
+      "Boats are docked in a harbor.",
+      "A sailboat is being painted.",
+      "Some people are swimming near a pier.",
+      "Waves are crashing over a pier."
+     ],
+     "thu_tu": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Nhiều thuyền buồm neo đậu ở bến cảng, mặt nước lặng. Không có người bơi hay đang sơn thuyền, và không có sóng lớn.",
      "kho": false,
      "nguon": "TOEIC Listening Part 1, mô tả tranh"
     }

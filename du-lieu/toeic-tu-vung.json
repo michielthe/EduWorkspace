@@ -1,7 +1,7 @@
 {
  "mon": "TOEIC - Từ vựng",
  "ma_mon": "toeic-tu-vung",
- "phien_ban": 1,
+ "phien_ban": 2,
  "chuong": [
   {
    "id": "c1",
@@ -437,6 +437,311 @@
      ],
      "giai_thich": "Postpone (cũng như put off, delay) theo sau là V-ing: postpone hiring. Dạng to hire, hire, hired đều sai sau postpone.",
      "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-21",
+     "loai": "dien",
+     "hoi": "All expense reports must be ------- by the last day of the month. (Gợi ý: nộp; bắt đầu bằng s, 9 chữ cái)",
+     "dap_an": [
+      "submitted"
+     ],
+     "giai_thich": "Sau must be cần quá khứ phân từ (câu bị động): submitted. Nhân đôi chữ t khi thêm -ed vì trọng âm rơi vào âm cuối sub'mit.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-22",
+     "loai": "dien",
+     "hoi": "Organizing the annual conference is a difficult ------- that requires careful planning. (Gợi ý: nhiệm vụ, phần việc; bắt đầu bằng t, 4 chữ cái)",
+     "dap_an": [
+      "task"
+     ],
+     "giai_thich": "Task là một phần việc, nhiệm vụ cụ thể; a difficult task là một việc khó.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-23",
+     "loai": "dien",
+     "hoi": "According to the -------, the shuttle bus leaves the hotel at 7:45 a.m. (Gợi ý: lịch trình; bắt đầu bằng s, 8 chữ cái)",
+     "dap_an": [
+      "schedule"
+     ],
+     "giai_thich": "Schedule là lịch trình, thời gian biểu; according to the schedule là theo lịch.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-24",
+     "loai": "dien",
+     "hoi": "The client meeting has been ------- (schedule) for 10 a.m. next Monday.",
+     "dap_an": [
+      "scheduled"
+     ],
+     "giai_thich": "Câu bị động has been + quá khứ phân từ: scheduled. Be scheduled for + thời điểm là được xếp lịch vào lúc đó.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-25",
+     "loai": "dien",
+     "hoi": "Mr. Brown asked his ------- for permission to leave work early. (Gợi ý: cấp trên trực tiếp; bắt đầu bằng s, 10 chữ cái)",
+     "dap_an": [
+      "supervisor"
+     ],
+     "giai_thich": "Supervisor là cấp trên trực tiếp, người có quyền cho nhân viên về sớm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-26",
+     "loai": "dien",
+     "hoi": "A ------- was sent to all staff to announce the new holiday schedule. (Gợi ý: thông báo nội bộ; bắt đầu bằng m, 4 chữ cái)",
+     "dap_an": [
+      "memo",
+      "memorandum"
+     ],
+     "giai_thich": "Memo (viết tắt của memorandum) là thông báo nội bộ gửi nhân viên trong công ty.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-27",
+     "loai": "dien",
+     "hoi": "We are running out of printer paper and other office -------. (Gợi ý: đồ dùng, vật tư; bắt đầu bằng s, 8 chữ cái)",
+     "dap_an": [
+      "supplies"
+     ],
+     "giai_thich": "Office supplies là đồ dùng văn phòng như giấy, bút, mực in; luôn dùng dạng số nhiều supplies.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-28",
+     "loai": "dien",
+     "hoi": "With three new projects this month, my ------- has almost doubled. (Gợi ý: khối lượng công việc; bắt đầu bằng w, 8 chữ cái)",
+     "dap_an": [
+      "workload"
+     ],
+     "giai_thich": "Workload là khối lượng công việc, viết liền một từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-29",
+     "loai": "dien",
+     "hoi": "Employees who work more than 40 hours a week are paid extra for -------. (Gợi ý: giờ làm thêm; bắt đầu bằng o, 8 chữ cái)",
+     "dap_an": [
+      "overtime"
+     ],
+     "giai_thich": "Overtime là giờ làm thêm; be paid for overtime là được trả tiền làm thêm giờ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-30",
+     "loai": "dien",
+     "hoi": "This is just a friendly ------- (remind) that the report is due tomorrow.",
+     "dap_an": [
+      "reminder"
+     ],
+     "giai_thich": "Sau a friendly cần danh từ: reminder (lời nhắc). \"A friendly reminder\" là câu mở đầu rất hay gặp trong e-mail và thông báo.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-31",
+     "loai": "dien",
+     "hoi": "Mr. Lee is in ------- of training all new employees this year. (Gợi ý: phụ trách (in ... of); bắt đầu bằng c, 6 chữ cái)",
+     "dap_an": [
+      "charge"
+     ],
+     "giai_thich": "In charge of là phụ trách; chỉ cần điền danh từ charge.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-32",
+     "loai": "dien",
+     "hoi": "Ms. Tran is known for her ------- (punctual); she has never been late for a meeting.",
+     "dap_an": [
+      "punctuality"
+     ],
+     "giai_thich": "Sau tính từ sở hữu her cần danh từ: punctuality (sự đúng giờ). Đuôi -ity biến tính từ punctual thành danh từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-33",
+     "loai": "dien",
+     "hoi": "The budget request is still waiting for the director's ------- (approve).",
+     "dap_an": [
+      "approval"
+     ],
+     "giai_thich": "Sau sở hữu cách director's cần danh từ: approval (sự phê duyệt). Approve là động từ, approval là danh từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-34",
+     "loai": "dien",
+     "hoi": "Please ------- these signed contracts in the gray cabinet next to my desk. (Gợi ý: lưu, xếp (hồ sơ); bắt đầu bằng f, 4 chữ cái)",
+     "dap_an": [
+      "file"
+     ],
+     "giai_thich": "File (động từ) là xếp tài liệu vào đúng chỗ để lưu trữ: file the contracts in the cabinet.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-35",
+     "loai": "dien",
+     "hoi": "The ------- (assign) of tasks was explained clearly at the start of the project.",
+     "dap_an": [
+      "assignment"
+     ],
+     "giai_thich": "Sau The và trước of cần danh từ: assignment (sự phân công, phần việc được giao). Đuôi -ment biến động từ assign thành danh từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"postpone\"?",
+     "dap_an": [
+      "put off",
+      "put on",
+      "take off",
+      "set up"
+     ],
+     "giai_thich": "Postpone và put off đều là hoãn lại (postpone the meeting = put off the meeting). Put on là mặc vào hoặc bật lên, take off là cất cánh hoặc cởi ra, set up là thiết lập.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-37",
+     "hoi": "Trong câu \"Ms. Ito will oversee the new interns this summer.\", từ \"oversee\" gần nghĩa nhất với từ nào?",
+     "dap_an": [
+      "supervise",
+      "overlook",
+      "oversleep",
+      "overhear"
+     ],
+     "giai_thich": "Oversee là giám sát, hướng dẫn, gần nghĩa với supervise. Overlook là bỏ sót, không để ý (dễ nhầm vì cùng có over- và nghĩa liên quan đến \"nhìn\"); oversleep là ngủ quên; overhear là nghe lỏm.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-38",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "approved",
+      "approached",
+      "applied",
+      "appeared"
+     ],
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All staff",
+       "From: Office Manager",
+       "Subject: Office supplies",
+       "Starting next Monday, all requests for office supplies must be ------- by your supervisor before they are sent to the purchasing department."
+      ]
+     },
+     "giai_thich": "Yêu cầu phải được cấp trên phê duyệt (approved) trước khi gửi phòng mua hàng. Approached là tiếp cận, applied là nộp đơn hoặc áp dụng, appeared là xuất hiện; không từ nào hợp với \"by your supervisor\" theo nghĩa duyệt.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-39",
+     "hoi": "Từ nào trái nghĩa với \"punctual\"?",
+     "dap_an": [
+      "late",
+      "on time",
+      "prompt",
+      "timely"
+     ],
+     "giai_thich": "Punctual là đúng giờ, trái nghĩa là late (trễ). On time, prompt và timely đều mang nghĩa đúng giờ, kịp thời, tức là đồng nghĩa với punctual.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-40",
+     "hoi": "Cụm nào có nghĩa \"kịp hạn chót\"?",
+     "dap_an": [
+      "meet the deadline",
+      "miss the deadline",
+      "set the deadline",
+      "extend the deadline"
+     ],
+     "giai_thich": "Meet the deadline là hoàn thành kịp hạn. Miss the deadline là trễ hạn, set the deadline là đặt hạn chót, extend the deadline là gia hạn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-41",
+     "hoi": "Mr. Diaz is out of the office today. Please contact his -------, Ms. Lin, who is handling his tasks while he is away.",
+     "dap_an": [
+      "colleague",
+      "college",
+      "collage",
+      "collision"
+     ],
+     "giai_thich": "Colleague là đồng nghiệp, người làm thay việc khi Mr. Diaz vắng mặt. College là trường cao đẳng, đại học; collage là tranh cắt dán; collision là sự va chạm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-42",
+     "hoi": "Please be ------- because the bus to the conference center leaves at exactly 8 a.m.",
+     "dap_an": [
+      "punctual",
+      "punctually",
+      "punctuality",
+      "punctuation"
+     ],
+     "giai_thich": "Sau be cần tính từ: punctual (đúng giờ). Punctually là trạng từ, punctuality là danh từ (sự đúng giờ), punctuation là dấu câu.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-43",
+     "hoi": "\"Ms. Ahmed's request for a two-week extension was approved.\" Từ \"extension\" trong câu này có nghĩa là gì?",
+     "dap_an": [
+      "sự gia hạn thêm thời gian",
+      "số máy lẻ",
+      "phần nhà xây thêm",
+      "dây điện nối dài"
+     ],
+     "giai_thich": "\"A two-week extension\" là được gia hạn thêm hai tuần. Extension cũng có nghĩa số máy lẻ, phần nhà xây nối thêm hay dây nối dài, nhưng \"two-week\" và \"request ... was approved\" cho thấy nghĩa gia hạn.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-44",
+     "hoi": "Each team member was ------- a different section of the report to write.",
+     "dap_an": [
+      "assigned",
+      "signed",
+      "resigned",
+      "designed"
+     ],
+     "giai_thich": "Be assigned sth là được giao việc gì (bị động của assign sb sth). Signed là ký, resigned là từ chức, designed là thiết kế; không từ nào hợp cấu trúc \"be ... a section to write\".",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
+    },
+    {
+     "id": "c1-45",
+     "hoi": "Ms. Kim's daily ------- include answering the phone, greeting visitors, and sorting the mail.",
+     "dap_an": [
+      "tasks",
+      "tusks",
+      "taxes",
+      "tests"
+     ],
+     "giai_thich": "Tasks là các phần việc hằng ngày như nghe điện thoại, đón khách, phân loại thư. Tusks là ngà voi, taxes là thuế, tests là bài kiểm tra.",
+     "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 1 Văn phòng và công việc hằng ngày"
     }
    ]
@@ -874,6 +1179,319 @@
       "lifetime"
      ],
      "giai_thich": "Part-time là bán thời gian, đối lập với full-time. Overtime là làm thêm giờ, long-term là dài hạn, lifetime là suốt đời; không từ nào nói về việc làm ít giờ hơn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-21",
+     "loai": "dien",
+     "hoi": "Please attach your ------- and a cover letter to the online application form. (Gợi ý: sơ yếu lý lịch; bắt đầu bằng r, 6 chữ cái)",
+     "dap_an": [
+      "résumé",
+      "resume",
+      "resumé"
+     ],
+     "giai_thich": "Résumé (tiếng Anh Mỹ) là sơ yếu lý lịch, tương đương CV; khi gõ có thể bỏ dấu thành resume.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-22",
+     "loai": "dien",
+     "hoi": "The company plans to ------- thirty new engineers next year. (Gợi ý: tuyển dụng; bắt đầu bằng r, 7 chữ cái)",
+     "dap_an": [
+      "recruit"
+     ],
+     "giai_thich": "Recruit là tuyển dụng (thường là tuyển nhiều người, có chiến dịch tuyển).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-23",
+     "loai": "dien",
+     "hoi": "We ------- (hire) two new accountants last month.",
+     "dap_an": [
+      "hired"
+     ],
+     "giai_thich": "Có last month nên dùng quá khứ đơn: hired. Hire kết thúc bằng e nên chỉ thêm -d.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-24",
+     "loai": "dien",
+     "hoi": "More than 300 people sent in ------- (apply) for the job.",
+     "dap_an": [
+      "applications"
+     ],
+     "giai_thich": "Sent in + danh từ chỉ vật được gửi: applications (đơn xin việc), số nhiều vì có 300 người. Applicant là người nộp đơn, không phải thứ được gửi đi.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-25",
+     "loai": "dien",
+     "hoi": "Three ------- were invited to a second interview. (Gợi ý: ứng viên; bắt đầu bằng c, 10 chữ cái)",
+     "dap_an": [
+      "candidates"
+     ],
+     "giai_thich": "Candidates là các ứng viên; số nhiều vì có Three.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-26",
+     "loai": "dien",
+     "hoi": "A university degree in finance is the main ------- for this job. (Gợi ý: yêu cầu, điều kiện bắt buộc; bắt đầu bằng r, 11 chữ cái)",
+     "dap_an": [
+      "requirement"
+     ],
+     "giai_thich": "Requirement là yêu cầu bắt buộc. Danh từ của động từ require.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-27",
+     "loai": "dien",
+     "hoi": "Ms. Diaz has ten years of ------- (experienced) in hotel management.",
+     "dap_an": [
+      "experience"
+     ],
+     "giai_thich": "Sau ten years of cần danh từ: experience (kinh nghiệm). Từ cho trong ngoặc là tính từ experienced (có kinh nghiệm), phải đổi về danh từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-28",
+     "loai": "dien",
+     "hoi": "There is currently a ------- for a sales manager at our Hanoi office. (Gợi ý: vị trí còn trống; bắt đầu bằng v, 7 chữ cái)",
+     "dap_an": [
+      "vacancy"
+     ],
+     "giai_thich": "Vacancy là vị trí còn trống đang cần tuyển; a vacancy for + chức danh.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-29",
+     "loai": "dien",
+     "hoi": "All new employees are on ------- for the first three months. (Gợi ý: thời gian thử việc; bắt đầu bằng p, 9 chữ cái)",
+     "dap_an": [
+      "probation"
+     ],
+     "giai_thich": "On probation là đang trong thời gian thử việc.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-30",
+     "loai": "dien",
+     "hoi": "Only full-time workers are ------- (eligibility) for the annual bonus.",
+     "dap_an": [
+      "eligible"
+     ],
+     "giai_thich": "Sau are cần tính từ: be eligible for (đủ điều kiện hưởng). Eligibility là danh từ (sự đủ điều kiện), phải đổi về tính từ eligible.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-31",
+     "loai": "dien",
+     "hoi": "The ------- package includes health insurance and 15 days of paid leave. (Gợi ý: phúc lợi; bắt đầu bằng b, 8 chữ cái)",
+     "dap_an": [
+      "benefits"
+     ],
+     "giai_thich": "Benefits package là gói phúc lợi; benefits ở dạng số nhiều.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-32",
+     "loai": "dien",
+     "hoi": "Ms. Kwan was offered the ------- of marketing director. (Gợi ý: vị trí công việc; bắt đầu bằng p, 8 chữ cái)",
+     "dap_an": [
+      "position"
+     ],
+     "giai_thich": "The position of + chức danh là vị trí, chức vụ đó.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-33",
+     "loai": "dien",
+     "hoi": "Mr. Ali decided to accept the job ------- from a bank in Singapore. (Gợi ý: lời mời (làm việc); bắt đầu bằng o, 5 chữ cái)",
+     "dap_an": [
+      "offer"
+     ],
+     "giai_thich": "Accept a job offer là nhận lời mời làm việc.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-34",
+     "loai": "dien",
+     "hoi": "Candidates with a strong ------- in engineering are encouraged to apply. (Gợi ý: nền tảng (học vấn, kinh nghiệm); bắt đầu bằng b, 10 chữ cái)",
+     "dap_an": [
+      "background"
+     ],
+     "giai_thich": "A strong background in + lĩnh vực là nền tảng vững về lĩnh vực đó.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-35",
+     "loai": "dien",
+     "hoi": "Ms. Tran is highly ------- (qualify) for the position, with a master's degree and eight years of experience.",
+     "dap_an": [
+      "qualified"
+     ],
+     "giai_thich": "Sau is highly cần tính từ: qualified (đủ năng lực, đạt chuẩn). Be qualified for + vị trí.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-36",
+     "hoi": "Cụm nào có nghĩa \"ứng tuyển một vị trí\"?",
+     "dap_an": [
+      "apply for a position",
+      "fill a position",
+      "hold a position",
+      "leave a position"
+     ],
+     "giai_thich": "Apply for a position là ứng tuyển. Fill a position là tuyển được người cho vị trí (việc của công ty), hold a position là đang giữ chức vụ, leave a position là rời vị trí.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-37",
+     "hoi": "Từ nào gần nghĩa nhất với \"hire\"?",
+     "dap_an": [
+      "employ",
+      "fire",
+      "resign",
+      "retire"
+     ],
+     "giai_thich": "Hire và employ đều là thuê, tuyển người làm. Fire là sa thải (trái nghĩa), resign là từ chức, retire là nghỉ hưu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-38",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong mẩu tuyển dụng.",
+     "dap_an": [
+      "Interested",
+      "Interesting",
+      "Interest",
+      "Interestingly"
+     ],
+     "doan": {
+      "tieu_de": "Job Advertisement",
+      "dong": [
+       "Ridgeway Hotel is seeking an experienced front desk manager.",
+       "Requirements: at least three years of hotel experience and fluency in English.",
+       "------- candidates should send a résumé to the HR Department by May 15."
+      ]
+     },
+     "giai_thich": "Interested candidates là các ứng viên quan tâm; tính từ đuôi -ed tả cảm xúc của người. Interesting là thú vị (tả vật gây ra cảm xúc), interest là danh từ hoặc động từ, interestingly là trạng từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-39",
+     "hoi": "According to the advertisement, what is a requirement for the position?",
+     "dap_an": [
+      "Fluency in English",
+      "A master's degree",
+      "Experience as a restaurant manager",
+      "Living near the hotel"
+     ],
+     "doan": {
+      "tieu_de": "Job Advertisement",
+      "dong": [
+       "Ridgeway Hotel is seeking an experienced front desk manager.",
+       "Requirements: at least three years of hotel experience and fluency in English.",
+       "------- candidates should send a résumé to the HR Department by May 15."
+      ]
+     },
+     "giai_thich": "Mẩu tuyển dụng ghi rõ \"fluency in English\" (thông thạo tiếng Anh) trong phần Requirements. Bằng thạc sĩ, kinh nghiệm quản lý nhà hàng và việc sống gần khách sạn đều không được nhắc đến.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-40",
+     "hoi": "The company wants to ------- the vacancy as soon as possible because the department is short of staff.",
+     "dap_an": [
+      "fill",
+      "feel",
+      "fail",
+      "full"
+     ],
+     "giai_thich": "Fill a vacancy là tuyển được người vào vị trí trống. Feel là cảm thấy, fail là thất bại, full là tính từ (đầy).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-41",
+     "hoi": "All applicants must have at least three years of ------- experience.",
+     "dap_an": [
+      "relevant",
+      "relative",
+      "reliant",
+      "relevance"
+     ],
+     "giai_thich": "Relevant experience là kinh nghiệm liên quan đến công việc. Relative là tương đối hoặc họ hàng, reliant (on) là phụ thuộc vào, relevance là danh từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-42",
+     "hoi": "Từ nào gần nghĩa nhất với \"candidate\"?",
+     "dap_an": [
+      "applicant",
+      "employer",
+      "interviewer",
+      "recruiter"
+     ],
+     "giai_thich": "Candidate và applicant đều chỉ người ứng tuyển. Employer là người tuyển dụng, interviewer là người phỏng vấn, recruiter là nhân viên tuyển dụng; đều thuộc phía công ty.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-43",
+     "hoi": "Ms. Lopez's ------- includes a degree in accounting and five years at an international bank.",
+     "dap_an": [
+      "background",
+      "backyard",
+      "backpack",
+      "backbone"
+     ],
+     "giai_thich": "Background là nền tảng học vấn và kinh nghiệm. Backyard là sân sau, backpack là ba lô, backbone là xương sống hoặc trụ cột.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-44",
+     "hoi": "The starting salary for the position is ------- on experience and qualifications.",
+     "dap_an": [
+      "dependent",
+      "depend",
+      "dependable",
+      "dependence"
+     ],
+     "giai_thich": "Be dependent on là tùy thuộc vào; sau is cần tính từ. Depend là động từ (salary depends on...), dependable là đáng tin cậy, dependence là danh từ (sự phụ thuộc).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
+    },
+    {
+     "id": "c2-45",
+     "hoi": "We regret to inform you that the position has already been -------.",
+     "dap_an": [
+      "filled",
+      "fired",
+      "failed",
+      "felled"
+     ],
+     "giai_thich": "The position has been filled là vị trí đã có người nhận. Fired là bị sa thải, failed là thất bại, felled là bị đốn hạ (cây).",
      "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 2 Tuyển dụng"
     }
@@ -1314,6 +1932,316 @@
      "giai_thich": "Annual leave là nghỉ phép năm; trước danh từ leave cần tính từ annual. Annually là trạng từ, annuity là niên kim, anniversary là ngày kỷ niệm.",
      "kho": true,
      "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-21",
+     "loai": "dien",
+     "hoi": "Ms. Nguyen was ------- (promote) to regional manager last year.",
+     "dap_an": [
+      "promoted"
+     ],
+     "giai_thich": "Câu bị động was + quá khứ phân từ: promoted. Be promoted to + chức vụ là được thăng chức.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-22",
+     "loai": "dien",
+     "hoi": "Her ------- (promote) to senior manager was announced at the meeting.",
+     "dap_an": [
+      "promotion"
+     ],
+     "giai_thich": "Sau tính từ sở hữu Her cần danh từ: promotion (sự thăng chức). Đuôi -tion biến động từ promote thành danh từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-23",
+     "loai": "dien",
+     "hoi": "All new staff must attend a one-day ------- during their first week. (Gợi ý: buổi định hướng cho nhân viên mới; bắt đầu bằng o, 11 chữ cái)",
+     "dap_an": [
+      "orientation"
+     ],
+     "giai_thich": "Orientation là buổi định hướng, giới thiệu công ty cho nhân viên mới.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-24",
+     "loai": "dien",
+     "hoi": "Supervisors ------- their team members' performance twice a year. (Gợi ý: đánh giá; bắt đầu bằng e, 8 chữ cái)",
+     "dap_an": [
+      "evaluate"
+     ],
+     "giai_thich": "Evaluate performance là đánh giá kết quả làm việc; chủ ngữ số nhiều Supervisors nên động từ không thêm s.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-25",
+     "loai": "dien",
+     "hoi": "The annual performance ------- (evaluate) will take place in December.",
+     "dap_an": [
+      "evaluation"
+     ],
+     "giai_thich": "Sau annual performance cần danh từ làm chủ ngữ: evaluation (buổi, đợt đánh giá). Bỏ e cuối rồi thêm -ion.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-26",
+     "loai": "dien",
+     "hoi": "Mr. Cho asked his manager for a ------- because he had taken on more responsibilities. (Gợi ý: sự tăng lương; bắt đầu bằng r, 5 chữ cái)",
+     "dap_an": [
+      "raise",
+      "rise"
+     ],
+     "giai_thich": "Ask for a raise là xin tăng lương (tiếng Anh Mỹ); tiếng Anh Anh nói a pay rise.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-27",
+     "loai": "dien",
+     "hoi": "After 35 years with the company, Mr. Hall will ------- next month. (Gợi ý: nghỉ hưu; bắt đầu bằng r, 6 chữ cái)",
+     "dap_an": [
+      "retire"
+     ],
+     "giai_thich": "Retire là nghỉ hưu; sau will dùng động từ nguyên mẫu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-28",
+     "loai": "dien",
+     "hoi": "The finance director ------- (resign) last week to start her own business.",
+     "dap_an": [
+      "resigned"
+     ],
+     "giai_thich": "Có last week nên dùng quá khứ đơn: resigned (đã xin nghỉ việc).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-29",
+     "loai": "dien",
+     "hoi": "Ms. Ota is on maternity ------- until April. (Gợi ý: kỳ nghỉ phép; bắt đầu bằng l, 5 chữ cái)",
+     "dap_an": [
+      "leave"
+     ],
+     "giai_thich": "On maternity leave là đang nghỉ thai sản; leave ở đây là danh từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-30",
+     "loai": "dien",
+     "hoi": "Each new employee is paired with a ------- who gives advice during the first year. (Gợi ý: người hướng dẫn, cố vấn; bắt đầu bằng m, 6 chữ cái)",
+     "dap_an": [
+      "mentor"
+     ],
+     "giai_thich": "Mentor là người có kinh nghiệm, hướng dẫn và cho lời khuyên cho nhân viên mới.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-31",
+     "loai": "dien",
+     "hoi": "------- (attend) at the safety training is required for all workers.",
+     "dap_an": [
+      "attendance"
+     ],
+     "giai_thich": "Chủ ngữ đứng đầu câu cần danh từ: attendance (sự có mặt). Attendance at + sự kiện.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-32",
+     "loai": "dien",
+     "hoi": "Safety training is ------- for all factory workers. (Gợi ý: bắt buộc; bắt đầu bằng m, 9 chữ cái)",
+     "dap_an": [
+      "mandatory"
+     ],
+     "giai_thich": "Mandatory là bắt buộc, đồng nghĩa với compulsory.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-33",
+     "loai": "dien",
+     "hoi": "Our ------- (employ) receive 20 days of paid leave per year.",
+     "dap_an": [
+      "employees"
+     ],
+     "giai_thich": "Người được hưởng ngày phép là nhân viên: employees (số nhiều vì động từ receive không thêm s). Employers là người thuê lao động, không phải người nhận ngày phép.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-34",
+     "loai": "dien",
+     "hoi": "The award recognizes our most ------- (dedicate) staff members.",
+     "dap_an": [
+      "dedicated"
+     ],
+     "giai_thich": "Trước danh từ staff members cần tính từ: dedicated (tận tụy).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-35",
+     "loai": "dien",
+     "hoi": "Mr. Lim asked to be ------- (transfer) to the Tokyo branch.",
+     "dap_an": [
+      "transferred"
+     ],
+     "giai_thich": "Be transferred to là được thuyên chuyển; nhân đôi r khi thêm -ed vì trọng âm ở âm cuối trans'fer.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"evaluate\"?",
+     "dap_an": [
+      "assess",
+      "evacuate",
+      "elevate",
+      "avoid"
+     ],
+     "giai_thich": "Evaluate và assess đều là đánh giá. Evacuate là sơ tán, elevate là nâng lên, avoid là tránh.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-37",
+     "hoi": "Từ nào trái nghĩa với \"mandatory\"?",
+     "dap_an": [
+      "optional",
+      "compulsory",
+      "required",
+      "obligatory"
+     ],
+     "giai_thich": "Mandatory là bắt buộc, trái nghĩa là optional (tùy chọn). Compulsory, required và obligatory đều là bắt buộc, tức là đồng nghĩa.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-38",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "workshop",
+      "workforce",
+      "workload",
+      "worksheet"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "All employees are invited to a free ------- on time management on Friday, June 5, from 2 to 4 p.m. in Room 301.",
+       "Space is limited to 25 people, so please sign up with the HR Department by June 1."
+      ]
+     },
+     "giai_thich": "Workshop là buổi hội thảo thực hành, có giờ, phòng và giới hạn người tham dự. Workforce là lực lượng lao động, workload là khối lượng công việc, worksheet là tờ bài tập.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-39",
+     "hoi": "According to the notice, what should employees do if they want to attend?",
+     "dap_an": [
+      "Sign up with the HR Department",
+      "Call Room 301",
+      "Pay a small fee",
+      "Bring a laptop"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "All employees are invited to a free ------- on time management on Friday, June 5, from 2 to 4 p.m. in Room 301.",
+       "Space is limited to 25 people, so please sign up with the HR Department by June 1."
+      ]
+     },
+     "giai_thich": "Thông báo ghi \"please sign up with the HR Department by June 1\". Room 301 là nơi tổ chức, buổi học miễn phí (free), và không nhắc đến máy tính xách tay.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-40",
+     "hoi": "Mr. Brown has decided to ------- early so that he can spend more time with his family.",
+     "dap_an": [
+      "retire",
+      "retreat",
+      "retrieve",
+      "retail"
+     ],
+     "giai_thich": "Retire early là nghỉ hưu sớm. Retreat là rút lui, retrieve là lấy lại, retail là bán lẻ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-41",
+     "hoi": "Trong câu \"The company pays compensation to workers who are injured on the job.\", từ \"compensation\" có nghĩa là gì?",
+     "dap_an": [
+      "tiền bồi thường",
+      "lương tháng",
+      "thưởng cuối năm",
+      "bảo hiểm y tế"
+     ],
+     "giai_thich": "Ngữ cảnh \"workers who are injured on the job\" (người bị thương khi làm việc) cho thấy compensation ở đây là tiền bồi thường. Compensation còn có nghĩa đãi ngộ (lương, thưởng) nhưng không hợp câu này.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-42",
+     "hoi": "The company's training program helps employees develop new -------.",
+     "dap_an": [
+      "skills",
+      "skulls",
+      "skirts",
+      "skies"
+     ],
+     "giai_thich": "Develop new skills là phát triển kỹ năng mới. Skulls là hộp sọ, skirts là váy, skies là bầu trời.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-43",
+     "hoi": "Employees who are absent because of illness may take up to ten days of ------- leave per year.",
+     "dap_an": [
+      "sick",
+      "sickly",
+      "sickness",
+      "sicken"
+     ],
+     "giai_thich": "Sick leave là nghỉ ốm, cụm cố định. Sickly là ốm yếu, sickness là danh từ (bệnh tật), sicken là làm cho phát ốm.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-44",
+     "hoi": "Từ nào gần nghĩa nhất với \"resign\"?",
+     "dap_an": [
+      "quit",
+      "resume",
+      "remain",
+      "reside"
+     ],
+     "giai_thich": "Resign và quit đều là xin nghỉ việc, rời bỏ công việc. Resume là tiếp tục, remain là ở lại, reside là cư trú.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
+    },
+    {
+     "id": "c3-45",
+     "hoi": "Under the new law, ------- must provide all workers with a written contract.",
+     "dap_an": [
+      "employers",
+      "employees",
+      "employment",
+      "employs"
+     ],
+     "giai_thich": "Employers (người sử dụng lao động) là bên phải đưa hợp đồng cho người lao động. Employees là người lao động, bên nhận hợp đồng; employment là việc làm; employs là động từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 3 Nhân sự và đào tạo"
     }
    ]
   },
@@ -1751,6 +2679,324 @@
      ],
      "giai_thich": "Discuss là ngoại động từ, theo sau trực tiếp là tân ngữ: discuss the advantages. Discuss about là lỗi thường gặp; talk và speak cần about mới đi được với nội dung.",
      "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-21",
+     "loai": "dien",
+     "hoi": "Please read the meeting ------- before Monday so that you know what we will discuss. (Gợi ý: chương trình họp; bắt đầu bằng a, 6 chữ cái)",
+     "dap_an": [
+      "agenda"
+     ],
+     "giai_thich": "Agenda là chương trình họp, danh sách nội dung sẽ bàn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-22",
+     "loai": "dien",
+     "hoi": "Mr. Diaz will take the ------- and send them to everyone after the meeting. (Gợi ý: biên bản cuộc họp; bắt đầu bằng m, 7 chữ cái)",
+     "dap_an": [
+      "minutes"
+     ],
+     "giai_thich": "Take the minutes là ghi biên bản; minutes luôn ở dạng số nhiều, nên mới dùng \"them\".",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-23",
+     "loai": "dien",
+     "hoi": "Ms. Park gave an excellent ------- (present) on the new marketing plan.",
+     "dap_an": [
+      "presentation"
+     ],
+     "giai_thich": "Sau an excellent cần danh từ: presentation (bài thuyết trình); give a presentation là thuyết trình.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-24",
+     "loai": "dien",
+     "hoi": "The board rejected the ------- (propose) to open a new branch in Hue.",
+     "dap_an": [
+      "proposal"
+     ],
+     "giai_thich": "Sau the cần danh từ: proposal (đề xuất). Đuôi -al biến động từ propose thành danh từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-25",
+     "loai": "dien",
+     "hoi": "After a long discussion, the committee finally reached a -------. (Gợi ý: sự đồng thuận; bắt đầu bằng c, 9 chữ cái)",
+     "dap_an": [
+      "consensus"
+     ],
+     "giai_thich": "Reach a consensus là đạt được đồng thuận. Chú ý chính tả: con-sen-sus (không phải concensus).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-26",
+     "loai": "dien",
+     "hoi": "Ms. Wong will ------- the meeting while the director is away. (Gợi ý: chủ trì; bắt đầu bằng c, 5 chữ cái)",
+     "dap_an": [
+      "chair"
+     ],
+     "giai_thich": "Chair a meeting là chủ trì cuộc họp; chair ở đây là động từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-27",
+     "loai": "dien",
+     "hoi": "Could you ------- (summary) the main points of the report in two sentences?",
+     "dap_an": [
+      "summarize",
+      "summarise"
+     ],
+     "giai_thich": "Sau Could you cần động từ nguyên mẫu: summarize (tóm tắt). Summary là danh từ; tiếng Anh Anh viết summarise.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-28",
+     "loai": "dien",
+     "hoi": "The meeting was ------- for Thursday because several managers were traveling. (Gợi ý: dời lịch, xếp lại lịch; bắt đầu bằng r, 11 chữ cái)",
+     "dap_an": [
+      "rescheduled"
+     ],
+     "giai_thich": "Be rescheduled for + thời điểm mới là được dời lịch sang lúc đó.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-29",
+     "loai": "dien",
+     "hoi": "Each ------- will receive a name badge at the registration desk. (Gợi ý: người tham dự; bắt đầu bằng a, 8 chữ cái)",
+     "dap_an": [
+      "attendee"
+     ],
+     "giai_thich": "Attendee là người tham dự; sau each dùng danh từ số ít.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-30",
+     "loai": "dien",
+     "hoi": "Thank you for your ------- on the new design; we will make the changes you suggested. (Gợi ý: ý kiến phản hồi; bắt đầu bằng f, 8 chữ cái)",
+     "dap_an": [
+      "feedback"
+     ],
+     "giai_thich": "Feedback on sth là ý kiến phản hồi về điều gì; danh từ không đếm được.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-31",
+     "loai": "dien",
+     "hoi": "The main ------- of today's meeting is to set sales targets for next year. (Gợi ý: mục tiêu; bắt đầu bằng o, 9 chữ cái)",
+     "dap_an": [
+      "objective"
+     ],
+     "giai_thich": "Objective (danh từ) là mục tiêu, đồng nghĩa với goal.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-32",
+     "loai": "dien",
+     "hoi": "The meeting was ------- (adjourn) at 5 p.m. after all the items had been discussed.",
+     "dap_an": [
+      "adjourned"
+     ],
+     "giai_thich": "Câu bị động was + quá khứ phân từ: adjourned (được kết thúc).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-33",
+     "loai": "dien",
+     "hoi": "More than 200 ------- (participate) attended the leadership seminar.",
+     "dap_an": [
+      "participants"
+     ],
+     "giai_thich": "Sau More than 200 cần danh từ số nhiều chỉ người: participants (người tham gia).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-34",
+     "loai": "dien",
+     "hoi": "We will ------- the budget at Thursday's meeting. (Gợi ý: thảo luận; bắt đầu bằng d, 7 chữ cái)",
+     "dap_an": [
+      "discuss"
+     ],
+     "giai_thich": "Discuss + tân ngữ trực tiếp: discuss the budget (không dùng discuss about).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-35",
+     "loai": "dien",
+     "hoi": "Sales results are reviewed at a ------- meeting held every three months. (Gợi ý: hằng quý; bắt đầu bằng q, 9 chữ cái)",
+     "dap_an": [
+      "quarterly"
+     ],
+     "giai_thich": "Quarterly là hằng quý, tức ba tháng một lần.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"attendee\"?",
+     "dap_an": [
+      "participant",
+      "organizer",
+      "speaker",
+      "absentee"
+     ],
+     "giai_thich": "Attendee và participant đều là người tham dự. Organizer là người tổ chức, speaker là diễn giả, absentee là người vắng mặt.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-37",
+     "hoi": "Từ nào trái nghĩa với \"brief\" (ngắn gọn)?",
+     "dap_an": [
+      "lengthy",
+      "short",
+      "concise",
+      "quick"
+     ],
+     "giai_thich": "Brief là ngắn gọn, trái nghĩa là lengthy (dài dòng). Short, concise và quick đều gần nghĩa với brief.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-38",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong e-mail.",
+     "dap_an": [
+      "quarterly",
+      "quarter",
+      "quartered",
+      "quarters"
+     ],
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Sales team",
+       "From: Laura Kim",
+       "Subject: Thursday's meeting",
+       "Hi everyone,",
+       "Thursday's sales meeting has been moved from 10 a.m. to 2 p.m. because the conference room is not available in the morning. Please bring your ------- sales figures so that we can review them together.",
+       "Thanks, Laura"
+      ]
+     },
+     "giai_thich": "Trước cụm danh từ sales figures cần tính từ: quarterly (hằng quý). Quarter là danh từ (một quý), quartered là bị chia tư, quarters là số nhiều hoặc nơi ở.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-39",
+     "hoi": "Why was the meeting time changed?",
+     "dap_an": [
+      "The room is in use in the morning.",
+      "Laura Kim will be traveling.",
+      "The sales figures are not ready.",
+      "The team asked for a later time."
+     ],
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Sales team",
+       "From: Laura Kim",
+       "Subject: Thursday's meeting",
+       "Hi everyone,",
+       "Thursday's sales meeting has been moved from 10 a.m. to 2 p.m. because the conference room is not available in the morning. Please bring your ------- sales figures so that we can review them together.",
+       "Thanks, Laura"
+      ]
+     },
+     "giai_thich": "E-mail ghi rõ lý do: \"because the conference room is not available in the morning\" (phòng họp buổi sáng đã có người dùng), diễn đạt lại thành \"in use\". Các lý do còn lại không được nhắc đến.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-40",
+     "hoi": "The chairperson ------- the meeting at 4:30 p.m. after all the items on the agenda had been discussed.",
+     "dap_an": [
+      "adjourned",
+      "adjusted",
+      "adjoined",
+      "adopted"
+     ],
+     "giai_thich": "Adjourn a meeting là kết thúc cuộc họp. Adjusted là điều chỉnh, adjoined là tiếp giáp, adopted là thông qua (kế hoạch) hoặc nhận nuôi; không từ nào đi với \"the meeting at 4:30\" theo nghĩa kết thúc.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-41",
+     "hoi": "Since the managers are in three different cities, the meeting will be held as a -------.",
+     "dap_an": [
+      "conference call",
+      "conference room",
+      "press conference",
+      "board room"
+     ],
+     "giai_thich": "Conference call là cuộc gọi nhiều bên, hợp khi mọi người ở ba thành phố. Conference room và board room là phòng họp (phải có mặt trực tiếp), press conference là họp báo.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-42",
+     "hoi": "Trong câu \"Ms. Lee will brief the new staff on the safety rules.\", từ \"brief\" có nghĩa là gì?",
+     "dap_an": [
+      "phổ biến, tóm tắt thông tin cho",
+      "ngắn gọn",
+      "bản tóm tắt hồ sơ",
+      "cắt ngắn"
+     ],
+     "giai_thich": "Ở đây brief là động từ: brief sb on sth là phổ biến, tóm tắt thông tin cho ai. Nghĩa \"ngắn gọn\" chỉ dùng khi brief là tính từ (keep it brief).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-43",
+     "hoi": "Từ nào gần nghĩa nhất với \"objective\" (danh từ)?",
+     "dap_an": [
+      "goal",
+      "object",
+      "subject",
+      "obstacle"
+     ],
+     "giai_thich": "Objective (danh từ) là mục tiêu, gần nghĩa với goal. Object là đồ vật hoặc tân ngữ, subject là chủ đề hoặc môn học, obstacle là trở ngại.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-44",
+     "hoi": "Many employees took ------- in the discussion about the new office layout.",
+     "dap_an": [
+      "part",
+      "place",
+      "care",
+      "notice"
+     ],
+     "giai_thich": "Take part in là tham gia (= participate in). Take place là diễn ra (không đi với in the discussion theo nghĩa này), take care of là chăm sóc, take notice of là để ý.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
+    },
+    {
+     "id": "c4-45",
+     "hoi": "The proposal was accepted after most board members ------- in favor of it.",
+     "dap_an": [
+      "voted",
+      "vetoed",
+      "voiced",
+      "visited"
+     ],
+     "giai_thich": "Vote in favor of là bỏ phiếu ủng hộ. Vetoed là phủ quyết (ngược nghĩa và không đi với in favor of), voiced là bày tỏ, visited là thăm.",
+     "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 4 Họp và thuyết trình"
     }
    ]
@@ -2190,6 +3436,318 @@
      "giai_thich": "Award a contract là trao hợp đồng cho một công ty. Contact là sự liên hệ, contrast là sự tương phản, context là bối cảnh; các từ này chỉ giống contract về chữ.",
      "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-21",
+     "loai": "dien",
+     "hoi": "Both companies ------- (sign) the contract yesterday afternoon.",
+     "dap_an": [
+      "signed"
+     ],
+     "giai_thich": "Có yesterday afternoon nên dùng quá khứ đơn: signed.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-22",
+     "loai": "dien",
+     "hoi": "Please put your ------- (sign) at the bottom of the last page.",
+     "dap_an": [
+      "signature"
+     ],
+     "giai_thich": "Sau tính từ sở hữu your cần danh từ chỉ chữ ký: signature. Sign là động từ (ký) hoặc danh từ \"biển báo\".",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-23",
+     "loai": "dien",
+     "hoi": "Our contract with the cleaning company ------- at the end of this month. (Gợi ý: hết hạn; bắt đầu bằng e, 7 chữ cái)",
+     "dap_an": [
+      "expires",
+      "will expire"
+     ],
+     "giai_thich": "Expire là hết hạn; chủ ngữ số ít nên thêm s: expires. Dùng will expire cũng đúng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-24",
+     "loai": "dien",
+     "hoi": "We decided to ------- the agreement for another two years. (Gợi ý: gia hạn; bắt đầu bằng r, 5 chữ cái)",
+     "dap_an": [
+      "renew"
+     ],
+     "giai_thich": "Renew an agreement là gia hạn thỏa thuận.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-25",
+     "loai": "dien",
+     "hoi": "The two sides spent three weeks ------- (negotiate) the price.",
+     "dap_an": [
+      "negotiating"
+     ],
+     "giai_thich": "Spend + thời gian + V-ing: spent three weeks negotiating. Bỏ e cuối rồi thêm -ing.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-26",
+     "loai": "dien",
+     "hoi": "All suppliers must ------- with our safety standards. (Gợi ý: tuân thủ (đi với with); bắt đầu bằng c, 6 chữ cái)",
+     "dap_an": [
+      "comply"
+     ],
+     "giai_thich": "Comply with là tuân thủ; sau must dùng động từ nguyên mẫu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-27",
+     "loai": "dien",
+     "hoi": "The new rules will be ------- (effect) from January 1.",
+     "dap_an": [
+      "effective"
+     ],
+     "giai_thich": "Sau will be cần tính từ: effective (có hiệu lực). Effective from + ngày là có hiệu lực từ ngày đó.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-28",
+     "loai": "dien",
+     "hoi": "The lawyer sent us the first ------- of the contract for comments. (Gợi ý: bản nháp; bắt đầu bằng d, 5 chữ cái)",
+     "dap_an": [
+      "draft"
+     ],
+     "giai_thich": "The first draft là bản nháp đầu tiên.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-29",
+     "loai": "dien",
+     "hoi": "Either party may ------- the contract with 30 days' notice. (Gợi ý: chấm dứt; bắt đầu bằng t, 9 chữ cái)",
+     "dap_an": [
+      "terminate"
+     ],
+     "giai_thich": "Terminate a contract là chấm dứt hợp đồng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-30",
+     "loai": "dien",
+     "hoi": "Both sides had to make a ------- on the delivery date. (Gợi ý: sự thỏa hiệp, nhượng bộ; bắt đầu bằng c, 10 chữ cái)",
+     "dap_an": [
+      "compromise"
+     ],
+     "giai_thich": "Make a compromise là nhượng bộ, thỏa hiệp. Chú ý chính tả: com-pro-mise.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-31",
+     "loai": "dien",
+     "hoi": "The deal is to our ------- benefit. (Gợi ý: lẫn nhau, chung; bắt đầu bằng m, 6 chữ cái)",
+     "dap_an": [
+      "mutual"
+     ],
+     "giai_thich": "Mutual benefit là lợi ích chung cho cả hai bên.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-32",
+     "loai": "dien",
+     "hoi": "The contract clearly ------- (specific) the delivery date.",
+     "dap_an": [
+      "specifies"
+     ],
+     "giai_thich": "Câu cần động từ, chủ ngữ số ít: specifies (nêu rõ). Specific là tính từ, động từ là specify; đổi y thành ies khi thêm s.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-33",
+     "loai": "dien",
+     "hoi": "A new ------- was added to the contract to protect customer data. (Gợi ý: điều khoản (một mục cụ thể); bắt đầu bằng c, 6 chữ cái)",
+     "dap_an": [
+      "clause"
+     ],
+     "giai_thich": "Clause là một điều khoản cụ thể trong hợp đồng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-34",
+     "loai": "dien",
+     "hoi": "Under the agreement, the supplier has an ------- (oblige) to deliver on time.",
+     "dap_an": [
+      "obligation"
+     ],
+     "giai_thich": "Sau an cần danh từ: obligation (nghĩa vụ). Have an obligation to V là có nghĩa vụ làm gì.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-35",
+     "loai": "dien",
+     "hoi": "The terms were ------- (revision) after the meeting.",
+     "dap_an": [
+      "revised"
+     ],
+     "giai_thich": "Câu bị động were + quá khứ phân từ: revised (được sửa đổi). Revision là danh từ, động từ là revise.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"terminate\" (a contract)?",
+     "dap_an": [
+      "end",
+      "extend",
+      "sign",
+      "renew"
+     ],
+     "giai_thich": "Terminate là chấm dứt, gần nghĩa với end. Extend và renew là kéo dài, gia hạn (gần như trái nghĩa), sign là ký.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-37",
+     "hoi": "Cụm động từ nào có nghĩa \"tuân thủ\" (quy định, điều khoản)?",
+     "dap_an": [
+      "abide by",
+      "stand by",
+      "put by",
+      "get by"
+     ],
+     "giai_thich": "Abide by = comply with = tuân thủ. Stand by là sẵn sàng hoặc ủng hộ, put by là để dành, get by là xoay xở được.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-38",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "effective",
+      "effectively",
+      "effect",
+      "effects"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "To all tenants:",
+       "Please note that the terms of your lease will change, ------- March 1. The monthly fee for parking will increase from 40 to 50 dollars.",
+       "Building Management"
+      ]
+     },
+     "giai_thich": "Effective + ngày là có hiệu lực từ ngày đó. Effectively là trạng từ (một cách hiệu quả), effect và effects là danh từ (tác động).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-39",
+     "hoi": "What will change on March 1?",
+     "dap_an": [
+      "The parking fee",
+      "The monthly rent",
+      "The building's address",
+      "The length of the lease"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "To all tenants:",
+       "Please note that the terms of your lease will change, ------- March 1. The monthly fee for parking will increase from 40 to 50 dollars.",
+       "Building Management"
+      ]
+     },
+     "giai_thich": "Thông báo nói phí đỗ xe hằng tháng (monthly fee for parking) tăng từ 40 lên 50 đô la. Tiền thuê nhà, địa chỉ và thời hạn hợp đồng không được nhắc đến.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-40",
+     "hoi": "The two sides are still far apart, but they hope to reach an ------- by the end of the week.",
+     "dap_an": [
+      "agreement",
+      "argument",
+      "engagement",
+      "assignment"
+     ],
+     "giai_thich": "Reach an agreement là đạt được thỏa thuận. Argument là cuộc tranh cãi, engagement là sự đính hôn hoặc cuộc hẹn, assignment là phần việc được giao.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-41",
+     "hoi": "Trong câu \"Neither party may share the terms of this contract.\", từ \"party\" có nghĩa là gì?",
+     "dap_an": [
+      "bên tham gia hợp đồng",
+      "bữa tiệc",
+      "đảng phái",
+      "nhóm người đi cùng"
+     ],
+     "giai_thich": "Trong hợp đồng, party là một bên ký kết: neither party là không bên nào. Party cũng có nghĩa bữa tiệc, đảng, nhóm người, nhưng \"the terms of this contract\" cho thấy nghĩa pháp lý.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-42",
+     "hoi": "This contract is legally -------, so both companies must follow its terms.",
+     "dap_an": [
+      "binding",
+      "bending",
+      "bonding",
+      "blinding"
+     ],
+     "giai_thich": "Legally binding là có giá trị ràng buộc pháp lý. Bending là uốn cong, bonding là gắn kết, blinding là làm lóa mắt.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-43",
+     "hoi": "Từ nào gần nghĩa nhất với \"negotiate\"?",
+     "dap_an": [
+      "bargain",
+      "borrow",
+      "bother",
+      "balance"
+     ],
+     "giai_thich": "Negotiate (đàm phán, thương lượng) gần nghĩa với bargain (mặc cả, thương lượng). Borrow là mượn, bother là làm phiền, balance là cân bằng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-44",
+     "hoi": "The supplier failed to ------- the terms of the agreement, so the contract was terminated.",
+     "dap_an": [
+      "meet",
+      "make",
+      "take",
+      "do"
+     ],
+     "giai_thich": "Meet the terms là đáp ứng, thực hiện đúng điều khoản. Make, take và do không đi với the terms theo nghĩa này.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
+    },
+    {
+     "id": "c5-45",
+     "hoi": "Mr. Song asked his lawyer to review the ------- before he signed it.",
+     "dap_an": [
+      "draft",
+      "drought",
+      "drift",
+      "graft"
+     ],
+     "giai_thich": "Draft là bản nháp hợp đồng, cần luật sư xem trước khi ký. Drought là hạn hán, drift là sự trôi dạt, graft là sự ghép hoặc hối lộ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 5 Hợp đồng và đàm phán"
     }
    ]
   },
@@ -2626,6 +4184,321 @@
       "rose"
      ],
      "giai_thich": "Raise awareness là nâng cao nhận thức; raise là ngoại động từ nên có tân ngữ brand awareness. Rise và arise là nội động từ, không có tân ngữ; rose là quá khứ của rise.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-21",
+     "loai": "dien",
+     "hoi": "Our company spends a lot of money on ------- (advertise) every year.",
+     "dap_an": [
+      "advertising"
+     ],
+     "giai_thich": "Spend money on + danh từ chỉ hoạt động: advertising (việc quảng cáo, không đếm được).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-22",
+     "loai": "dien",
+     "hoi": "I saw an ------- (advertise) for the job in yesterday's newspaper.",
+     "dap_an": [
+      "advertisement",
+      "ad",
+      "advert"
+     ],
+     "giai_thich": "Sau an cần danh từ đếm được số ít: advertisement (một mẩu quảng cáo), nói tắt là ad hoặc advert.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-23",
+     "loai": "dien",
+     "hoi": "The new advertising ------- increased sales by 20 percent. (Gợi ý: chiến dịch; bắt đầu bằng c, 8 chữ cái)",
+     "dap_an": [
+      "campaign"
+     ],
+     "giai_thich": "Advertising campaign là chiến dịch quảng cáo. Chú ý chữ g câm: cam-paign /kæmˈpeɪn/.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-24",
+     "loai": "dien",
+     "hoi": "The company will ------- its new smartphone in May. (Gợi ý: ra mắt (sản phẩm); bắt đầu bằng l, 6 chữ cái)",
+     "dap_an": [
+      "launch"
+     ],
+     "giai_thich": "Launch a product là ra mắt sản phẩm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-25",
+     "loai": "dien",
+     "hoi": "Our main ------- (compete) has lowered its prices.",
+     "dap_an": [
+      "competitor"
+     ],
+     "giai_thich": "Sau Our main cần danh từ chỉ công ty đối thủ: competitor.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-26",
+     "loai": "dien",
+     "hoi": "We offer high-quality products at ------- (compete) prices.",
+     "dap_an": [
+      "competitive"
+     ],
+     "giai_thich": "Trước danh từ prices cần tính từ: competitive (cạnh tranh). Competitive prices là giá cạnh tranh.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-27",
+     "loai": "dien",
+     "hoi": "------- (consume) are spending more on healthy food than before.",
+     "dap_an": [
+      "consumers"
+     ],
+     "giai_thich": "Chủ ngữ số nhiều chỉ người (are spending): consumers (người tiêu dùng).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-28",
+     "loai": "dien",
+     "hoi": "According to our -------, most customers prefer to shop online. (Gợi ý: cuộc khảo sát; bắt đầu bằng s, 6 chữ cái)",
+     "dap_an": [
+      "survey"
+     ],
+     "giai_thich": "Survey là cuộc khảo sát; according to our survey là theo khảo sát của chúng tôi.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-29",
+     "loai": "dien",
+     "hoi": "The company's ------- rose by 15 percent last year. (Gợi ý: doanh thu; bắt đầu bằng r, 7 chữ cái)",
+     "dap_an": [
+      "revenue",
+      "revenues"
+     ],
+     "giai_thich": "Revenue là doanh thu; cũng có thể dùng số nhiều revenues.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-30",
+     "loai": "dien",
+     "hoi": "There is growing ------- for electric bikes in big cities. (Gợi ý: nhu cầu; bắt đầu bằng d, 6 chữ cái)",
+     "dap_an": [
+      "demand"
+     ],
+     "giai_thich": "Demand for + mặt hàng là nhu cầu về mặt hàng đó.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-31",
+     "loai": "dien",
+     "hoi": "The holiday sale ------- (attract) hundreds of new customers last weekend.",
+     "dap_an": [
+      "attracted"
+     ],
+     "giai_thich": "Có last weekend nên dùng quá khứ đơn: attracted (đã thu hút).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-32",
+     "loai": "dien",
+     "hoi": "Sales this quarter ------- our expectations. (Gợi ý: vượt quá; bắt đầu bằng e, 8 chữ cái)",
+     "dap_an": [
+      "exceeded",
+      "have exceeded"
+     ],
+     "giai_thich": "Exceed expectations là vượt kỳ vọng; dùng quá khứ exceeded hoặc hiện tại hoàn thành have exceeded.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-33",
+     "loai": "dien",
+     "hoi": "A famous singer agreed to ------- the new sports drink. (Gợi ý: làm gương mặt quảng cáo cho; bắt đầu bằng e, 7 chữ cái)",
+     "dap_an": [
+      "endorse"
+     ],
+     "giai_thich": "Endorse a product là đứng ra quảng cáo, bảo chứng cho sản phẩm; sau agreed to dùng động từ nguyên mẫu.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-34",
+     "loai": "dien",
+     "hoi": "We need a new marketing ------- for the Asian market. (Gợi ý: chiến lược; bắt đầu bằng s, 8 chữ cái)",
+     "dap_an": [
+      "strategy"
+     ],
+     "giai_thich": "Marketing strategy là chiến lược marketing.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-35",
+     "loai": "dien",
+     "hoi": "Members receive a 10 percent ------- on all items. (Gợi ý: sự giảm giá; bắt đầu bằng d, 8 chữ cái)",
+     "dap_an": [
+      "discount"
+     ],
+     "giai_thich": "A discount on là khoản giảm giá cho món hàng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"launch\" (a product)?",
+     "dap_an": [
+      "introduce",
+      "withdraw",
+      "recall",
+      "lunch"
+     ],
+     "giai_thich": "Launch a product là ra mắt, gần nghĩa với introduce (đưa ra thị trường). Withdraw là rút lại, recall là thu hồi (sản phẩm lỗi), lunch là bữa trưa.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-37",
+     "hoi": "Trong kinh tế, từ nào là cặp đối lập với \"demand\" (cầu)?",
+     "dap_an": [
+      "supply",
+      "request",
+      "need",
+      "order"
+     ],
+     "giai_thich": "Supply and demand là cung và cầu. Request, need và order đều gần nghĩa với yêu cầu, nhu cầu chứ không đối lập.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-38",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong quảng cáo.",
+     "dap_an": [
+      "discount",
+      "discounted",
+      "discounting",
+      "discounter"
+     ],
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**Grand Opening Sale at Lumi Electronics!**",
+       "To celebrate the opening of our new store on Park Street, we are offering a 20 percent ------- on all laptops and tablets from May 1 to May 7.",
+       "Bring this flyer and receive a free phone case with any purchase."
+      ]
+     },
+     "giai_thich": "Sau a 20 percent cần danh từ: discount (khoản giảm giá). Discounted là tính từ (đã giảm giá), discounting là V-ing, discounter là cửa hàng bán giá rẻ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-39",
+     "hoi": "How can customers get a free phone case?",
+     "dap_an": [
+      "By bringing the flyer and buying something",
+      "By buying a tablet before the sale begins",
+      "By visiting the new store after May 7",
+      "By writing a review on the store's website"
+     ],
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**Grand Opening Sale at Lumi Electronics!**",
+       "To celebrate the opening of our new store on Park Street, we are offering a 20 percent ------- on all laptops and tablets from May 1 to May 7.",
+       "Bring this flyer and receive a free phone case with any purchase."
+      ]
+     },
+     "giai_thich": "Quảng cáo ghi \"Bring this flyer and receive a free phone case with any purchase\": phải mang tờ rơi và mua một món bất kỳ. Các lựa chọn còn lại sai thời gian hoặc không được nhắc đến.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-40",
+     "hoi": "Customers are more likely to buy products from ------- they trust.",
+     "dap_an": [
+      "brands",
+      "brandish",
+      "brand's",
+      "branded"
+     ],
+     "giai_thich": "Sau giới từ from cần danh từ số nhiều: brands (các thương hiệu). Brandish là vung vẩy (động từ), brand's là sở hữu cách, branded là tính từ (có gắn thương hiệu).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-41",
+     "hoi": "Trong câu \"The board endorsed the new marketing strategy.\", từ \"endorsed\" có nghĩa là gì?",
+     "dap_an": [
+      "tán thành, chấp thuận",
+      "quảng cáo cho",
+      "ký hợp đồng với",
+      "hủy bỏ"
+     ],
+     "giai_thich": "Ở đây endorse là tán thành, ủng hộ chính thức một kế hoạch. Nghĩa \"quảng cáo cho\" chỉ dùng khi người nổi tiếng endorse một sản phẩm.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-42",
+     "hoi": "Từ nào gần nghĩa nhất với \"revenue\"?",
+     "dap_an": [
+      "income",
+      "expense",
+      "debt",
+      "loss"
+     ],
+     "giai_thich": "Revenue (doanh thu) gần nghĩa với income (khoản thu). Expense là chi phí, debt là nợ, loss là khoản lỗ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-43",
+     "hoi": "Sales of the new drink have ------- all expectations, so the factory is increasing production.",
+     "dap_an": [
+      "exceeded",
+      "excessive",
+      "excess",
+      "exceedingly"
+     ],
+     "giai_thich": "Have + quá khứ phân từ: have exceeded (đã vượt). Excessive là tính từ (quá mức), excess là danh từ (sự dư thừa), exceedingly là trạng từ (cực kỳ).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-44",
+     "hoi": "We hired a marketing firm to help us ------- the new product line.",
+     "dap_an": [
+      "promote",
+      "prompt",
+      "protest",
+      "proceed"
+     ],
+     "giai_thich": "Promote a product là quảng bá sản phẩm. Prompt là thúc giục, protest là phản đối, proceed là tiến hành (đi với with).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
+    },
+    {
+     "id": "c6-45",
+     "hoi": "Small online stores face strong ------- from large retailers.",
+     "dap_an": [
+      "competition",
+      "competitor",
+      "competitive",
+      "compete"
+     ],
+     "giai_thich": "Sau tính từ strong cần danh từ không đếm được: competition (sự cạnh tranh). Competitor là danh từ đếm được nên cần a hoặc số nhiều, competitive là tính từ, compete là động từ.",
      "kho": true,
      "nguon": "Từ vựng TOEIC, Bài 6 Marketing và bán hàng"
     }
@@ -3067,6 +4940,319 @@
      "giai_thich": "Sau this cần danh từ số ít: item (món hàng). Items là số nhiều (đi với these), itemize là động từ (liệt kê từng món), itemized là tính từ (ghi rõ từng món).",
      "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-21",
+     "loai": "dien",
+     "hoi": "All ------- (purchase) over 100 dollars come with free delivery.",
+     "dap_an": [
+      "purchases"
+     ],
+     "giai_thich": "Sau All cần danh từ số nhiều (động từ come không thêm s): purchases (các món mua, các lần mua).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-22",
+     "loai": "dien",
+     "hoi": "The cashier forgot to give me a ------- for the shoes I bought. (Gợi ý: biên lai; bắt đầu bằng r, 7 chữ cái)",
+     "dap_an": [
+      "receipt"
+     ],
+     "giai_thich": "Receipt là biên lai sau khi trả tiền. Chú ý chữ p câm: re-ceipt /rɪˈsiːt/.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-23",
+     "loai": "dien",
+     "hoi": "The customer asked for a full ------- because the jacket was torn. (Gợi ý: tiền hoàn lại; bắt đầu bằng r, 6 chữ cái)",
+     "dap_an": [
+      "refund"
+     ],
+     "giai_thich": "Full refund là hoàn lại toàn bộ tiền.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-24",
+     "loai": "dien",
+     "hoi": "The coffee maker comes with a one-year -------. (Gợi ý: sự bảo hành; bắt đầu bằng w, 8 chữ cái)",
+     "dap_an": [
+      "warranty"
+     ],
+     "giai_thich": "Come with a one-year warranty là đi kèm bảo hành một năm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-25",
+     "loai": "dien",
+     "hoi": "Mr. Diaz called the store to ------- (complaint) about the late delivery.",
+     "dap_an": [
+      "complain"
+     ],
+     "giai_thich": "Sau to cần động từ nguyên mẫu: complain (phàn nàn). Complaint là danh từ; complain about là phàn nàn về.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-26",
+     "loai": "dien",
+     "hoi": "We received many ------- (inquire) about the new opening hours.",
+     "dap_an": [
+      "inquiries",
+      "enquiries"
+     ],
+     "giai_thich": "Sau many cần danh từ số nhiều: inquiries (các câu hỏi, yêu cầu thông tin); đổi y thành ies. Kiểu Anh viết enquiries.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-27",
+     "loai": "dien",
+     "hoi": "All ------- in the store is 30 percent off this weekend. (Gợi ý: hàng hóa (không đếm được); bắt đầu bằng m, 11 chữ cái)",
+     "dap_an": [
+      "merchandise"
+     ],
+     "giai_thich": "Merchandise là hàng hóa bày bán, danh từ không đếm được nên đi với is.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-28",
+     "loai": "dien",
+     "hoi": "Sorry, the blue sofa is out of ------- until next month. (Gợi ý: kho hàng; bắt đầu bằng s, 5 chữ cái)",
+     "dap_an": [
+      "stock"
+     ],
+     "giai_thich": "Out of stock là hết hàng; in stock là còn hàng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-29",
+     "loai": "dien",
+     "hoi": "There was a long line at the -------, so I paid at the self-service machine. (Gợi ý: quầy thanh toán; bắt đầu bằng c, 8 chữ cái)",
+     "dap_an": [
+      "checkout",
+      "check-out"
+     ],
+     "giai_thich": "Checkout là quầy thanh toán ở cửa hàng hoặc bước thanh toán khi mua online.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-30",
+     "loai": "dien",
+     "hoi": "The ------- counted the change and handed it to the customer. (Gợi ý: thu ngân; bắt đầu bằng c, 7 chữ cái)",
+     "dap_an": [
+      "cashier"
+     ],
+     "giai_thich": "Cashier là nhân viên thu ngân, người nhận tiền và thối tiền.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-31",
+     "loai": "dien",
+     "hoi": "The shirt was ------- (defect), so the store gave me a new one.",
+     "dap_an": [
+      "defective"
+     ],
+     "giai_thich": "Sau was cần tính từ: defective (bị lỗi). Defect là danh từ (khuyết tật, lỗi).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-32",
+     "loai": "dien",
+     "hoi": "Customers who are ------- (satisfy) with our service often recommend us to friends.",
+     "dap_an": [
+      "satisfied"
+     ],
+     "giai_thich": "Be satisfied with là hài lòng với; dùng tính từ đuôi -ed vì nói cảm xúc của người.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-33",
+     "loai": "dien",
+     "hoi": "Customer ------- (loyal) is very important for small businesses.",
+     "dap_an": [
+      "loyalty"
+     ],
+     "giai_thich": "Sau Customer cần danh từ làm chủ ngữ: loyalty (lòng trung thành). Customer loyalty là sự trung thành của khách hàng.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-34",
+     "loai": "dien",
+     "hoi": "Feel free to ------- around, and let me know if you need any help. (Gợi ý: xem lướt, dạo xem; bắt đầu bằng b, 6 chữ cái)",
+     "dap_an": [
+      "browse"
+     ],
+     "giai_thich": "Browse là dạo xem hàng mà chưa chắc mua; sau to dùng động từ nguyên mẫu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-35",
+     "loai": "dien",
+     "hoi": "The hotel offers clean rooms at ------- (afford) prices.",
+     "dap_an": [
+      "affordable"
+     ],
+     "giai_thich": "Trước danh từ prices cần tính từ: affordable (phải chăng). Afford là động từ (có đủ tiền mua).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"defective\"?",
+     "dap_an": [
+      "faulty",
+      "effective",
+      "expensive",
+      "protective"
+     ],
+     "giai_thich": "Defective (bị lỗi) gần nghĩa với faulty (có lỗi, hỏng). Effective là hiệu quả, expensive là đắt, protective là bảo vệ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-37",
+     "hoi": "Từ nào trái nghĩa với \"affordable\"?",
+     "dap_an": [
+      "expensive",
+      "cheap",
+      "reasonable",
+      "available"
+     ],
+     "giai_thich": "Affordable là giá phải chăng, trái nghĩa với expensive (đắt). Cheap và reasonable gần nghĩa với affordable, available là có sẵn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-38",
+     "hoi": "Trong câu \"The first item on the agenda is the new budget.\", từ \"item\" có nghĩa là gì?",
+     "dap_an": [
+      "mục, vấn đề (trong một danh sách)",
+      "món hàng",
+      "món quà",
+      "mặt hàng giảm giá"
+     ],
+     "giai_thich": "Item là một mục trong danh sách. Đi với agenda (chương trình họp) thì item là một vấn đề cần bàn, không phải món hàng.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-39",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "receipt",
+      "recipe",
+      "receiver",
+      "reception"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Return Policy**",
+       "Items may be returned within 30 days with the original -------. Sale items can only be exchanged, not refunded.",
+       "Thank you for shopping at Green Leaf Home."
+      ]
+     },
+     "giai_thich": "Trả hàng cần biên lai gốc: original receipt. Recipe là công thức nấu ăn, receiver là người nhận hoặc ống nghe, reception là quầy lễ tân hoặc tiệc chiêu đãi.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-40",
+     "hoi": "What is true about sale items?",
+     "dap_an": [
+      "They cannot be returned for money.",
+      "They can be returned for a full refund.",
+      "They must be returned within 7 days.",
+      "They come with a free warranty."
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Return Policy**",
+       "Items may be returned within 30 days with the original -------. Sale items can only be exchanged, not refunded.",
+       "Thank you for shopping at Green Leaf Home."
+      ]
+     },
+     "giai_thich": "Thông báo ghi hàng giảm giá chỉ được đổi, không được hoàn tiền (not refunded), nên không trả lại để lấy tiền được. Thời hạn 7 ngày và bảo hành miễn phí không được nhắc đến.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-41",
+     "hoi": "Over 2,000 customers left five-star reviews, which shows a high level of -------.",
+     "dap_an": [
+      "satisfaction",
+      "satisfactory",
+      "satisfying",
+      "satisfied"
+     ],
+     "giai_thich": "Sau giới từ of cần danh từ: satisfaction (sự hài lòng). Satisfactory, satisfying và satisfied đều là tính từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-42",
+     "hoi": "Cụm từ nào có nghĩa \"hết hàng\"?",
+     "dap_an": [
+      "out of stock",
+      "in stock",
+      "on order",
+      "in store"
+     ],
+     "giai_thich": "Out of stock là hết hàng. In stock là còn hàng, on order là đã đặt nhưng chưa về, in store là ở cửa hàng hoặc sắp xảy ra.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-43",
+     "hoi": "Từ nào gần nghĩa nhất với \"inquiry\"?",
+     "dap_an": [
+      "question",
+      "complaint",
+      "answer",
+      "receipt"
+     ],
+     "giai_thich": "Inquiry là câu hỏi, yêu cầu thông tin, gần nghĩa với question. Complaint là lời phàn nàn, answer là câu trả lời, receipt là biên lai.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-44",
+     "hoi": "I'd like to exchange this shirt ------- a larger size.",
+     "dap_an": [
+      "for",
+      "with",
+      "to",
+      "by"
+     ],
+     "giai_thich": "Exchange A for B là đổi A lấy B. Với các giới từ with, to, by thì không có nghĩa đổi hàng lấy hàng khác.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
+    },
+    {
+     "id": "c7-45",
+     "hoi": "Customers who spend over 100 dollars will receive a ------- for their next purchase.",
+     "dap_an": [
+      "voucher",
+      "venture",
+      "vacancy",
+      "verdict"
+     ],
+     "giai_thich": "Voucher là phiếu mua hàng dùng cho lần mua sau. Venture là dự án kinh doanh mạo hiểm, vacancy là vị trí còn trống, verdict là phán quyết.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 7 Mua sắm và dịch vụ khách hàng"
     }
    ]
   },
@@ -3503,6 +5689,317 @@
       "duty"
      ],
      "giai_thich": "On order là đã đặt và đang chờ hàng về, khớp với \"sẽ đến vào tuần sau\". On sale là đang giảm giá hoặc đang được bán, on display là đang trưng bày, on duty là đang trực.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-21",
+     "loai": "dien",
+     "hoi": "The new desks will be ------- (deliver) to your office on Monday morning.",
+     "dap_an": [
+      "delivered"
+     ],
+     "giai_thich": "Câu bị động will be + quá khứ phân từ: delivered (được giao).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-22",
+     "loai": "dien",
+     "hoi": "Free ------- (deliver) is available for orders over 50 dollars.",
+     "dap_an": [
+      "delivery"
+     ],
+     "giai_thich": "Sau tính từ Free cần danh từ: delivery (việc giao hàng). Deliver là động từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-23",
+     "loai": "dien",
+     "hoi": "Our main ------- (supply) has raised its prices by 10 percent.",
+     "dap_an": [
+      "supplier"
+     ],
+     "giai_thich": "Sau Our main cần danh từ chỉ công ty có thể tăng giá: supplier (nhà cung cấp). Supply là nguồn hàng hoặc việc cung cấp.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-24",
+     "loai": "dien",
+     "hoi": "Your order has been ------- (ship) and should arrive in two days.",
+     "dap_an": [
+      "shipped"
+     ],
+     "giai_thich": "Hiện tại hoàn thành bị động has been + quá khứ phân từ: shipped. Ship kết thúc bằng một phụ âm sau một nguyên âm nên gấp đôi p.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-25",
+     "loai": "dien",
+     "hoi": "Please send the ------- for these goods to our accounting department. (Gợi ý: hóa đơn đòi tiền; bắt đầu bằng i, 7 chữ cái)",
+     "dap_an": [
+      "invoice"
+     ],
+     "giai_thich": "Invoice là hóa đơn người bán gửi để yêu cầu thanh toán.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-26",
+     "loai": "dien",
+     "hoi": "The store closes early on Sunday to take -------. (Gợi ý: kiểm kê hàng hóa; bắt đầu bằng i, 9 chữ cái)",
+     "dap_an": [
+      "inventory"
+     ],
+     "giai_thich": "Take inventory là kiểm kê hàng tồn kho.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-27",
+     "loai": "dien",
+     "hoi": "All products are stored in a large ------- near the airport. (Gợi ý: nhà kho; bắt đầu bằng w, 9 chữ cái)",
+     "dap_an": [
+      "warehouse"
+     ],
+     "giai_thich": "Warehouse là nhà kho lớn để chứa hàng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-28",
+     "loai": "dien",
+     "hoi": "Our app lets you ------- the driver's location in real time. (Gợi ý: theo dõi; bắt đầu bằng t, 5 chữ cái)",
+     "dap_an": [
+      "track"
+     ],
+     "giai_thich": "Track là theo dõi vị trí hoặc tình trạng đơn hàng; sau lets you dùng động từ nguyên mẫu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-29",
+     "loai": "dien",
+     "hoi": "Orders are ------- (dispatch) from our warehouse within 24 hours.",
+     "dap_an": [
+      "dispatched"
+     ],
+     "giai_thich": "Câu bị động are + quá khứ phân từ: dispatched (được gửi đi).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-30",
+     "loai": "dien",
+     "hoi": "The ------- (estimate) cost of shipping is 15 dollars.",
+     "dap_an": [
+      "estimated"
+     ],
+     "giai_thich": "Trước danh từ cost cần tính từ: estimated (ước tính).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-31",
+     "loai": "dien",
+     "hoi": "Please handle this box with care because it contains ------- items. (Gợi ý: dễ vỡ; bắt đầu bằng f, 7 chữ cái)",
+     "dap_an": [
+      "fragile"
+     ],
+     "giai_thich": "Fragile là dễ vỡ; trên thùng hàng thường ghi FRAGILE.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-32",
+     "loai": "dien",
+     "hoi": "The company offers special prices on ------- orders. (Gợi ý: số lượng lớn; bắt đầu bằng b, 4 chữ cái)",
+     "dap_an": [
+      "bulk"
+     ],
+     "giai_thich": "Bulk orders là đơn hàng số lượng lớn; buy in bulk là mua số lượng lớn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-33",
+     "loai": "dien",
+     "hoi": "We called the customer to ------- (confirmation) the delivery time.",
+     "dap_an": [
+      "confirm"
+     ],
+     "giai_thich": "Sau to cần động từ nguyên mẫu: confirm (xác nhận). Confirmation là danh từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-34",
+     "loai": "dien",
+     "hoi": "Please check the ------- of each item before you place the order. (Gợi ý: số lượng; bắt đầu bằng q, 8 chữ cái)",
+     "dap_an": [
+      "quantity"
+     ],
+     "giai_thich": "Quantity là số lượng; the quantity of each item là số lượng của từng món.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-35",
+     "loai": "dien",
+     "hoi": "We paid extra for ------- shipping, so the parts arrived the next day. (Gợi ý: nhanh, hỏa tốc; bắt đầu bằng e, 7 chữ cái)",
+     "dap_an": [
+      "express"
+     ],
+     "giai_thich": "Express shipping là gửi hỏa tốc, nhanh hơn và đắt hơn gửi thường.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"dispatch\"?",
+     "dap_an": [
+      "send",
+      "receive",
+      "return",
+      "store"
+     ],
+     "giai_thich": "Dispatch là gửi đi, gần nghĩa với send. Receive là nhận, return là trả lại, store là cất giữ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-37",
+     "hoi": "Từ nào gần nghĩa nhất với \"vendor\"?",
+     "dap_an": [
+      "seller",
+      "buyer",
+      "customer",
+      "lender"
+     ],
+     "giai_thich": "Vendor là người bán, nhà cung cấp, gần nghĩa với seller. Buyer và customer là người mua, lender là người cho vay.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-38",
+     "hoi": "Trong câu \"The files are kept in alphabetical order.\", từ \"order\" có nghĩa là gì?",
+     "dap_an": [
+      "thứ tự",
+      "đơn hàng",
+      "mệnh lệnh",
+      "sự đặt hàng"
+     ],
+     "giai_thich": "In alphabetical order là theo thứ tự bảng chữ cái, nên order ở đây là thứ tự. Order còn có nghĩa đơn hàng và mệnh lệnh nhưng không hợp với câu này.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-39",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong e-mail.",
+     "dap_an": [
+      "estimated",
+      "estimation",
+      "estimate",
+      "estimating"
+     ],
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "Dear Ms. Park,",
+       "Thank you for your order (No. 4471). Unfortunately, the oak bookshelf is out of stock. The rest of your order will be shipped today. The bookshelf will be sent separately, and its ------- delivery date is May 20.",
+       "Customer Service, Home Plus"
+      ]
+     },
+     "giai_thich": "Trước cụm danh từ delivery date cần tính từ: estimated (dự kiến). Estimation và estimate là danh từ hoặc động từ, estimating là V-ing.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-40",
+     "hoi": "What is the purpose of the e-mail?",
+     "dap_an": [
+      "To say that one item will arrive later",
+      "To ask Ms. Park to pay an invoice",
+      "To cancel Ms. Park's whole order",
+      "To offer a discount on a bookshelf"
+     ],
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "Dear Ms. Park,",
+       "Thank you for your order (No. 4471). Unfortunately, the oak bookshelf is out of stock. The rest of your order will be shipped today. The bookshelf will be sent separately, and its ------- delivery date is May 20.",
+       "Customer Service, Home Plus"
+      ]
+     },
+     "giai_thich": "E-mail báo kệ sách hết hàng nên sẽ gửi riêng, còn phần còn lại gửi ngay hôm nay: một món sẽ đến sau. Đơn không bị hủy, cũng không có hóa đơn hay giảm giá.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-41",
+     "hoi": "The ------- charges are included in the price, so there is nothing extra to pay for shipping.",
+     "dap_an": [
+      "freight",
+      "fright",
+      "frame",
+      "fringe"
+     ],
+     "giai_thich": "Freight charges là cước vận chuyển hàng. Fright là sự sợ hãi, frame là khung, fringe là rìa, viền.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-42",
+     "hoi": "A ------- is a company or person that delivers letters and packages quickly.",
+     "dap_an": [
+      "courier",
+      "cashier",
+      "curator",
+      "counselor"
+     ],
+     "giai_thich": "Courier là người hoặc dịch vụ chuyển phát nhanh. Cashier là thu ngân, curator là người phụ trách bảo tàng, counselor là người tư vấn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-43",
+     "hoi": "Từ nào trái nghĩa với \"delay\" (động từ)?",
+     "dap_an": [
+      "speed up",
+      "put off",
+      "hold up",
+      "postpone"
+     ],
+     "giai_thich": "Delay là làm chậm, trì hoãn; trái nghĩa là speed up (đẩy nhanh). Put off, hold up và postpone đều gần nghĩa với delay.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-44",
+     "hoi": "We need to check our ------- to see how many boxes of paper are left.",
+     "dap_an": [
+      "inventory",
+      "invention",
+      "investment",
+      "invitation"
+     ],
+     "giai_thich": "Inventory là hàng tồn kho, cho biết còn bao nhiêu hàng. Invention là phát minh, investment là khoản đầu tư, invitation là lời mời.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
+    },
+    {
+     "id": "c8-45",
+     "hoi": "Cụm từ nào có nghĩa \"đặt hàng\" (khách hàng gửi đơn)?",
+     "dap_an": [
+      "place an order",
+      "take an order",
+      "fill an order",
+      "cancel an order"
+     ],
+     "giai_thich": "Place an order là đặt hàng. Take an order là ghi nhận đơn (người bán, phục vụ), fill an order là hoàn tất, giao đủ đơn, cancel an order là hủy đơn.",
      "kho": true,
      "nguon": "Từ vựng TOEIC, Bài 8 Đặt hàng và vận chuyển"
     }
@@ -3943,6 +6440,320 @@
      "giai_thich": "Open a bank account là mở tài khoản ngân hàng. Accountant là kế toán viên, accounting là ngành kế toán, accent là giọng địa phương.",
      "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-21",
+     "loai": "dien",
+     "hoi": "Ms. Ito opened a savings ------- at the bank near her office. (Gợi ý: tài khoản; bắt đầu bằng a, 7 chữ cái)",
+     "dap_an": [
+      "account"
+     ],
+     "giai_thich": "Savings account là tài khoản tiết kiệm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-22",
+     "loai": "dien",
+     "hoi": "Guests must pay a ------- of 100 dollars when they book the room. (Gợi ý: tiền đặt cọc; bắt đầu bằng d, 7 chữ cái)",
+     "dap_an": [
+      "deposit"
+     ],
+     "giai_thich": "Deposit ngoài nghĩa gửi tiền vào ngân hàng còn là tiền đặt cọc khi đặt phòng, thuê nhà.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-23",
+     "loai": "dien",
+     "hoi": "I ------- (withdraw) 200 dollars from the ATM yesterday.",
+     "dap_an": [
+      "withdrew"
+     ],
+     "giai_thich": "Có yesterday nên dùng quá khứ đơn. Withdraw là động từ bất quy tắc: withdraw, withdrew, withdrawn.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-24",
+     "loai": "dien",
+     "hoi": "The bank offers a low ------- rate on home loans. (Gợi ý: lãi, trong cụm lãi suất; bắt đầu bằng i, 8 chữ cái)",
+     "dap_an": [
+      "interest"
+     ],
+     "giai_thich": "Interest rate là lãi suất.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-25",
+     "loai": "dien",
+     "hoi": "All ------- (transact) made with your card are listed in the app.",
+     "dap_an": [
+      "transactions"
+     ],
+     "giai_thich": "Sau All, động từ are, cần danh từ số nhiều: transactions (các giao dịch).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-26",
+     "loai": "dien",
+     "hoi": "Please check the bank ------- to see when the payment was made. (Gợi ý: bảng sao kê; bắt đầu bằng s, 9 chữ cái)",
+     "dap_an": [
+      "statement"
+     ],
+     "giai_thich": "Bank statement là bảng sao kê tài khoản, liệt kê các khoản thu chi.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-27",
+     "loai": "dien",
+     "hoi": "Buying an apartment is a safe ------- (invest) for many families.",
+     "dap_an": [
+      "investment"
+     ],
+     "giai_thich": "Sau a safe cần danh từ: investment (khoản đầu tư). Invest là động từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-28",
+     "loai": "dien",
+     "hoi": "The company's ------- will vote on the new CEO at the annual meeting. (Gợi ý: cổ đông; bắt đầu bằng s, 12 chữ cái)",
+     "dap_an": [
+      "shareholders"
+     ],
+     "giai_thich": "Shareholders là các cổ đông, người sở hữu cổ phần và được bỏ phiếu trong đại hội thường niên.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-29",
+     "loai": "dien",
+     "hoi": "The family has finally paid off all its -------. (Gợi ý: khoản nợ; bắt đầu bằng d, 4 chữ cái)",
+     "dap_an": [
+      "debt",
+      "debts"
+     ],
+     "giai_thich": "Pay off a debt là trả hết nợ. Chú ý chữ b câm: debt /det/.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-30",
+     "loai": "dien",
+     "hoi": "The couple took out a 30-year ------- to buy their first home. (Gợi ý: khoản vay thế chấp; bắt đầu bằng m, 8 chữ cái)",
+     "dap_an": [
+      "mortgage"
+     ],
+     "giai_thich": "Mortgage là khoản vay thế chấp để mua nhà. Chú ý chữ t câm: mort-gage /ˈmɔːrɡɪdʒ/.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-31",
+     "loai": "dien",
+     "hoi": "The euro is the official ------- of many European countries. (Gợi ý: tiền tệ; bắt đầu bằng c, 8 chữ cái)",
+     "dap_an": [
+      "currency"
+     ],
+     "giai_thich": "Currency là đơn vị tiền tệ của một nước.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-32",
+     "loai": "dien",
+     "hoi": "There is no ------- for using our online banking service. (Gợi ý: phí; bắt đầu bằng f, 3 chữ cái)",
+     "dap_an": [
+      "fee"
+     ],
+     "giai_thich": "Fee là phí dịch vụ; no fee là miễn phí.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-33",
+     "loai": "dien",
+     "hoi": "This library book is three days -------. (Gợi ý: quá hạn; bắt đầu bằng o, 7 chữ cái)",
+     "dap_an": [
+      "overdue"
+     ],
+     "giai_thich": "Overdue là quá hạn, dùng cho hóa đơn chưa trả hoặc sách mượn chưa trả.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-34",
+     "loai": "dien",
+     "hoi": "The first ------- of 200 dollars is due on May 1. (Gợi ý: kỳ trả góp; bắt đầu bằng i, 11 chữ cái)",
+     "dap_an": [
+      "installment",
+      "instalment"
+     ],
+     "giai_thich": "Installment là một kỳ trả góp. Kiểu Anh viết instalment.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-35",
+     "loai": "dien",
+     "hoi": "The company's ------- (profitable) doubled in just two years.",
+     "dap_an": [
+      "profits",
+      "profit"
+     ],
+     "giai_thich": "Sau The company's cần danh từ làm chủ ngữ: profits (lợi nhuận). Profitable là tính từ (có lãi).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-36",
+     "hoi": "Từ nào trái nghĩa với \"deposit\" (tiền vào tài khoản)?",
+     "dap_an": [
+      "withdraw",
+      "save",
+      "transfer",
+      "invest"
+     ],
+     "giai_thich": "Deposit là gửi tiền vào, trái nghĩa với withdraw là rút tiền ra. Save là tiết kiệm, transfer là chuyển khoản, invest là đầu tư.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-37",
+     "hoi": "Từ nào gần nghĩa nhất với \"profit\"?",
+     "dap_an": [
+      "gain",
+      "loss",
+      "debt",
+      "cost"
+     ],
+     "giai_thich": "Profit (lợi nhuận) gần nghĩa với gain (khoản lời). Loss là khoản lỗ, debt là nợ, cost là chi phí.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-38",
+     "hoi": "Trong câu \"The CEO made a statement to the press about the merger.\", từ \"statement\" có nghĩa là gì?",
+     "dap_an": [
+      "lời tuyên bố, phát biểu",
+      "bảng sao kê",
+      "hóa đơn",
+      "hợp đồng"
+     ],
+     "giai_thich": "Make a statement to the press là ra tuyên bố với báo chí. Nghĩa bảng sao kê chỉ dùng khi nói bank statement.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-39",
+     "hoi": "Trong câu \"Ms. Lee will be a great asset to our team.\", từ \"asset\" có nghĩa là gì?",
+     "dap_an": [
+      "người có giá trị, đóng góp lớn",
+      "tài sản cố định",
+      "khoản nợ",
+      "cổ phần"
+     ],
+     "giai_thich": "Asset là tài sản; nói về người thì asset to the team là người rất có giá trị cho nhóm.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-40",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "fee",
+      "fare",
+      "fine",
+      "fund"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Changes to Account Fees**",
+       "Starting April 1, Central Bank will charge a monthly ------- of 3 dollars for checking accounts with a balance below 500 dollars. Customers who keep at least 500 dollars in their accounts will not pay this charge.",
+       "Questions? Visit any branch."
+      ]
+     },
+     "giai_thich": "Monthly fee là phí hằng tháng cho dịch vụ. Fare là giá vé xe, tàu; fine là tiền phạt khi vi phạm; fund là quỹ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-41",
+     "hoi": "Who will NOT have to pay the new charge?",
+     "dap_an": [
+      "Customers with 500 dollars or more",
+      "Customers who open accounts after April 1",
+      "Customers who visit a branch",
+      "All checking account holders"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Changes to Account Fees**",
+       "Starting April 1, Central Bank will charge a monthly ------- of 3 dollars for checking accounts with a balance below 500 dollars. Customers who keep at least 500 dollars in their accounts will not pay this charge.",
+       "Questions? Visit any branch."
+      ]
+     },
+     "giai_thich": "Thông báo ghi khách giữ ít nhất 500 đô la (at least 500 dollars) trong tài khoản sẽ không phải trả phí. Ngày mở tài khoản và việc đến chi nhánh không liên quan.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-42",
+     "hoi": "Cụm từ nào có nghĩa \"trả hết (khoản nợ)\"?",
+     "dap_an": [
+      "pay off",
+      "take out",
+      "run up",
+      "put aside"
+     ],
+     "giai_thich": "Pay off a debt là trả hết nợ. Take out a loan là vay tiền, run up a debt là để nợ tăng lên, put aside là để dành.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-43",
+     "hoi": "The bank will charge ------- on the loan at 6 percent a year.",
+     "dap_an": [
+      "interest",
+      "interesting",
+      "interested",
+      "interestingly"
+     ],
+     "giai_thich": "Charge interest là tính lãi. Interesting và interested là tính từ (thú vị, quan tâm), interestingly là trạng từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-44",
+     "hoi": "Online ------- are faster and cheaper than going to the bank.",
+     "dap_an": [
+      "transactions",
+      "translations",
+      "transmissions",
+      "transitions"
+     ],
+     "giai_thich": "Online transactions là các giao dịch trực tuyến. Translations là bản dịch, transmissions là sự truyền tải, transitions là sự chuyển tiếp.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
+    },
+    {
+     "id": "c9-45",
+     "hoi": "Từ nào gần nghĩa nhất với \"overdue\" (thanh toán)?",
+     "dap_an": [
+      "late",
+      "early",
+      "paid",
+      "free"
+     ],
+     "giai_thich": "Overdue là quá hạn, gần nghĩa với late (trễ). Early là sớm, paid là đã trả, free là miễn phí.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 9 Tài chính và ngân hàng"
     }
    ]
   },
@@ -4379,6 +7190,321 @@
       "less"
      ],
      "giai_thich": "Under budget là dưới mức ngân sách, tức chi ít hơn dự kiến. Beneath không dùng với budget; lower và less không đứng trước budget theo cách này.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-21",
+     "loai": "dien",
+     "hoi": "The company has a limited ------- for staff training this year. (Gợi ý: ngân sách; bắt đầu bằng b, 6 chữ cái)",
+     "dap_an": [
+      "budget"
+     ],
+     "giai_thich": "Budget for là ngân sách dành cho việc gì.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-22",
+     "loai": "dien",
+     "hoi": "Hotel and meal ------- (expensive) will be paid by the company.",
+     "dap_an": [
+      "expenses"
+     ],
+     "giai_thich": "Cần danh từ số nhiều làm chủ ngữ: expenses (các khoản chi phí). Expensive là tính từ (đắt).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-23",
+     "loai": "dien",
+     "hoi": "The company will ------- you for the cost of the taxi. (Gợi ý: hoàn trả chi phí; bắt đầu bằng r, 9 chữ cái)",
+     "dap_an": [
+      "reimburse"
+     ],
+     "giai_thich": "Reimburse someone for something là hoàn trả cho ai chi phí gì. Chú ý chính tả: re-im-burse.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-24",
+     "loai": "dien",
+     "hoi": "The annual ------- found no problems with the accounts. (Gợi ý: cuộc kiểm toán; bắt đầu bằng a, 5 chữ cái)",
+     "dap_an": [
+      "audit"
+     ],
+     "giai_thich": "Audit là cuộc kiểm toán sổ sách.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-25",
+     "loai": "dien",
+     "hoi": "The ------- (account) checked all the receipts before paying the bill.",
+     "dap_an": [
+      "accountant"
+     ],
+     "giai_thich": "Cần danh từ chỉ người làm chủ ngữ: accountant (kế toán viên).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-26",
+     "loai": "dien",
+     "hoi": "The weather ------- says it will rain tomorrow. (Gợi ý: dự báo; bắt đầu bằng f, 8 chữ cái)",
+     "dap_an": [
+      "forecast"
+     ],
+     "giai_thich": "Forecast là dự báo, dùng cho thời tiết lẫn doanh số (sales forecast).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-27",
+     "loai": "dien",
+     "hoi": "Most of the budget has been ------- (allocate) to research.",
+     "dap_an": [
+      "allocated"
+     ],
+     "giai_thich": "Bị động has been + quá khứ phân từ: allocated (được phân bổ). Allocate to là phân bổ cho.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-28",
+     "loai": "dien",
+     "hoi": "Your pay slip shows each ------- (deduct) for tax and insurance.",
+     "dap_an": [
+      "deduction"
+     ],
+     "giai_thich": "Sau each cần danh từ số ít: deduction (khoản khấu trừ). Deduct là động từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-29",
+     "loai": "dien",
+     "hoi": "Workers must pay income ------- on their salaries. (Gợi ý: thuế; bắt đầu bằng t, 3 chữ cái)",
+     "dap_an": [
+      "tax"
+     ],
+     "giai_thich": "Income tax là thuế thu nhập.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-30",
+     "loai": "dien",
+     "hoi": "Salaries are paid through the company's ------- system on the 25th of each month. (Gợi ý: bảng lương; bắt đầu bằng p, 7 chữ cái)",
+     "dap_an": [
+      "payroll"
+     ],
+     "giai_thich": "Payroll system là hệ thống tính và trả lương.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-31",
+     "loai": "dien",
+     "hoi": "Sales ------- for March were lower than expected. (Gợi ý: số liệu; bắt đầu bằng f, 7 chữ cái)",
+     "dap_an": [
+      "figures"
+     ],
+     "giai_thich": "Sales figures là số liệu bán hàng; dùng số nhiều vì động từ were.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-32",
+     "loai": "dien",
+     "hoi": "The government is trying to reduce the budget -------. (Gợi ý: thâm hụt; bắt đầu bằng d, 7 chữ cái)",
+     "dap_an": [
+      "deficit"
+     ],
+     "giai_thich": "Budget deficit là thâm hụt ngân sách, khi chi nhiều hơn thu.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-33",
+     "loai": "dien",
+     "hoi": "We need to ------- back on paper use in the office. (Gợi ý: cắt, trong cụm cut back on; bắt đầu bằng c, 3 chữ cái)",
+     "dap_an": [
+      "cut"
+     ],
+     "giai_thich": "Cut back on là cắt giảm việc sử dụng hoặc chi tiêu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-34",
+     "loai": "dien",
+     "hoi": "The new machines will ------- (reduction) our energy use by 20 percent.",
+     "dap_an": [
+      "reduce"
+     ],
+     "giai_thich": "Sau will cần động từ nguyên mẫu: reduce (giảm). Reduction là danh từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-35",
+     "loai": "dien",
+     "hoi": "There is still an ------- amount of 500 dollars on your account. (Gợi ý: chưa thanh toán; bắt đầu bằng o, 11 chữ cái)",
+     "dap_an": [
+      "outstanding"
+     ],
+     "giai_thich": "Outstanding amount là số tiền còn nợ, chưa thanh toán.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-36",
+     "hoi": "Từ nào trái nghĩa với \"deficit\"?",
+     "dap_an": [
+      "surplus",
+      "shortage",
+      "debt",
+      "loss"
+     ],
+     "giai_thich": "Deficit là thâm hụt, trái nghĩa với surplus là thặng dư. Shortage là sự thiếu hụt, debt là nợ, loss là khoản lỗ; các từ này đều gần nghĩa với deficit.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-37",
+     "hoi": "Trong câu \"Ms. Gomez did an outstanding job on the project.\", từ \"outstanding\" có nghĩa là gì?",
+     "dap_an": [
+      "xuất sắc",
+      "chưa thanh toán",
+      "còn tồn đọng",
+      "tốn kém"
+     ],
+     "giai_thich": "Outstanding đi với job, performance thì là xuất sắc. Nghĩa chưa thanh toán chỉ dùng cho tiền nợ (outstanding balance).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-38",
+     "hoi": "Từ nào gần nghĩa nhất với \"expenditure\"?",
+     "dap_an": [
+      "spending",
+      "income",
+      "savings",
+      "earnings"
+     ],
+     "giai_thich": "Expenditure là khoản chi tiêu, gần nghĩa với spending. Income và earnings là thu nhập, savings là tiền tiết kiệm.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-39",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong bản ghi nhớ.",
+     "dap_an": [
+      "reimbursed",
+      "reimbursing",
+      "reimbursement",
+      "reimburse"
+     ],
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All staff",
+       "From: Finance Department",
+       "Re: Travel expenses",
+       "Starting next month, employees must submit receipts within 10 days of returning from a business trip. Requests submitted after this period will not be -------.",
+       "Please contact Mr. Tran with any questions."
+      ]
+     },
+     "giai_thich": "Câu bị động will not be + quá khứ phân từ: reimbursed (được hoàn tiền). Reimbursing là V-ing, reimbursement là danh từ, reimburse là động từ nguyên mẫu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-40",
+     "hoi": "What must employees do after a business trip?",
+     "dap_an": [
+      "Hand in receipts within 10 days",
+      "Call Mr. Tran within 10 days",
+      "Book trips through the finance team",
+      "Return any unused travel money"
+     ],
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All staff",
+       "From: Finance Department",
+       "Re: Travel expenses",
+       "Starting next month, employees must submit receipts within 10 days of returning from a business trip. Requests submitted after this period will not be -------.",
+       "Please contact Mr. Tran with any questions."
+      ]
+     },
+     "giai_thich": "Bản ghi nhớ yêu cầu nộp biên lai (submit receipts) trong 10 ngày sau chuyến đi; hand in = submit. Mr. Tran chỉ là người để hỏi khi có thắc mắc.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-41",
+     "hoi": "Because sales were poor, the marketing team was asked to ------- its spending by 15 percent.",
+     "dap_an": [
+      "reduce",
+      "produce",
+      "induce",
+      "deduce"
+     ],
+     "giai_thich": "Doanh số kém nên phải giảm chi tiêu: reduce. Produce là sản xuất, induce là gây ra, deduce là suy luận.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-42",
+     "hoi": "Từ nào gần nghĩa nhất với cụm \"cut back on\"?",
+     "dap_an": [
+      "reduce",
+      "increase",
+      "check",
+      "divide"
+     ],
+     "giai_thich": "Cut back on là cắt giảm, gần nghĩa với reduce. Increase là tăng (trái nghĩa), check là kiểm tra, divide là chia.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-43",
+     "hoi": "Trong câu \"Revenue figures for May were disappointing.\", từ \"figures\" có nghĩa là gì?",
+     "dap_an": [
+      "số liệu",
+      "hình vẽ minh họa",
+      "nhân vật nổi tiếng",
+      "dáng người"
+     ],
+     "giai_thich": "Revenue figures là số liệu doanh thu. Figure còn có nghĩa hình minh họa, nhân vật, vóc dáng, nhưng đi với revenue thì là con số.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-44",
+     "hoi": "An ------- checks a company's financial records to make sure they are correct.",
+     "dap_an": [
+      "auditor",
+      "author",
+      "editor",
+      "auctioneer"
+     ],
+     "giai_thich": "Auditor là kiểm toán viên, người thực hiện audit. Author là tác giả, editor là biên tập viên, auctioneer là người điều khiển đấu giá.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
+    },
+    {
+     "id": "c10-45",
+     "hoi": "Please send me a ------- of all the costs for the trip, item by item.",
+     "dap_an": [
+      "breakdown",
+      "break-in",
+      "breakthrough",
+      "breakup"
+     ],
+     "giai_thich": "Breakdown of costs là bảng chi tiết các khoản chi, liệt kê từng mục. Break-in là vụ đột nhập, breakthrough là bước đột phá, breakup là sự chia tay.",
      "kho": true,
      "nguon": "Từ vựng TOEIC, Bài 10 Kế toán và ngân sách"
     }
@@ -4819,6 +7945,330 @@
      "giai_thich": "Factory là nhà máy, nơi sản xuất lốp xe và thuê công nhân. Faculty là khoa (đại học) hoặc năng lực, fact là sự thật, factor là yếu tố.",
      "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-21",
+     "loai": "dien",
+     "hoi": "Most of the ------- (manufacture) in this area make clothing.",
+     "dap_an": [
+      "manufacturers"
+     ],
+     "giai_thich": "Sau Most of the cần danh từ số nhiều chỉ công ty (động từ make): manufacturers (các nhà sản xuất).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-22",
+     "loai": "dien",
+     "hoi": "Our ------- in Da Nang employs over 500 workers. (Gợi ý: nhà máy; bắt đầu bằng f, 7 chữ cái)",
+     "dap_an": [
+      "factory"
+     ],
+     "giai_thich": "Factory là nhà máy, nơi sản xuất hàng hóa.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-23",
+     "loai": "dien",
+     "hoi": "The power ------- produces electricity for the whole city. (Gợi ý: nhà máy, trong cụm power ...; bắt đầu bằng p, 5 chữ cái)",
+     "dap_an": [
+      "plant"
+     ],
+     "giai_thich": "Power plant là nhà máy điện. Plant ngoài nghĩa cây trồng còn là nhà máy lớn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-24",
+     "loai": "dien",
+     "hoi": "Please return all ------- to the storage room after use. (Gợi ý: thiết bị (không đếm được); bắt đầu bằng e, 9 chữ cái)",
+     "dap_an": [
+      "equipment"
+     ],
+     "giai_thich": "Equipment là thiết bị, danh từ không đếm được nên không thêm -s.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-25",
+     "loai": "dien",
+     "hoi": "Heavy ------- (machine) is used to lift the steel beams.",
+     "dap_an": [
+      "machinery"
+     ],
+     "giai_thich": "Động từ is cho thấy cần danh từ không đếm được: machinery (máy móc nói chung). Machine là danh từ đếm được (machines are).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-26",
+     "loai": "dien",
+     "hoi": "The new machine is easy to ------- (operation).",
+     "dap_an": [
+      "operate"
+     ],
+     "giai_thich": "Easy to + động từ nguyên mẫu: operate (vận hành). Operation là danh từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-27",
+     "loai": "dien",
+     "hoi": "The stadium has a seating ------- of 40,000. (Gợi ý: sức chứa; bắt đầu bằng c, 8 chữ cái)",
+     "dap_an": [
+      "capacity"
+     ],
+     "giai_thich": "Seating capacity là sức chứa chỗ ngồi. Capacity còn là công suất của nhà máy.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-28",
+     "loai": "dien",
+     "hoi": "A safety ------- (inspect) will visit the factory next week.",
+     "dap_an": [
+      "inspector"
+     ],
+     "giai_thich": "Cần danh từ chỉ người làm chủ ngữ của will visit: inspector (thanh tra viên).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-29",
+     "loai": "dien",
+     "hoi": "The company imports most of its ------- materials from Japan. (Gợi ý: thô, trong cụm ... materials; bắt đầu bằng r, 3 chữ cái)",
+     "dap_an": [
+      "raw"
+     ],
+     "giai_thich": "Raw materials là nguyên liệu thô.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-30",
+     "loai": "dien",
+     "hoi": "Please follow the correct ------- (proceed) when you report an accident.",
+     "dap_an": [
+      "procedure"
+     ],
+     "giai_thich": "Sau the correct cần danh từ: procedure (quy trình). Proceed là động từ (tiến hành).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-31",
+     "loai": "dien",
+     "hoi": "Workers must wear helmets for their own ------- (safe).",
+     "dap_an": [
+      "safety"
+     ],
+     "giai_thich": "Sau tính từ sở hữu their own cần danh từ: safety (sự an toàn).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-32",
+     "loai": "dien",
+     "hoi": "The new ------- (regulate) require all factories to reduce waste.",
+     "dap_an": [
+      "regulations"
+     ],
+     "giai_thich": "Động từ require không thêm s nên chủ ngữ là danh từ số nhiều: regulations (các quy định).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-33",
+     "loai": "dien",
+     "hoi": "The new system uses energy more ------- (efficient).",
+     "dap_an": [
+      "efficiently"
+     ],
+     "giai_thich": "Bổ nghĩa cho động từ uses cần trạng từ: efficiently (một cách hiệu quả).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-34",
+     "loai": "dien",
+     "hoi": "The elevator is closed for ------- today. (Gợi ý: sự bảo trì; bắt đầu bằng m, 11 chữ cái)",
+     "dap_an": [
+      "maintenance"
+     ],
+     "giai_thich": "Closed for maintenance là đóng cửa để bảo trì. Chú ý chính tả: main-te-nance (không phải maintainance).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-35",
+     "loai": "dien",
+     "hoi": "The cooling system ------- (malfunction) twice last week.",
+     "dap_an": [
+      "malfunctioned"
+     ],
+     "giai_thich": "Có last week nên dùng quá khứ đơn: malfunctioned (bị trục trặc).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"inspect\"?",
+     "dap_an": [
+      "examine",
+      "expect",
+      "insert",
+      "inspire"
+     ],
+     "giai_thich": "Inspect là kiểm tra kỹ, gần nghĩa với examine. Expect là mong đợi, insert là chèn vào, inspire là truyền cảm hứng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-37",
+     "hoi": "Từ nào gần nghĩa nhất với \"malfunction\" (danh từ)?",
+     "dap_an": [
+      "breakdown",
+      "production",
+      "maintenance",
+      "operation"
+     ],
+     "giai_thich": "Malfunction là sự trục trặc, gần nghĩa với breakdown (sự hỏng hóc). Production là sản xuất, maintenance là bảo trì, operation là sự vận hành.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-38",
+     "hoi": "Trong câu \"We plan to plant 200 trees around the factory.\", từ \"plant\" có nghĩa là gì?",
+     "dap_an": [
+      "trồng",
+      "nhà máy",
+      "lắp đặt",
+      "xây dựng"
+     ],
+     "giai_thich": "Plant đứng sau to và có tân ngữ 200 trees nên là động từ: trồng cây. Nghĩa nhà máy là danh từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-39",
+     "hoi": "Trong câu \"There has been a shift in demand toward electric cars.\", từ \"shift\" có nghĩa là gì?",
+     "dap_an": [
+      "sự thay đổi, chuyển dịch",
+      "ca làm việc",
+      "sự thiếu hụt",
+      "sự tăng giá"
+     ],
+     "giai_thich": "A shift in demand là sự thay đổi trong nhu cầu. Nghĩa ca làm việc dùng khi nói night shift, morning shift.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-40",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "maintenance",
+      "maintain",
+      "maintained",
+      "maintainer"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Attention: All Production Staff**",
+       "Assembly Line 2 will be shut down on Saturday, June 8, for scheduled -------. Workers on Line 2 will join Line 3 for that day. Please check the updated shift schedule in the staff room.",
+       "Plant Manager"
+      ]
+     },
+     "giai_thich": "Sau tính từ scheduled cần danh từ: maintenance (sự bảo trì). Maintain là động từ, maintained là quá khứ phân từ, maintainer là người bảo trì (đếm được, cần a).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-41",
+     "hoi": "What are Line 2 workers asked to do on June 8?",
+     "dap_an": [
+      "Work on a different line",
+      "Take the day off",
+      "Repair the machines",
+      "Work a longer shift"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Attention: All Production Staff**",
+       "Assembly Line 2 will be shut down on Saturday, June 8, for scheduled -------. Workers on Line 2 will join Line 3 for that day. Please check the updated shift schedule in the staff room.",
+       "Plant Manager"
+      ]
+     },
+     "giai_thich": "Thông báo ghi công nhân dây chuyền 2 sẽ sang làm ở dây chuyền 3 (will join Line 3). Họ không được nghỉ, không phải sửa máy, cũng không làm ca dài hơn.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-42",
+     "hoi": "The plant's daily ------- has risen to 8,000 units.",
+     "dap_an": [
+      "output",
+      "outlet",
+      "outcome",
+      "outline"
+     ],
+     "giai_thich": "Daily output là sản lượng mỗi ngày. Outlet là cửa hàng bán lẻ hoặc ổ cắm, outcome là kết quả, outline là dàn ý.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-43",
+     "hoi": "Từ nào gần nghĩa nhất với \"efficient\"?",
+     "dap_an": [
+      "productive",
+      "sufficient",
+      "deficient",
+      "proficient"
+     ],
+     "giai_thich": "Efficient là hiệu quả, ít lãng phí, gần nghĩa với productive. Sufficient là đủ, deficient là thiếu hụt, proficient là thành thạo.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-44",
+     "hoi": "Each new worker must complete a ------- training course before starting work.",
+     "dap_an": [
+      "safety",
+      "safe",
+      "safely",
+      "save"
+     ],
+     "giai_thich": "Safety training là khóa huấn luyện an toàn; danh từ safety đứng trước danh từ training. Safe là tính từ, safely là trạng từ, save là động từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-45",
+     "hoi": "Steel, cotton and wood that a factory uses to make its products are called -------.",
+     "dap_an": [
+      "raw materials",
+      "finished goods",
+      "spare parts",
+      "end products"
+     ],
+     "giai_thich": "Raw materials là nguyên liệu thô để làm ra sản phẩm. Finished goods và end products là thành phẩm, spare parts là phụ tùng thay thế.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
+    },
+    {
+     "id": "c11-46",
+     "hoi": "Robots have helped the plant ------- productivity by 30 percent.",
+     "dap_an": [
+      "boost",
+      "boast",
+      "boot",
+      "booth"
+     ],
+     "giai_thich": "Boost productivity là tăng năng suất. Boast là khoe khoang, boot là khởi động máy tính, booth là gian hàng.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 11 Sản xuất và nhà máy"
     }
    ]
   },
@@ -5256,6 +8706,335 @@
      ],
      "giai_thich": "Động từ access đi thẳng với tân ngữ: access the shared drive. Access to chỉ dùng sau danh từ (have access to), accessible là tính từ, accessing không đứng sau cannot.",
      "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-21",
+     "loai": "dien",
+     "hoi": "Smartphones and tablets are mobile -------. (Gợi ý: thiết bị; bắt đầu bằng d, 7 chữ cái)",
+     "dap_an": [
+      "devices"
+     ],
+     "giai_thich": "Mobile devices là các thiết bị di động; số nhiều vì nói chung nhiều loại.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-22",
+     "loai": "dien",
+     "hoi": "The technician ------- (install) the new printer yesterday.",
+     "dap_an": [
+      "installed"
+     ],
+     "giai_thich": "Có yesterday nên dùng quá khứ đơn: installed (đã lắp đặt).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-23",
+     "loai": "dien",
+     "hoi": "The ------- (install) of the new system will take two days.",
+     "dap_an": [
+      "installation"
+     ],
+     "giai_thich": "Sau The và trước of cần danh từ: installation (việc lắp đặt, cài đặt).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-24",
+     "loai": "dien",
+     "hoi": "We need to buy new accounting -------. (Gợi ý: phần mềm; bắt đầu bằng s, 8 chữ cái)",
+     "dap_an": [
+      "software"
+     ],
+     "giai_thich": "Software là phần mềm, danh từ không đếm được nên không thêm -s.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-25",
+     "loai": "dien",
+     "hoi": "The hotel ------- (upgrade) us to a suite for free last night.",
+     "dap_an": [
+      "upgraded"
+     ],
+     "giai_thich": "Có last night nên dùng quá khứ đơn: upgraded (nâng hạng phòng).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-26",
+     "loai": "dien",
+     "hoi": "Please ------- your contact details if you change your address. (Gợi ý: cập nhật; bắt đầu bằng u, 6 chữ cái)",
+     "dap_an": [
+      "update"
+     ],
+     "giai_thich": "Update your details là cập nhật thông tin của bạn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-27",
+     "loai": "dien",
+     "hoi": "For security, change your ------- every three months. (Gợi ý: mật khẩu; bắt đầu bằng p, 8 chữ cái)",
+     "dap_an": [
+      "password"
+     ],
+     "giai_thich": "Password là mật khẩu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-28",
+     "loai": "dien",
+     "hoi": "Please ------- in with your employee number. (Gợi ý: cụm ... in nghĩa là đăng nhập; bắt đầu bằng l, 3 chữ cái)",
+     "dap_an": [
+      "log"
+     ],
+     "giai_thich": "Log in là đăng nhập; log out là đăng xuất.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-29",
+     "loai": "dien",
+     "hoi": "Our ------- (technical) will fix the projector this afternoon.",
+     "dap_an": [
+      "technician"
+     ],
+     "giai_thich": "Cần danh từ chỉ người làm chủ ngữ của will fix: technician (kỹ thuật viên). Technical là tính từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-30",
+     "loai": "dien",
+     "hoi": "The copy machine is out of ------- again. (Gợi ý: cụm out of ... nghĩa là bị hỏng; bắt đầu bằng o, 5 chữ cái)",
+     "dap_an": [
+      "order"
+     ],
+     "giai_thich": "Out of order là bị hỏng, không dùng được (máy móc).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-31",
+     "loai": "dien",
+     "hoi": "This app is not ------- (compatibility) with older phones.",
+     "dap_an": [
+      "compatible"
+     ],
+     "giai_thich": "Sau is not cần tính từ: compatible (tương thích). Be compatible with là tương thích với.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-32",
+     "loai": "dien",
+     "hoi": "Please see the ------- (attach) file for details.",
+     "dap_an": [
+      "attached"
+     ],
+     "giai_thich": "Trước danh từ file cần tính từ dạng quá khứ phân từ: attached (được đính kèm).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-33",
+     "loai": "dien",
+     "hoi": "Always keep a ------- copy of important files. (Gợi ý: sao lưu; bắt đầu bằng b, 6 chữ cái)",
+     "dap_an": [
+      "backup",
+      "back-up"
+     ],
+     "giai_thich": "Backup copy là bản sao lưu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-34",
+     "loai": "dien",
+     "hoi": "The new phone has many useful -------. (Gợi ý: tính năng; bắt đầu bằng f, 8 chữ cái)",
+     "dap_an": [
+      "features"
+     ],
+     "giai_thich": "Sau many cần danh từ số nhiều: features (các tính năng).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-35",
+     "loai": "dien",
+     "hoi": "Read the user ------- before you use the machine. (Gợi ý: sách hướng dẫn; bắt đầu bằng m, 6 chữ cái)",
+     "dap_an": [
+      "manual"
+     ],
+     "giai_thich": "User manual là sách hướng dẫn sử dụng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"out of order\"?",
+     "dap_an": [
+      "broken",
+      "working",
+      "tidy",
+      "sold out"
+     ],
+     "giai_thich": "Out of order là bị hỏng, gần nghĩa với broken. Working là đang chạy tốt (trái nghĩa), tidy là gọn gàng, sold out là bán hết.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-37",
+     "hoi": "Từ nào trái nghĩa với \"log in\"?",
+     "dap_an": [
+      "log out",
+      "log on",
+      "sign in",
+      "check in"
+     ],
+     "giai_thich": "Log in là đăng nhập, trái nghĩa là log out (đăng xuất). Log on và sign in là đăng nhập, check in là làm thủ tục nhận phòng hoặc lên máy bay.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-38",
+     "hoi": "Trong câu \"This hotel's best feature is its rooftop pool.\", từ \"feature\" có nghĩa là gì?",
+     "dap_an": [
+      "đặc điểm nổi bật",
+      "tính năng phần mềm",
+      "bài báo chuyên đề",
+      "nét mặt"
+     ],
+     "giai_thich": "Feature nói về khách sạn là đặc điểm nổi bật. Feature còn có nghĩa tính năng, bài báo chuyên đề, nét mặt, nhưng không hợp với câu này.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-39",
+     "hoi": "Trong câu \"Packing boxes is manual work.\", từ \"manual\" có nghĩa là gì?",
+     "dap_an": [
+      "làm bằng tay",
+      "sách hướng dẫn",
+      "tự động",
+      "văn phòng"
+     ],
+     "giai_thich": "Manual work là công việc làm bằng tay, chân tay. Manual là danh từ thì mới là sách hướng dẫn; ở đây nó là tính từ đứng trước work.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-40",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong e-mail.",
+     "dap_an": [
+      "upgraded",
+      "upgrade",
+      "upgrading",
+      "upgrades"
+     ],
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All employees",
+       "From: IT Department",
+       "Subject: System update",
+       "Our e-mail system will be ------- on Friday night from 10 p.m. to 2 a.m. During this time, you will not be able to send or receive messages. Please save your work and log out before you leave.",
+       "Thank you."
+      ]
+     },
+     "giai_thich": "Câu bị động will be + quá khứ phân từ: upgraded (được nâng cấp). Các dạng còn lại không đứng sau will be để tạo bị động.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-41",
+     "hoi": "What are employees asked to do?",
+     "dap_an": [
+      "Log out before leaving",
+      "Send all e-mails by 10 p.m.",
+      "Install new software at home",
+      "Call the IT Department at 2 a.m."
+     ],
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All employees",
+       "From: IT Department",
+       "Subject: System update",
+       "Our e-mail system will be ------- on Friday night from 10 p.m. to 2 a.m. During this time, you will not be able to send or receive messages. Please save your work and log out before you leave.",
+       "Thank you."
+      ]
+     },
+     "giai_thich": "E-mail ghi \"Please save your work and log out before you leave\": nhân viên được yêu cầu đăng xuất trước khi về. Các việc còn lại không được yêu cầu.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-42",
+     "hoi": "Từ nào gần nghĩa nhất với \"user-friendly\"?",
+     "dap_an": [
+      "easy to use",
+      "hard to find",
+      "well known",
+      "expensive"
+     ],
+     "giai_thich": "User-friendly là dễ sử dụng. Hard to find là khó tìm, well known là nổi tiếng, expensive là đắt.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-43",
+     "hoi": "If the printer stops working, please call ------- support at extension 200.",
+     "dap_an": [
+      "technical",
+      "technique",
+      "technician",
+      "technology"
+     ],
+     "giai_thich": "Technical support là bộ phận hỗ trợ kỹ thuật; cần tính từ technical trước danh từ support. Technique là kỹ thuật (cách làm), technician là kỹ thuật viên, technology là công nghệ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-44",
+     "hoi": "Từ nào gần nghĩa nhất với \"troubleshoot\"?",
+     "dap_an": [
+      "solve problems",
+      "cause problems",
+      "report problems",
+      "avoid problems"
+     ],
+     "giai_thich": "Troubleshoot là tìm và khắc phục sự cố, tức là giải quyết vấn đề (solve problems).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-45",
+     "hoi": "Before ------- the new software, please close all other programs.",
+     "dap_an": [
+      "installing",
+      "install",
+      "installed",
+      "installation"
+     ],
+     "giai_thich": "Sau giới từ before, có tân ngữ the new software, cần V-ing: installing. Installation là danh từ nên không có tân ngữ trực tiếp phía sau.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
+    },
+    {
+     "id": "c12-46",
+     "hoi": "Please make ten copies of this document on the -------.",
+     "dap_an": [
+      "photocopier",
+      "photographer",
+      "photograph",
+      "phonebook"
+     ],
+     "giai_thich": "Photocopier là máy photocopy để in bản sao. Photographer là thợ ảnh, photograph là bức ảnh, phonebook là danh bạ điện thoại.",
+     "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 12 Công nghệ và máy văn phòng"
     }
    ]
@@ -5695,6 +9474,319 @@
      "giai_thich": "Fully booked là kín chỗ; sau is fully cần phân từ booked. Booking là danh từ, book là động từ nguyên mẫu, bookish là thích đọc sách.",
      "kho": true,
      "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-21",
+     "loai": "dien",
+     "hoi": "Our travel agent sent us a detailed ------- for the trip. (Gợi ý: lịch trình chuyến đi; bắt đầu bằng i, 9 chữ cái)",
+     "dap_an": [
+      "itinerary"
+     ],
+     "giai_thich": "Itinerary là lịch trình chi tiết của chuyến đi. Chú ý chính tả: i-tin-er-ar-y.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-22",
+     "loai": "dien",
+     "hoi": "You cannot get on the plane without a boarding -------. (Gợi ý: thẻ, trong cụm boarding ...; bắt đầu bằng p, 4 chữ cái)",
+     "dap_an": [
+      "pass"
+     ],
+     "giai_thich": "Boarding pass là thẻ lên máy bay.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-23",
+     "loai": "dien",
+     "hoi": "The ------- (depart) time has been changed to 9:30 a.m.",
+     "dap_an": [
+      "departure"
+     ],
+     "giai_thich": "Departure time là giờ khởi hành; cần danh từ departure trước time.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-24",
+     "loai": "dien",
+     "hoi": "The train ------- (arrival) in Hue at 6 a.m. tomorrow.",
+     "dap_an": [
+      "arrives",
+      "will arrive"
+     ],
+     "giai_thich": "Cần động từ: arrive. Lịch tàu chạy cố định nên dùng hiện tại đơn arrives; will arrive cũng đúng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-25",
+     "loai": "dien",
+     "hoi": "The package finally reached its ------- two days late. (Gợi ý: nơi đến, điểm đến; bắt đầu bằng d, 11 chữ cái)",
+     "dap_an": [
+      "destination"
+     ],
+     "giai_thich": "Reach its destination là đến được nơi cần đến.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-26",
+     "loai": "dien",
+     "hoi": "How many pieces of ------- are you checking in today? (Gợi ý: hành lý (không đếm được); bắt đầu bằng l, 7 chữ cái)",
+     "dap_an": [
+      "luggage"
+     ],
+     "giai_thich": "Luggage là danh từ không đếm được nên đếm bằng pieces of luggage.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-27",
+     "loai": "dien",
+     "hoi": "Please go to ------- 12 for your flight to Seoul. (Gợi ý: cửa ra máy bay; bắt đầu bằng g, 4 chữ cái)",
+     "dap_an": [
+      "gate"
+     ],
+     "giai_thich": "Gate là cửa ra máy bay, thường đi với số: Gate 12.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-28",
+     "loai": "dien",
+     "hoi": "Taxi ------- in this city have gone up by 10 percent. (Gợi ý: giá vé, cước; bắt đầu bằng f, 5 chữ cái)",
+     "dap_an": [
+      "fares"
+     ],
+     "giai_thich": "Fare là giá vé, cước xe; số nhiều vì động từ have.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-29",
+     "loai": "dien",
+     "hoi": "I have a ------- (reserve) under the name Nguyen.",
+     "dap_an": [
+      "reservation"
+     ],
+     "giai_thich": "Sau a cần danh từ: reservation (sự đặt chỗ). Have a reservation under the name là có đặt chỗ đứng tên ai.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-30",
+     "loai": "dien",
+     "hoi": "We ------- (book) our plane tickets two months ago.",
+     "dap_an": [
+      "booked"
+     ],
+     "giai_thich": "Có two months ago nên dùng quá khứ đơn: booked (đã đặt).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-31",
+     "loai": "dien",
+     "hoi": "Don't forget to renew your ------- before it expires. (Gợi ý: hộ chiếu; bắt đầu bằng p, 8 chữ cái)",
+     "dap_an": [
+      "passport"
+     ],
+     "giai_thich": "Renew a passport là gia hạn hộ chiếu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-32",
+     "loai": "dien",
+     "hoi": "The ------- officer asked me to open my suitcase. (Gợi ý: hải quan; bắt đầu bằng c, 7 chữ cái)",
+     "dap_an": [
+      "customs"
+     ],
+     "giai_thich": "Customs là hải quan, luôn có s ở cuối; customs officer là nhân viên hải quan. Custom không có s là phong tục.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-33",
+     "loai": "dien",
+     "hoi": "Would you like a window seat or an ------- seat? (Gợi ý: lối đi; bắt đầu bằng a, 5 chữ cái)",
+     "dap_an": [
+      "aisle"
+     ],
+     "giai_thich": "Aisle seat là ghế cạnh lối đi. Chú ý chữ s câm: aisle /aɪl/.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-34",
+     "loai": "dien",
+     "hoi": "Passengers will begin ------- (board) the plane in ten minutes.",
+     "dap_an": [
+      "boarding"
+     ],
+     "giai_thich": "Begin + V-ing: begin boarding (bắt đầu lên máy bay). Begin to board cũng đúng nhưng ô trống chỉ có một từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-35",
+     "loai": "dien",
+     "hoi": "The concert was ------- (cancel) because of the storm.",
+     "dap_an": [
+      "canceled",
+      "cancelled"
+     ],
+     "giai_thich": "Câu bị động was + quá khứ phân từ: canceled (kiểu Mỹ) hoặc cancelled (kiểu Anh).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-36",
+     "hoi": "Từ nào trái nghĩa với \"departure\"?",
+     "dap_an": [
+      "arrival",
+      "delay",
+      "flight",
+      "journey"
+     ],
+     "giai_thich": "Departure là sự khởi hành, trái nghĩa với arrival là sự đến nơi. Delay là sự chậm trễ, flight là chuyến bay, journey là hành trình.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-37",
+     "hoi": "Trong câu \"The board will meet on Monday to discuss the budget.\", từ \"board\" có nghĩa là gì?",
+     "dap_an": [
+      "hội đồng quản trị",
+      "lên máy bay",
+      "tấm bảng",
+      "tiền ăn ở"
+     ],
+     "giai_thich": "The board ở đây là chủ ngữ, họp để bàn ngân sách: hội đồng quản trị. Nghĩa lên máy bay là động từ (board a plane).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-38",
+     "hoi": "Trong câu \"I'll book a table for two at 7 p.m.\", từ \"book\" có nghĩa là gì?",
+     "dap_an": [
+      "đặt trước",
+      "cuốn sách",
+      "ghi chép",
+      "thanh toán"
+     ],
+     "giai_thich": "Book đứng sau will và có tân ngữ a table nên là động từ: đặt trước (bàn, phòng, vé).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-39",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "departure",
+      "depart",
+      "departed",
+      "departing"
+     ],
+     "doan": {
+      "tieu_de": "Announcement",
+      "dong": [
+       "Attention, passengers on Flight VN254 to Tokyo.",
+       "Because of bad weather, the ------- time has been changed from 10:15 to 11:45. Boarding will now begin at 11:15 at Gate 18, not Gate 12.",
+       "We apologize for the inconvenience."
+      ]
+     },
+     "giai_thich": "Departure time là giờ khởi hành, cụm danh từ cố định. Depart là động từ, departed và departing là các dạng của động từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-40",
+     "hoi": "What else has changed for Flight VN254?",
+     "dap_an": [
+      "The boarding gate",
+      "The destination",
+      "The airline",
+      "The ticket price"
+     ],
+     "doan": {
+      "tieu_de": "Announcement",
+      "dong": [
+       "Attention, passengers on Flight VN254 to Tokyo.",
+       "Because of bad weather, the ------- time has been changed from 10:15 to 11:45. Boarding will now begin at 11:15 at Gate 18, not Gate 12.",
+       "We apologize for the inconvenience."
+      ]
+     },
+     "giai_thich": "Ngoài giờ bay, thông báo nói việc lên máy bay sẽ ở cửa 18 thay vì cửa 12 (at Gate 18, not Gate 12). Điểm đến vẫn là Tokyo, hãng bay và giá vé không được nhắc đến.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-41",
+     "hoi": "Cụm từ nào có nghĩa \"khu nhận hành lý\" ở sân bay?",
+     "dap_an": [
+      "baggage claim",
+      "carry-on bag",
+      "check-in counter",
+      "boarding gate"
+     ],
+     "giai_thich": "Baggage claim là khu nhận hành lý ký gửi. Carry-on bag là túi xách tay, check-in counter là quầy làm thủ tục, boarding gate là cửa lên máy bay.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-42",
+     "hoi": "Mr. Lee had to pay extra because his suitcase was over the weight -------.",
+     "dap_an": [
+      "limit",
+      "limp",
+      "list",
+      "lift"
+     ],
+     "giai_thich": "Weight limit là giới hạn trọng lượng hành lý. Limp là đi khập khiễng, list là danh sách, lift là thang máy hoặc nâng lên.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-43",
+     "hoi": "Từ nào gần nghĩa nhất với \"cancel\"?",
+     "dap_an": [
+      "call off",
+      "put on",
+      "set up",
+      "take off"
+     ],
+     "giai_thich": "Call off là hủy bỏ (sự kiện, chuyến đi), gần nghĩa với cancel. Put on là mặc hoặc tổ chức, set up là thiết lập, take off là cất cánh hoặc cởi ra.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-44",
+     "hoi": "A ------- ticket lets you travel to a place and back again.",
+     "dap_an": [
+      "round-trip",
+      "one-way",
+      "first-class",
+      "standby"
+     ],
+     "giai_thich": "Round-trip ticket là vé khứ hồi, đi và về. One-way là một chiều, first-class là hạng nhất, standby là vé chờ chỗ trống.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
+    },
+    {
+     "id": "c13-45",
+     "hoi": "Từ nào gần nghĩa nhất với \"itinerary\"?",
+     "dap_an": [
+      "travel plan",
+      "travel bag",
+      "travel agent",
+      "travel insurance"
+     ],
+     "giai_thich": "Itinerary là lịch trình chuyến đi, tức là travel plan. Travel bag là túi du lịch, travel agent là đại lý du lịch, travel insurance là bảo hiểm du lịch.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 13 Du lịch và sân bay"
     }
    ]
   },
@@ -6132,6 +10224,331 @@
      ],
      "giai_thich": "Chef /ʃef/ là đầu bếp, hợp với việc học nghề ở Paris rồi mở nhà hàng. Chief /tʃiːf/ là người đứng đầu, cheap là rẻ, chic là sang trọng.",
      "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-21",
+     "loai": "dien",
+     "hoi": "The company will provide ------- for all conference speakers. (Gợi ý: chỗ ở; bắt đầu bằng a, 13 chữ cái)",
+     "dap_an": [
+      "accommodation",
+      "accommodations"
+     ],
+     "giai_thich": "Accommodation là chỗ ở; kiểu Mỹ hay dùng số nhiều accommodations. Chú ý chính tả: hai c, hai m.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-22",
+     "loai": "dien",
+     "hoi": "Please leave your room key at the front ------- when you check out. (Gợi ý: quầy, trong cụm front ... (lễ tân); bắt đầu bằng d, 4 chữ cái)",
+     "dap_an": [
+      "desk"
+     ],
+     "giai_thich": "Front desk là quầy lễ tân khách sạn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-23",
+     "loai": "dien",
+     "hoi": "Guests receive a ------- (compliment) bottle of water every day.",
+     "dap_an": [
+      "complimentary"
+     ],
+     "giai_thich": "Trước danh từ bottle cần tính từ: complimentary (miễn phí, tặng kèm). Compliment là lời khen.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-24",
+     "loai": "dien",
+     "hoi": "We stayed in a large ------- with two bedrooms and a kitchen. (Gợi ý: phòng hạng sang nhiều gian; bắt đầu bằng s, 5 chữ cái)",
+     "dap_an": [
+      "suite"
+     ],
+     "giai_thich": "Suite /swiːt/ là phòng hạng sang có nhiều gian. Đừng nhầm với suit (bộ com lê) và sweet (ngọt).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-25",
+     "loai": "dien",
+     "hoi": "The ------- staff clean the rooms every morning. (Gợi ý: dọn phòng; bắt đầu bằng h, 12 chữ cái)",
+     "dap_an": [
+      "housekeeping"
+     ],
+     "giai_thich": "Housekeeping là bộ phận dọn phòng của khách sạn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-26",
+     "loai": "dien",
+     "hoi": "I'd like to ------- (reservation) a room for two nights.",
+     "dap_an": [
+      "reserve"
+     ],
+     "giai_thich": "Sau I'd like to cần động từ nguyên mẫu: reserve (đặt trước). Reservation là danh từ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-27",
+     "loai": "dien",
+     "hoi": "Many tourists visit Hue to try its local -------. (Gợi ý: ẩm thực; bắt đầu bằng c, 7 chữ cái)",
+     "dap_an": [
+      "cuisine"
+     ],
+     "giai_thich": "Cuisine là ẩm thực, cách nấu đặc trưng của một vùng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-28",
+     "loai": "dien",
+     "hoi": "We shared a small ------- before the main course. (Gợi ý: món khai vị; bắt đầu bằng a, 9 chữ cái)",
+     "dap_an": [
+      "appetizer"
+     ],
+     "giai_thich": "Appetizer là món khai vị, ăn trước món chính.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-29",
+     "loai": "dien",
+     "hoi": "Alcoholic ------- are not allowed in the park. (Gợi ý: đồ uống; bắt đầu bằng b, 9 chữ cái)",
+     "dap_an": [
+      "beverages"
+     ],
+     "giai_thich": "Beverage là đồ uống; số nhiều vì động từ are. Alcoholic beverages là đồ uống có cồn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-30",
+     "loai": "dien",
+     "hoi": "For -------, I'll have the chocolate cake. (Gợi ý: món tráng miệng; bắt đầu bằng d, 7 chữ cái)",
+     "dap_an": [
+      "dessert"
+     ],
+     "giai_thich": "Dessert (hai s) là món tráng miệng. Desert (một s) là sa mạc.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-31",
+     "loai": "dien",
+     "hoi": "The head ------- created a new menu for the summer. (Gợi ý: đầu bếp; bắt đầu bằng c, 4 chữ cái)",
+     "dap_an": [
+      "chef"
+     ],
+     "giai_thich": "Head chef là bếp trưởng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-32",
+     "loai": "dien",
+     "hoi": "Could we have the -------, please? We'd like to pay. (Gợi ý: hóa đơn; bắt đầu bằng b, 4 chữ cái)",
+     "dap_an": [
+      "bill"
+     ],
+     "giai_thich": "The bill, please là câu xin hóa đơn để thanh toán ở nhà hàng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-33",
+     "loai": "dien",
+     "hoi": "We left a 10-dollar ------- for the waiter. (Gợi ý: tiền boa; bắt đầu bằng t, 3 chữ cái)",
+     "dap_an": [
+      "tip"
+     ],
+     "giai_thich": "Leave a tip là để lại tiền boa cho người phục vụ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-34",
+     "loai": "dien",
+     "hoi": "Lunch will be ------- (cater) by a local restaurant.",
+     "dap_an": [
+      "catered"
+     ],
+     "giai_thich": "Câu bị động will be + quá khứ phân từ: catered (được cung cấp đồ ăn).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-35",
+     "loai": "dien",
+     "hoi": "------- (dine) can choose from over 50 dishes on the menu.",
+     "dap_an": [
+      "diners"
+     ],
+     "giai_thich": "Cần danh từ chỉ người làm chủ ngữ: diners (thực khách). Dine là động từ (dùng bữa).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-36",
+     "hoi": "Từ nào gần nghĩa nhất với \"complimentary\" (breakfast)?",
+     "dap_an": [
+      "free",
+      "paid",
+      "optional",
+      "required"
+     ],
+     "giai_thich": "Complimentary breakfast là bữa sáng miễn phí, tặng kèm: gần nghĩa với free. Paid là phải trả tiền, optional là tùy chọn, required là bắt buộc.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-37",
+     "hoi": "Trong câu \"Ms. Tan was very complimentary about our service.\", từ \"complimentary\" có nghĩa là gì?",
+     "dap_an": [
+      "khen ngợi",
+      "miễn phí",
+      "phàn nàn",
+      "lịch sự"
+     ],
+     "giai_thich": "Be complimentary about là khen ngợi điều gì. Nghĩa miễn phí chỉ dùng trước danh từ đồ vật, dịch vụ như complimentary breakfast.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-38",
+     "hoi": "Trong câu \"Here's a useful tip for saving money on hotels.\", từ \"tip\" có nghĩa là gì?",
+     "dap_an": [
+      "mẹo, lời khuyên",
+      "tiền boa",
+      "đầu mút",
+      "hóa đơn"
+     ],
+     "giai_thich": "A useful tip for saving money là mẹo tiết kiệm tiền. Tip cũng là tiền boa hoặc đầu mút, nhưng đi với useful và for saving money thì là mẹo.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-39",
+     "hoi": "Từ nào gần nghĩa nhất với \"beverage\"?",
+     "dap_an": [
+      "drink",
+      "dish",
+      "dessert",
+      "snack"
+     ],
+     "giai_thich": "Beverage là đồ uống, gần nghĩa với drink. Dish là món ăn, dessert là món tráng miệng, snack là đồ ăn vặt.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-40",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "complimentary",
+      "complementary",
+      "compliment",
+      "complimenting"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Welcome to the Harbor View Hotel**",
+       "Breakfast is served from 6:30 to 10:00 a.m. in the Garden Restaurant and is ------- for all guests. Room service is available 24 hours a day; a 5-dollar delivery charge applies.",
+       "Front Desk"
+      ]
+     },
+     "giai_thich": "Complimentary là miễn phí. Complementary (có e) là bổ sung cho nhau, rất dễ nhầm. Compliment là lời khen, complimenting là V-ing.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-41",
+     "hoi": "What do guests pay extra for?",
+     "dap_an": [
+      "Room service delivery",
+      "Breakfast in the restaurant",
+      "Parking at the hotel",
+      "Late check-out"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Welcome to the Harbor View Hotel**",
+       "Breakfast is served from 6:30 to 10:00 a.m. in the Garden Restaurant and is ------- for all guests. Room service is available 24 hours a day; a 5-dollar delivery charge applies.",
+       "Front Desk"
+      ]
+     },
+     "giai_thich": "Thông báo ghi room service tính phí giao 5 đô la (a 5-dollar delivery charge applies). Bữa sáng miễn phí, còn đỗ xe và trả phòng muộn không được nhắc đến.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-42",
+     "hoi": "Thứ tự thông thường của một bữa ăn ở nhà hàng Mỹ là gì?",
+     "dap_an": [
+      "appetizer, entrée, dessert",
+      "dessert, appetizer, entrée",
+      "entrée, dessert, appetizer",
+      "appetizer, dessert, entrée"
+     ],
+     "giai_thich": "Ăn khai vị (appetizer) trước, rồi món chính (entrée, trong tiếng Anh Mỹ), cuối cùng là tráng miệng (dessert).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-43",
+     "hoi": "The restaurant has many loyal ------- who come every week.",
+     "dap_an": [
+      "patrons",
+      "patterns",
+      "patients",
+      "partners"
+     ],
+     "giai_thich": "Patrons là khách hàng, khách quen của nhà hàng. Patterns là hoa văn, mẫu; patients là bệnh nhân; partners là đối tác.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-44",
+     "hoi": "Từ nào gần nghĩa nhất với \"reserve\" (a table)?",
+     "dap_an": [
+      "book",
+      "cancel",
+      "order",
+      "serve"
+     ],
+     "giai_thich": "Reserve a table là đặt bàn trước, gần nghĩa với book a table. Cancel là hủy, order là gọi món, serve là phục vụ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-45",
+     "hoi": "A catering company ------- food and drinks for events such as weddings.",
+     "dap_an": [
+      "provides",
+      "prevents",
+      "protects",
+      "proves"
+     ],
+     "giai_thich": "Công ty cung cấp đồ ăn cho sự kiện: provides (cung cấp). Prevents là ngăn chặn, protects là bảo vệ, proves là chứng minh.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
+    },
+    {
+     "id": "c14-46",
+     "hoi": "Cụm từ nào chỉ quầy lễ tân ở khách sạn?",
+     "dap_an": [
+      "front desk",
+      "back office",
+      "checkout",
+      "housekeeping"
+     ],
+     "giai_thich": "Front desk là quầy lễ tân, nơi nhận và trả phòng. Back office là văn phòng hậu cần, checkout là quầy thanh toán, housekeeping là bộ phận dọn phòng.",
+     "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 14 Khách sạn và nhà hàng"
     }
    ]
@@ -6571,6 +10988,321 @@
      "giai_thich": "Convention là hội nghị lớn của một ngành hoặc tổ chức, quy tụ hàng nghìn người. Convenience là sự tiện lợi, conversion là sự chuyển đổi, contention là sự tranh cãi.",
      "kho": true,
      "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-21",
+     "loai": "dien",
+     "hoi": "The annual ------- for dentists will be held in Singapore this year. (Gợi ý: hội nghị lớn; bắt đầu bằng c, 10 chữ cái)",
+     "dap_an": [
+      "convention"
+     ],
+     "giai_thich": "Convention là hội nghị lớn của một ngành, thường kéo dài vài ngày.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-22",
+     "loai": "dien",
+     "hoi": "We need to find a larger ------- for the wedding party. (Gợi ý: địa điểm tổ chức; bắt đầu bằng v, 5 chữ cái)",
+     "dap_an": [
+      "venue"
+     ],
+     "giai_thich": "Venue là địa điểm tổ chức sự kiện.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-23",
+     "loai": "dien",
+     "hoi": "More than 500 people have ------- (register) for the marathon.",
+     "dap_an": [
+      "registered"
+     ],
+     "giai_thich": "Hiện tại hoàn thành have + quá khứ phân từ: registered (đã đăng ký). Register for là đăng ký tham gia.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-24",
+     "loai": "dien",
+     "hoi": "Online ------- (register) closes at midnight on Friday.",
+     "dap_an": [
+      "registration"
+     ],
+     "giai_thich": "Cần danh từ làm chủ ngữ của closes: registration (việc đăng ký). Register là động từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-25",
+     "loai": "dien",
+     "hoi": "The ------- speaker will talk about the future of artificial intelligence. (Gợi ý: chính, trong cụm ... speaker; bắt đầu bằng k, 7 chữ cái)",
+     "dap_an": [
+      "keynote"
+     ],
+     "giai_thich": "Keynote speaker là diễn giả chính của hội nghị.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-26",
+     "loai": "dien",
+     "hoi": "A ------- will be held in the main hall to honor the retiring director. (Gợi ý: yến tiệc; bắt đầu bằng b, 7 chữ cái)",
+     "dap_an": [
+      "banquet"
+     ],
+     "giai_thich": "Banquet là yến tiệc trang trọng, thường có nhiều khách.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-27",
+     "loai": "dien",
+     "hoi": "The museum's new ------- features paintings from the 19th century. (Gợi ý: cuộc triển lãm; bắt đầu bằng e, 10 chữ cái)",
+     "dap_an": [
+      "exhibition",
+      "exhibit"
+     ],
+     "giai_thich": "Exhibition là cuộc triển lãm; trong tiếng Anh Mỹ cũng dùng exhibit.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-28",
+     "loai": "dien",
+     "hoi": "We are still looking for ------- (sponsor) for the charity run.",
+     "dap_an": [
+      "sponsors"
+     ],
+     "giai_thich": "Look for + danh từ: sponsors (các nhà tài trợ), dùng số nhiều vì cần nhiều bên tài trợ.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-29",
+     "loai": "dien",
+     "hoi": "The ------- (organize) of the festival thanked all the volunteers.",
+     "dap_an": [
+      "organizers",
+      "organizer",
+      "organisers",
+      "organiser"
+     ],
+     "giai_thich": "Cần danh từ chỉ người làm chủ ngữ: organizers (ban tổ chức). Kiểu Anh viết organisers.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-30",
+     "loai": "dien",
+     "hoi": "Seoul ------- (host) the Olympic Games in 1988.",
+     "dap_an": [
+      "hosted"
+     ],
+     "giai_thich": "Có in 1988 nên dùng quá khứ đơn: hosted (đăng cai).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-31",
+     "loai": "dien",
+     "hoi": "The company held a party in ------- (celebrate) of its 50th anniversary.",
+     "dap_an": [
+      "celebration"
+     ],
+     "giai_thich": "In celebration of là để kỷ niệm điều gì; sau giới từ in cần danh từ celebration.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-32",
+     "loai": "dien",
+     "hoi": "The film won three ------- at the festival. (Gợi ý: giải thưởng; bắt đầu bằng a, 6 chữ cái)",
+     "dap_an": [
+      "awards"
+     ],
+     "giai_thich": "Win an award là giành giải thưởng; three awards dùng số nhiều.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-33",
+     "loai": "dien",
+     "hoi": "The award ------- will start at 7 p.m. in the main hall. (Gợi ý: buổi lễ; bắt đầu bằng c, 8 chữ cái)",
+     "dap_an": [
+      "ceremony"
+     ],
+     "giai_thich": "Award ceremony là lễ trao giải.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-34",
+     "loai": "dien",
+     "hoi": "------- (admit) is free for children under six.",
+     "dap_an": [
+      "admission"
+     ],
+     "giai_thich": "Cần danh từ làm chủ ngữ: admission (sự vào cửa, phí vào cửa). Admit là động từ.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-35",
+     "loai": "dien",
+     "hoi": "The ------- (seat) plan for the banquet will be sent next week.",
+     "dap_an": [
+      "seating"
+     ],
+     "giai_thich": "Seating plan là sơ đồ xếp chỗ ngồi; dùng seating, không dùng seat.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-36",
+     "hoi": "Trong câu \"In Vietnam, it is a convention to give red envelopes at Tet.\", từ \"convention\" có nghĩa là gì?",
+     "dap_an": [
+      "quy ước, tập quán",
+      "hội nghị lớn",
+      "hợp đồng",
+      "triển lãm"
+     ],
+     "giai_thich": "Convention còn có nghĩa quy ước, tập quán xã hội. Câu nói về phong tục lì xì ngày Tết nên không phải hội nghị.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-37",
+     "hoi": "Từ nào gần nghĩa nhất với \"venue\"?",
+     "dap_an": [
+      "place",
+      "avenue",
+      "value",
+      "revenue"
+     ],
+     "giai_thich": "Venue là địa điểm tổ chức, gần nghĩa với place. Avenue là đại lộ, value là giá trị, revenue là doanh thu.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-38",
+     "hoi": "Từ nào gần nghĩa nhất với \"upcoming\"?",
+     "dap_an": [
+      "forthcoming",
+      "previous",
+      "ongoing",
+      "outgoing"
+     ],
+     "giai_thich": "Upcoming là sắp tới, gần nghĩa với forthcoming. Previous là trước đó, ongoing là đang diễn ra, outgoing là hướng ngoại hoặc sắp mãn nhiệm.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-39",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thư mời.",
+     "dap_an": [
+      "celebrate",
+      "celebration",
+      "celebrated",
+      "celebrity"
+     ],
+     "doan": {
+      "tieu_de": "Invitation",
+      "dong": [
+       "**You are invited!**",
+       "Bright Star Media is turning 20 this year. Please join us on Friday, October 3, at 7 p.m. at the Riverside Hotel to ------- our anniversary. Dinner will be followed by an awards ceremony.",
+       "Please reply to Ms. Lim by September 25."
+      ]
+     },
+     "giai_thich": "Sau to (chỉ mục đích) cần động từ nguyên mẫu: celebrate (kỷ niệm). Celebration là danh từ, celebrated là quá khứ, celebrity là người nổi tiếng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-40",
+     "hoi": "What will happen after dinner?",
+     "dap_an": [
+      "Awards will be presented.",
+      "Ms. Lim will give a speech.",
+      "Guests will tour the hotel.",
+      "A new product will be launched."
+     ],
+     "doan": {
+      "tieu_de": "Invitation",
+      "dong": [
+       "**You are invited!**",
+       "Bright Star Media is turning 20 this year. Please join us on Friday, October 3, at 7 p.m. at the Riverside Hotel to ------- our anniversary. Dinner will be followed by an awards ceremony.",
+       "Please reply to Ms. Lim by September 25."
+      ]
+     },
+     "giai_thich": "Thư mời ghi \"Dinner will be followed by an awards ceremony\": sau bữa tối là lễ trao giải. Ms. Lim chỉ là người nhận phản hồi, các việc còn lại không được nhắc đến.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-41",
+     "hoi": "Many companies set up ------- at the trade show to display their products.",
+     "dap_an": [
+      "booths",
+      "boots",
+      "booms",
+      "boosts"
+     ],
+     "giai_thich": "Set up booths là dựng các gian hàng. Boots là ủng, booms là sự bùng nổ, boosts là sự thúc đẩy.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-42",
+     "hoi": "Từ nào gần nghĩa nhất với \"host\" (an event)?",
+     "dap_an": [
+      "hold",
+      "attend",
+      "cancel",
+      "postpone"
+     ],
+     "giai_thich": "Host an event là đăng cai, tổ chức sự kiện, gần nghĩa với hold. Attend là tham dự, cancel là hủy, postpone là hoãn.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-43",
+     "hoi": "Trong câu \"The city awarded the contract to a local company.\", từ \"awarded\" có nghĩa là gì?",
+     "dap_an": [
+      "trao, giao (hợp đồng) cho",
+      "giành được",
+      "từ chối",
+      "hủy bỏ"
+     ],
+     "giai_thich": "Award something to someone là trao cái gì cho ai; award a contract là giao hợp đồng cho một công ty sau khi xét chọn.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-44",
+     "hoi": "Cụm từ nào có nghĩa \"hội chợ thương mại\"?",
+     "dap_an": [
+      "trade show",
+      "talk show",
+      "fashion show",
+      "road show"
+     ],
+     "giai_thich": "Trade show là hội chợ thương mại cho các công ty trưng bày sản phẩm. Talk show là chương trình trò chuyện, fashion show là buổi trình diễn thời trang, road show là buổi giới thiệu lưu động.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
+    },
+    {
+     "id": "c15-45",
+     "hoi": "Tickets sold out quickly, so the ------- added a second show.",
+     "dap_an": [
+      "organizers",
+      "organisms",
+      "organs",
+      "orphans"
+     ],
+     "giai_thich": "Organizers là ban tổ chức, người quyết định thêm suất diễn. Organisms là sinh vật, organs là nội tạng hoặc đàn ống, orphans là trẻ mồ côi.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 15 Sự kiện và hội nghị"
     }
    ]
   },
@@ -7008,6 +11740,321 @@
      ],
      "giai_thich": "Daily commute là quãng đường đi làm hằng ngày, thứ có thể \"ngắn hơn\". Commuter là người đi làm xa (người thì không ngắn đi), community là cộng đồng, communication là sự giao tiếp.",
      "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-21",
+     "loai": "dien",
+     "hoi": "We ------- (rent) a small apartment near the university last year.",
+     "dap_an": [
+      "rented"
+     ],
+     "giai_thich": "Có last year nên dùng quá khứ đơn: rented (đã thuê).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-22",
+     "loai": "dien",
+     "hoi": "The ------- must pay the rent by the 5th of each month. (Gợi ý: người thuê nhà; bắt đầu bằng t, 6 chữ cái)",
+     "dap_an": [
+      "tenant",
+      "tenants"
+     ],
+     "giai_thich": "Tenant là người thuê nhà, phải trả tiền thuê cho chủ nhà.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-23",
+     "loai": "dien",
+     "hoi": "Our ------- agreed to repair the heater before winter. (Gợi ý: chủ nhà cho thuê; bắt đầu bằng l, 8 chữ cái)",
+     "dap_an": [
+      "landlord",
+      "landlady"
+     ],
+     "giai_thich": "Landlord là chủ nhà cho thuê; chủ nhà là nữ có thể gọi landlady.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-24",
+     "loai": "dien",
+     "hoi": "Our ------- ends in June, so we need to find a new office. (Gợi ý: hợp đồng thuê; bắt đầu bằng l, 5 chữ cái)",
+     "dap_an": [
+      "lease"
+     ],
+     "giai_thich": "Lease là hợp đồng thuê nhà, thuê văn phòng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-25",
+     "loai": "dien",
+     "hoi": "Prices of ------- in the city center are rising fast. (Gợi ý: bất động sản; bắt đầu bằng p, 8 chữ cái)",
+     "dap_an": [
+      "property",
+      "properties"
+     ],
+     "giai_thich": "Property là bất động sản (nhà, đất).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-26",
+     "loai": "dien",
+     "hoi": "Our monthly ------- bills are about 80 dollars. (Gợi ý: dịch vụ điện, nước, ga; bắt đầu bằng u, 7 chữ cái)",
+     "dap_an": [
+      "utility"
+     ],
+     "giai_thich": "Utility bills là hóa đơn điện, nước, ga. Danh từ đứng trước danh từ bills dùng dạng số ít utility.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-27",
+     "loai": "dien",
+     "hoi": "The ------- (renovate) of the old library will cost 2 million dollars.",
+     "dap_an": [
+      "renovation"
+     ],
+     "giai_thich": "Sau The và trước of cần danh từ: renovation (việc cải tạo, sửa sang).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-28",
+     "loai": "dien",
+     "hoi": "The living room is bright and -------. (Gợi ý: rộng rãi; bắt đầu bằng s, 8 chữ cái)",
+     "dap_an": [
+      "spacious"
+     ],
+     "giai_thich": "Spacious là rộng rãi; bright and spacious là sáng sủa và rộng rãi.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-29",
+     "loai": "dien",
+     "hoi": "Most ------- (commute) in this city travel by motorbike.",
+     "dap_an": [
+      "commuters"
+     ],
+     "giai_thich": "Sau Most cần danh từ số nhiều chỉ người: commuters (những người đi làm hằng ngày).",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-30",
+     "loai": "dien",
+     "hoi": "Taking public ------- is cheaper than driving to work. (Gợi ý: phương tiện, trong cụm public ...; bắt đầu bằng t, 14 chữ cái)",
+     "dap_an": [
+      "transportation",
+      "transport"
+     ],
+     "giai_thich": "Public transportation (kiểu Mỹ) hoặc public transport (kiểu Anh) là phương tiện công cộng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-31",
+     "loai": "dien",
+     "hoi": "Traffic ------- is a serious problem in big cities. (Gợi ý: sự tắc nghẽn; bắt đầu bằng c, 10 chữ cái)",
+     "dap_an": [
+      "congestion"
+     ],
+     "giai_thich": "Traffic congestion là tắc nghẽn giao thông.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-32",
+     "loai": "dien",
+     "hoi": "The road was closed, so we had to take a -------. (Gợi ý: đường vòng; bắt đầu bằng d, 6 chữ cái)",
+     "dap_an": [
+      "detour"
+     ],
+     "giai_thich": "Take a detour là đi đường vòng.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-33",
+     "loai": "dien",
+     "hoi": "I have a dental ------- at 3 p.m. tomorrow. (Gợi ý: cuộc hẹn; bắt đầu bằng a, 11 chữ cái)",
+     "dap_an": [
+      "appointment"
+     ],
+     "giai_thich": "Appointment là cuộc hẹn (với bác sĩ, nha sĩ, đối tác).",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-34",
+     "loai": "dien",
+     "hoi": "The doctor ------- (prescription) some medicine for my cough.",
+     "dap_an": [
+      "prescribed"
+     ],
+     "giai_thich": "Câu cần động từ ở quá khứ: prescribed (kê đơn). Prescription là danh từ (đơn thuốc), động từ là prescribe.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-35",
+     "loai": "dien",
+     "hoi": "Fever and headache are common ------- of the flu. (Gợi ý: triệu chứng; bắt đầu bằng s, 8 chữ cái)",
+     "dap_an": [
+      "symptoms"
+     ],
+     "giai_thich": "Symptoms of the flu là các triệu chứng của bệnh cúm; số nhiều vì động từ are.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-36",
+     "hoi": "Từ nào trái nghĩa với \"spacious\"?",
+     "dap_an": [
+      "cramped",
+      "roomy",
+      "large",
+      "comfortable"
+     ],
+     "giai_thich": "Spacious là rộng rãi, trái nghĩa với cramped (chật chội). Roomy và large gần nghĩa với spacious, comfortable là thoải mái.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-37",
+     "hoi": "Trong câu \"Please do not leave personal property in the meeting room.\", từ \"property\" có nghĩa là gì?",
+     "dap_an": [
+      "đồ đạc, tài sản cá nhân",
+      "bất động sản",
+      "đặc tính",
+      "tòa nhà"
+     ],
+     "giai_thich": "Personal property là đồ đạc, tài sản cá nhân. Property cũng là bất động sản, nhưng không ai để quên nhà đất trong phòng họp.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-38",
+     "hoi": "Chọn từ phù hợp điền vào chỗ trống trong thông báo.",
+     "dap_an": [
+      "replace",
+      "replay",
+      "repeat",
+      "reply"
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**To all residents of Lakeview Apartments**",
+       "The water will be turned off on Tuesday, May 6, from 9 a.m. to 1 p.m. while we ------- the old pipes in the basement. We are sorry for any inconvenience.",
+       "Building Manager"
+      ]
+     },
+     "giai_thich": "Replace the old pipes là thay ống nước cũ. Replay là phát lại, repeat là lặp lại, reply là trả lời.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-39",
+     "hoi": "What will happen on May 6?",
+     "dap_an": [
+      "There will be no water for a few hours.",
+      "The building will be closed all day.",
+      "Residents must move their cars.",
+      "The manager will visit each apartment."
+     ],
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**To all residents of Lakeview Apartments**",
+       "The water will be turned off on Tuesday, May 6, from 9 a.m. to 1 p.m. while we ------- the old pipes in the basement. We are sorry for any inconvenience.",
+       "Building Manager"
+      ]
+     },
+     "giai_thich": "Thông báo ghi nước bị cắt từ 9 giờ sáng đến 1 giờ chiều (khoảng bốn tiếng). Tòa nhà không đóng cửa, việc dời xe hay quản lý đến từng căn hộ không được nhắc đến.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-40",
+     "hoi": "The doctor gave me a ------- for some cough medicine.",
+     "dap_an": [
+      "prescription",
+      "description",
+      "subscription",
+      "inscription"
+     ],
+     "giai_thich": "Prescription là đơn thuốc. Description là sự mô tả, subscription là sự đăng ký dài hạn, inscription là chữ khắc.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-41",
+     "hoi": "Many employees prefer to work from home to avoid the long -------.",
+     "dap_an": [
+      "commute",
+      "community",
+      "compute",
+      "commitment"
+     ],
+     "giai_thich": "Commute ở đây là danh từ: quãng đường đi làm hằng ngày. Community là cộng đồng, compute là tính toán, commitment là sự cam kết.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-42",
+     "hoi": "Từ nào gần nghĩa nhất với \"renovate\"?",
+     "dap_an": [
+      "remodel",
+      "demolish",
+      "relocate",
+      "rent"
+     ],
+     "giai_thich": "Renovate là cải tạo, sửa sang lại, gần nghĩa với remodel. Demolish là phá dỡ, relocate là chuyển đi nơi khác, rent là thuê.",
+     "kho": true,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-43",
+     "hoi": "Người thuê nhà của một landlord được gọi là gì?",
+     "dap_an": [
+      "tenant",
+      "owner",
+      "neighbor",
+      "agent"
+     ],
+     "giai_thich": "Tenant là người thuê nhà, trả tiền thuê cho landlord. Owner là chủ sở hữu, neighbor là hàng xóm, agent là người môi giới.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-44",
+     "hoi": "My health ------- covers most of the cost of hospital visits.",
+     "dap_an": [
+      "insurance",
+      "instance",
+      "instruction",
+      "inspection"
+     ],
+     "giai_thich": "Health insurance là bảo hiểm y tế. Instance là ví dụ, trường hợp; instruction là hướng dẫn; inspection là sự kiểm tra.",
+     "kho": false,
+     "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
+    },
+    {
+     "id": "c16-45",
+     "hoi": "A sore throat is often the first ------- of a cold.",
+     "dap_an": [
+      "symptom",
+      "sympathy",
+      "symbol",
+      "system"
+     ],
+     "giai_thich": "Symptom là triệu chứng của bệnh. Sympathy là sự cảm thông, symbol là biểu tượng, system là hệ thống.",
+     "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 16 Đời sống: nhà ở, đi lại, sức khỏe"
     }
    ]

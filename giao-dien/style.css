@@ -642,11 +642,28 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .fill.wrong input{border-color:var(--bad);background:var(--bad-soft);color:var(--ink);text-decoration:line-through;text-decoration-color:var(--bad)}
 .fill input:disabled{opacity:1;-webkit-text-fill-color:currentColor}
 .fill-alt{display:block}
-.doan{display:flex;flex-direction:column;gap:12px;margin:2px 0 14px;max-height:62vh;overflow:auto;overscroll-behavior:contain}
+.doan{display:flex;flex-direction:column;gap:12px;margin:2px 0 14px}
 .doan-part{padding:14px 16px;background:var(--sunk);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;font-size:.98rem;line-height:1.6}
 .doan-part p{margin:0;overflow-wrap:anywhere}
 .doan-part p.gap{height:.7em}
 .doan-tag{display:inline-block;margin-bottom:6px;padding:1px 8px;border-radius:6px;background:var(--teal-soft);color:var(--teal);font-size:.8rem;font-weight:600}
 .doan-fold{margin:6px 0;font-size:.92rem}
 .doan-fold summary{cursor:pointer;font-weight:600;color:var(--muted);width:max-content}
-.doan-fold .doan{margin:8px 0 4px;max-height:none}
+.doan-fold .doan{margin:8px 0 4px}
+/* Hình TOEIC Đọc (hóa đơn, bảng giá...) vẽ bằng màu cố định: đổi theo màu của web để nền tối không thành ô trắng.
+   CSS thắng thuộc tính fill/stroke của SVG; mở file riêng vẫn ra bản màu gốc. */
+.qfig-art[data-svg*="/toeic-doc/"] rect:is([fill="#ffffff" i],[fill="#fff" i]){fill:var(--surface)}
+.qfig-art[data-svg*="/toeic-doc/"] rect[fill="#f3f6fa" i]{fill:var(--sunk)}
+.qfig-art[data-svg*="/toeic-doc/"] rect:is([fill="#1f4e79" i],[fill="#2b7bb9" i]){fill:var(--accent)}
+.qfig-art[data-svg*="/toeic-doc/"] rect:is([fill="#ffe8b3" i],[fill="#fff8e6" i]){fill:var(--save-soft)}
+.qfig-art[data-svg*="/toeic-doc/"] text[fill="#1f2933" i]{fill:var(--ink)}
+.qfig-art[data-svg*="/toeic-doc/"] text[fill="#52606d" i]{fill:var(--muted)}
+.qfig-art[data-svg*="/toeic-doc/"] text[fill="#1f4e79" i]{fill:var(--accent)}
+.qfig-art[data-svg*="/toeic-doc/"] text:is([fill="#ffffff" i],[fill="#fff" i]){fill:var(--on-accent)}
+.qfig-art[data-svg*="/toeic-doc/"] text[fill="#c0392b" i]{fill:var(--bad)}
+.qfig-art[data-svg*="/toeic-doc/"] text[fill="#2d6a4f" i]{fill:var(--ok)}
+.qfig-art[data-svg*="/toeic-doc/"] text[fill="#ffd166" i]{fill:var(--on-accent)}
+.qfig-art[data-svg*="/toeic-doc/"] :is([stroke="#d5dbe3" i],[stroke="#e1e6ec" i],[stroke="#9aa4b2" i]){stroke:var(--line)}
+.qfig-art[data-svg*="/toeic-doc/"] [stroke="#1f2933" i]{stroke:var(--ink)}
+.qfig-art[data-svg*="/toeic-doc/"] [stroke="#fff" i]{stroke:var(--surface)}
+.qfig-art[data-svg*="/toeic-doc/"] [stroke="#e09f3e" i]{stroke:var(--save)}

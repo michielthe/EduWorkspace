@@ -1320,8 +1320,8 @@
      "dap_an": [
       "The stairways on both sides of the building will remain open.",
       "The new elevator was installed last year.",
-      "Technicians are available on weekends only.",
-      "The control panel is easy to operate."
+      "Technicians from the company are available to help on weekends only.",
+      "The new control panel is very easy for most people to operate."
      ],
      "giai_thich": "Câu trước nói thang máy chính ngừng chạy, câu sau nói người đi lại khó khăn có thể dùng thang chở hàng; câu về cầu thang bộ vẫn mở là lựa chọn thay thế hợp lý nối hai ý. Các câu khác không liên quan đến việc đi lại trong thời gian bảo trì.",
      "kho": true,
@@ -1510,8 +1510,8 @@
      "dap_an": [
       "Please let us know whether you would like us to mail it to you.",
       "Our umbrellas are available for purchase in the gift shop.",
-      "The weather is expected to improve next week.",
-      "Room 412 has recently been renovated."
+      "The weather in our area is expected to improve a lot next week.",
+      "Room 412 has recently been renovated with new furniture and carpets."
      ],
      "giai_thich": "Câu trước nói khách để quên ô ở quầy lễ tân; câu hỏi khách có muốn gửi ô qua bưu điện là bước tiếp theo hợp lý. Các câu còn lại lạc đề.",
      "kho": false,
@@ -2208,9 +2208,9 @@
      },
      "dap_an": [
       "The location and start time have not changed.",
-      "The workshop has been canceled.",
+      "The workshop has been canceled for the rest of the year.",
       "Room 3B is being painted this week.",
-      "Thursday is a public holiday."
+      "Thursday is a public holiday in our city this year."
      ],
      "giai_thich": "Câu trước nói buổi học vẫn bắt đầu 9 giờ ở phòng 3B; câu tóm lại “địa điểm và giờ không đổi” khớp ý. “The workshop has been canceled” mâu thuẫn với cả e-mail.",
      "kho": false,
@@ -2337,7 +2337,7 @@
      },
      "dap_an": [
       "The new service will reduce travel time by about four hours.",
-      "Northwind was founded in Tokyo.",
+      "Northwind was founded in Tokyo by a group of former pilots.",
       "All flights to San Francisco will be canceled.",
       "Passengers must pay extra for meals on short flights."
      ],
@@ -2365,6 +2365,4054 @@
      "giai_thich": "Sau “is” cần tính từ: **available** (có sẵn, áp dụng) only for bookings ...",
      "kho": false,
      "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "nhom": "Part 7 - Đọc hiểu",
+   "ten": "Bài 4 - Đoạn đơn: e-mail, thư, thông báo, bài báo",
+   "ly_thuyet": {
+    "y_chinh": "Part 7 có 54 câu (147-200): 10 đoạn đơn (2-4 câu mỗi đoạn) rồi 2 bộ đoạn kép và 3 bộ ba đoạn (5 câu mỗi bộ). Đây là phần dài nhất, cần khoảng 55 phút.",
+    "muc": [
+     {
+      "tieu_de": "Các loại câu hỏi",
+      "dong": [
+       "**Ý chính / mục đích**: What is the purpose of the e-mail? Đáp án thường nằm ở 1-2 câu đầu.",
+       "**Chi tiết**: When, where, how much... Tìm từ khóa trong câu hỏi rồi dò trong bài.",
+       "**Suy luận**: What is suggested / implied / most likely... Đáp án được diễn đạt lại, không chép nguyên văn.",
+       "**NOT true**: đối chiếu từng đáp án với bài, đáp án không có trong bài là đáp án đúng.",
+       "**Từ đồng nghĩa**: The word X in paragraph 2 is closest in meaning to... Thay từng đáp án vào câu xem có hợp nghĩa không.",
+       "**Chèn câu**: In which of the positions marked [1], [2], [3], [4] does the sentence best belong?",
+       "**Ý định người viết (chat)**: At 10:15, what does Mr. X mean when he writes \"...\"? Đọc tin nhắn ngay trước câu đó."
+      ]
+     },
+     {
+      "tieu_de": "Cách đọc nhanh",
+      "dong": [
+       "Đọc câu hỏi trước, gạch từ khóa (tên người, số, ngày), sau đó mới đọc bài.",
+       "Đáp án đúng thường là cách nói khác của thông tin trong bài (paraphrase): “not working” = “broken”, “reimburse” = “pay back”.",
+       "Đáp án chép nguyên chữ trong bài nhưng sai chi tiết là bẫy hay gặp."
+      ]
+     },
+     {
+      "tieu_de": "Câu điền chữ trên web",
+      "dong": [
+       "Câu có ô nhập: tìm thông tin trong bài và gõ đúng một từ hoặc con số được hỏi (tên, số phòng, giá, ngày)."
+      ]
+     }
+    ],
+    "vi_du": [
+     {
+      "en": "The shipment will arrive **later than expected**. = The shipment has been **delayed**.",
+      "vi": "Hàng sẽ đến muộn hơn dự kiến = hàng bị chậm (cách nói lại hay gặp)."
+     }
+    ],
+    "meo_toeic": [
+     "Không nhất thiết đọc hết bài: câu hỏi chi tiết chỉ cần dò đúng đoạn có từ khóa.",
+     "Câu “NOT true” và “suggested” tốn thời gian nhất, để làm sau nếu bí giờ.",
+     "Gặp đoạn chat: để ý ai nói gì lúc mấy giờ, câu hỏi ý định luôn hỏi về một tin nhắn cụ thể."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c4-01",
+     "hoi": "What is the purpose of the e-mail?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Julia Brandt <jbrandt@northpeak.com>",
+       "From: Ethan Cole <ecole@northpeak.com>",
+       "Date: March 12",
+       "Subject: Client visit",
+       "",
+       "Hi Julia,",
+       "",
+       "The representatives from Tanaka Electronics have confirmed that they will visit our office next Thursday, March 20. They would like to see a demonstration of our new inventory software and discuss pricing.",
+       "Could you reserve the large conference room on the fifth floor from 10:00 A.M. to 1:00 P.M.? Also, please order lunch for eight people from Bella Cucina. Two of our guests do not eat meat, so please include some vegetarian dishes.",
+       "I will prepare the presentation slides, and Sam from the technical team will run the demonstration.",
+       "",
+       "Thanks,",
+       "Ethan"
+      ]
+     },
+     "dap_an": [
+      "To make arrangements for a visit",
+      "To confirm a software order",
+      "To invite Julia to a training session",
+      "To complain about a restaurant"
+     ],
+     "giai_thich": "Ethan báo khách đến thăm và nhờ Julia đặt phòng họp, đặt bữa trưa: mục đích là chuẩn bị cho chuyến thăm. Phần mềm chỉ được trình diễn, chưa có đơn hàng.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-02",
+     "hoi": "What is Julia asked to do?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Julia Brandt <jbrandt@northpeak.com>",
+       "From: Ethan Cole <ecole@northpeak.com>",
+       "Date: March 12",
+       "Subject: Client visit",
+       "",
+       "Hi Julia,",
+       "",
+       "The representatives from Tanaka Electronics have confirmed that they will visit our office next Thursday, March 20. They would like to see a demonstration of our new inventory software and discuss pricing.",
+       "Could you reserve the large conference room on the fifth floor from 10:00 A.M. to 1:00 P.M.? Also, please order lunch for eight people from Bella Cucina. Two of our guests do not eat meat, so please include some vegetarian dishes.",
+       "I will prepare the presentation slides, and Sam from the technical team will run the demonstration.",
+       "",
+       "Thanks,",
+       "Ethan"
+      ]
+     },
+     "dap_an": [
+      "Book a meeting room",
+      "Prepare presentation slides",
+      "Run a software demonstration",
+      "Call Tanaka Electronics"
+     ],
+     "giai_thich": "“Could you reserve the large conference room...” = đặt phòng họp. Slide do Ethan làm, trình diễn do Sam làm.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-03",
+     "loai": "dien",
+     "hoi": "How many people should the lunch order be for? (Gõ con số) -------",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Julia Brandt <jbrandt@northpeak.com>",
+       "From: Ethan Cole <ecole@northpeak.com>",
+       "Date: March 12",
+       "Subject: Client visit",
+       "",
+       "Hi Julia,",
+       "",
+       "The representatives from Tanaka Electronics have confirmed that they will visit our office next Thursday, March 20. They would like to see a demonstration of our new inventory software and discuss pricing.",
+       "Could you reserve the large conference room on the fifth floor from 10:00 A.M. to 1:00 P.M.? Also, please order lunch for eight people from Bella Cucina. Two of our guests do not eat meat, so please include some vegetarian dishes.",
+       "I will prepare the presentation slides, and Sam from the technical team will run the demonstration.",
+       "",
+       "Thanks,",
+       "Ethan"
+      ]
+     },
+     "dap_an": [
+      "8",
+      "eight"
+     ],
+     "giai_thich": "Bài viết “order lunch for eight people”, nên gõ **8**.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-04",
+     "hoi": "What is indicated about the visitors?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Julia Brandt <jbrandt@northpeak.com>",
+       "From: Ethan Cole <ecole@northpeak.com>",
+       "Date: March 12",
+       "Subject: Client visit",
+       "",
+       "Hi Julia,",
+       "",
+       "The representatives from Tanaka Electronics have confirmed that they will visit our office next Thursday, March 20. They would like to see a demonstration of our new inventory software and discuss pricing.",
+       "Could you reserve the large conference room on the fifth floor from 10:00 A.M. to 1:00 P.M.? Also, please order lunch for eight people from Bella Cucina. Two of our guests do not eat meat, so please include some vegetarian dishes.",
+       "I will prepare the presentation slides, and Sam from the technical team will run the demonstration.",
+       "",
+       "Thanks,",
+       "Ethan"
+      ]
+     },
+     "dap_an": [
+      "Some of them have dietary preferences.",
+      "They have used the software before.",
+      "They will arrive on a Friday.",
+      "They work for Bella Cucina."
+     ],
+     "giai_thich": "“Two of our guests do not eat meat” nghĩa là một số khách có yêu cầu ăn uống (ăn chay). Họ đến thứ Năm, còn Bella Cucina là nhà hàng.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-05",
+     "hoi": "Why will the pool be closed?",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Westbrook Community Pool**",
+       "",
+       "The pool will be closed from June 3 to June 14 for annual maintenance. During this time, the water will be drained, the tiles will be repaired, and a new filtering system will be installed.",
+       "Members whose passes expire during the closure will receive a free two-week extension. Swimming lessons scheduled for these dates will be moved to the Eastside Recreation Center, which is located at 45 Oak Road.",
+       "We expect to reopen on Saturday, June 15, with extended hours: 6 A.M. to 10 P.M. daily throughout the summer."
+      ]
+     },
+     "dap_an": [
+      "To carry out maintenance work",
+      "To host a swimming competition",
+      "Because of a shortage of staff",
+      "Because of bad weather"
+     ],
+     "giai_thich": "“closed ... for annual maintenance” = đóng cửa để bảo trì.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-06",
+     "hoi": "What will happen to members whose passes expire during the closure?",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Westbrook Community Pool**",
+       "",
+       "The pool will be closed from June 3 to June 14 for annual maintenance. During this time, the water will be drained, the tiles will be repaired, and a new filtering system will be installed.",
+       "Members whose passes expire during the closure will receive a free two-week extension. Swimming lessons scheduled for these dates will be moved to the Eastside Recreation Center, which is located at 45 Oak Road.",
+       "We expect to reopen on Saturday, June 15, with extended hours: 6 A.M. to 10 P.M. daily throughout the summer."
+      ]
+     },
+     "dap_an": [
+      "They will get extra time on their passes.",
+      "They will receive a full refund.",
+      "They will be charged a late fee.",
+      "They will need to buy new passes."
+     ],
+     "giai_thich": "“receive a free two-week extension” = được gia hạn thêm hai tuần miễn phí, tức thêm thời gian sử dụng.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-07",
+     "loai": "dien",
+     "hoi": "Swimming lessons will be held at the ------- Recreation Center during the closure.",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Westbrook Community Pool**",
+       "",
+       "The pool will be closed from June 3 to June 14 for annual maintenance. During this time, the water will be drained, the tiles will be repaired, and a new filtering system will be installed.",
+       "Members whose passes expire during the closure will receive a free two-week extension. Swimming lessons scheduled for these dates will be moved to the Eastside Recreation Center, which is located at 45 Oak Road.",
+       "We expect to reopen on Saturday, June 15, with extended hours: 6 A.M. to 10 P.M. daily throughout the summer."
+      ]
+     },
+     "dap_an": [
+      "Eastside",
+      "East side"
+     ],
+     "giai_thich": "“Swimming lessons ... will be moved to the **Eastside** Recreation Center.”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-08",
+     "hoi": "What is NOT mentioned as part of the work?",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Westbrook Community Pool**",
+       "",
+       "The pool will be closed from June 3 to June 14 for annual maintenance. During this time, the water will be drained, the tiles will be repaired, and a new filtering system will be installed.",
+       "Members whose passes expire during the closure will receive a free two-week extension. Swimming lessons scheduled for these dates will be moved to the Eastside Recreation Center, which is located at 45 Oak Road.",
+       "We expect to reopen on Saturday, June 15, with extended hours: 6 A.M. to 10 P.M. daily throughout the summer."
+      ]
+     },
+     "dap_an": [
+      "Painting the walls",
+      "Draining the water",
+      "Repairing the tiles",
+      "Installing a filtering system"
+     ],
+     "giai_thich": "Bài nêu xả nước, sửa gạch lát và lắp hệ thống lọc mới; không nhắc sơn tường.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-09",
+     "hoi": "Why did Ryan send the first message?",
+     "doan": {
+      "tieu_de": "Text message chain",
+      "dong": [
+       "**Ryan Hughes [9:02 A.M.]**: Hi Mia, I'm stuck in traffic on Highway 5. There's been an accident.",
+       "**Mia Torres [9:03 A.M.]**: Oh no. The budget meeting starts at 9:30. Will you make it?",
+       "**Ryan Hughes [9:04 A.M.]**: I doubt it. Could you start without me? The spreadsheet is in the shared folder.",
+       "**Mia Torres [9:05 A.M.]**: Sure thing. I'll go over the first two sections.",
+       "**Ryan Hughes [9:06 A.M.]**: Thanks. I should be there by ten. I'll handle the questions about travel costs."
+      ]
+     },
+     "dap_an": [
+      "He is going to be late.",
+      "He forgot a document.",
+      "He wants to cancel a meeting.",
+      "He needs directions."
+     ],
+     "giai_thich": "Ryan bị kẹt xe vì tai nạn và nghi ngờ đến kịp, tức sẽ đến muộn.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-10",
+     "hoi": "At 9:05 A.M., what does Ms. Torres most likely mean when she writes, \"Sure thing\"?",
+     "doan": {
+      "tieu_de": "Text message chain",
+      "dong": [
+       "**Ryan Hughes [9:02 A.M.]**: Hi Mia, I'm stuck in traffic on Highway 5. There's been an accident.",
+       "**Mia Torres [9:03 A.M.]**: Oh no. The budget meeting starts at 9:30. Will you make it?",
+       "**Ryan Hughes [9:04 A.M.]**: I doubt it. Could you start without me? The spreadsheet is in the shared folder.",
+       "**Mia Torres [9:05 A.M.]**: Sure thing. I'll go over the first two sections.",
+       "**Ryan Hughes [9:06 A.M.]**: Thanks. I should be there by ten. I'll handle the questions about travel costs."
+      ]
+     },
+     "dap_an": [
+      "She agrees to begin the meeting.",
+      "She is certain about the meeting time.",
+      "She has found the spreadsheet already.",
+      "She will drive to pick up Ryan."
+     ],
+     "giai_thich": "Câu ngay trước là Ryan hỏi “Could you start without me?”; “Sure thing” = được thôi, đồng ý bắt đầu họp trước.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-11",
+     "loai": "dien",
+     "hoi": "Ryan expects to arrive at the office by ------- o'clock. (Gõ chữ hoặc số)",
+     "doan": {
+      "tieu_de": "Text message chain",
+      "dong": [
+       "**Ryan Hughes [9:02 A.M.]**: Hi Mia, I'm stuck in traffic on Highway 5. There's been an accident.",
+       "**Mia Torres [9:03 A.M.]**: Oh no. The budget meeting starts at 9:30. Will you make it?",
+       "**Ryan Hughes [9:04 A.M.]**: I doubt it. Could you start without me? The spreadsheet is in the shared folder.",
+       "**Mia Torres [9:05 A.M.]**: Sure thing. I'll go over the first two sections.",
+       "**Ryan Hughes [9:06 A.M.]**: Thanks. I should be there by ten. I'll handle the questions about travel costs."
+      ]
+     },
+     "dap_an": [
+      "10",
+      "ten"
+     ],
+     "giai_thich": "Ryan viết “I should be there by ten”, nên gõ **10**.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-12",
+     "hoi": "What is the article mainly about?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**City Plans New Bike Lanes**",
+       "",
+       "HARTFORD (May 2) - The city council voted on Tuesday to build 25 kilometers of new bike lanes over the next three years. The project will cost about 4 million dollars, most of which will be paid for by a federal transportation grant.",
+       "Construction of the first section, along River Street, is scheduled to begin in August. City officials say that the lanes will be separated from car traffic by low concrete barriers.",
+       "\"This will make cycling much safer for commuters,\" said council member Diane Wu, who first proposed the plan two years ago. Local business owners have mixed opinions. Some believe the lanes will bring more customers, while others are worried about losing parking spaces."
+      ]
+     },
+     "dap_an": [
+      "A plan to build bicycle lanes",
+      "A new public bus route",
+      "A road accident on River Street",
+      "A local election"
+     ],
+     "giai_thich": "Tiêu đề và câu đầu: hội đồng thành phố bỏ phiếu xây 25 km làn xe đạp.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-13",
+     "hoi": "How will most of the project be funded?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**City Plans New Bike Lanes**",
+       "",
+       "HARTFORD (May 2) - The city council voted on Tuesday to build 25 kilometers of new bike lanes over the next three years. The project will cost about 4 million dollars, most of which will be paid for by a federal transportation grant.",
+       "Construction of the first section, along River Street, is scheduled to begin in August. City officials say that the lanes will be separated from car traffic by low concrete barriers.",
+       "\"This will make cycling much safer for commuters,\" said council member Diane Wu, who first proposed the plan two years ago. Local business owners have mixed opinions. Some believe the lanes will bring more customers, while others are worried about losing parking spaces."
+      ]
+     },
+     "dap_an": [
+      "Through a government grant",
+      "Through higher parking fees",
+      "By local business owners",
+      "By a bicycle company"
+     ],
+     "giai_thich": "“most of which will be paid for by a federal transportation grant” = phần lớn do khoản tài trợ của chính phủ liên bang.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-14",
+     "hoi": "Who is Diane Wu?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**City Plans New Bike Lanes**",
+       "",
+       "HARTFORD (May 2) - The city council voted on Tuesday to build 25 kilometers of new bike lanes over the next three years. The project will cost about 4 million dollars, most of which will be paid for by a federal transportation grant.",
+       "Construction of the first section, along River Street, is scheduled to begin in August. City officials say that the lanes will be separated from car traffic by low concrete barriers.",
+       "\"This will make cycling much safer for commuters,\" said council member Diane Wu, who first proposed the plan two years ago. Local business owners have mixed opinions. Some believe the lanes will bring more customers, while others are worried about losing parking spaces."
+      ]
+     },
+     "dap_an": [
+      "The person who suggested the project",
+      "The owner of a local business",
+      "A construction company manager",
+      "A journalist"
+     ],
+     "giai_thich": "“council member Diane Wu, who first proposed the plan two years ago” = người đề xuất kế hoạch.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-15",
+     "hoi": "What concern do some business owners have?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**City Plans New Bike Lanes**",
+       "",
+       "HARTFORD (May 2) - The city council voted on Tuesday to build 25 kilometers of new bike lanes over the next three years. The project will cost about 4 million dollars, most of which will be paid for by a federal transportation grant.",
+       "Construction of the first section, along River Street, is scheduled to begin in August. City officials say that the lanes will be separated from car traffic by low concrete barriers.",
+       "\"This will make cycling much safer for commuters,\" said council member Diane Wu, who first proposed the plan two years ago. Local business owners have mixed opinions. Some believe the lanes will bring more customers, while others are worried about losing parking spaces."
+      ]
+     },
+     "dap_an": [
+      "There will be fewer places to park.",
+      "Construction will be too noisy.",
+      "Taxes will increase.",
+      "Customers will avoid River Street."
+     ],
+     "giai_thich": "“others are worried about losing parking spaces” = lo mất chỗ đỗ xe, nói lại là ít chỗ đỗ hơn.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-16",
+     "hoi": "Why did Mr. Carter write the letter?",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Carter & Sons Furniture",
+       "112 Maple Avenue, Springfield",
+       "",
+       "April 8",
+       "",
+       "Ms. Anita Rao",
+       "38 Lake Drive",
+       "Springfield",
+       "",
+       "Dear Ms. Rao,",
+       "",
+       "Thank you for your letter of April 2 regarding the dining table you purchased from our store. We are sorry to hear that one of the legs was damaged during delivery. [1]",
+       "We would be happy to replace the table at no cost to you. Our delivery team will bring the new table and take away the damaged one on Saturday, April 12, between 9 A.M. and noon. [2]",
+       "As an apology for the trouble, we have also enclosed a gift card worth 50 dollars, which can be used at any of our stores. [3] Please accept our sincere apologies. [4]",
+       "",
+       "Yours truly,",
+       "George Carter, Customer Relations"
+      ]
+     },
+     "dap_an": [
+      "To respond to a complaint",
+      "To advertise a sale",
+      "To request a payment",
+      "To confirm a new order"
+     ],
+     "giai_thich": "Thư đáp lại thư của khách ngày 2/4 về chiếc bàn bị hỏng khi giao, tức trả lời một lời phàn nàn.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-17",
+     "hoi": "What problem did Ms. Rao have?",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Carter & Sons Furniture",
+       "112 Maple Avenue, Springfield",
+       "",
+       "April 8",
+       "",
+       "Ms. Anita Rao",
+       "38 Lake Drive",
+       "Springfield",
+       "",
+       "Dear Ms. Rao,",
+       "",
+       "Thank you for your letter of April 2 regarding the dining table you purchased from our store. We are sorry to hear that one of the legs was damaged during delivery. [1]",
+       "We would be happy to replace the table at no cost to you. Our delivery team will bring the new table and take away the damaged one on Saturday, April 12, between 9 A.M. and noon. [2]",
+       "As an apology for the trouble, we have also enclosed a gift card worth 50 dollars, which can be used at any of our stores. [3] Please accept our sincere apologies. [4]",
+       "",
+       "Yours truly,",
+       "George Carter, Customer Relations"
+      ]
+     },
+     "dap_an": [
+      "An item was damaged.",
+      "A delivery was late.",
+      "She was charged the wrong price.",
+      "She received the wrong color."
+     ],
+     "giai_thich": "“one of the legs was damaged during delivery” = món hàng bị hỏng.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-18",
+     "loai": "dien",
+     "hoi": "The delivery team will come on Saturday, April -------. (Gõ con số)",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Carter & Sons Furniture",
+       "112 Maple Avenue, Springfield",
+       "",
+       "April 8",
+       "",
+       "Ms. Anita Rao",
+       "38 Lake Drive",
+       "Springfield",
+       "",
+       "Dear Ms. Rao,",
+       "",
+       "Thank you for your letter of April 2 regarding the dining table you purchased from our store. We are sorry to hear that one of the legs was damaged during delivery. [1]",
+       "We would be happy to replace the table at no cost to you. Our delivery team will bring the new table and take away the damaged one on Saturday, April 12, between 9 A.M. and noon. [2]",
+       "As an apology for the trouble, we have also enclosed a gift card worth 50 dollars, which can be used at any of our stores. [3] Please accept our sincere apologies. [4]",
+       "",
+       "Yours truly,",
+       "George Carter, Customer Relations"
+      ]
+     },
+     "dap_an": [
+      "12"
+     ],
+     "giai_thich": "“on Saturday, April **12**, between 9 A.M. and noon.”",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-19",
+     "hoi": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"If this time is not convenient, please call us at 555-0142.\"",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Carter & Sons Furniture",
+       "112 Maple Avenue, Springfield",
+       "",
+       "April 8",
+       "",
+       "Ms. Anita Rao",
+       "38 Lake Drive",
+       "Springfield",
+       "",
+       "Dear Ms. Rao,",
+       "",
+       "Thank you for your letter of April 2 regarding the dining table you purchased from our store. We are sorry to hear that one of the legs was damaged during delivery. [1]",
+       "We would be happy to replace the table at no cost to you. Our delivery team will bring the new table and take away the damaged one on Saturday, April 12, between 9 A.M. and noon. [2]",
+       "As an apology for the trouble, we have also enclosed a gift card worth 50 dollars, which can be used at any of our stores. [3] Please accept our sincere apologies. [4]",
+       "",
+       "Yours truly,",
+       "George Carter, Customer Relations"
+      ]
+     },
+     "thu_tu": [
+      1,
+      0,
+      2,
+      3
+     ],
+     "dap_an": [
+      "[2]",
+      "[1]",
+      "[3]",
+      "[4]"
+     ],
+     "giai_thich": "Câu “Nếu giờ này không tiện, hãy gọi...” phải đứng ngay sau câu nêu giờ giao hàng (Saturday, 9 A.M. to noon), tức vị trí [2].",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-20",
+     "hoi": "How often do classes take place?",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Harbor View Cooking School - Course Information**",
+       "",
+       "Our Italian Kitchen course runs for six weeks, with one three-hour class every Wednesday evening. Students will learn to make fresh pasta, sauces, and classic desserts.",
+       "Class size is limited to twelve students so that every participant receives personal attention from our chefs. All ingredients and equipment are provided. Students only need to bring an apron.",
+       "The course fee is 420 dollars. Students who register with a friend will each receive a 10 percent discount. Registration closes one week before the first class."
+      ]
+     },
+     "dap_an": [
+      "Once a week",
+      "Twice a week",
+      "Every day",
+      "Once a month"
+     ],
+     "giai_thich": "“one three-hour class every Wednesday evening” = mỗi tuần một buổi.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-21",
+     "hoi": "Why is the class size limited?",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Harbor View Cooking School - Course Information**",
+       "",
+       "Our Italian Kitchen course runs for six weeks, with one three-hour class every Wednesday evening. Students will learn to make fresh pasta, sauces, and classic desserts.",
+       "Class size is limited to twelve students so that every participant receives personal attention from our chefs. All ingredients and equipment are provided. Students only need to bring an apron.",
+       "The course fee is 420 dollars. Students who register with a friend will each receive a 10 percent discount. Registration closes one week before the first class."
+      ]
+     },
+     "dap_an": [
+      "So that the chefs can help each student",
+      "Because the kitchen is being renovated",
+      "Because ingredients are expensive",
+      "So that classes finish on time"
+     ],
+     "giai_thich": "“so that every participant receives personal attention from our chefs” = để đầu bếp hướng dẫn được từng người.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-22",
+     "loai": "dien",
+     "hoi": "What do students need to bring to class? (Gõ một từ) An -------",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Harbor View Cooking School - Course Information**",
+       "",
+       "Our Italian Kitchen course runs for six weeks, with one three-hour class every Wednesday evening. Students will learn to make fresh pasta, sauces, and classic desserts.",
+       "Class size is limited to twelve students so that every participant receives personal attention from our chefs. All ingredients and equipment are provided. Students only need to bring an apron.",
+       "The course fee is 420 dollars. Students who register with a friend will each receive a 10 percent discount. Registration closes one week before the first class."
+      ]
+     },
+     "dap_an": [
+      "apron"
+     ],
+     "giai_thich": "“Students only need to bring an **apron**” (tạp dề).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-23",
+     "hoi": "How can students get a discount?",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Harbor View Cooking School - Course Information**",
+       "",
+       "Our Italian Kitchen course runs for six weeks, with one three-hour class every Wednesday evening. Students will learn to make fresh pasta, sauces, and classic desserts.",
+       "Class size is limited to twelve students so that every participant receives personal attention from our chefs. All ingredients and equipment are provided. Students only need to bring an apron.",
+       "The course fee is 420 dollars. Students who register with a friend will each receive a 10 percent discount. Registration closes one week before the first class."
+      ]
+     },
+     "dap_an": [
+      "By signing up with another person",
+      "By paying before the first class",
+      "By attending all six classes",
+      "By bringing their own equipment"
+     ],
+     "giai_thich": "“Students who register with a friend will each receive a 10 percent discount” = đăng ký cùng một người bạn.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-24",
+     "hoi": "What is the main purpose of the memo?",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "MEMO",
+       "To: All Employees",
+       "From: Human Resources",
+       "Date: November 3",
+       "Re: Holiday schedule",
+       "",
+       "The office will be closed on Thursday, November 27, and Friday, November 28, for the Thanksgiving holiday. Employees who need to work on these days must get approval from their department heads by November 14.",
+       "Please note that the deadline for submitting expense reports this month has been moved up to November 21. Reports received after this date will be processed in December.",
+       "Finally, the annual holiday party will take place on December 12 at the Grand Plaza Hotel. Details will be sent next week."
+      ]
+     },
+     "dap_an": [
+      "To inform staff about schedule changes",
+      "To announce a new manager",
+      "To explain a new expense policy",
+      "To invite staff to a training course"
+     ],
+     "giai_thich": "Bản ghi nhớ báo ngày nghỉ lễ, hạn nộp báo cáo chi phí được dời sớm và ngày tiệc: các thông tin về lịch.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-25",
+     "hoi": "What is suggested about expense reports?",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "MEMO",
+       "To: All Employees",
+       "From: Human Resources",
+       "Date: November 3",
+       "Re: Holiday schedule",
+       "",
+       "The office will be closed on Thursday, November 27, and Friday, November 28, for the Thanksgiving holiday. Employees who need to work on these days must get approval from their department heads by November 14.",
+       "Please note that the deadline for submitting expense reports this month has been moved up to November 21. Reports received after this date will be processed in December.",
+       "Finally, the annual holiday party will take place on December 12 at the Grand Plaza Hotel. Details will be sent next week."
+      ]
+     },
+     "dap_an": [
+      "The usual deadline is later than November 21.",
+      "They must be approved by department heads.",
+      "They can no longer be submitted online.",
+      "They are processed only in December."
+     ],
+     "giai_thich": "“has been moved up to November 21” (được dời sớm lên 21/11) ngụ ý hạn thông thường muộn hơn ngày này.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-26",
+     "loai": "dien",
+     "hoi": "The holiday party will be held at the Grand ------- Hotel.",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "MEMO",
+       "To: All Employees",
+       "From: Human Resources",
+       "Date: November 3",
+       "Re: Holiday schedule",
+       "",
+       "The office will be closed on Thursday, November 27, and Friday, November 28, for the Thanksgiving holiday. Employees who need to work on these days must get approval from their department heads by November 14.",
+       "Please note that the deadline for submitting expense reports this month has been moved up to November 21. Reports received after this date will be processed in December.",
+       "Finally, the annual holiday party will take place on December 12 at the Grand Plaza Hotel. Details will be sent next week."
+      ]
+     },
+     "dap_an": [
+      "Plaza"
+     ],
+     "giai_thich": "“the annual holiday party will take place on December 12 at the Grand **Plaza** Hotel.”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-27",
+     "hoi": "What did the reviewer dislike?",
+     "doan": {
+      "tieu_de": "Online review",
+      "dong": [
+       "**Sunrise Café** ★★★★☆",
+       "Reviewed by Tomás R.",
+       "",
+       "I stopped by Sunrise Café last Sunday for brunch with my family. The place was busy, so we waited about twenty minutes for a table. Once we sat down, however, the service was fast and friendly.",
+       "The pancakes were excellent, and the coffee was some of the best I've had in town. My only complaint is that the menu has very few options for children. My son ended up ordering a plain bagel.",
+       "Overall, I would definitely recommend this café. Just try to arrive early on weekends!"
+      ]
+     },
+     "dap_an": [
+      "The limited choices for children",
+      "The quality of the coffee",
+      "The rude staff",
+      "The high prices"
+     ],
+     "giai_thich": "“My only complaint is that the menu has very few options for children” = ít món cho trẻ em.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-28",
+     "hoi": "What does the reviewer suggest to readers?",
+     "doan": {
+      "tieu_de": "Online review",
+      "dong": [
+       "**Sunrise Café** ★★★★☆",
+       "Reviewed by Tomás R.",
+       "",
+       "I stopped by Sunrise Café last Sunday for brunch with my family. The place was busy, so we waited about twenty minutes for a table. Once we sat down, however, the service was fast and friendly.",
+       "The pancakes were excellent, and the coffee was some of the best I've had in town. My only complaint is that the menu has very few options for children. My son ended up ordering a plain bagel.",
+       "Overall, I would definitely recommend this café. Just try to arrive early on weekends!"
+      ]
+     },
+     "dap_an": [
+      "Going to the café early on weekends",
+      "Ordering the bagels",
+      "Making a reservation online",
+      "Avoiding the café on Sundays"
+     ],
+     "giai_thich": "Câu cuối: “try to arrive early on weekends” = đến sớm vào cuối tuần.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-29",
+     "hoi": "The word \"busy\" in paragraph 1, line 1, is closest in meaning to",
+     "doan": {
+      "tieu_de": "Online review",
+      "dong": [
+       "**Sunrise Café** ★★★★☆",
+       "Reviewed by Tomás R.",
+       "",
+       "I stopped by Sunrise Café last Sunday for brunch with my family. The place was busy, so we waited about twenty minutes for a table. Once we sat down, however, the service was fast and friendly.",
+       "The pancakes were excellent, and the coffee was some of the best I've had in town. My only complaint is that the menu has very few options for children. My son ended up ordering a plain bagel.",
+       "Overall, I would definitely recommend this café. Just try to arrive early on weekends!"
+      ]
+     },
+     "dap_an": [
+      "crowded",
+      "occupied with work",
+      "difficult",
+      "noisy"
+     ],
+     "giai_thich": "“The place was busy, so we waited ... for a table” = quán đông khách: “crowded”. “occupied with work” là nghĩa “bận” dùng cho người.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-30",
+     "hoi": "Why did Mr. Martins write the e-mail?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Customer Support <support@cloudnest.com>",
+       "From: Leo Martins <lmartins@quickprint.net>",
+       "Date: August 19",
+       "Subject: Account problem",
+       "",
+       "Hello,",
+       "",
+       "I have been a CloudNest subscriber for three years and have always been happy with your storage service. However, since your update last Friday, I have not been able to log in to my account from my office computer. I can still access it from my phone.",
+       "I have already tried resetting my password twice. My account number is CN-30477. Our company needs to share design files with a client by Wednesday, so I would appreciate a quick response.",
+       "",
+       "Leo Martins, QuickPrint Design"
+      ]
+     },
+     "dap_an": [
+      "To report a technical problem",
+      "To cancel his subscription",
+      "To ask about prices",
+      "To order a new phone"
+     ],
+     "giai_thich": "Ông không đăng nhập được từ máy tính văn phòng sau bản cập nhật: báo lỗi kỹ thuật.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-31",
+     "hoi": "What is indicated about Mr. Martins?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Customer Support <support@cloudnest.com>",
+       "From: Leo Martins <lmartins@quickprint.net>",
+       "Date: August 19",
+       "Subject: Account problem",
+       "",
+       "Hello,",
+       "",
+       "I have been a CloudNest subscriber for three years and have always been happy with your storage service. However, since your update last Friday, I have not been able to log in to my account from my office computer. I can still access it from my phone.",
+       "I have already tried resetting my password twice. My account number is CN-30477. Our company needs to share design files with a client by Wednesday, so I would appreciate a quick response.",
+       "",
+       "Leo Martins, QuickPrint Design"
+      ]
+     },
+     "dap_an": [
+      "He is a long-time customer.",
+      "He recently changed his phone.",
+      "He works for CloudNest.",
+      "He cannot use his account at all."
+     ],
+     "giai_thich": "“I have been a CloudNest subscriber for three years” = khách hàng lâu năm. Ông vẫn dùng được trên điện thoại nên không phải “at all”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-32",
+     "loai": "dien",
+     "hoi": "Mr. Martins's account number is CN--------. (Gõ con số)",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Customer Support <support@cloudnest.com>",
+       "From: Leo Martins <lmartins@quickprint.net>",
+       "Date: August 19",
+       "Subject: Account problem",
+       "",
+       "Hello,",
+       "",
+       "I have been a CloudNest subscriber for three years and have always been happy with your storage service. However, since your update last Friday, I have not been able to log in to my account from my office computer. I can still access it from my phone.",
+       "I have already tried resetting my password twice. My account number is CN-30477. Our company needs to share design files with a client by Wednesday, so I would appreciate a quick response.",
+       "",
+       "Leo Martins, QuickPrint Design"
+      ]
+     },
+     "dap_an": [
+      "30477"
+     ],
+     "giai_thich": "“My account number is CN-**30477**.”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-33",
+     "hoi": "Why does Mr. Martins want a fast reply?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Customer Support <support@cloudnest.com>",
+       "From: Leo Martins <lmartins@quickprint.net>",
+       "Date: August 19",
+       "Subject: Account problem",
+       "",
+       "Hello,",
+       "",
+       "I have been a CloudNest subscriber for three years and have always been happy with your storage service. However, since your update last Friday, I have not been able to log in to my account from my office computer. I can still access it from my phone.",
+       "I have already tried resetting my password twice. My account number is CN-30477. Our company needs to share design files with a client by Wednesday, so I would appreciate a quick response.",
+       "",
+       "Leo Martins, QuickPrint Design"
+      ]
+     },
+     "dap_an": [
+      "He has a deadline with a client.",
+      "His subscription ends soon.",
+      "He is leaving on vacation.",
+      "His phone is broken."
+     ],
+     "giai_thich": "“Our company needs to share design files with a client by Wednesday” = có hạn chót với khách hàng.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-34",
+     "hoi": "What is being announced?",
+     "doan": {
+      "tieu_de": "Announcement",
+      "dong": [
+       "**Greenway Supermarkets Launches Home Delivery**",
+       "",
+       "Starting October 1, customers in the downtown area can order groceries through the Greenway app and have them delivered the same day. Orders placed before 2 P.M. will arrive by 7 P.M.",
+       "Delivery is free for orders over 40 dollars. A fee of 5 dollars applies to smaller orders. [1] Customers who download the app before October 15 will receive 10 dollars off their first order. [2]",
+       "The service will be expanded to the suburbs early next year. [3] For more information, visit any Greenway store. [4]"
+      ]
+     },
+     "dap_an": [
+      "A new delivery service",
+      "The opening of a new store",
+      "A change in store hours",
+      "A cooking competition"
+     ],
+     "giai_thich": "Tiêu đề và câu đầu: Greenway bắt đầu giao hàng tận nhà.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-35",
+     "hoi": "What is true about orders placed at 3 P.M.?",
+     "doan": {
+      "tieu_de": "Announcement",
+      "dong": [
+       "**Greenway Supermarkets Launches Home Delivery**",
+       "",
+       "Starting October 1, customers in the downtown area can order groceries through the Greenway app and have them delivered the same day. Orders placed before 2 P.M. will arrive by 7 P.M.",
+       "Delivery is free for orders over 40 dollars. A fee of 5 dollars applies to smaller orders. [1] Customers who download the app before October 15 will receive 10 dollars off their first order. [2]",
+       "The service will be expanded to the suburbs early next year. [3] For more information, visit any Greenway store. [4]"
+      ]
+     },
+     "dap_an": [
+      "They might not arrive by 7 P.M. that day.",
+      "They are delivered free of charge.",
+      "They cannot be placed through the app.",
+      "They are delivered within one hour."
+     ],
+     "giai_thich": "Chỉ đơn trước 2 giờ chiều mới chắc chắn đến trước 7 giờ tối, nên đơn lúc 3 giờ có thể không đến kịp trong buổi tối đó. Đây là câu suy luận.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-36",
+     "hoi": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Residents there will be notified by e-mail.\"",
+     "doan": {
+      "tieu_de": "Announcement",
+      "dong": [
+       "**Greenway Supermarkets Launches Home Delivery**",
+       "",
+       "Starting October 1, customers in the downtown area can order groceries through the Greenway app and have them delivered the same day. Orders placed before 2 P.M. will arrive by 7 P.M.",
+       "Delivery is free for orders over 40 dollars. A fee of 5 dollars applies to smaller orders. [1] Customers who download the app before October 15 will receive 10 dollars off their first order. [2]",
+       "The service will be expanded to the suburbs early next year. [3] For more information, visit any Greenway store. [4]"
+      ]
+     },
+     "thu_tu": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "dap_an": [
+      "[3]",
+      "[1]",
+      "[2]",
+      "[4]"
+     ],
+     "giai_thich": "“there” chỉ “the suburbs” (vùng ngoại ô) trong câu ngay trước vị trí [3]: cư dân ở đó sẽ được báo qua e-mail.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-37",
+     "hoi": "What are the writers mainly discussing?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Nina Patel [2:10 P.M.]**: Has anyone heard from the printer about our brochures?",
+       "**Omar Diaz [2:12 P.M.]**: Yes, they called this morning. The paper we chose is out of stock.",
+       "**Nina Patel [2:13 P.M.]**: What? The trade show is on Monday!",
+       "**Omar Diaz [2:14 P.M.]**: They suggested a similar paper. It's a little thinner but costs the same. They can still deliver by Friday.",
+       "**Grace Kim [2:15 P.M.]**: I've seen samples of that one. It looks fine.",
+       "**Nina Patel [2:16 P.M.]**: OK. Omar, please tell them to go ahead.",
+       "**Omar Diaz [2:17 P.M.]**: Will do. I'll also ask for a few extra copies."
+      ]
+     },
+     "dap_an": [
+      "A printing order",
+      "A trade show location",
+      "A delivery truck",
+      "A new employee"
+     ],
+     "giai_thich": "Cả nhóm bàn về tờ rơi (brochures) đang in và loại giấy thay thế.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-38",
+     "hoi": "At 2:13 P.M., why does Ms. Patel write, \"The trade show is on Monday!\"?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Nina Patel [2:10 P.M.]**: Has anyone heard from the printer about our brochures?",
+       "**Omar Diaz [2:12 P.M.]**: Yes, they called this morning. The paper we chose is out of stock.",
+       "**Nina Patel [2:13 P.M.]**: What? The trade show is on Monday!",
+       "**Omar Diaz [2:14 P.M.]**: They suggested a similar paper. It's a little thinner but costs the same. They can still deliver by Friday.",
+       "**Grace Kim [2:15 P.M.]**: I've seen samples of that one. It looks fine.",
+       "**Nina Patel [2:16 P.M.]**: OK. Omar, please tell them to go ahead.",
+       "**Omar Diaz [2:17 P.M.]**: Will do. I'll also ask for a few extra copies."
+      ]
+     },
+     "dap_an": [
+      "She is worried that the brochures will not be ready in time.",
+      "She wants to change the date of the show to a later day.",
+      "She had forgotten about the trade show until Omar reminded her.",
+      "She thinks Monday is a bad day to hold a large show."
+     ],
+     "giai_thich": "Vừa nghe giấy hết hàng, cô nhắc hội chợ là thứ Hai: lo tờ rơi không kịp. Câu sau Omar trấn an là vẫn giao kịp thứ Sáu.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-39",
+     "hoi": "What does Ms. Patel ask Mr. Diaz to do?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Nina Patel [2:10 P.M.]**: Has anyone heard from the printer about our brochures?",
+       "**Omar Diaz [2:12 P.M.]**: Yes, they called this morning. The paper we chose is out of stock.",
+       "**Nina Patel [2:13 P.M.]**: What? The trade show is on Monday!",
+       "**Omar Diaz [2:14 P.M.]**: They suggested a similar paper. It's a little thinner but costs the same. They can still deliver by Friday.",
+       "**Grace Kim [2:15 P.M.]**: I've seen samples of that one. It looks fine.",
+       "**Nina Patel [2:16 P.M.]**: OK. Omar, please tell them to go ahead.",
+       "**Omar Diaz [2:17 P.M.]**: Will do. I'll also ask for a few extra copies."
+      ]
+     },
+     "dap_an": [
+      "Approve the alternative paper",
+      "Find a new printing company",
+      "Visit the trade show",
+      "Send samples to Ms. Kim"
+     ],
+     "giai_thich": "“please tell them to go ahead” = bảo nhà in cứ làm với loại giấy thay thế.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-40",
+     "loai": "dien",
+     "hoi": "The printer can deliver the brochures by -------. (Gõ thứ trong tuần bằng tiếng Anh)",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Nina Patel [2:10 P.M.]**: Has anyone heard from the printer about our brochures?",
+       "**Omar Diaz [2:12 P.M.]**: Yes, they called this morning. The paper we chose is out of stock.",
+       "**Nina Patel [2:13 P.M.]**: What? The trade show is on Monday!",
+       "**Omar Diaz [2:14 P.M.]**: They suggested a similar paper. It's a little thinner but costs the same. They can still deliver by Friday.",
+       "**Grace Kim [2:15 P.M.]**: I've seen samples of that one. It looks fine.",
+       "**Nina Patel [2:16 P.M.]**: OK. Omar, please tell them to go ahead.",
+       "**Omar Diaz [2:17 P.M.]**: Will do. I'll also ask for a few extra copies."
+      ]
+     },
+     "dap_an": [
+      "Friday"
+     ],
+     "giai_thich": "Omar viết “They can still deliver by **Friday**.”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-41",
+     "hoi": "What is NOT a duty of the position?",
+     "doan": {
+      "tieu_de": "Job advertisement",
+      "dong": [
+       "**Now Hiring: Front Desk Receptionist**",
+       "Parkside Medical Clinic",
+       "",
+       "Parkside Medical Clinic is looking for a friendly and organized receptionist to join our team. Duties include greeting patients, answering phones, and scheduling appointments.",
+       "Requirements: a high school diploma, at least one year of experience in a customer service role, and good computer skills. Knowledge of Spanish is preferred but not required.",
+       "This is a full-time position, Monday to Friday, 8 A.M. to 4:30 P.M. To apply, send your résumé to hr@parksideclinic.com by July 15."
+      ]
+     },
+     "dap_an": [
+      "Giving medical advice",
+      "Greeting patients",
+      "Answering phones",
+      "Making appointments"
+     ],
+     "giai_thich": "Nhiệm vụ gồm chào bệnh nhân, nghe điện thoại, đặt lịch hẹn; không có tư vấn y tế.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-42",
+     "hoi": "What is indicated about speaking Spanish?",
+     "doan": {
+      "tieu_de": "Job advertisement",
+      "dong": [
+       "**Now Hiring: Front Desk Receptionist**",
+       "Parkside Medical Clinic",
+       "",
+       "Parkside Medical Clinic is looking for a friendly and organized receptionist to join our team. Duties include greeting patients, answering phones, and scheduling appointments.",
+       "Requirements: a high school diploma, at least one year of experience in a customer service role, and good computer skills. Knowledge of Spanish is preferred but not required.",
+       "This is a full-time position, Monday to Friday, 8 A.M. to 4:30 P.M. To apply, send your résumé to hr@parksideclinic.com by July 15."
+      ]
+     },
+     "dap_an": [
+      "It is an advantage for applicants.",
+      "It is required for the job.",
+      "It will be taught during training.",
+      "It is needed only on weekends."
+     ],
+     "giai_thich": "“Knowledge of Spanish is preferred but not required” = là lợi thế nhưng không bắt buộc.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    },
+    {
+     "id": "c4-43",
+     "loai": "dien",
+     "hoi": "Applicants need at least ------- year(s) of customer service experience. (Gõ con số)",
+     "doan": {
+      "tieu_de": "Job advertisement",
+      "dong": [
+       "**Now Hiring: Front Desk Receptionist**",
+       "Parkside Medical Clinic",
+       "",
+       "Parkside Medical Clinic is looking for a friendly and organized receptionist to join our team. Duties include greeting patients, answering phones, and scheduling appointments.",
+       "Requirements: a high school diploma, at least one year of experience in a customer service role, and good computer skills. Knowledge of Spanish is preferred but not required.",
+       "This is a full-time position, Monday to Friday, 8 A.M. to 4:30 P.M. To apply, send your résumé to hr@parksideclinic.com by July 15."
+      ]
+     },
+     "dap_an": [
+      "1",
+      "one"
+     ],
+     "giai_thich": "“at least **one** year of experience in a customer service role”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 4 Đoạn đơn: e-mail, thư, thông báo, bài báo, mục Đoạn đơn"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "nhom": "Part 7 - Đọc hiểu",
+   "ten": "Bài 5 - Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu",
+   "ly_thuyet": {
+    "y_chinh": "Văn bản dạng bảng, biểu mẫu, quảng cáo và biểu đồ chiếm khoảng một phần ba Part 7. Câu hỏi thường cần đối chiếu một con số với một ghi chú nhỏ ở cuối hình.",
+    "muc": [
+     {
+      "tieu_de": "Đọc bảng và biểu mẫu",
+      "dong": [
+       "Đọc tiêu đề, tên cột trước; tìm đúng hàng của từ khóa trong câu hỏi.",
+       "Dòng chú thích nhỏ (note, *, điều kiện) hay chứa đáp án câu suy luận: free delivery over $300, members only, not valid on...",
+       "Câu tính toán đơn giản: cộng tiền, đếm số đêm, tính chênh lệch. Làm cẩn thận, không cần máy tính."
+      ]
+     },
+     {
+      "tieu_de": "Từ vựng hay gặp trên hình",
+      "dong": [
+       "invoice (hóa đơn), due date (hạn trả), subtotal (tạm tính), receipt (biên lai), voucher/coupon (phiếu giảm giá).",
+       "itinerary (lịch trình), departure/arrival (đi/đến), effective (có hiệu lực từ), valid (còn hạn), complimentary (miễn phí).",
+       "suite (phòng, dãy phòng văn phòng), tenant (người thuê), validation (đóng dấu xác nhận vé đỗ xe)."
+      ]
+     }
+    ],
+    "meo_toeic": [
+     "Câu hỏi “What is NOT true” với hình: đánh dấu từng ý đã thấy trên hình, ý còn lại là đáp án.",
+     "Với hình biểu đồ, đọc cả chú thích phía dưới: câu “most likely explains” gần như luôn dựa vào chú thích."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c5-01",
+     "hoi": "Who is the invoice for?",
+     "doan": {
+      "tieu_de": "Invoice",
+      "dong": [
+       "Questions refer to the following invoice."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-hoa-don.svg",
+      "chu_thich": "Hóa đơn văn phòng phẩm"
+     },
+     "dap_an": [
+      "Larsen Architects",
+      "Office Plus Supplies",
+      "A delivery company",
+      "A printing shop"
+     ],
+     "giai_thich": "Dòng “Bill to: Larsen Architects” cho biết hóa đơn gửi công ty kiến trúc Larsen; Office Plus là bên bán.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-02",
+     "hoi": "Which item cost the most in total?",
+     "doan": {
+      "tieu_de": "Invoice",
+      "dong": [
+       "Questions refer to the following invoice."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-hoa-don.svg",
+      "chu_thich": "Hóa đơn văn phòng phẩm"
+     },
+     "dap_an": [
+      "Copy paper",
+      "Ink cartridges",
+      "Desk organizers",
+      "Whiteboard markers"
+     ],
+     "giai_thich": "Cột Amount: giấy in 152 đô, mực 147 đô, khay 45 đô, bút 30 đô. Giấy in nhiều nhất.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-03",
+     "hoi": "Why was the customer not charged for delivery?",
+     "doan": {
+      "tieu_de": "Invoice",
+      "dong": [
+       "Questions refer to the following invoice."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-hoa-don.svg",
+      "chu_thich": "Hóa đơn văn phòng phẩm"
+     },
+     "dap_an": [
+      "The order was over a certain amount.",
+      "The customer picked up the items.",
+      "Delivery is always free.",
+      "The order was delivered late."
+     ],
+     "giai_thich": "Chú thích: “Orders over $300 are delivered free of charge”, tổng đơn 374 đô vượt mức này.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-04",
+     "loai": "dien",
+     "hoi": "By what date must the invoice be paid? June ------- (Gõ con số)",
+     "doan": {
+      "tieu_de": "Invoice",
+      "dong": [
+       "Questions refer to the following invoice."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-hoa-don.svg",
+      "chu_thich": "Hóa đơn văn phòng phẩm"
+     },
+     "dap_an": [
+      "13"
+     ],
+     "giai_thich": "“Payment due: June **13** (30 days)”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-05",
+     "hoi": "What time does Train 105 arrive in Port Elliot?",
+     "doan": {
+      "tieu_de": "Schedule",
+      "dong": [
+       "Questions refer to the following schedule."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-lich-tau.svg",
+      "chu_thich": "Lịch tàu ngày thường"
+     },
+     "dap_an": [
+      "9:35",
+      "8:20",
+      "9:10",
+      "7:30"
+     ],
+     "giai_thich": "Dòng Train 105, cột Port Elliot: 9:35.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-06",
+     "hoi": "What is indicated about Train 103?",
+     "doan": {
+      "tieu_de": "Schedule",
+      "dong": [
+       "Questions refer to the following schedule."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-lich-tau.svg",
+      "chu_thich": "Lịch tàu ngày thường"
+     },
+     "dap_an": [
+      "It does not stop in Kenton.",
+      "It is the first train of the day.",
+      "It takes longer than Train 101.",
+      "It runs only on weekends."
+     ],
+     "giai_thich": "Train 103 là Express; chú thích “Express trains do not stop at Millford or Kenton”. Nó mất 50 phút, nhanh hơn Train 101 (75 phút).",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-07",
+     "hoi": "A passenger wants to take a bicycle from Bayview in the morning. Which train is the earliest one he can take?",
+     "doan": {
+      "tieu_de": "Schedule",
+      "dong": [
+       "Questions refer to the following schedule."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-lich-tau.svg",
+      "chu_thich": "Lịch tàu ngày thường"
+     },
+     "dap_an": [
+      "Train 107",
+      "Train 101",
+      "Train 103",
+      "Train 105"
+     ],
+     "giai_thich": "Xe đạp bị cấm trên tàu từ 6:00 đến 9:00 sáng; tàu 101 (6:15), 103 (7:00), 105 (8:20) đều trong khung cấm, nên sớm nhất là tàu 107 lúc 11:45.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-08",
+     "loai": "dien",
+     "hoi": "How many minutes does Train 101 take from Bayview to Port Elliot? (Gõ con số) -------",
+     "doan": {
+      "tieu_de": "Schedule",
+      "dong": [
+       "Questions refer to the following schedule."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-lich-tau.svg",
+      "chu_thich": "Lịch tàu ngày thường"
+     },
+     "dap_an": [
+      "75"
+     ],
+     "giai_thich": "Đi 6:15, đến 7:30: **75** phút.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-09",
+     "hoi": "What is being advertised?",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "Questions refer to the following advertisement."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-quang-cao-jazz.svg",
+      "chu_thich": "Tờ quảng cáo lễ hội nhạc jazz"
+     },
+     "dap_an": [
+      "A music festival",
+      "A cooking class",
+      "A food truck business",
+      "A city hall tour"
+     ],
+     "giai_thich": "Tờ quảng cáo Riverside Jazz Festival, ba ngày nhạc sống.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-10",
+     "hoi": "What is suggested about the festival on Sunday?",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "Questions refer to the following advertisement."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-quang-cao-jazz.svg",
+      "chu_thich": "Tờ quảng cáo lễ hội nhạc jazz"
+     },
+     "dap_an": [
+      "It is designed for families.",
+      "It will be held indoors.",
+      "It requires a three-day pass.",
+      "It ends at noon."
+     ],
+     "giai_thich": "“Sunday: Family Day - free music workshops for children” = dành cho gia đình.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-11",
+     "hoi": "What will happen if it rains?",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "Questions refer to the following advertisement."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-quang-cao-jazz.svg",
+      "chu_thich": "Tờ quảng cáo lễ hội nhạc jazz"
+     },
+     "dap_an": [
+      "The concerts will be moved to another place.",
+      "The rest of the festival will be canceled.",
+      "All tickets will be refunded by the organizers.",
+      "The event will be postponed for one week."
+     ],
+     "giai_thich": "“In case of rain, concerts move to City Hall” = chuyển sang địa điểm khác.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-12",
+     "loai": "dien",
+     "hoi": "How much would two adults pay for one day of the festival with their 10-year-old child? $------- (Gõ con số)",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "Questions refer to the following advertisement."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-quang-cao-jazz.svg",
+      "chu_thich": "Tờ quảng cáo lễ hội nhạc jazz"
+     },
+     "dap_an": [
+      "50"
+     ],
+     "giai_thich": "Mỗi ngày 25 đô một người lớn, trẻ dưới 12 tuổi vào miễn phí cùng người lớn: 2 × 25 = **50** đô.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-13",
+     "hoi": "What is the purpose of the form?",
+     "doan": {
+      "tieu_de": "Form",
+      "dong": [
+       "Questions refer to the following form."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-phieu-dang-ky.svg",
+      "chu_thich": "Phiếu đăng ký diễn đàn doanh nghiệp đã điền"
+     },
+     "dap_an": [
+      "To sign up for a business event",
+      "To apply for a job",
+      "To order lunch",
+      "To book a hotel room"
+     ],
+     "giai_thich": "Tiêu đề “Pacific Business Forum 2027 - Registration Form”: phiếu đăng ký diễn đàn.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-14",
+     "hoi": "What is indicated about Mr. Okafor?",
+     "doan": {
+      "tieu_de": "Form",
+      "dong": [
+       "Questions refer to the following form."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-phieu-dang-ky.svg",
+      "chu_thich": "Phiếu đăng ký diễn đàn doanh nghiệp đã điền"
+     },
+     "dap_an": [
+      "He will attend only on September 10.",
+      "He is a student.",
+      "He will attend the leadership workshop.",
+      "He works in marketing."
+     ],
+     "giai_thich": "Ông đánh dấu “One day only - Day: September 10”. Ông chọn workshop B (chuỗi cung ứng), chức danh quản lý vận hành.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-15",
+     "loai": "dien",
+     "hoi": "How much will Mr. Okafor pay if he sends the form on time? $------- (Gõ con số)",
+     "doan": {
+      "tieu_de": "Form",
+      "dong": [
+       "Questions refer to the following form."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-phieu-dang-ky.svg",
+      "chu_thich": "Phiếu đăng ký diễn đàn doanh nghiệp đã điền"
+     },
+     "dap_an": [
+      "260"
+     ],
+     "giai_thich": "Gói một ngày giá **260** đô; phí thêm 50 đô chỉ áp dụng khi nộp sau 15/8.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-16",
+     "hoi": "What did Mr. Okafor request?",
+     "doan": {
+      "tieu_de": "Form",
+      "dong": [
+       "Questions refer to the following form."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-phieu-dang-ky.svg",
+      "chu_thich": "Phiếu đăng ký diễn đàn doanh nghiệp đã điền"
+     },
+     "dap_an": [
+      "A meal without meat",
+      "A student discount",
+      "A hotel reservation",
+      "A second workshop"
+     ],
+     "giai_thich": "“Dietary needs: Vegetarian lunch” = bữa trưa chay, tức không có thịt.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-17",
+     "hoi": "How much does it cost to print 300 color pages?",
+     "doan": {
+      "tieu_de": "Price list",
+      "dong": [
+       "Questions refer to the following price list."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bang-gia-in.svg",
+      "chu_thich": "Bảng giá dịch vụ in"
+     },
+     "dap_an": [
+      "$120",
+      "$150",
+      "$90",
+      "$24"
+     ],
+     "giai_thich": "300 trang thuộc mức 100-499, màu 0,40 đô/trang: 300 × 0,40 = 120 đô.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-18",
+     "hoi": "What is true about business cards?",
+     "doan": {
+      "tieu_de": "Price list",
+      "dong": [
+       "Questions refer to the following price list."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bang-gia-in.svg",
+      "chu_thich": "Bảng giá dịch vụ in"
+     },
+     "dap_an": [
+      "They are sold in only one quantity.",
+      "They are delivered free of charge.",
+      "They cannot be ordered on Saturdays.",
+      "They are printed in black and white only."
+     ],
+     "giai_thich": "Danh thiếp chỉ có giá cho hộp 250 cái, các cột số lượng khác ghi “-”. Bảng giá không nói gì về giao hàng miễn phí, in đen trắng hay ngày thứ Bảy (cửa hàng mở cả thứ Bảy).",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-19",
+     "hoi": "How can customers get their order on the same day?",
+     "doan": {
+      "tieu_de": "Price list",
+      "dong": [
+       "Questions refer to the following price list."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bang-gia-in.svg",
+      "chu_thich": "Bảng giá dịch vụ in"
+     },
+     "dap_an": [
+      "Order before 11 A.M. and pay extra",
+      "Show a school ID",
+      "Order more than 500 copies",
+      "Visit the store on Sunday"
+     ],
+     "giai_thich": "“Same-day service for orders placed before 11 A.M. (add 20%)” = đặt trước 11 giờ và trả thêm 20%.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-20",
+     "loai": "dien",
+     "hoi": "On which day of the week is QuickCopy closed? ------- (Gõ bằng tiếng Anh)",
+     "doan": {
+      "tieu_de": "Price list",
+      "dong": [
+       "Questions refer to the following price list."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bang-gia-in.svg",
+      "chu_thich": "Bảng giá dịch vụ in"
+     },
+     "dap_an": [
+      "Sunday",
+      "Sundays"
+     ],
+     "giai_thich": "“Closed **Sundays**”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-21",
+     "hoi": "Which location had the highest sales?",
+     "doan": {
+      "tieu_de": "Chart",
+      "dong": [
+       "Questions refer to the following chart."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bieu-do-doanh-so.svg",
+      "chu_thich": "Biểu đồ cột doanh số theo cửa hàng"
+     },
+     "dap_an": [
+      "Westfield",
+      "Downtown",
+      "Airport",
+      "Lakeside"
+     ],
+     "giai_thich": "Cột cao nhất là Westfield, 94 nghìn đô.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-22",
+     "hoi": "What most likely explains the Lakeside store's sales?",
+     "doan": {
+      "tieu_de": "Chart",
+      "dong": [
+       "Questions refer to the following chart."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bieu-do-doanh-so.svg",
+      "chu_thich": "Biểu đồ cột doanh số theo cửa hàng"
+     },
+     "dap_an": [
+      "It was not open for part of the quarter.",
+      "It has the fewest employees.",
+      "It opened recently.",
+      "It sells only juice."
+     ],
+     "giai_thich": "Chú thích: Lakeside đóng cửa hai tuần vào tháng 8 để sửa chữa, nên doanh số thấp nhất (48).",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-23",
+     "loai": "dien",
+     "hoi": "What were the Airport store's sales in thousands of dollars? -------",
+     "doan": {
+      "tieu_de": "Chart",
+      "dong": [
+       "Questions refer to the following chart."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bieu-do-doanh-so.svg",
+      "chu_thich": "Biểu đồ cột doanh số theo cửa hàng"
+     },
+     "dap_an": [
+      "65"
+     ],
+     "giai_thich": "Cột Airport ghi **65**.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-24",
+     "hoi": "By how much did Downtown's sales exceed Airport's?",
+     "doan": {
+      "tieu_de": "Chart",
+      "dong": [
+       "Questions refer to the following chart."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bieu-do-doanh-so.svg",
+      "chu_thich": "Biểu đồ cột doanh số theo cửa hàng"
+     },
+     "dap_an": [
+      "17 thousand dollars",
+      "12 thousand dollars",
+      "29 thousand dollars",
+      "34 thousand dollars"
+     ],
+     "giai_thich": "Downtown 82, Airport 65: chênh 17 nghìn đô.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-25",
+     "hoi": "When is the board meeting?",
+     "doan": {
+      "tieu_de": "Calendar",
+      "dong": [
+       "Questions refer to the following calendar."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-lich-phong-hop.svg",
+      "chu_thich": "Lịch đặt phòng họp trong tuần"
+     },
+     "dap_an": [
+      "Wednesday morning",
+      "Monday morning",
+      "Thursday afternoon",
+      "Friday afternoon"
+     ],
+     "giai_thich": "Ô “Board meeting” nằm ở cột Wed, hai khung 9-11 và 11-1: sáng thứ Tư.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-26",
+     "hoi": "A manager wants to hold a two-hour meeting on Tuesday afternoon. Which time is available?",
+     "doan": {
+      "tieu_de": "Calendar",
+      "dong": [
+       "Questions refer to the following calendar."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-lich-phong-hop.svg",
+      "chu_thich": "Lịch đặt phòng họp trong tuần"
+     },
+     "dap_an": [
+      "4-6 P.M.",
+      "2-4 P.M.",
+      "9-11 A.M.",
+      "11 A.M.-1 P.M."
+     ],
+     "giai_thich": "Chiều thứ Ba khung 2-4 đã có “Interview (HR)”, còn 4-6 trống. Hai khung buổi sáng trống nhưng không phải buổi chiều.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-27",
+     "hoi": "What is indicated about Conference Room B?",
+     "doan": {
+      "tieu_de": "Calendar",
+      "dong": [
+       "Questions refer to the following calendar."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-lich-phong-hop.svg",
+      "chu_thich": "Lịch đặt phòng họp trong tuần"
+     },
+     "dap_an": [
+      "It has a projector.",
+      "It can hold 20 people.",
+      "It is closed on Fridays.",
+      "It must be booked by phone."
+     ],
+     "giai_thich": "Chú thích “Projector included”. Sức chứa 14 người, đặt qua cổng nội bộ.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-28",
+     "loai": "dien",
+     "hoi": "What kind of training takes place on Thursday? ------- training (Gõ hai chữ cái)",
+     "doan": {
+      "tieu_de": "Calendar",
+      "dong": [
+       "Questions refer to the following calendar."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-lich-phong-hop.svg",
+      "chu_thich": "Lịch đặt phòng họp trong tuần"
+     },
+     "dap_an": [
+      "IT"
+     ],
+     "giai_thich": "Ô thứ Năm 4-6 ghi “**IT** training”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-29",
+     "hoi": "What can the coupon be used for?",
+     "doan": {
+      "tieu_de": "Coupon",
+      "dong": [
+       "Questions refer to the following coupon."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-phieu-giam-gia.svg",
+      "chu_thich": "Phiếu giảm giá cửa hàng cây cảnh"
+     },
+     "dap_an": [
+      "Buying flower seeds",
+      "Buying garden furniture",
+      "Buying lawn mowers",
+      "Taking a gardening class"
+     ],
+     "giai_thich": "Giảm 20% cho cây ngoài trời và hạt giống hoa; không áp dụng cho dụng cụ và đồ nội thất.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-30",
+     "hoi": "What is NOT true about the coupon?",
+     "doan": {
+      "tieu_de": "Coupon",
+      "dong": [
+       "Questions refer to the following coupon."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-phieu-giam-gia.svg",
+      "chu_thich": "Phiếu giảm giá cửa hàng cây cảnh"
+     },
+     "dap_an": [
+      "It can be used at only one store.",
+      "It is valid for one month.",
+      "It must be shown at the register.",
+      "Each customer may use only one."
+     ],
+     "giai_thich": "Phiếu ghi “Valid ... at all three locations” nên câu “chỉ dùng ở một cửa hàng” là sai. Các ý còn lại đều có trên phiếu.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-31",
+     "loai": "dien",
+     "hoi": "What percentage discount does the coupon offer? ------- (Gõ con số)",
+     "doan": {
+      "tieu_de": "Coupon",
+      "dong": [
+       "Questions refer to the following coupon."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-phieu-giam-gia.svg",
+      "chu_thich": "Phiếu giảm giá cửa hàng cây cảnh"
+     },
+     "dap_an": [
+      "20",
+      "20%"
+     ],
+     "giai_thich": "“**20**% OFF”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-32",
+     "hoi": "How many nights will Mr. Mendes stay at the hotel?",
+     "doan": {
+      "tieu_de": "Confirmation",
+      "dong": [
+       "Questions refer to the following confirmation."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-xac-nhan-khach-san.svg",
+      "chu_thich": "Thư xác nhận đặt phòng khách sạn"
+     },
+     "dap_an": [
+      "Three",
+      "Two",
+      "Four",
+      "Six"
+     ],
+     "giai_thich": "Nhận phòng thứ Ba 6/10, trả phòng thứ Sáu 9/10: 3 đêm (khớp tổng 420 € = 3 × 140).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-33",
+     "hoi": "What is included in the room rate?",
+     "doan": {
+      "tieu_de": "Confirmation",
+      "dong": [
+       "Questions refer to the following confirmation."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-xac-nhan-khach-san.svg",
+      "chu_thich": "Thư xác nhận đặt phòng khách sạn"
+     },
+     "dap_an": [
+      "A morning meal",
+      "Airport transportation",
+      "Late check-out",
+      "Parking"
+     ],
+     "giai_thich": "“€140 per night, breakfast included” = có bữa sáng. Xe đưa đón sân bay tính thêm 15 € mỗi chiều.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-34",
+     "hoi": "How should guests reserve the shuttle?",
+     "doan": {
+      "tieu_de": "Confirmation",
+      "dong": [
+       "Questions refer to the following confirmation."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-xac-nhan-khach-san.svg",
+      "chu_thich": "Thư xác nhận đặt phòng khách sạn"
+     },
+     "dap_an": [
+      "By replying to the message",
+      "By calling the airport",
+      "At the front desk on arrival",
+      "Through a travel agent"
+     ],
+     "giai_thich": "“please reserve at least one day in advance by replying to this message”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-35",
+     "loai": "dien",
+     "hoi": "Until how many hours before arrival can the booking be canceled for free? ------- (Gõ con số)",
+     "doan": {
+      "tieu_de": "Confirmation",
+      "dong": [
+       "Questions refer to the following confirmation."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-xac-nhan-khach-san.svg",
+      "chu_thich": "Thư xác nhận đặt phòng khách sạn"
+     },
+     "dap_an": [
+      "48"
+     ],
+     "giai_thich": "“Free cancellation until **48** hours before arrival.”",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-36",
+     "hoi": "Which service area received the highest percentage of \"Very satisfied\"?",
+     "doan": {
+      "tieu_de": "Survey results",
+      "dong": [
+       "Questions refer to the following survey results."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-khao-sat.svg",
+      "chu_thich": "Bảng kết quả khảo sát khách hàng"
+     },
+     "dap_an": [
+      "Branch staff",
+      "ATM availability",
+      "Mobile app",
+      "Phone support"
+     ],
+     "giai_thich": "Branch staff 62%, cao nhất cột Very satisfied.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-37",
+     "hoi": "Which area will the bank most likely try to improve first?",
+     "doan": {
+      "tieu_de": "Survey results",
+      "dong": [
+       "Questions refer to the following survey results."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-khao-sat.svg",
+      "chu_thich": "Bảng kết quả khảo sát khách hàng"
+     },
+     "dap_an": [
+      "Waiting time",
+      "Branch staff",
+      "ATM availability",
+      "Phone support"
+     ],
+     "giai_thich": "Waiting time có tỉ lệ “Not satisfied” cao nhất (32%), nên nhiều khả năng được ưu tiên cải thiện.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-38",
+     "hoi": "How was the survey carried out?",
+     "doan": {
+      "tieu_de": "Survey results",
+      "dong": [
+       "Questions refer to the following survey results."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-khao-sat.svg",
+      "chu_thich": "Bảng kết quả khảo sát khách hàng"
+     },
+     "dap_an": [
+      "Online",
+      "By telephone",
+      "In bank branches",
+      "By mail"
+     ],
+     "giai_thich": "“Survey conducted online, November 1-15”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-39",
+     "loai": "dien",
+     "hoi": "How many people responded to the survey? ------- (Gõ con số)",
+     "doan": {
+      "tieu_de": "Survey results",
+      "dong": [
+       "Questions refer to the following survey results."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-khao-sat.svg",
+      "chu_thich": "Bảng kết quả khảo sát khách hàng"
+     },
+     "dap_an": [
+      "500"
+     ],
+     "giai_thich": "Tiêu đề ghi “(**500** responses)”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-40",
+     "hoi": "On which floor is the travel agency?",
+     "doan": {
+      "tieu_de": "Directory",
+      "dong": [
+       "Questions refer to the following directory."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bang-chi-dan.svg",
+      "chu_thich": "Bảng chỉ dẫn các tầng của tòa nhà"
+     },
+     "dap_an": [
+      "The fourth floor",
+      "The second floor",
+      "The third floor",
+      "The fifth floor"
+     ],
+     "giai_thich": "Vantage Travel Agency ở tầng 4, phòng 405.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-41",
+     "hoi": "What is suggested about the fitness club?",
+     "doan": {
+      "tieu_de": "Directory",
+      "dong": [
+       "Questions refer to the following directory."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bang-chi-dan.svg",
+      "chu_thich": "Bảng chỉ dẫn các tầng của tòa nhà"
+     },
+     "dap_an": [
+      "Not everyone can use it.",
+      "It is located next to the café.",
+      "It offers free parking to visitors.",
+      "It shares a floor with a law firm."
+     ],
+     "giai_thich": "“Halstead Fitness Club (members only)” = chỉ dành cho hội viên, nên không phải ai cũng dùng được.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-42",
+     "hoi": "What must visitors do when they arrive?",
+     "doan": {
+      "tieu_de": "Directory",
+      "dong": [
+       "Questions refer to the following directory."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bang-chi-dan.svg",
+      "chu_thich": "Bảng chỉ dẫn các tầng của tòa nhà"
+     },
+     "dap_an": [
+      "Sign in at the security desk",
+      "Show a membership card",
+      "Park on Level B2",
+      "Take the stairs"
+     ],
+     "giai_thich": "“Visitors must sign in at the security desk.”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    },
+    {
+     "id": "c5-43",
+     "loai": "dien",
+     "hoi": "In which suite is Pixelworks Design Studio? Suite ------- (Gõ con số)",
+     "doan": {
+      "tieu_de": "Directory",
+      "dong": [
+       "Questions refer to the following directory."
+      ]
+     },
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c5-bang-chi-dan.svg",
+      "chu_thich": "Bảng chỉ dẫn các tầng của tòa nhà"
+     },
+     "dap_an": [
+      "430"
+     ],
+     "giai_thich": "Pixelworks Design Studio, tầng 4, Suite **430**.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 5 Đoạn đơn có hình: hóa đơn, lịch, quảng cáo, biểu mẫu, mục Đoạn đơn có hình"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "nhom": "Part 7 - Đọc hiểu",
+   "ten": "Bài 6 - Đoạn kép và ba đoạn",
+   "ly_thuyet": {
+    "y_chinh": "Từ câu 176 đến 200 là 5 bộ nhiều đoạn (2 bộ đoạn kép, 3 bộ ba đoạn), mỗi bộ 5 câu. Mỗi bộ có ít nhất 1-2 câu phải ghép thông tin từ hai đoạn.",
+    "muc": [
+     {
+      "tieu_de": "Câu hỏi nối hai đoạn",
+      "dong": [
+       "Đoạn 1 cho quy tắc hoặc bảng (giá, giờ, điều kiện), đoạn 2 cho tình huống của một người. Đáp án = áp quy tắc vào tình huống.",
+       "Dấu hiệu: câu hỏi nhắc tên người ở đoạn 2 nhưng hỏi về con số, giờ, địa điểm chỉ có ở đoạn 1.",
+       "Câu có chữ “most likely” trong bộ nhiều đoạn thường là câu nối."
+      ]
+     },
+     {
+      "tieu_de": "Thứ tự làm",
+      "dong": [
+       "Đọc 5 câu hỏi trước để biết câu nào hỏi đoạn nào (câu hỏi thường ghi in the e-mail, in the article...).",
+       "Làm câu chỉ cần một đoạn trước, câu nối để sau khi đã nắm cả hai đoạn.",
+       "Để ý thông tin bị sửa ở đoạn sau (đổi giờ, đổi địa điểm, hết chỗ): đáp án theo thông tin mới nhất."
+      ]
+     }
+    ],
+    "meo_toeic": [
+     "Bộ ba đoạn trông dài nhưng đoạn thứ ba thường rất ngắn (tin nhắn, ghi chú): đọc nó trước.",
+     "Câu tính tiền: nhớ kiểm tra điều kiện giảm giá (số người, thành viên, hạn đăng ký)."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c6-01",
+     "hoi": "What is mentioned about the apartment?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Apartment for Rent - Oakwood District**",
+        "",
+        "Two-bedroom apartment on the 3rd floor of a quiet building. Newly renovated kitchen, large balcony, washing machine included. Five minutes' walk to Oakwood subway station.",
+        "Rent: 1,450 dollars per month, utilities not included. Minimum lease: one year. Pets: small dogs and cats allowed with a 300-dollar deposit.",
+        "Available from September 1. Contact Helen Ruiz at hruiz@oakwoodhomes.com."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Helen Ruiz",
+        "From: Kevin Tran",
+        "Date: August 12",
+        "Subject: Two-bedroom apartment",
+        "",
+        "Dear Ms. Ruiz,",
+        "",
+        "I saw your advertisement for the apartment in Oakwood. I am moving to the city for a new job that starts on September 15, so the timing would be perfect. I will be living with my cat, who is very quiet.",
+        "I work near Central Station, which is three stops from Oakwood on the subway. Would it be possible to see the apartment this Saturday morning? I will be in town looking at several places.",
+        "",
+        "Best regards,",
+        "Kevin Tran"
+       ]
+      }
+     ],
+     "dap_an": [
+      "It has a balcony.",
+      "It is on the ground floor.",
+      "It includes free utilities.",
+      "It is far from public transportation."
+     ],
+     "giai_thich": "Quảng cáo ghi “large balcony”. Tiền điện nước không bao gồm, căn hộ ở tầng 3, cách ga tàu điện 5 phút.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-02",
+     "hoi": "Why is Mr. Tran moving?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Apartment for Rent - Oakwood District**",
+        "",
+        "Two-bedroom apartment on the 3rd floor of a quiet building. Newly renovated kitchen, large balcony, washing machine included. Five minutes' walk to Oakwood subway station.",
+        "Rent: 1,450 dollars per month, utilities not included. Minimum lease: one year. Pets: small dogs and cats allowed with a 300-dollar deposit.",
+        "Available from September 1. Contact Helen Ruiz at hruiz@oakwoodhomes.com."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Helen Ruiz",
+        "From: Kevin Tran",
+        "Date: August 12",
+        "Subject: Two-bedroom apartment",
+        "",
+        "Dear Ms. Ruiz,",
+        "",
+        "I saw your advertisement for the apartment in Oakwood. I am moving to the city for a new job that starts on September 15, so the timing would be perfect. I will be living with my cat, who is very quiet.",
+        "I work near Central Station, which is three stops from Oakwood on the subway. Would it be possible to see the apartment this Saturday morning? I will be in town looking at several places.",
+        "",
+        "Best regards,",
+        "Kevin Tran"
+       ]
+      }
+     ],
+     "dap_an": [
+      "He has accepted a new position.",
+      "His current lease is ending.",
+      "He wants a bigger apartment.",
+      "He is starting university."
+     ],
+     "giai_thich": "“I am moving to the city for a new job” = nhận việc mới.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-03",
+     "loai": "dien",
+     "hoi": "How much will Mr. Tran pay as a pet deposit? ------- dollars (Gõ con số)",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Apartment for Rent - Oakwood District**",
+        "",
+        "Two-bedroom apartment on the 3rd floor of a quiet building. Newly renovated kitchen, large balcony, washing machine included. Five minutes' walk to Oakwood subway station.",
+        "Rent: 1,450 dollars per month, utilities not included. Minimum lease: one year. Pets: small dogs and cats allowed with a 300-dollar deposit.",
+        "Available from September 1. Contact Helen Ruiz at hruiz@oakwoodhomes.com."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Helen Ruiz",
+        "From: Kevin Tran",
+        "Date: August 12",
+        "Subject: Two-bedroom apartment",
+        "",
+        "Dear Ms. Ruiz,",
+        "",
+        "I saw your advertisement for the apartment in Oakwood. I am moving to the city for a new job that starts on September 15, so the timing would be perfect. I will be living with my cat, who is very quiet.",
+        "I work near Central Station, which is three stops from Oakwood on the subway. Would it be possible to see the apartment this Saturday morning? I will be in town looking at several places.",
+        "",
+        "Best regards,",
+        "Kevin Tran"
+       ]
+      }
+     ],
+     "dap_an": [
+      "300"
+     ],
+     "giai_thich": "Câu nối hai đoạn: e-mail nói ông sống cùng một con mèo, quảng cáo nói nuôi chó nhỏ, mèo phải đặt cọc **300** đô.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-04",
+     "hoi": "What is suggested about Mr. Tran's commute?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Apartment for Rent - Oakwood District**",
+        "",
+        "Two-bedroom apartment on the 3rd floor of a quiet building. Newly renovated kitchen, large balcony, washing machine included. Five minutes' walk to Oakwood subway station.",
+        "Rent: 1,450 dollars per month, utilities not included. Minimum lease: one year. Pets: small dogs and cats allowed with a 300-dollar deposit.",
+        "Available from September 1. Contact Helen Ruiz at hruiz@oakwoodhomes.com."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Helen Ruiz",
+        "From: Kevin Tran",
+        "Date: August 12",
+        "Subject: Two-bedroom apartment",
+        "",
+        "Dear Ms. Ruiz,",
+        "",
+        "I saw your advertisement for the apartment in Oakwood. I am moving to the city for a new job that starts on September 15, so the timing would be perfect. I will be living with my cat, who is very quiet.",
+        "I work near Central Station, which is three stops from Oakwood on the subway. Would it be possible to see the apartment this Saturday morning? I will be in town looking at several places.",
+        "",
+        "Best regards,",
+        "Kevin Tran"
+       ]
+      }
+     ],
+     "dap_an": [
+      "It will be a short subway ride.",
+      "He will need to drive to work.",
+      "He will walk to his office.",
+      "It will take more than an hour."
+     ],
+     "giai_thich": "Ông làm gần ga Central, cách Oakwood 3 trạm tàu điện, và căn hộ cách ga Oakwood 5 phút đi bộ: đi làm bằng tàu điện ngắn.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-05",
+     "hoi": "What does Mr. Tran request?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Apartment for Rent - Oakwood District**",
+        "",
+        "Two-bedroom apartment on the 3rd floor of a quiet building. Newly renovated kitchen, large balcony, washing machine included. Five minutes' walk to Oakwood subway station.",
+        "Rent: 1,450 dollars per month, utilities not included. Minimum lease: one year. Pets: small dogs and cats allowed with a 300-dollar deposit.",
+        "Available from September 1. Contact Helen Ruiz at hruiz@oakwoodhomes.com."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Helen Ruiz",
+        "From: Kevin Tran",
+        "Date: August 12",
+        "Subject: Two-bedroom apartment",
+        "",
+        "Dear Ms. Ruiz,",
+        "",
+        "I saw your advertisement for the apartment in Oakwood. I am moving to the city for a new job that starts on September 15, so the timing would be perfect. I will be living with my cat, who is very quiet.",
+        "I work near Central Station, which is three stops from Oakwood on the subway. Would it be possible to see the apartment this Saturday morning? I will be in town looking at several places.",
+        "",
+        "Best regards,",
+        "Kevin Tran"
+       ]
+      }
+     ],
+     "dap_an": [
+      "A viewing of the apartment",
+      "A lower monthly rent",
+      "A shorter lease",
+      "Help moving furniture"
+     ],
+     "giai_thich": "“Would it be possible to see the apartment this Saturday morning?” = xin hẹn xem nhà.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-06",
+     "hoi": "What is the purpose of the job posting?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Graphic Designer (Full-time) - Lumen Media, Boston**",
+        "",
+        "Lumen Media is seeking a graphic designer to create materials for our clients' print and online campaigns. The successful candidate will work closely with our marketing team.",
+        "Requirements: a degree in graphic design or a related field; at least two years of professional experience; skill in Adobe Illustrator and Photoshop. Experience with video editing is a plus.",
+        "Please send a cover letter, résumé, and a link to your online portfolio to jobs@lumenmedia.com by October 20. Interviews will be held the week of October 27."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: jobs@lumenmedia.com",
+        "From: Sofia Almeida",
+        "Date: October 18",
+        "Subject: Application - Graphic Designer",
+        "",
+        "Dear Hiring Manager,",
+        "",
+        "Please find attached my résumé for the graphic designer position. I graduated with a degree in visual arts in 2022 and have since worked as a designer at Harbor Prints, where I create brochures, posters, and social media images.",
+        "In my free time, I also make short promotional videos for local musicians. You can see examples of my work at www.sofiadesigns.net.",
+        "I am available for an interview at any time, although I will be traveling on October 28 and 29.",
+        "",
+        "Sincerely,",
+        "Sofia Almeida"
+       ]
+      }
+     ],
+     "dap_an": [
+      "To find a new employee",
+      "To advertise design software",
+      "To promote a marketing course",
+      "To announce a company merger"
+     ],
+     "giai_thich": "Tin tuyển dụng nhà thiết kế đồ họa.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-07",
+     "hoi": "What requirement does Ms. Almeida's background most likely meet?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Graphic Designer (Full-time) - Lumen Media, Boston**",
+        "",
+        "Lumen Media is seeking a graphic designer to create materials for our clients' print and online campaigns. The successful candidate will work closely with our marketing team.",
+        "Requirements: a degree in graphic design or a related field; at least two years of professional experience; skill in Adobe Illustrator and Photoshop. Experience with video editing is a plus.",
+        "Please send a cover letter, résumé, and a link to your online portfolio to jobs@lumenmedia.com by October 20. Interviews will be held the week of October 27."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: jobs@lumenmedia.com",
+        "From: Sofia Almeida",
+        "Date: October 18",
+        "Subject: Application - Graphic Designer",
+        "",
+        "Dear Hiring Manager,",
+        "",
+        "Please find attached my résumé for the graphic designer position. I graduated with a degree in visual arts in 2022 and have since worked as a designer at Harbor Prints, where I create brochures, posters, and social media images.",
+        "In my free time, I also make short promotional videos for local musicians. You can see examples of my work at www.sofiadesigns.net.",
+        "I am available for an interview at any time, although I will be traveling on October 28 and 29.",
+        "",
+        "Sincerely,",
+        "Sofia Almeida"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Professional experience",
+      "A degree in graphic design",
+      "Experience in sales",
+      "Living in Boston"
+     ],
+     "giai_thich": "Cô làm thiết kế ở Harbor Prints từ 2022, tức hơn hai năm kinh nghiệm. Bằng của cô là visual arts, chỉ “related field”, không phải graphic design.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-08",
+     "hoi": "What skill does Ms. Almeida have that Lumen Media considers an advantage?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Graphic Designer (Full-time) - Lumen Media, Boston**",
+        "",
+        "Lumen Media is seeking a graphic designer to create materials for our clients' print and online campaigns. The successful candidate will work closely with our marketing team.",
+        "Requirements: a degree in graphic design or a related field; at least two years of professional experience; skill in Adobe Illustrator and Photoshop. Experience with video editing is a plus.",
+        "Please send a cover letter, résumé, and a link to your online portfolio to jobs@lumenmedia.com by October 20. Interviews will be held the week of October 27."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: jobs@lumenmedia.com",
+        "From: Sofia Almeida",
+        "Date: October 18",
+        "Subject: Application - Graphic Designer",
+        "",
+        "Dear Hiring Manager,",
+        "",
+        "Please find attached my résumé for the graphic designer position. I graduated with a degree in visual arts in 2022 and have since worked as a designer at Harbor Prints, where I create brochures, posters, and social media images.",
+        "In my free time, I also make short promotional videos for local musicians. You can see examples of my work at www.sofiadesigns.net.",
+        "I am available for an interview at any time, although I will be traveling on October 28 and 29.",
+        "",
+        "Sincerely,",
+        "Sofia Almeida"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Video editing",
+      "Photography",
+      "Public speaking",
+      "Writing"
+     ],
+     "giai_thich": "Tin tuyển dụng: “Experience with video editing is a plus”; e-mail: cô làm video quảng bá ngắn cho nhạc sĩ. Câu nối hai đoạn.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-09",
+     "hoi": "What is indicated about Ms. Almeida's application?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Graphic Designer (Full-time) - Lumen Media, Boston**",
+        "",
+        "Lumen Media is seeking a graphic designer to create materials for our clients' print and online campaigns. The successful candidate will work closely with our marketing team.",
+        "Requirements: a degree in graphic design or a related field; at least two years of professional experience; skill in Adobe Illustrator and Photoshop. Experience with video editing is a plus.",
+        "Please send a cover letter, résumé, and a link to your online portfolio to jobs@lumenmedia.com by October 20. Interviews will be held the week of October 27."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: jobs@lumenmedia.com",
+        "From: Sofia Almeida",
+        "Date: October 18",
+        "Subject: Application - Graphic Designer",
+        "",
+        "Dear Hiring Manager,",
+        "",
+        "Please find attached my résumé for the graphic designer position. I graduated with a degree in visual arts in 2022 and have since worked as a designer at Harbor Prints, where I create brochures, posters, and social media images.",
+        "In my free time, I also make short promotional videos for local musicians. You can see examples of my work at www.sofiadesigns.net.",
+        "I am available for an interview at any time, although I will be traveling on October 28 and 29.",
+        "",
+        "Sincerely,",
+        "Sofia Almeida"
+       ]
+      }
+     ],
+     "dap_an": [
+      "It was sent before the deadline.",
+      "It was sent by regular mail.",
+      "It did not include a résumé.",
+      "It was sent to the marketing team."
+     ],
+     "giai_thich": "E-mail gửi ngày 18/10, hạn nộp là 20/10: nộp trước hạn. Cô có đính kèm CV và gửi tới jobs@lumenmedia.com.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-10",
+     "loai": "dien",
+     "hoi": "Ms. Almeida will be unavailable for interviews on October 28 and -------. (Gõ con số)",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Graphic Designer (Full-time) - Lumen Media, Boston**",
+        "",
+        "Lumen Media is seeking a graphic designer to create materials for our clients' print and online campaigns. The successful candidate will work closely with our marketing team.",
+        "Requirements: a degree in graphic design or a related field; at least two years of professional experience; skill in Adobe Illustrator and Photoshop. Experience with video editing is a plus.",
+        "Please send a cover letter, résumé, and a link to your online portfolio to jobs@lumenmedia.com by October 20. Interviews will be held the week of October 27."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: jobs@lumenmedia.com",
+        "From: Sofia Almeida",
+        "Date: October 18",
+        "Subject: Application - Graphic Designer",
+        "",
+        "Dear Hiring Manager,",
+        "",
+        "Please find attached my résumé for the graphic designer position. I graduated with a degree in visual arts in 2022 and have since worked as a designer at Harbor Prints, where I create brochures, posters, and social media images.",
+        "In my free time, I also make short promotional videos for local musicians. You can see examples of my work at www.sofiadesigns.net.",
+        "I am available for an interview at any time, although I will be traveling on October 28 and 29.",
+        "",
+        "Sincerely,",
+        "Sofia Almeida"
+       ]
+      }
+     ],
+     "dap_an": [
+      "29"
+     ],
+     "giai_thich": "“I will be traveling on October 28 and **29**”, trùng tuần phỏng vấn 27/10.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-11",
+     "hoi": "What is the main purpose of the e-mail?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Event Staff",
+        "From: Paul Gibbs, Conference Coordinator",
+        "Date: April 2",
+        "Subject: Change to Day 1",
+        "",
+        "Hello all,",
+        "",
+        "Ms. Fischer's flight from Berlin will land later than planned, so she cannot give her talk in the morning. She has agreed to switch times with Mr. Baker, who was happy to help.",
+        "Please update the printed programs and the signs outside Hall A. Also, lunch has been moved indoors to the Main Dining Room because rain is expected.",
+        "",
+        "Thanks,",
+        "Paul"
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-lich-hoi-thao.svg",
+      "chu_thich": "Lịch hội thảo ngày 1"
+     },
+     "dap_an": [
+      "To announce changes to an event",
+      "To cancel a conference",
+      "To book a flight",
+      "To introduce a new speaker"
+     ],
+     "giai_thich": "E-mail thông báo đổi giờ hai bài nói và đổi chỗ ăn trưa.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-12",
+     "hoi": "When will Ms. Fischer give her talk?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Event Staff",
+        "From: Paul Gibbs, Conference Coordinator",
+        "Date: April 2",
+        "Subject: Change to Day 1",
+        "",
+        "Hello all,",
+        "",
+        "Ms. Fischer's flight from Berlin will land later than planned, so she cannot give her talk in the morning. She has agreed to switch times with Mr. Baker, who was happy to help.",
+        "Please update the printed programs and the signs outside Hall A. Also, lunch has been moved indoors to the Main Dining Room because rain is expected.",
+        "",
+        "Thanks,",
+        "Paul"
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-lich-hoi-thao.svg",
+      "chu_thich": "Lịch hội thảo ngày 1"
+     },
+     "dap_an": [
+      "At 1:30 P.M.",
+      "At 11:15 A.M.",
+      "At 10:00 A.M.",
+      "At 2:45 P.M."
+     ],
+     "giai_thich": "Ms. Fischer đổi giờ với Mr. Baker; theo lịch Mr. Baker nói lúc 1:30 P.M., nên giờ của cô thành 1:30 P.M. Câu nối hai đoạn.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-13",
+     "loai": "dien",
+     "hoi": "What is the topic of Mr. Baker's session? Customer ------- Programs",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Event Staff",
+        "From: Paul Gibbs, Conference Coordinator",
+        "Date: April 2",
+        "Subject: Change to Day 1",
+        "",
+        "Hello all,",
+        "",
+        "Ms. Fischer's flight from Berlin will land later than planned, so she cannot give her talk in the morning. She has agreed to switch times with Mr. Baker, who was happy to help.",
+        "Please update the printed programs and the signs outside Hall A. Also, lunch has been moved indoors to the Main Dining Room because rain is expected.",
+        "",
+        "Thanks,",
+        "Paul"
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-lich-hoi-thao.svg",
+      "chu_thich": "Lịch hội thảo ngày 1"
+     },
+     "dap_an": [
+      "Loyalty"
+     ],
+     "giai_thich": "Lịch ghi “Customer **Loyalty** Programs” của Tom Baker (giờ nói đổi, chủ đề không đổi).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-14",
+     "hoi": "Where will lunch be served?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Event Staff",
+        "From: Paul Gibbs, Conference Coordinator",
+        "Date: April 2",
+        "Subject: Change to Day 1",
+        "",
+        "Hello all,",
+        "",
+        "Ms. Fischer's flight from Berlin will land later than planned, so she cannot give her talk in the morning. She has agreed to switch times with Mr. Baker, who was happy to help.",
+        "Please update the printed programs and the signs outside Hall A. Also, lunch has been moved indoors to the Main Dining Room because rain is expected.",
+        "",
+        "Thanks,",
+        "Paul"
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-lich-hoi-thao.svg",
+      "chu_thich": "Lịch hội thảo ngày 1"
+     },
+     "dap_an": [
+      "In the Main Dining Room",
+      "On the Garden Terrace",
+      "In Hall A",
+      "At a nearby restaurant"
+     ],
+     "giai_thich": "Lịch ghi Garden Terrace, nhưng e-mail nói đã chuyển vào Main Dining Room vì trời mưa.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-15",
+     "hoi": "What is indicated about Mr. Baker?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Event Staff",
+        "From: Paul Gibbs, Conference Coordinator",
+        "Date: April 2",
+        "Subject: Change to Day 1",
+        "",
+        "Hello all,",
+        "",
+        "Ms. Fischer's flight from Berlin will land later than planned, so she cannot give her talk in the morning. She has agreed to switch times with Mr. Baker, who was happy to help.",
+        "Please update the printed programs and the signs outside Hall A. Also, lunch has been moved indoors to the Main Dining Room because rain is expected.",
+        "",
+        "Thanks,",
+        "Paul"
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-lich-hoi-thao.svg",
+      "chu_thich": "Lịch hội thảo ngày 1"
+     },
+     "dap_an": [
+      "He was willing to change his schedule.",
+      "He is flying in from Berlin.",
+      "He will give the opening speech.",
+      "He is organizing the lunch."
+     ],
+     "giai_thich": "“switch times with Mr. Baker, who was happy to help” = sẵn lòng đổi giờ.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-16",
+     "hoi": "What does Ms. Kowalski like about the coffee machine?",
+     "doan": [
+      {
+       "tieu_de": "Product review",
+       "dong": [
+        "**BrewMaster 300 Coffee Machine** ★★☆☆☆",
+        "Reviewed by Linda K. on June 3",
+        "",
+        "I bought this machine two months ago because of its large water tank and its timer feature. The coffee tastes great, and I love waking up to a fresh pot.",
+        "Unfortunately, last week the machine started leaking water from the bottom. I called the BrewMaster customer service number three times, but no one answered. For a 180-dollar machine, I expected better support."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linda Kowalski",
+        "From: BrewMaster Customer Care",
+        "Date: June 5",
+        "Subject: Your review",
+        "",
+        "Dear Ms. Kowalski,",
+        "",
+        "We read your review and are very sorry about your experience. Our phone lines were not working for several days last week due to a technical problem, which has now been fixed.",
+        "Because your machine is covered by our one-year warranty, we will send you a replacement free of charge. Please return the damaged machine using the prepaid shipping label attached to this e-mail.",
+        "We have also added a 25-dollar credit to your online account for coffee filters and accessories.",
+        "",
+        "Sincerely,",
+        "Marco Silva, Customer Care Manager"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Its timer function",
+      "Its low price",
+      "Its small size",
+      "Its quiet operation"
+     ],
+     "giai_thich": "Cô mua vì bình nước lớn và chức năng hẹn giờ, và thích được dậy với cà phê pha sẵn.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-17",
+     "hoi": "What problem does Ms. Kowalski report?",
+     "doan": [
+      {
+       "tieu_de": "Product review",
+       "dong": [
+        "**BrewMaster 300 Coffee Machine** ★★☆☆☆",
+        "Reviewed by Linda K. on June 3",
+        "",
+        "I bought this machine two months ago because of its large water tank and its timer feature. The coffee tastes great, and I love waking up to a fresh pot.",
+        "Unfortunately, last week the machine started leaking water from the bottom. I called the BrewMaster customer service number three times, but no one answered. For a 180-dollar machine, I expected better support."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linda Kowalski",
+        "From: BrewMaster Customer Care",
+        "Date: June 5",
+        "Subject: Your review",
+        "",
+        "Dear Ms. Kowalski,",
+        "",
+        "We read your review and are very sorry about your experience. Our phone lines were not working for several days last week due to a technical problem, which has now been fixed.",
+        "Because your machine is covered by our one-year warranty, we will send you a replacement free of charge. Please return the damaged machine using the prepaid shipping label attached to this e-mail.",
+        "We have also added a 25-dollar credit to your online account for coffee filters and accessories.",
+        "",
+        "Sincerely,",
+        "Marco Silva, Customer Care Manager"
+       ]
+      }
+     ],
+     "dap_an": [
+      "The machine leaks.",
+      "The coffee tastes bad.",
+      "The machine arrived late.",
+      "The timer does not work."
+     ],
+     "giai_thich": "“the machine started leaking water from the bottom” = rò nước.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-18",
+     "hoi": "Why did no one answer Ms. Kowalski's calls?",
+     "doan": [
+      {
+       "tieu_de": "Product review",
+       "dong": [
+        "**BrewMaster 300 Coffee Machine** ★★☆☆☆",
+        "Reviewed by Linda K. on June 3",
+        "",
+        "I bought this machine two months ago because of its large water tank and its timer feature. The coffee tastes great, and I love waking up to a fresh pot.",
+        "Unfortunately, last week the machine started leaking water from the bottom. I called the BrewMaster customer service number three times, but no one answered. For a 180-dollar machine, I expected better support."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linda Kowalski",
+        "From: BrewMaster Customer Care",
+        "Date: June 5",
+        "Subject: Your review",
+        "",
+        "Dear Ms. Kowalski,",
+        "",
+        "We read your review and are very sorry about your experience. Our phone lines were not working for several days last week due to a technical problem, which has now been fixed.",
+        "Because your machine is covered by our one-year warranty, we will send you a replacement free of charge. Please return the damaged machine using the prepaid shipping label attached to this e-mail.",
+        "We have also added a 25-dollar credit to your online account for coffee filters and accessories.",
+        "",
+        "Sincerely,",
+        "Marco Silva, Customer Care Manager"
+       ]
+      }
+     ],
+     "dap_an": [
+      "The phone system had a technical issue.",
+      "She called outside business hours.",
+      "She used the wrong number.",
+      "The company had closed for the holiday."
+     ],
+     "giai_thich": "E-mail giải thích đường dây điện thoại hỏng vài ngày tuần trước do sự cố kỹ thuật. Câu nối hai đoạn.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-19",
+     "hoi": "What is suggested about Ms. Kowalski's machine?",
+     "doan": [
+      {
+       "tieu_de": "Product review",
+       "dong": [
+        "**BrewMaster 300 Coffee Machine** ★★☆☆☆",
+        "Reviewed by Linda K. on June 3",
+        "",
+        "I bought this machine two months ago because of its large water tank and its timer feature. The coffee tastes great, and I love waking up to a fresh pot.",
+        "Unfortunately, last week the machine started leaking water from the bottom. I called the BrewMaster customer service number three times, but no one answered. For a 180-dollar machine, I expected better support."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linda Kowalski",
+        "From: BrewMaster Customer Care",
+        "Date: June 5",
+        "Subject: Your review",
+        "",
+        "Dear Ms. Kowalski,",
+        "",
+        "We read your review and are very sorry about your experience. Our phone lines were not working for several days last week due to a technical problem, which has now been fixed.",
+        "Because your machine is covered by our one-year warranty, we will send you a replacement free of charge. Please return the damaged machine using the prepaid shipping label attached to this e-mail.",
+        "We have also added a 25-dollar credit to your online account for coffee filters and accessories.",
+        "",
+        "Sincerely,",
+        "Marco Silva, Customer Care Manager"
+       ]
+      }
+     ],
+     "dap_an": [
+      "It is less than a year old.",
+      "It was bought second-hand.",
+      "It was a gift.",
+      "It cost 25 dollars."
+     ],
+     "giai_thich": "Cô mua máy hai tháng trước, và hãng nói máy còn bảo hành một năm: máy chưa tới một năm tuổi.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-20",
+     "loai": "dien",
+     "hoi": "The company added a credit of ------- dollars to Ms. Kowalski's account. (Gõ con số)",
+     "doan": [
+      {
+       "tieu_de": "Product review",
+       "dong": [
+        "**BrewMaster 300 Coffee Machine** ★★☆☆☆",
+        "Reviewed by Linda K. on June 3",
+        "",
+        "I bought this machine two months ago because of its large water tank and its timer feature. The coffee tastes great, and I love waking up to a fresh pot.",
+        "Unfortunately, last week the machine started leaking water from the bottom. I called the BrewMaster customer service number three times, but no one answered. For a 180-dollar machine, I expected better support."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linda Kowalski",
+        "From: BrewMaster Customer Care",
+        "Date: June 5",
+        "Subject: Your review",
+        "",
+        "Dear Ms. Kowalski,",
+        "",
+        "We read your review and are very sorry about your experience. Our phone lines were not working for several days last week due to a technical problem, which has now been fixed.",
+        "Because your machine is covered by our one-year warranty, we will send you a replacement free of charge. Please return the damaged machine using the prepaid shipping label attached to this e-mail.",
+        "We have also added a 25-dollar credit to your online account for coffee filters and accessories.",
+        "",
+        "Sincerely,",
+        "Marco Silva, Customer Care Manager"
+       ]
+      }
+     ],
+     "dap_an": [
+      "25"
+     ],
+     "giai_thich": "“We have also added a **25**-dollar credit to your online account.”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-21",
+     "hoi": "Why does Ms. Fox-Hart need the order quickly?",
+     "doan": [
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart, Brookline Accounting",
+        "Date: February 3",
+        "Subject: New order",
+        "",
+        "Hello,",
+        "",
+        "We would like to order 15 ErgoPro chairs: 10 in black and 5 in gray. We also need 5 black footrests. Please include your assembly service for the chairs.",
+        "Our new office opens on February 17, so the order must arrive before then."
+       ]
+      },
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart",
+        "Date: February 14",
+        "Subject: Problem with order E-2291",
+        "",
+        "Hello,",
+        "",
+        "The furniture arrived on time, and the chairs are very comfortable. However, three of the gray chairs have a tear in the seat fabric. I would like to return them for replacements.",
+        "I also noticed that we were charged for assembly of all fifteen chairs, but your team only assembled the black ones. Please correct this on the invoice."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-hoa-don-ghe.svg",
+      "chu_thich": "Hóa đơn bàn ghế văn phòng"
+     },
+     "dap_an": [
+      "Her company is moving into a new office.",
+      "Her old chairs are broken.",
+      "A sale is ending soon.",
+      "She is going on a business trip."
+     ],
+     "giai_thich": "“Our new office opens on February 17, so the order must arrive before then.”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-22",
+     "hoi": "What is true about the order?",
+     "doan": [
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart, Brookline Accounting",
+        "Date: February 3",
+        "Subject: New order",
+        "",
+        "Hello,",
+        "",
+        "We would like to order 15 ErgoPro chairs: 10 in black and 5 in gray. We also need 5 black footrests. Please include your assembly service for the chairs.",
+        "Our new office opens on February 17, so the order must arrive before then."
+       ]
+      },
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart",
+        "Date: February 14",
+        "Subject: Problem with order E-2291",
+        "",
+        "Hello,",
+        "",
+        "The furniture arrived on time, and the chairs are very comfortable. However, three of the gray chairs have a tear in the seat fabric. I would like to return them for replacements.",
+        "I also noticed that we were charged for assembly of all fifteen chairs, but your team only assembled the black ones. Please correct this on the invoice."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-hoa-don-ghe.svg",
+      "chu_thich": "Hóa đơn bàn ghế văn phòng"
+     },
+     "dap_an": [
+      "It matches what Ms. Fox-Hart requested.",
+      "It was shipped after February 17.",
+      "It included gray footrests.",
+      "It did not include assembly."
+     ],
+     "giai_thich": "Hóa đơn: 10 ghế đen, 5 ghế xám, 5 kê chân đen, lắp ráp 15 ghế, đúng như e-mail đặt hàng. Hàng gửi 10/2, trước ngày 17.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-23",
+     "hoi": "What problem does Ms. Fox-Hart mention in the second e-mail?",
+     "doan": [
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart, Brookline Accounting",
+        "Date: February 3",
+        "Subject: New order",
+        "",
+        "Hello,",
+        "",
+        "We would like to order 15 ErgoPro chairs: 10 in black and 5 in gray. We also need 5 black footrests. Please include your assembly service for the chairs.",
+        "Our new office opens on February 17, so the order must arrive before then."
+       ]
+      },
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart",
+        "Date: February 14",
+        "Subject: Problem with order E-2291",
+        "",
+        "Hello,",
+        "",
+        "The furniture arrived on time, and the chairs are very comfortable. However, three of the gray chairs have a tear in the seat fabric. I would like to return them for replacements.",
+        "I also noticed that we were charged for assembly of all fifteen chairs, but your team only assembled the black ones. Please correct this on the invoice."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-hoa-don-ghe.svg",
+      "chu_thich": "Hóa đơn bàn ghế văn phòng"
+     },
+     "dap_an": [
+      "Some items are damaged.",
+      "The delivery was late.",
+      "The chairs are uncomfortable.",
+      "The wrong color was sent."
+     ],
+     "giai_thich": "Ba ghế xám bị rách vải ở mặt ngồi: hàng bị hỏng. Hàng đến đúng giờ, ghế rất êm.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-24",
+     "loai": "dien",
+     "hoi": "By how many dollars should the assembly charge be reduced? ------- (Gõ con số)",
+     "doan": [
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart, Brookline Accounting",
+        "Date: February 3",
+        "Subject: New order",
+        "",
+        "Hello,",
+        "",
+        "We would like to order 15 ErgoPro chairs: 10 in black and 5 in gray. We also need 5 black footrests. Please include your assembly service for the chairs.",
+        "Our new office opens on February 17, so the order must arrive before then."
+       ]
+      },
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart",
+        "Date: February 14",
+        "Subject: Problem with order E-2291",
+        "",
+        "Hello,",
+        "",
+        "The furniture arrived on time, and the chairs are very comfortable. However, three of the gray chairs have a tear in the seat fabric. I would like to return them for replacements.",
+        "I also noticed that we were charged for assembly of all fifteen chairs, but your team only assembled the black ones. Please correct this on the invoice."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-hoa-don-ghe.svg",
+      "chu_thich": "Hóa đơn bàn ghế văn phòng"
+     },
+     "dap_an": [
+      "50"
+     ],
+     "giai_thich": "Câu nối ba đoạn: chỉ 10 ghế đen được lắp, nhưng hóa đơn tính 15 × 10 đô. Phải giảm 5 ghế xám × 10 đô = **50** đô.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-25",
+     "hoi": "Will Brookline Accounting be able to return the chairs?",
+     "doan": [
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart, Brookline Accounting",
+        "Date: February 3",
+        "Subject: New order",
+        "",
+        "Hello,",
+        "",
+        "We would like to order 15 ErgoPro chairs: 10 in black and 5 in gray. We also need 5 black footrests. Please include your assembly service for the chairs.",
+        "Our new office opens on February 17, so the order must arrive before then."
+       ]
+      },
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Orders <orders@ergoseat.com>",
+        "From: Megan Fox-Hart",
+        "Date: February 14",
+        "Subject: Problem with order E-2291",
+        "",
+        "Hello,",
+        "",
+        "The furniture arrived on time, and the chairs are very comfortable. However, three of the gray chairs have a tear in the seat fabric. I would like to return them for replacements.",
+        "I also noticed that we were charged for assembly of all fifteen chairs, but your team only assembled the black ones. Please correct this on the invoice."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-hoa-don-ghe.svg",
+      "chu_thich": "Hóa đơn bàn ghế văn phòng"
+     },
+     "dap_an": [
+      "Yes, because they are within the return period.",
+      "No, because the return period has ended.",
+      "No, because the chairs were assembled.",
+      "Yes, but only for a store credit."
+     ],
+     "giai_thich": "Hóa đơn: nhận trả hàng trong 30 ngày kể từ ngày gửi (10/2); e-mail thứ hai gửi 14/2, vẫn còn trong hạn.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-26",
+     "hoi": "What is the article mainly about?",
+     "doan": [
+      {
+       "tieu_de": "Article",
+       "dong": [
+        "**New Flavors on Elm Street**",
+        "",
+        "Chef Aiko Mori opened her restaurant, Sakura Table, on Elm Street last month. The restaurant serves Japanese home cooking, with a menu that changes every season. Ms. Mori previously worked for ten years at a well-known hotel in Osaka.",
+        "Sakura Table is open for dinner from Tuesday to Sunday. On Saturdays, it also serves a special lunch set for 18 dollars. Reservations are recommended, as the restaurant has only twenty seats."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Sakura Table** ★★★★★",
+        "Posted by David P.",
+        "",
+        "My wife and I went to Sakura Table for lunch last weekend. The lunch set was excellent value, and the grilled fish was the best I've ever had. We didn't have a reservation and were lucky to get the last table.",
+        "The only downside is that the restaurant does not accept credit cards. Make sure you bring cash!"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Aiko Mori",
+        "From: Rachel Green, Elm Street Business Association",
+        "Date: May 20",
+        "Subject: Food festival",
+        "",
+        "Dear Ms. Mori,",
+        "",
+        "Congratulations on your new restaurant. Several of our members have praised your cooking. We would like to invite you to run a stall at the Elm Street Food Festival on June 14.",
+        "Stalls are free for association members. For non-members, the fee is 75 dollars. Please let me know by June 1 if you are interested."
+       ]
+      }
+     ],
+     "dap_an": [
+      "A new restaurant",
+      "A hotel in Osaka",
+      "A cooking competition",
+      "A street festival"
+     ],
+     "giai_thich": "Bài báo giới thiệu nhà hàng Sakura Table mới mở.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-27",
+     "hoi": "On what day did David P. most likely visit the restaurant?",
+     "doan": [
+      {
+       "tieu_de": "Article",
+       "dong": [
+        "**New Flavors on Elm Street**",
+        "",
+        "Chef Aiko Mori opened her restaurant, Sakura Table, on Elm Street last month. The restaurant serves Japanese home cooking, with a menu that changes every season. Ms. Mori previously worked for ten years at a well-known hotel in Osaka.",
+        "Sakura Table is open for dinner from Tuesday to Sunday. On Saturdays, it also serves a special lunch set for 18 dollars. Reservations are recommended, as the restaurant has only twenty seats."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Sakura Table** ★★★★★",
+        "Posted by David P.",
+        "",
+        "My wife and I went to Sakura Table for lunch last weekend. The lunch set was excellent value, and the grilled fish was the best I've ever had. We didn't have a reservation and were lucky to get the last table.",
+        "The only downside is that the restaurant does not accept credit cards. Make sure you bring cash!"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Aiko Mori",
+        "From: Rachel Green, Elm Street Business Association",
+        "Date: May 20",
+        "Subject: Food festival",
+        "",
+        "Dear Ms. Mori,",
+        "",
+        "Congratulations on your new restaurant. Several of our members have praised your cooking. We would like to invite you to run a stall at the Elm Street Food Festival on June 14.",
+        "Stalls are free for association members. For non-members, the fee is 75 dollars. Please let me know by June 1 if you are interested."
+       ]
+      }
+     ],
+     "dap_an": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Tuesday"
+     ],
+     "giai_thich": "David đi ăn trưa cuối tuần và gọi suất trưa; bài báo nói chỉ thứ Bảy mới có suất trưa. Câu nối hai đoạn.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-28",
+     "hoi": "What does David P. warn readers about?",
+     "doan": [
+      {
+       "tieu_de": "Article",
+       "dong": [
+        "**New Flavors on Elm Street**",
+        "",
+        "Chef Aiko Mori opened her restaurant, Sakura Table, on Elm Street last month. The restaurant serves Japanese home cooking, with a menu that changes every season. Ms. Mori previously worked for ten years at a well-known hotel in Osaka.",
+        "Sakura Table is open for dinner from Tuesday to Sunday. On Saturdays, it also serves a special lunch set for 18 dollars. Reservations are recommended, as the restaurant has only twenty seats."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Sakura Table** ★★★★★",
+        "Posted by David P.",
+        "",
+        "My wife and I went to Sakura Table for lunch last weekend. The lunch set was excellent value, and the grilled fish was the best I've ever had. We didn't have a reservation and were lucky to get the last table.",
+        "The only downside is that the restaurant does not accept credit cards. Make sure you bring cash!"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Aiko Mori",
+        "From: Rachel Green, Elm Street Business Association",
+        "Date: May 20",
+        "Subject: Food festival",
+        "",
+        "Dear Ms. Mori,",
+        "",
+        "Congratulations on your new restaurant. Several of our members have praised your cooking. We would like to invite you to run a stall at the Elm Street Food Festival on June 14.",
+        "Stalls are free for association members. For non-members, the fee is 75 dollars. Please let me know by June 1 if you are interested."
+       ]
+      }
+     ],
+     "dap_an": [
+      "Payment must be made in cash.",
+      "The portions are small.",
+      "The fish is expensive.",
+      "The restaurant is hard to find."
+     ],
+     "giai_thich": "“the restaurant does not accept credit cards. Make sure you bring cash!”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-29",
+     "hoi": "Why was David P. lucky?",
+     "doan": [
+      {
+       "tieu_de": "Article",
+       "dong": [
+        "**New Flavors on Elm Street**",
+        "",
+        "Chef Aiko Mori opened her restaurant, Sakura Table, on Elm Street last month. The restaurant serves Japanese home cooking, with a menu that changes every season. Ms. Mori previously worked for ten years at a well-known hotel in Osaka.",
+        "Sakura Table is open for dinner from Tuesday to Sunday. On Saturdays, it also serves a special lunch set for 18 dollars. Reservations are recommended, as the restaurant has only twenty seats."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Sakura Table** ★★★★★",
+        "Posted by David P.",
+        "",
+        "My wife and I went to Sakura Table for lunch last weekend. The lunch set was excellent value, and the grilled fish was the best I've ever had. We didn't have a reservation and were lucky to get the last table.",
+        "The only downside is that the restaurant does not accept credit cards. Make sure you bring cash!"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Aiko Mori",
+        "From: Rachel Green, Elm Street Business Association",
+        "Date: May 20",
+        "Subject: Food festival",
+        "",
+        "Dear Ms. Mori,",
+        "",
+        "Congratulations on your new restaurant. Several of our members have praised your cooking. We would like to invite you to run a stall at the Elm Street Food Festival on June 14.",
+        "Stalls are free for association members. For non-members, the fee is 75 dollars. Please let me know by June 1 if you are interested."
+       ]
+      }
+     ],
+     "dap_an": [
+      "He got a table without a reservation.",
+      "He received a free dessert.",
+      "He met the chef.",
+      "He won a prize."
+     ],
+     "giai_thich": "Nhà hàng chỉ 20 chỗ, nên được khuyên đặt trước; ông không đặt và may mắn có bàn cuối cùng.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-30",
+     "loai": "dien",
+     "hoi": "By what date should Ms. Mori reply to the invitation? June ------- (Gõ con số)",
+     "doan": [
+      {
+       "tieu_de": "Article",
+       "dong": [
+        "**New Flavors on Elm Street**",
+        "",
+        "Chef Aiko Mori opened her restaurant, Sakura Table, on Elm Street last month. The restaurant serves Japanese home cooking, with a menu that changes every season. Ms. Mori previously worked for ten years at a well-known hotel in Osaka.",
+        "Sakura Table is open for dinner from Tuesday to Sunday. On Saturdays, it also serves a special lunch set for 18 dollars. Reservations are recommended, as the restaurant has only twenty seats."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Sakura Table** ★★★★★",
+        "Posted by David P.",
+        "",
+        "My wife and I went to Sakura Table for lunch last weekend. The lunch set was excellent value, and the grilled fish was the best I've ever had. We didn't have a reservation and were lucky to get the last table.",
+        "The only downside is that the restaurant does not accept credit cards. Make sure you bring cash!"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Aiko Mori",
+        "From: Rachel Green, Elm Street Business Association",
+        "Date: May 20",
+        "Subject: Food festival",
+        "",
+        "Dear Ms. Mori,",
+        "",
+        "Congratulations on your new restaurant. Several of our members have praised your cooking. We would like to invite you to run a stall at the Elm Street Food Festival on June 14.",
+        "Stalls are free for association members. For non-members, the fee is 75 dollars. Please let me know by June 1 if you are interested."
+       ]
+      }
+     ],
+     "dap_an": [
+      "1"
+     ],
+     "giai_thich": "“Please let me know by June **1** if you are interested.”",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-31",
+     "hoi": "What is the purpose of Mr. Saleh's e-mail?",
+     "doan": [
+      {
+       "tieu_de": "Course list",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: registration@kingsley.edu",
+        "From: Ahmed Saleh",
+        "Date: February 25",
+        "Subject: Course registration",
+        "",
+        "Hello,",
+        "",
+        "I would like to register for the Excel for Beginners course. My employer, Norris Engineering, is one of your partner companies. I would also like to take a second course, but I can only attend classes on Thursday evenings or weekends.",
+        "Could you tell me which course would fit my schedule? I am interested in improving my presentation skills for work."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ahmed Saleh",
+        "From: Kingsley Registration Office",
+        "Date: February 26",
+        "Subject: RE: Course registration",
+        "",
+        "Dear Mr. Saleh,",
+        "",
+        "Thank you for your e-mail. You are now registered for Excel for Beginners. Unfortunately, the course you are most interested in is already full. We have added your name to the waiting list and will contact you if a place becomes available.",
+        "In the meantime, there are still places in our Saturday course."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-khoa-hoc.svg",
+      "chu_thich": "Danh sách khóa học buổi tối"
+     },
+     "dap_an": [
+      "To sign up for classes",
+      "To apply for a teaching job",
+      "To ask for a refund",
+      "To complain about a course"
+     ],
+     "giai_thich": "Ông muốn đăng ký lớp Excel và hỏi thêm một lớp nữa.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-32",
+     "loai": "dien",
+     "hoi": "How much will Mr. Saleh pay for Excel for Beginners? $------- (Gõ con số)",
+     "doan": [
+      {
+       "tieu_de": "Course list",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: registration@kingsley.edu",
+        "From: Ahmed Saleh",
+        "Date: February 25",
+        "Subject: Course registration",
+        "",
+        "Hello,",
+        "",
+        "I would like to register for the Excel for Beginners course. My employer, Norris Engineering, is one of your partner companies. I would also like to take a second course, but I can only attend classes on Thursday evenings or weekends.",
+        "Could you tell me which course would fit my schedule? I am interested in improving my presentation skills for work."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ahmed Saleh",
+        "From: Kingsley Registration Office",
+        "Date: February 26",
+        "Subject: RE: Course registration",
+        "",
+        "Dear Mr. Saleh,",
+        "",
+        "Thank you for your e-mail. You are now registered for Excel for Beginners. Unfortunately, the course you are most interested in is already full. We have added your name to the waiting list and will contact you if a place becomes available.",
+        "In the meantime, there are still places in our Saturday course."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-khoa-hoc.svg",
+      "chu_thich": "Danh sách khóa học buổi tối"
+     },
+     "dap_an": [
+      "153"
+     ],
+     "giai_thich": "Học phí 180 đô; công ty của ông là đối tác nên được giảm 15%: 180 × 0,85 = **153** đô.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-33",
+     "hoi": "Which course is Mr. Saleh most interested in?",
+     "doan": [
+      {
+       "tieu_de": "Course list",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: registration@kingsley.edu",
+        "From: Ahmed Saleh",
+        "Date: February 25",
+        "Subject: Course registration",
+        "",
+        "Hello,",
+        "",
+        "I would like to register for the Excel for Beginners course. My employer, Norris Engineering, is one of your partner companies. I would also like to take a second course, but I can only attend classes on Thursday evenings or weekends.",
+        "Could you tell me which course would fit my schedule? I am interested in improving my presentation skills for work."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ahmed Saleh",
+        "From: Kingsley Registration Office",
+        "Date: February 26",
+        "Subject: RE: Course registration",
+        "",
+        "Dear Mr. Saleh,",
+        "",
+        "Thank you for your e-mail. You are now registered for Excel for Beginners. Unfortunately, the course you are most interested in is already full. We have added your name to the waiting list and will contact you if a place becomes available.",
+        "In the meantime, there are still places in our Saturday course."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-khoa-hoc.svg",
+      "chu_thich": "Danh sách khóa học buổi tối"
+     },
+     "dap_an": [
+      "Public Speaking",
+      "Business Writing",
+      "Conversational Spanish",
+      "Digital Photography"
+     ],
+     "giai_thich": "Ông chỉ học được tối thứ Năm hoặc cuối tuần và muốn cải thiện kỹ năng thuyết trình: lớp Public Speaking học thứ Năm. Câu nối hai đoạn.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-34",
+     "hoi": "What does the registration office tell Mr. Saleh?",
+     "doan": [
+      {
+       "tieu_de": "Course list",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: registration@kingsley.edu",
+        "From: Ahmed Saleh",
+        "Date: February 25",
+        "Subject: Course registration",
+        "",
+        "Hello,",
+        "",
+        "I would like to register for the Excel for Beginners course. My employer, Norris Engineering, is one of your partner companies. I would also like to take a second course, but I can only attend classes on Thursday evenings or weekends.",
+        "Could you tell me which course would fit my schedule? I am interested in improving my presentation skills for work."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ahmed Saleh",
+        "From: Kingsley Registration Office",
+        "Date: February 26",
+        "Subject: RE: Course registration",
+        "",
+        "Dear Mr. Saleh,",
+        "",
+        "Thank you for your e-mail. You are now registered for Excel for Beginners. Unfortunately, the course you are most interested in is already full. We have added your name to the waiting list and will contact you if a place becomes available.",
+        "In the meantime, there are still places in our Saturday course."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-khoa-hoc.svg",
+      "chu_thich": "Danh sách khóa học buổi tối"
+     },
+     "dap_an": [
+      "A course he wants has no space.",
+      "His payment was not received.",
+      "A class has been canceled.",
+      "He must register in person."
+     ],
+     "giai_thich": "“the course you are most interested in is already full” = lớp đã kín chỗ.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-35",
+     "hoi": "What course does the registration office suggest?",
+     "doan": [
+      {
+       "tieu_de": "Course list",
+       "dong": [
+        "(See the table below.)"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: registration@kingsley.edu",
+        "From: Ahmed Saleh",
+        "Date: February 25",
+        "Subject: Course registration",
+        "",
+        "Hello,",
+        "",
+        "I would like to register for the Excel for Beginners course. My employer, Norris Engineering, is one of your partner companies. I would also like to take a second course, but I can only attend classes on Thursday evenings or weekends.",
+        "Could you tell me which course would fit my schedule? I am interested in improving my presentation skills for work."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ahmed Saleh",
+        "From: Kingsley Registration Office",
+        "Date: February 26",
+        "Subject: RE: Course registration",
+        "",
+        "Dear Mr. Saleh,",
+        "",
+        "Thank you for your e-mail. You are now registered for Excel for Beginners. Unfortunately, the course you are most interested in is already full. We have added your name to the waiting list and will contact you if a place becomes available.",
+        "In the meantime, there are still places in our Saturday course."
+       ]
+      }
+     ],
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-doc/c6-khoa-hoc.svg",
+      "chu_thich": "Danh sách khóa học buổi tối"
+     },
+     "dap_an": [
+      "Digital Photography",
+      "Business Writing",
+      "Excel for Beginners",
+      "Conversational Spanish"
+     ],
+     "giai_thich": "“there are still places in our Saturday course”; bảng cho biết lớp thứ Bảy là Digital Photography. Câu nối hai đoạn.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-36",
+     "hoi": "Which tour did Ms. Yoon most likely book?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Island Hop Tours - Day Trips from Port Vela**",
+        "",
+        "**Turtle Bay Snorkeling** - 4 hours, 85 dollars. Boat leaves at 8:00 A.M. Equipment included.",
+        "**Volcano Hike** - 6 hours, 110 dollars. Leaves at 7:00 A.M. Lunch included. Not suitable for children under 12.",
+        "**Sunset Cruise** - 2 hours, 60 dollars. Leaves at 5:30 P.M. Drinks included.",
+        "",
+        "Book online at least 24 hours in advance. Groups of six or more receive a 10 percent discount."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: bookings@islandhop.com",
+        "From: Grace Yoon",
+        "Date: July 9",
+        "Subject: Booking for July 12",
+        "",
+        "Hello,",
+        "",
+        "I would like to book a tour for my family on July 12: my husband, me, and our two children, who are 9 and 14. We love the ocean and would like to spend the morning in the water. We need to be back at our hotel by 1:00 P.M.",
+        "Please let me know if we need to bring anything."
+       ]
+      },
+      {
+       "tieu_de": "Text message",
+       "dong": [
+        "**From: Island Hop Tours [July 11, 6:40 P.M.]**",
+        "",
+        "Hi Ms. Yoon, due to strong winds expected tomorrow, all boat tours on July 12 are canceled. Your payment will be fully refunded. Would you like to move your booking to July 13 at the same time? Reply YES to confirm."
+       ]
+      }
+     ],
+     "dap_an": [
+      "Turtle Bay Snorkeling",
+      "Volcano Hike",
+      "Sunset Cruise",
+      "A private island tour"
+     ],
+     "giai_thich": "Gia đình muốn ở dưới nước buổi sáng và về trước 1 giờ chiều: lặn ống thở 8:00, 4 tiếng, về lúc 12:00. Leo núi lửa không hợp trẻ dưới 12 tuổi.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-37",
+     "loai": "dien",
+     "hoi": "How much will Ms. Yoon's family pay in total for the tour? ------- dollars (Gõ con số)",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Island Hop Tours - Day Trips from Port Vela**",
+        "",
+        "**Turtle Bay Snorkeling** - 4 hours, 85 dollars. Boat leaves at 8:00 A.M. Equipment included.",
+        "**Volcano Hike** - 6 hours, 110 dollars. Leaves at 7:00 A.M. Lunch included. Not suitable for children under 12.",
+        "**Sunset Cruise** - 2 hours, 60 dollars. Leaves at 5:30 P.M. Drinks included.",
+        "",
+        "Book online at least 24 hours in advance. Groups of six or more receive a 10 percent discount."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: bookings@islandhop.com",
+        "From: Grace Yoon",
+        "Date: July 9",
+        "Subject: Booking for July 12",
+        "",
+        "Hello,",
+        "",
+        "I would like to book a tour for my family on July 12: my husband, me, and our two children, who are 9 and 14. We love the ocean and would like to spend the morning in the water. We need to be back at our hotel by 1:00 P.M.",
+        "Please let me know if we need to bring anything."
+       ]
+      },
+      {
+       "tieu_de": "Text message",
+       "dong": [
+        "**From: Island Hop Tours [July 11, 6:40 P.M.]**",
+        "",
+        "Hi Ms. Yoon, due to strong winds expected tomorrow, all boat tours on July 12 are canceled. Your payment will be fully refunded. Would you like to move your booking to July 13 at the same time? Reply YES to confirm."
+       ]
+      }
+     ],
+     "dap_an": [
+      "340"
+     ],
+     "giai_thich": "4 người × 85 đô = **340** đô. Gia đình chỉ 4 người, không đủ 6 người để giảm 10%.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-38",
+     "hoi": "What does Ms. Yoon ask about?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Island Hop Tours - Day Trips from Port Vela**",
+        "",
+        "**Turtle Bay Snorkeling** - 4 hours, 85 dollars. Boat leaves at 8:00 A.M. Equipment included.",
+        "**Volcano Hike** - 6 hours, 110 dollars. Leaves at 7:00 A.M. Lunch included. Not suitable for children under 12.",
+        "**Sunset Cruise** - 2 hours, 60 dollars. Leaves at 5:30 P.M. Drinks included.",
+        "",
+        "Book online at least 24 hours in advance. Groups of six or more receive a 10 percent discount."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: bookings@islandhop.com",
+        "From: Grace Yoon",
+        "Date: July 9",
+        "Subject: Booking for July 12",
+        "",
+        "Hello,",
+        "",
+        "I would like to book a tour for my family on July 12: my husband, me, and our two children, who are 9 and 14. We love the ocean and would like to spend the morning in the water. We need to be back at our hotel by 1:00 P.M.",
+        "Please let me know if we need to bring anything."
+       ]
+      },
+      {
+       "tieu_de": "Text message",
+       "dong": [
+        "**From: Island Hop Tours [July 11, 6:40 P.M.]**",
+        "",
+        "Hi Ms. Yoon, due to strong winds expected tomorrow, all boat tours on July 12 are canceled. Your payment will be fully refunded. Would you like to move your booking to July 13 at the same time? Reply YES to confirm."
+       ]
+      }
+     ],
+     "dap_an": [
+      "Items she should take",
+      "The price for children",
+      "Hotel transportation",
+      "Lunch options"
+     ],
+     "giai_thich": "“Please let me know if we need to bring anything.” Bài web có ghi trang bị đã bao gồm.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-39",
+     "hoi": "Why was the tour canceled?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Island Hop Tours - Day Trips from Port Vela**",
+        "",
+        "**Turtle Bay Snorkeling** - 4 hours, 85 dollars. Boat leaves at 8:00 A.M. Equipment included.",
+        "**Volcano Hike** - 6 hours, 110 dollars. Leaves at 7:00 A.M. Lunch included. Not suitable for children under 12.",
+        "**Sunset Cruise** - 2 hours, 60 dollars. Leaves at 5:30 P.M. Drinks included.",
+        "",
+        "Book online at least 24 hours in advance. Groups of six or more receive a 10 percent discount."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: bookings@islandhop.com",
+        "From: Grace Yoon",
+        "Date: July 9",
+        "Subject: Booking for July 12",
+        "",
+        "Hello,",
+        "",
+        "I would like to book a tour for my family on July 12: my husband, me, and our two children, who are 9 and 14. We love the ocean and would like to spend the morning in the water. We need to be back at our hotel by 1:00 P.M.",
+        "Please let me know if we need to bring anything."
+       ]
+      },
+      {
+       "tieu_de": "Text message",
+       "dong": [
+        "**From: Island Hop Tours [July 11, 6:40 P.M.]**",
+        "",
+        "Hi Ms. Yoon, due to strong winds expected tomorrow, all boat tours on July 12 are canceled. Your payment will be fully refunded. Would you like to move your booking to July 13 at the same time? Reply YES to confirm."
+       ]
+      }
+     ],
+     "dap_an": [
+      "Because of the weather",
+      "Because the boat broke down",
+      "Because too few people booked",
+      "Because the guide was sick"
+     ],
+     "giai_thich": "Tin nhắn: “due to strong winds expected tomorrow” = do thời tiết (gió mạnh).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
+    },
+    {
+     "id": "c6-40",
+     "hoi": "What time would the tour leave on July 13 if Ms. Yoon replies YES?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Island Hop Tours - Day Trips from Port Vela**",
+        "",
+        "**Turtle Bay Snorkeling** - 4 hours, 85 dollars. Boat leaves at 8:00 A.M. Equipment included.",
+        "**Volcano Hike** - 6 hours, 110 dollars. Leaves at 7:00 A.M. Lunch included. Not suitable for children under 12.",
+        "**Sunset Cruise** - 2 hours, 60 dollars. Leaves at 5:30 P.M. Drinks included.",
+        "",
+        "Book online at least 24 hours in advance. Groups of six or more receive a 10 percent discount."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: bookings@islandhop.com",
+        "From: Grace Yoon",
+        "Date: July 9",
+        "Subject: Booking for July 12",
+        "",
+        "Hello,",
+        "",
+        "I would like to book a tour for my family on July 12: my husband, me, and our two children, who are 9 and 14. We love the ocean and would like to spend the morning in the water. We need to be back at our hotel by 1:00 P.M.",
+        "Please let me know if we need to bring anything."
+       ]
+      },
+      {
+       "tieu_de": "Text message",
+       "dong": [
+        "**From: Island Hop Tours [July 11, 6:40 P.M.]**",
+        "",
+        "Hi Ms. Yoon, due to strong winds expected tomorrow, all boat tours on July 12 are canceled. Your payment will be fully refunded. Would you like to move your booking to July 13 at the same time? Reply YES to confirm."
+       ]
+      }
+     ],
+     "dap_an": [
+      "8:00 A.M.",
+      "7:00 A.M.",
+      "5:30 P.M.",
+      "1:00 P.M."
+     ],
+     "giai_thich": "Tin nhắn đề nghị đổi sang 13/7 “at the same time”; tour lặn biển khởi hành 8:00 sáng theo trang web. Câu nối ba đoạn.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 6 Đoạn kép và ba đoạn, mục Nhiều đoạn"
     }
    ]
   }

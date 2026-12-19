@@ -1,7 +1,7 @@
 {
  "mon": "TOEIC - Nghe",
  "ma_mon": "toeic-nghe",
- "phien_ban": 2,
+ "phien_ban": 3,
  "chuong": [
   {
    "id": "c1",
@@ -536,6 +536,321 @@
      "giai_thich": "Nhiều thuyền buồm neo đậu ở bến cảng, mặt nước lặng. Không có người bơi hay đang sơn thuyền, và không có sóng lớn.",
      "kho": false,
      "nguon": "TOEIC Listening Part 1, mô tả tranh"
+    },
+    {
+     "id": "c1-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: She's ------- some plants.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-01.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-51.mp3",
+      "loi": [
+       "She's watering some plants."
+      ]
+     },
+     "dap_an": [
+      "watering"
+     ],
+     "giai_thich": "Từ cần điền: **watering** (tưới nước).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: He's ------- beside a bicycle.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-02.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-52.mp3",
+      "loi": [
+       "He's kneeling beside a bicycle."
+      ]
+     },
+     "dap_an": [
+      "kneeling"
+     ],
+     "giai_thich": "Từ cần điền: **kneeling** (quỳ). Kneel /niːl/, chữ k câm; beside = bên cạnh.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: She's ------- on a laptop.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-03.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-53.mp3",
+      "loi": [
+       "She's typing on a laptop."
+      ]
+     },
+     "dap_an": [
+      "typing"
+     ],
+     "giai_thich": "Từ cần điền: **typing** (gõ phím).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Boxes have been ------- on a hand truck.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-04.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-54.mp3",
+      "loi": [
+       "Boxes have been stacked on a hand truck."
+      ]
+     },
+     "dap_an": [
+      "stacked"
+     ],
+     "giai_thich": "Từ cần điền: **stacked** (được chất chồng). Have been stacked: bị động hoàn thành, mô tả trạng thái; đuôi -ed đọc là /t/.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: A customer is ------- a piece of fruit.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-05.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-55.mp3",
+      "loi": [
+       "A customer is picking up a piece of fruit."
+      ]
+     },
+     "dap_an": [
+      "picking up"
+     ],
+     "giai_thich": "Từ cần điền: **picking up** (nhặt lên, cầm lên).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: A floor is -------.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-06.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-56.mp3",
+      "loi": [
+       "A floor is being mopped."
+      ]
+     },
+     "dap_an": [
+      "being mopped"
+     ],
+     "giai_thich": "Từ cần điền: **being mopped** (đang được lau). Is being + V3 = đang được làm; mop = lau bằng cây lau nhà.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: He's cutting some -------.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-07.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-57.mp3",
+      "loi": [
+       "He's cutting some vegetables."
+      ]
+     },
+     "dap_an": [
+      "vegetables"
+     ],
+     "giai_thich": "Từ cần điền: **vegetables** (rau củ).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: He's ------- at a screen.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-08.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-58.mp3",
+      "loi": [
+       "He's pointing at a screen."
+      ]
+     },
+     "dap_an": [
+      "pointing"
+     ],
+     "giai_thich": "Từ cần điền: **pointing** (chỉ tay). Point at = chỉ vào.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: She's ------- a picture on a wall.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-09.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-59.mp3",
+      "loi": [
+       "She's hanging a picture on a wall."
+      ]
+     },
+     "dap_an": [
+      "hanging"
+     ],
+     "giai_thich": "Từ cần điền: **hanging** (treo).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: A man is using a -------.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-10.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-60.mp3",
+      "loi": [
+       "A man is using a paint roller."
+      ]
+     },
+     "dap_an": [
+      "paint roller"
+     ],
+     "giai_thich": "Từ cần điền: **paint roller** (con lăn sơn).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-61",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Two people are -------.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-11.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-61.mp3",
+      "loi": [
+       "Two people are shaking hands."
+      ]
+     },
+     "dap_an": [
+      "shaking hands"
+     ],
+     "giai_thich": "Từ cần điền: **shaking hands** (bắt tay).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-62",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: They're looking at some -------.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-12.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-62.mp3",
+      "loi": [
+       "They're looking at some papers."
+      ]
+     },
+     "dap_an": [
+      "papers"
+     ],
+     "giai_thich": "Từ cần điền: **papers** (giấy tờ).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-63",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Chairs have been ------- around a table.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-13.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-63.mp3",
+      "loi": [
+       "Chairs have been placed around a table."
+      ]
+     },
+     "dap_an": [
+      "placed"
+     ],
+     "giai_thich": "Từ cần điền: **placed** (được đặt). Have been placed: trạng thái đã xong, ảnh không cần có người.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-64",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Bicycles are parked along a -------.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-14.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-64.mp3",
+      "loi": [
+       "Bicycles are parked along a railing."
+      ]
+     },
+     "dap_an": [
+      "railing"
+     ],
+     "giai_thich": "Từ cần điền: **railing** (lan can). Railing = thanh chắn, lan can; along = dọc theo.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
+    },
+    {
+     "id": "c1-65",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Boats are ------- in a harbor.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/p1-15.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c1-65.mp3",
+      "loi": [
+       "Boats are docked in a harbor."
+      ]
+     },
+     "dap_an": [
+      "docked"
+     ],
+     "giai_thich": "Từ cần điền: **docked** (neo đậu ở bến). Dock = cập bến, neo thuyền.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 1, mô tả tranh, nghe chép chính tả"
     }
    ]
   },
@@ -1120,6 +1435,501 @@
      "giai_thich": "Which hỏi chọn mẫu nào; “Actually, I like them both” là kiểu đáp không chọn hẳn một bên nhưng vẫn trả lời đúng câu hỏi về sở thích. “It was designed last year” lặp âm design, “The company's name is on it” chỉ mô tả logo.",
      "kho": true,
      "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-21",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-21.mp3",
+      "loi": [
+       "W: Where's the staff meeting being held this week?",
+       "M: (A) Every Monday morning.",
+       "M: (B) In the main conference room.",
+       "M: (C) Yes, it's being held."
+      ]
+     },
+     "dap_an": [
+      "In the main conference room.",
+      "Every Monday morning.",
+      "Yes, it's being held."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Where hỏi địa điểm họp; “In the main conference room” chỉ nơi chốn. “Every Monday morning” trả lời thời gian, “Yes, it's being held” dùng Yes cho câu hỏi Wh- và lặp từ held.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-22",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-22.mp3",
+      "loi": [
+       "M: When does the new receptionist start?",
+       "W: (A) She's very friendly.",
+       "W: (B) At the front desk.",
+       "W: (C) Next Monday, I believe."
+      ]
+     },
+     "dap_an": [
+      "Next Monday, I believe.",
+      "At the front desk.",
+      "She's very friendly."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "When hỏi ngày bắt đầu đi làm; “Next Monday, I believe” cho thời gian. “At the front desk” là nơi lễ tân làm việc (Where), “She's very friendly” nhận xét tính cách.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-23",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-23.mp3",
+      "loi": [
+       "W: Who's in charge of ordering the catering?",
+       "M: (A) About fifty guests.",
+       "M: (B) Kevin from the events team.",
+       "M: (C) Some sandwiches and salads."
+      ]
+     },
+     "dap_an": [
+      "Kevin from the events team.",
+      "Some sandwiches and salads.",
+      "About fifty guests."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Who hỏi người phụ trách; “Kevin from the events team” nêu tên người. Hai câu kia trả lời món ăn (What) và số khách (How many).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-24",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-24.mp3",
+      "loi": [
+       "M: Why did the company move its headquarters?",
+       "W: (A) To be closer to its clients.",
+       "W: (B) Last year in June.",
+       "W: (C) It's on Fifth Avenue."
+      ]
+     },
+     "dap_an": [
+      "To be closer to its clients.",
+      "Last year in June.",
+      "It's on Fifth Avenue."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Why hỏi lý do chuyển trụ sở; “To be closer to its clients” dùng to + V để nêu mục đích. “Last year in June” trả lời When, “It's on Fifth Avenue” trả lời Where.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-25",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-25.mp3",
+      "loi": [
+       "W: How often do you check your e-mail?",
+       "M: (A) Several times a day.",
+       "M: (B) I'll check it out.",
+       "M: (C) By using my phone."
+      ]
+     },
+     "dap_an": [
+      "Several times a day.",
+      "By using my phone.",
+      "I'll check it out."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How often hỏi mức độ thường xuyên; “Several times a day” trả lời đúng. “By using my phone” bị bẫy vì trả lời How (bằng cách nào), “I'll check it out” lặp từ check.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-26",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-26.mp3",
+      "loi": [
+       "M: What's the topic of tomorrow's seminar?",
+       "W: (A) In the auditorium.",
+       "W: (B) It starts at ten.",
+       "W: (C) Online marketing strategies."
+      ]
+     },
+     "dap_an": [
+      "Online marketing strategies.",
+      "It starts at ten.",
+      "In the auditorium."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "What's the topic hỏi chủ đề hội thảo; “Online marketing strategies” nêu chủ đề. Hai câu kia trả lời giờ bắt đầu và địa điểm.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-27",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-27.mp3",
+      "loi": [
+       "W: Which bus goes to the airport?",
+       "M: (A) Yes, it goes there.",
+       "M: (B) The number 40.",
+       "M: (C) About thirty minutes."
+      ]
+     },
+     "dap_an": [
+      "The number 40.",
+      "About thirty minutes.",
+      "Yes, it goes there."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Which bus hỏi tuyến xe nào; “The number 40” chỉ rõ tuyến. “About thirty minutes” trả lời thời gian đi, “Yes, it goes there” dùng Yes cho câu hỏi Wh-.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-28",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-28.mp3",
+      "loi": [
+       "M: How much longer will the meeting last?",
+       "W: (A) Another twenty minutes or so.",
+       "W: (B) About ten people.",
+       "W: (C) It's a long table."
+      ]
+     },
+     "dap_an": [
+      "Another twenty minutes or so.",
+      "It's a long table.",
+      "About ten people."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How much longer hỏi còn bao lâu nữa; “Another twenty minutes or so” trả lời thời lượng còn lại. “It's a long table” lặp âm long, “About ten people” trả lời số người.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-29",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-29.mp3",
+      "loi": [
+       "W: Where should I send the signed contract?",
+       "M: (A) By express mail.",
+       "M: (B) I signed it yesterday.",
+       "M: (C) Ms. Kim will pick it up."
+      ]
+     },
+     "dap_an": [
+      "Ms. Kim will pick it up.",
+      "I signed it yesterday.",
+      "By express mail."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp: “Cô Kim sẽ đến lấy” nghĩa là không cần gửi đi đâu cả. “I signed it yesterday” lặp âm sign, “By express mail” trả lời cách gửi (How) chứ không phải nơi gửi.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-30",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-30.mp3",
+      "loi": [
+       "M: When will the repairs on the roof be finished?",
+       "W: (A) Yes, they're finished.",
+       "W: (B) It depends on the weather.",
+       "W: (C) On the top floor."
+      ]
+     },
+     "dap_an": [
+      "It depends on the weather.",
+      "On the top floor.",
+      "Yes, they're finished."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp: “Còn tùy thời tiết” cho biết chưa có ngày cụ thể. “On the top floor” trả lời Where, “Yes, they're finished” dùng Yes và lặp từ finished.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-31",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-31.mp3",
+      "loi": [
+       "W: Who left these boxes in the hallway?",
+       "M: (A) Just put them on the desk.",
+       "M: (B) The delivery company, I think.",
+       "M: (C) Turn left at the hallway."
+      ]
+     },
+     "dap_an": [
+      "The delivery company, I think.",
+      "Turn left at the hallway.",
+      "Just put them on the desk."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Who hỏi ai để thùng ở hành lang; “The delivery company, I think” nêu bên giao hàng. “Turn left at the hallway” là bẫy left (rẽ trái) và lặp hallway; câu còn lại là lời dặn chứ không trả lời Who.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-32",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-32.mp3",
+      "loi": [
+       "M: Why hasn't the report been sent to the client yet?",
+       "W: (A) By next Tuesday.",
+       "W: (B) Yes, she's our biggest client.",
+       "W: (C) We're still waiting for the figures."
+      ]
+     },
+     "dap_an": [
+      "We're still waiting for the figures.",
+      "Yes, she's our biggest client.",
+      "By next Tuesday."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Why hỏi lý do chưa gửi báo cáo; “We're still waiting for the figures” nêu lý do mà không cần chữ Because. “Yes, she's our biggest client” lặp từ client, “By next Tuesday” trả lời thời hạn.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-"
+    },
+    {
+     "id": "c2-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Where did you put the new ------- paper?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-51.mp3",
+      "loi": [
+       "Where did you put the new printer paper?"
+      ]
+     },
+     "dap_an": [
+      "printer"
+     ],
+     "giai_thich": "Từ cần điền: **printer** (máy in).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: When is the marketing report -------?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-52.mp3",
+      "loi": [
+       "When is the marketing report due?"
+      ]
+     },
+     "dap_an": [
+      "due"
+     ],
+     "giai_thich": "Từ cần điền: **due** (đến hạn nộp). Due đọc giống “dew”, đứng cuối câu nên dễ nghe sót; be due = đến hạn.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Who's going to lead the ------- session tomorrow?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-53.mp3",
+      "loi": [
+       "Who's going to lead the training session tomorrow?"
+      ]
+     },
+     "dap_an": [
+      "training"
+     ],
+     "giai_thich": "Từ cần điền: **training** (đào tạo). Training session = buổi đào tạo.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Why was the shipment -------?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-54.mp3",
+      "loi": [
+       "Why was the shipment delayed?"
+      ]
+     },
+     "dap_an": [
+      "delayed"
+     ],
+     "giai_thich": "Từ cần điền: **delayed** (bị trễ). Đuôi -ed của delayed đọc là /d/, rất nhẹ.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: How do I get to the ------- center from here?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-55.mp3",
+      "loi": [
+       "How do I get to the convention center from here?"
+      ]
+     },
+     "dap_an": [
+      "convention"
+     ],
+     "giai_thich": "Từ cần điền: **convention** (hội nghị). Convention center = trung tâm hội nghị.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: What time does the ------- close?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-56.mp3",
+      "loi": [
+       "What time does the cafeteria close?"
+      ]
+     },
+     "dap_an": [
+      "cafeteria"
+     ],
+     "giai_thich": "Từ cần điền: **cafeteria** (căng tin).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: About 300 dollars, including -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-57.mp3",
+      "loi": [
+       "About 300 dollars, including insurance."
+      ]
+     },
+     "dap_an": [
+      "insurance"
+     ],
+     "giai_thich": "Từ cần điền: **insurance** (bảo hiểm). Including insurance = đã gồm bảo hiểm.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: How long will the ------- take?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-58.mp3",
+      "loi": [
+       "How long will the renovation take?"
+      ]
+     },
+     "dap_an": [
+      "renovation"
+     ],
+     "giai_thich": "Từ cần điền: **renovation** (việc cải tạo, sửa sang). Trọng âm rơi vào âm tiết thứ ba: re-no-VA-tion.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Maintenance has already been -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-59.mp3",
+      "loi": [
+       "Maintenance has already been notified."
+      ]
+     },
+     "dap_an": [
+      "notified"
+     ],
+     "giai_thich": "Từ cần điền: **notified** (được thông báo). Has been notified: bị động hiện tại hoàn thành, “đã được báo”.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
+    },
+    {
+     "id": "c2-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Just over ------- so far.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c2-60.mp3",
+      "loi": [
+       "Just over forty so far."
+      ]
+     },
+     "dap_an": [
+      "forty",
+      "40"
+     ],
+     "giai_thich": "Từ cần điền: **forty** (bốn mươi). Forty (40) nhấn âm đầu FOR-ty, khác fourteen (14) nhấn âm sau four-TEEN.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Wh-, nghe chép chính tả"
     }
    ]
   },
@@ -1700,6 +2510,500 @@
      "giai_thich": "Hỏi phòng họp đã dọn chưa; “The staff are working on it now” ngụ ý đang dọn, chưa xong. “A clean copy” lặp âm clean, “Yes, the conference was great” lặp từ conference và nói về sự kiện.",
      "kho": false,
      "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-21",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-21.mp3",
+      "loi": [
+       "W: Is this seat taken?",
+       "M: (A) I'll take two.",
+       "M: (B) It's a comfortable chair.",
+       "M: (C) No, go ahead."
+      ]
+     },
+     "dap_an": [
+      "No, go ahead.",
+      "I'll take two.",
+      "It's a comfortable chair."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi ghế có người ngồi chưa; “No, go ahead” nghĩa là chưa, cứ ngồi. “I'll take two” lặp âm take/taken, “It's a comfortable chair” chỉ liên tưởng ghế.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-22",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-22.mp3",
+      "loi": [
+       "M: Did you get a chance to read my proposal?",
+       "W: (A) A chance of rain.",
+       "W: (B) Not yet, but I will tonight.",
+       "W: (C) I proposed it last week."
+      ]
+     },
+     "dap_an": [
+      "Not yet, but I will tonight.",
+      "A chance of rain.",
+      "I proposed it last week."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi đã đọc đề xuất chưa; “Not yet, but I will tonight” trả lời chưa và hẹn tối nay. “A chance of rain” lặp từ chance với nghĩa khả năng, “I proposed it” lặp âm proposal.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-23",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-23.mp3",
+      "loi": [
+       "W: Are these files ready to be shredded?",
+       "M: (A) Yes, they're all outdated.",
+       "M: (B) I'm ready to go.",
+       "M: (C) File them by date."
+      ]
+     },
+     "dap_an": [
+      "Yes, they're all outdated.",
+      "I'm ready to go.",
+      "File them by date."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi hồ sơ đã có thể hủy chưa; “Yes, they're all outdated” xác nhận và nêu lý do (đã cũ). “I'm ready to go” lặp từ ready, “File them by date” lặp từ file với nghĩa động từ “xếp hồ sơ”.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-24",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-24.mp3",
+      "loi": [
+       "M: Would you rather take a taxi or walk to the restaurant?",
+       "W: (A) Yes, I'd rather.",
+       "W: (B) A table by the window.",
+       "W: (C) It's only five minutes away."
+      ]
+     },
+     "dap_an": [
+      "It's only five minutes away.",
+      "Yes, I'd rather.",
+      "A table by the window."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp cho câu hỏi lựa chọn: “Chỉ cách 5 phút” ngụ ý đi bộ là được. “Yes, I'd rather” đáp Yes cho câu hỏi lựa chọn, “A table by the window” chỉ liên tưởng nhà hàng.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-25",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-25.mp3",
+      "loi": [
+       "W: Haven't you met our new director?",
+       "M: (A) Directly to the office.",
+       "M: (B) The meeting is at noon.",
+       "M: (C) Yes, at the conference last month."
+      ]
+     },
+     "dap_an": [
+      "Yes, at the conference last month.",
+      "The meeting is at noon.",
+      "Directly to the office."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi phủ định = “Bạn gặp giám đốc mới chưa?”; “Yes, at the conference last month” trả lời đã gặp và gặp ở đâu. “The meeting is at noon” lặp âm met/meeting, “Directly” lặp âm director.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-26",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-26.mp3",
+      "loi": [
+       "M: The museum is open on Mondays, isn't it?",
+       "W: (A) Open the box carefully.",
+       "W: (B) Only during the summer.",
+       "W: (C) It's a history museum."
+      ]
+     },
+     "dap_an": [
+      "Only during the summer.",
+      "It's a history museum.",
+      "Open the box carefully."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi đuôi về giờ mở cửa; “Only during the summer” ngụ ý chỉ mở thứ Hai vào mùa hè. Hai câu kia lặp từ museum và open.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-27",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-27.mp3",
+      "loi": [
+       "W: Should we meet at your office or mine?",
+       "M: (A) Mine is closer to the station.",
+       "M: (B) At three o'clock.",
+       "M: (C) Yes, we should."
+      ]
+     },
+     "dap_an": [
+      "Mine is closer to the station.",
+      "Yes, we should.",
+      "At three o'clock."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu đáp gián tiếp: “Văn phòng tôi gần ga hơn” tức chọn văn phòng của người nói. “Yes, we should” đáp Yes cho câu hỏi lựa chọn, “At three o'clock” trả lời giờ hẹn.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-28",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-28.mp3",
+      "loi": [
+       "M: Has the shipment from Germany arrived?",
+       "W: (A) It's due this afternoon.",
+       "W: (B) Ship it by Friday.",
+       "W: (C) I've been to Germany twice."
+      ]
+     },
+     "dap_an": [
+      "It's due this afternoon.",
+      "I've been to Germany twice.",
+      "Ship it by Friday."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi lô hàng đã đến chưa; “It's due this afternoon” (dự kiến đến chiều nay) ngụ ý chưa đến. Hai câu kia lặp Germany và âm ship.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-29",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-29.mp3",
+      "loi": [
+       "W: Do you want the report in color or black and white?",
+       "M: (A) Yes, I want it.",
+       "M: (B) Black and white is fine.",
+       "M: (C) The color is lovely."
+      ]
+     },
+     "dap_an": [
+      "Black and white is fine.",
+      "Yes, I want it.",
+      "The color is lovely."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi lựa chọn màu hay đen trắng; “Black and white is fine” chọn một bên. “Yes, I want it” đáp Yes cho câu hỏi lựa chọn, “The color is lovely” chỉ lặp từ color.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-30",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-30.mp3",
+      "loi": [
+       "M: Isn't the copier on the second floor working?",
+       "W: (A) Two copies, please.",
+       "W: (B) He works on the second floor.",
+       "W: (C) It's working fine now."
+      ]
+     },
+     "dap_an": [
+      "It's working fine now.",
+      "Two copies, please.",
+      "He works on the second floor."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi phủ định = “Máy photo tầng 2 có chạy không?”; “It's working fine now” trả lời đã chạy bình thường. “Two copies” lặp âm copier, câu còn lại lặp works và second floor.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-31",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-31.mp3",
+      "loi": [
+       "W: Will you be at the training session tomorrow?",
+       "M: (A) The train leaves at noon.",
+       "M: (B) It was very informative.",
+       "M: (C) Yes, I signed up last week."
+      ]
+     },
+     "dap_an": [
+      "Yes, I signed up last week.",
+      "The train leaves at noon.",
+      "It was very informative."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi mai có dự buổi đào tạo không; “Yes, I signed up last week” trả lời có. “The train leaves at noon” là bẫy âm training/train, “It was very informative” sai thì vì buổi học chưa diễn ra.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-32",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-32.mp3",
+      "loi": [
+       "M: You've already submitted your expense report, right?",
+       "W: (A) That's too expensive.",
+       "W: (B) I'm doing it this afternoon.",
+       "W: (C) The report is very detailed."
+      ]
+     },
+     "dap_an": [
+      "I'm doing it this afternoon.",
+      "The report is very detailed.",
+      "That's too expensive."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu hỏi đuôi “..., right?” xác nhận đã nộp báo cáo chi phí chưa; “I'm doing it this afternoon” ngụ ý chưa, chiều nay mới làm. “That's too expensive” là bẫy âm expense/expensive.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn"
+    },
+    {
+     "id": "c3-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Have you finished the sales -------?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-51.mp3",
+      "loi": [
+       "Have you finished the sales presentation?"
+      ]
+     },
+     "dap_an": [
+      "presentation"
+     ],
+     "giai_thich": "Từ cần điền: **presentation** (bài thuyết trình).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: No, it's been ------- to Friday.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-52.mp3",
+      "loi": [
+       "No, it's been moved to Friday."
+      ]
+     },
+     "dap_an": [
+      "moved"
+     ],
+     "giai_thich": "Từ cần điền: **moved** (được dời). It's been moved = it has been moved: đã được dời.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Should we hire a ------- for the party?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-53.mp3",
+      "loi": [
+       "Should we hire a caterer for the party?"
+      ]
+     },
+     "dap_an": [
+      "caterer"
+     ],
+     "giai_thich": "Từ cần điền: **caterer** (dịch vụ nấu tiệc). Caterer /ˈkeɪtərər/ là bên nấu và phục vụ đồ ăn cho sự kiện.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Would you like the window seat or the ------- seat?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-54.mp3",
+      "loi": [
+       "Would you like the window seat or the aisle seat?"
+      ]
+     },
+     "dap_an": [
+      "aisle"
+     ],
+     "giai_thich": "Từ cần điền: **aisle** (lối đi). Aisle đọc là /aɪl/, chữ s câm, nghe giống “I'll”.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: You've worked with Ms. Chen -------, haven't you?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-55.mp3",
+      "loi": [
+       "You've worked with Ms. Chen before, haven't you?"
+      ]
+     },
+     "dap_an": [
+      "before"
+     ],
+     "giai_thich": "Từ cần điền: **before** (trước đây).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Is there a ------- near the hotel?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-56.mp3",
+      "loi": [
+       "Is there a pharmacy near the hotel?"
+      ]
+     },
+     "dap_an": [
+      "pharmacy"
+     ],
+     "giai_thich": "Từ cần điền: **pharmacy** (nhà thuốc).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Do you know if Mr. Park has ------- yet?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-57.mp3",
+      "loi": [
+       "Do you know if Mr. Park has arrived yet?"
+      ]
+     },
+     "dap_an": [
+      "arrived"
+     ],
+     "giai_thich": "Từ cần điền: **arrived** (đến nơi).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The ------- says it will.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-58.mp3",
+      "loi": [
+       "The forecast says it will."
+      ]
+     },
+     "dap_an": [
+      "forecast"
+     ],
+     "giai_thich": "Từ cần điền: **forecast** (dự báo thời tiết).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I wouldn't ------- it.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-59.mp3",
+      "loi": [
+       "I wouldn't miss it."
+      ]
+     },
+     "dap_an": [
+      "miss"
+     ],
+     "giai_thich": "Từ cần điền: **miss** (bỏ lỡ). I wouldn't miss it = tôi nhất định không bỏ lỡ, tức chắc chắn đến.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
+    },
+    {
+     "id": "c3-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The ------- are working on it now.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c3-60.mp3",
+      "loi": [
+       "The staff are working on it now."
+      ]
+     },
+     "dap_an": [
+      "staff"
+     ],
+     "giai_thich": "Từ cần điền: **staff** (nhân viên).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng câu hỏi Yes/No, câu hỏi đuôi, câu hỏi lựa chọn, nghe chép chính tả"
     }
    ]
   },
@@ -2281,6 +3585,500 @@
      "giai_thich": "Câu kể báo sắp hết giấy; “I'll order more this afternoon” là cách xử lý. “He runs every morning” lặp âm running/runs, “Make ten copies” lặp âm copier/copies.",
      "kho": false,
      "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-21",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-21.mp3",
+      "loi": [
+       "W: Could you sign for this package?",
+       "M: (A) It's a big sign.",
+       "M: (B) Of course, where do I sign?",
+       "M: (C) I packed it myself."
+      ]
+     },
+     "dap_an": [
+      "Of course, where do I sign?",
+      "It's a big sign.",
+      "I packed it myself."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời nhờ ký nhận bưu kiện; “Of course, where do I sign?” đồng ý và hỏi ký ở đâu. “It's a big sign” lặp sign với nghĩa biển hiệu, “I packed it myself” lặp âm package/packed.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-22",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-22.mp3",
+      "loi": [
+       "M: Why don't we hold the party in the garden?",
+       "W: (A) Because the garden was closed.",
+       "W: (B) Hold it with both hands.",
+       "W: (C) That would be lovely if it's sunny."
+      ]
+     },
+     "dap_an": [
+      "That would be lovely if it's sunny.",
+      "Because the garden was closed.",
+      "Hold it with both hands."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Why don't we... là lời gợi ý; đáp đồng ý kèm điều kiện “That would be lovely if it's sunny”. “Because...” bị bẫy coi là câu hỏi lý do, “Hold it with both hands” lặp từ hold với nghĩa cầm.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-23",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-23.mp3",
+      "loi": [
+       "W: Would you like a copy of the agenda?",
+       "M: (A) Yes, please. I left mine at my desk.",
+       "M: (B) The agenda has five items.",
+       "M: (C) I'll copy the files later."
+      ]
+     },
+     "dap_an": [
+      "Yes, please. I left mine at my desk.",
+      "The agenda has five items.",
+      "I'll copy the files later."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời mời nhận bản chương trình họp; “Yes, please. I left mine at my desk” nhận lời và giải thích. Hai câu kia chỉ lặp agenda và copy.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-24",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-24.mp3",
+      "loi": [
+       "M: Let's take a short break before we continue.",
+       "W: (A) The car's brakes are fine.",
+       "W: (B) Good idea, I need some coffee.",
+       "W: (C) We continued for an hour."
+      ]
+     },
+     "dap_an": [
+      "Good idea, I need some coffee.",
+      "The car's brakes are fine.",
+      "We continued for an hour."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Let's... là lời rủ nghỉ giải lao; “Good idea, I need some coffee” đồng ý. “The car's brakes” là bẫy đồng âm break/brake, “We continued for an hour” lặp âm continue.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-25",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-25.mp3",
+      "loi": [
+       "W: I'm having trouble opening this file.",
+       "M: (A) The store opens at nine.",
+       "M: (B) File it under clients.",
+       "M: (C) Try restarting your computer."
+      ]
+     },
+     "dap_an": [
+      "Try restarting your computer.",
+      "The store opens at nine.",
+      "File it under clients."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu kể nêu vấn đề không mở được tệp; câu đáp hợp lý là gợi ý cách xử lý “Try restarting your computer”. Hai câu kia lặp open và file.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-26",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-26.mp3",
+      "loi": [
+       "M: Please keep the door closed during the meeting.",
+       "W: (A) Sure, I'll put up a sign.",
+       "W: (B) It's close to the meeting room.",
+       "W: (C) The door is made of glass."
+      ]
+     },
+     "dap_an": [
+      "Sure, I'll put up a sign.",
+      "It's close to the meeting room.",
+      "The door is made of glass."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời nhắc đóng cửa; “Sure, I'll put up a sign” đồng ý và sẽ treo biển. “It's close to...” là bẫy closed/close, “The door is made of glass” chỉ lặp từ door.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-27",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-27.mp3",
+      "loi": [
+       "W: How about meeting for lunch on Thursday?",
+       "M: (A) I had a sandwich.",
+       "M: (B) I have a client visit then.",
+       "M: (C) About an hour."
+      ]
+     },
+     "dap_an": [
+      "I have a client visit then.",
+      "About an hour.",
+      "I had a sandwich."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How about... là lời rủ; “I have a client visit then” là cách từ chối gián tiếp (lúc đó bận gặp khách). “About an hour” bị bẫy coi How là hỏi thời lượng, “I had a sandwich” liên tưởng bữa trưa.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-28",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-28.mp3",
+      "loi": [
+       "M: Can you recommend a good hotel near the convention center?",
+       "W: (A) The Grandview is very convenient.",
+       "W: (B) Yes, I can see it from here.",
+       "W: (C) The convention was a success."
+      ]
+     },
+     "dap_an": [
+      "The Grandview is very convenient.",
+      "The convention was a success.",
+      "Yes, I can see it from here."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời nhờ giới thiệu khách sạn; “The Grandview is very convenient” đưa ra một khách sạn cụ thể. “The convention was a success” lặp convention, “Yes, I can see it from here” bám vào chữ can.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-29",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-29.mp3",
+      "loi": [
+       "W: This printer keeps jamming.",
+       "M: (A) I'll print it in color.",
+       "M: (B) Let me call the repair service.",
+       "M: (C) Strawberry jam, please."
+      ]
+     },
+     "dap_an": [
+      "Let me call the repair service.",
+      "I'll print it in color.",
+      "Strawberry jam, please."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu kể báo máy in liên tục kẹt giấy; “Let me call the repair service” là cách xử lý. “I'll print it in color” lặp âm print, “Strawberry jam” là bẫy jam (kẹt giấy) và jam (mứt).",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-30",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-30.mp3",
+      "loi": [
+       "M: Would you mind if I opened the window?",
+       "W: (A) It opened last year.",
+       "W: (B) It's a nice view.",
+       "W: (C) Go right ahead."
+      ]
+     },
+     "dap_an": [
+      "Go right ahead.",
+      "It's a nice view.",
+      "It opened last year."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Would you mind if I...? xin phép làm gì; đồng ý thì nói “Go right ahead” (cứ tự nhiên). “It's a nice view” liên tưởng cửa sổ, “It opened last year” lặp âm opened với nghĩa khai trương.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-31",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-31.mp3",
+      "loi": [
+       "W: You should ask Julia for help with the spreadsheet.",
+       "M: (A) Ask for a receipt.",
+       "M: (B) Good idea, she's an expert.",
+       "M: (C) The sheets are in the closet."
+      ]
+     },
+     "dap_an": [
+      "Good idea, she's an expert.",
+      "The sheets are in the closet.",
+      "Ask for a receipt."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lời khuyên nhờ Julia giúp bảng tính; “Good idea, she's an expert” đồng ý. “The sheets” là bẫy âm spreadsheet/sheets (ga trải giường), “Ask for a receipt” lặp từ ask.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-32",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-32.mp3",
+      "loi": [
+       "M: The client wants to move the meeting to Friday.",
+       "W: (A) That works for me.",
+       "W: (B) We moved here last year.",
+       "W: (C) She's a regular client."
+      ]
+     },
+     "dap_an": [
+      "That works for me.",
+      "We moved here last year.",
+      "She's a regular client."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Câu kể báo khách muốn dời họp; “That works for me” (tôi thấy được) là phản ứng tự nhiên. “We moved here last year” lặp âm move, “She's a regular client” lặp từ client.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật"
+    },
+    {
+     "id": "c4-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Could you help me ------- these chairs?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-51.mp3",
+      "loi": [
+       "Could you help me move these chairs?"
+      ]
+     },
+     "dap_an": [
+      "move"
+     ],
+     "giai_thich": "Từ cần điền: **move** (di chuyển, khiêng).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Why don't we ------- lunch from the new Thai restaurant?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-52.mp3",
+      "loi": [
+       "Why don't we order lunch from the new Thai restaurant?"
+      ]
+     },
+     "dap_an": [
+      "order"
+     ],
+     "giai_thich": "Từ cần điền: **order** (gọi (món)).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Would you like me to make copies of the -------?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-53.mp3",
+      "loi": [
+       "Would you like me to make copies of the handout?"
+      ]
+     },
+     "dap_an": [
+      "handout"
+     ],
+     "giai_thich": "Từ cần điền: **handout** (tài liệu phát tay). Handout là tài liệu in phát cho người dự họp.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Let's review the ------- before the meeting.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-54.mp3",
+      "loi": [
+       "Let's review the contract before the meeting."
+      ]
+     },
+     "dap_an": [
+      "contract"
+     ],
+     "giai_thich": "Từ cần điền: **contract** (hợp đồng).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The elevator is ------- again.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-55.mp3",
+      "loi": [
+       "The elevator is out of order again."
+      ]
+     },
+     "dap_an": [
+      "out of order"
+     ],
+     "giai_thich": "Từ cần điền: **out of order** (bị hỏng). Out of order = không hoạt động; ba từ đọc nối thành “ou-tə-vorder”.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Would you ------- closing the window?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-56.mp3",
+      "loi": [
+       "Would you mind closing the window?"
+      ]
+     },
+     "dap_an": [
+      "mind"
+     ],
+     "giai_thich": "Từ cần điền: **mind** (phiền).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I'd like to ------- a table for four for Saturday evening.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-57.mp3",
+      "loi": [
+       "I'd like to book a table for four for Saturday evening."
+      ]
+     },
+     "dap_an": [
+      "book"
+     ],
+     "giai_thich": "Từ cần điền: **book** (đặt (chỗ)).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Please fill out this form before your -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-58.mp3",
+      "loi": [
+       "Please fill out this form before your appointment."
+      ]
+     },
+     "dap_an": [
+      "appointment"
+     ],
+     "giai_thich": "Từ cần điền: **appointment** (cuộc hẹn).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The ------- sales figures look great.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-59.mp3",
+      "loi": [
+       "The quarterly sales figures look great."
+      ]
+     },
+     "dap_an": [
+      "quarterly"
+     ],
+     "giai_thich": "Từ cần điền: **quarterly** (hàng quý). Quarterly = theo quý (3 tháng một lần); sales figures = số liệu doanh số.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
+    },
+    {
+     "id": "c4-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We're ------- on paper for the copier.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c4-60.mp3",
+      "loi": [
+       "We're running low on paper for the copier."
+      ]
+     },
+     "dap_an": [
+      "running low"
+     ],
+     "giai_thich": "Từ cần điền: **running low** (sắp hết). Run low on = sắp hết, còn ít.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 2, dạng yêu cầu, đề nghị, câu trần thuật, nghe chép chính tả"
     }
    ]
   },
@@ -2745,6 +4543,492 @@
      "giai_thich": "Ngay trước đó người nam nói đường link “expires after forty-eight hours” (hết hạn sau 48 giờ), mà email đến từ hôm qua. Vì vậy cô ấy cần kiểm tra ngay trước khi link hết hiệu lực.",
      "kho": true,
      "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c5-19",
+     "hoi": "What will happen next week?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-07.mp3",
+      "loi": [
+       "W: Hi, Pedro. Facilities just told me our floor is going to be repainted next week, so everyone has to move to the fifth floor for a few days.",
+       "M: For the whole week? I have several client calls scheduled, and I'll need somewhere quiet.",
+       "W: There are small meeting rooms on the fifth floor that you can reserve for calls. I'd book them soon, though. Other teams will be up there too.",
+       "M: Good point. I'll do it right after this. Do we need to pack up our desks?",
+       "W: Just your personal items. The movers will take care of the computers on Friday afternoon."
+      ]
+     },
+     "dap_an": [
+      "Part of the office will be painted.",
+      "New computers will be installed.",
+      "A client will visit the office.",
+      "The fifth floor will be closed."
+     ],
+     "giai_thich": "Người nữ nói “our floor is going to be repainted next week”, tức một khu vực văn phòng được sơn lại. Tầng 5 là nơi mọi người chuyển lên tạm, không bị đóng.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 1 Văn phòng)"
+    },
+    {
+     "id": "c5-20",
+     "hoi": "Why is the man concerned?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-07.mp3",
+      "loi": [
+       "W: Hi, Pedro. Facilities just told me our floor is going to be repainted next week, so everyone has to move to the fifth floor for a few days.",
+       "M: For the whole week? I have several client calls scheduled, and I'll need somewhere quiet.",
+       "W: There are small meeting rooms on the fifth floor that you can reserve for calls. I'd book them soon, though. Other teams will be up there too.",
+       "M: Good point. I'll do it right after this. Do we need to pack up our desks?",
+       "W: Just your personal items. The movers will take care of the computers on Friday afternoon."
+      ]
+     },
+     "dap_an": [
+      "He needs somewhere quiet for calls.",
+      "His computer is not working.",
+      "He has a deadline on Friday.",
+      "He cannot find the movers."
+     ],
+     "giai_thich": "Người nam lo vì có nhiều cuộc gọi với khách hàng và “I'll need somewhere quiet”.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 1 Văn phòng)"
+    },
+    {
+     "id": "c5-21",
+     "hoi": "What does the woman suggest the man do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-07.mp3",
+      "loi": [
+       "W: Hi, Pedro. Facilities just told me our floor is going to be repainted next week, so everyone has to move to the fifth floor for a few days.",
+       "M: For the whole week? I have several client calls scheduled, and I'll need somewhere quiet.",
+       "W: There are small meeting rooms on the fifth floor that you can reserve for calls. I'd book them soon, though. Other teams will be up there too.",
+       "M: Good point. I'll do it right after this. Do we need to pack up our desks?",
+       "W: Just your personal items. The movers will take care of the computers on Friday afternoon."
+      ]
+     },
+     "dap_an": [
+      "Reserve a room soon",
+      "Work from home",
+      "Pack his computer",
+      "Talk to the facilities team"
+     ],
+     "giai_thich": "Người nữ khuyên đặt phòng họp nhỏ và nói “I'd book them soon, though”, vì các nhóm khác cũng lên tầng 5. Máy tính do đơn vị chuyển đồ lo.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 1 Văn phòng)"
+    },
+    {
+     "id": "c5-22",
+     "hoi": "What does the man want to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-08.mp3",
+      "loi": [
+       "M: Gloria, I'd like to send two people from my team to the software conference in Singapore next month. Is there room in the travel budget?",
+       "W: Let me check. Hmm, we've already spent most of this quarter's travel money.",
+       "M: I was afraid of that. The conference is really important, though. They're presenting a new version of the program we use every day.",
+       "W: Well, the conference offers online passes too, and they're much cheaper. Your team could watch the sessions from here.",
+       "M: That's not a bad idea. I'll ask them if they'd be OK with that."
+      ]
+     },
+     "dap_an": [
+      "Send employees to a conference",
+      "Buy new software",
+      "Hire more staff",
+      "Plan a team dinner"
+     ],
+     "giai_thich": "Người nam muốn cử hai người trong nhóm đi hội nghị phần mềm ở Singapore.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 10 Kế toán và ngân sách)"
+    },
+    {
+     "id": "c5-23",
+     "hoi": "What does the woman imply when she says, “we've already spent most of this quarter's travel money”?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-08.mp3",
+      "loi": [
+       "M: Gloria, I'd like to send two people from my team to the software conference in Singapore next month. Is there room in the travel budget?",
+       "W: Let me check. Hmm, we've already spent most of this quarter's travel money.",
+       "M: I was afraid of that. The conference is really important, though. They're presenting a new version of the program we use every day.",
+       "W: Well, the conference offers online passes too, and they're much cheaper. Your team could watch the sessions from here.",
+       "M: That's not a bad idea. I'll ask them if they'd be OK with that."
+      ]
+     },
+     "dap_an": [
+      "There may not be enough money for the trip.",
+      "The conference has been canceled.",
+      "She needs a receipt from the man.",
+      "The budget will increase next quarter."
+     ],
+     "giai_thich": "Người nam hỏi còn ngân sách đi lại không; trả lời “đã tiêu gần hết tiền đi lại của quý” là ngầm nói có thể không đủ tiền cho chuyến đi. Người nam đáp “I was afraid of that”.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 10 Kế toán và ngân sách)"
+    },
+    {
+     "id": "c5-24",
+     "hoi": "What does the woman suggest?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-08.mp3",
+      "loi": [
+       "M: Gloria, I'd like to send two people from my team to the software conference in Singapore next month. Is there room in the travel budget?",
+       "W: Let me check. Hmm, we've already spent most of this quarter's travel money.",
+       "M: I was afraid of that. The conference is really important, though. They're presenting a new version of the program we use every day.",
+       "W: Well, the conference offers online passes too, and they're much cheaper. Your team could watch the sessions from here.",
+       "M: That's not a bad idea. I'll ask them if they'd be OK with that."
+      ]
+     },
+     "dap_an": [
+      "Attending the sessions online",
+      "Postponing the conference",
+      "Sending only one person",
+      "Asking for a larger budget"
+     ],
+     "giai_thich": "Người nữ gợi ý mua “online passes” rẻ hơn để cả nhóm xem các phiên hội nghị từ văn phòng.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 10 Kế toán và ngân sách)"
+    },
+    {
+     "id": "c5-25",
+     "hoi": "Who most likely is the man?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-09.mp3",
+      "loi": [
+       "M: Good morning. I'm Daniel Ross. Today's my first day in the accounting department.",
+       "W: Welcome, Daniel. I'm Hannah from Human Resources. Before you go upstairs, I need to take your photo for your employee ID card.",
+       "M: Sure. Will I get the card today?",
+       "W: It usually takes about an hour to print. In the meantime, here's a visitor's pass so you can get through the security gates.",
+       "M: Thanks. And where should I go after that?",
+       "W: Your manager, Ms. Liu, will meet you in the lobby at 9:30 to show you around."
+      ]
+     },
+     "dap_an": [
+      "A new employee",
+      "A security guard",
+      "A job applicant",
+      "An HR manager"
+     ],
+     "giai_thich": "“Today's my first day in the accounting department”: anh là nhân viên mới. Hannah mới là người của phòng Nhân sự.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 3 Nhân sự và đào tạo)"
+    },
+    {
+     "id": "c5-26",
+     "hoi": "What does the woman give the man?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-09.mp3",
+      "loi": [
+       "M: Good morning. I'm Daniel Ross. Today's my first day in the accounting department.",
+       "W: Welcome, Daniel. I'm Hannah from Human Resources. Before you go upstairs, I need to take your photo for your employee ID card.",
+       "M: Sure. Will I get the card today?",
+       "W: It usually takes about an hour to print. In the meantime, here's a visitor's pass so you can get through the security gates.",
+       "M: Thanks. And where should I go after that?",
+       "W: Your manager, Ms. Liu, will meet you in the lobby at 9:30 to show you around."
+      ]
+     },
+     "dap_an": [
+      "A temporary pass",
+      "An employee handbook",
+      "A parking permit",
+      "A laptop"
+     ],
+     "giai_thich": "Thẻ nhân viên cần một tiếng mới in xong nên cô đưa “a visitor's pass” để dùng tạm, diễn đạt lại là thẻ tạm thời.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 3 Nhân sự và đào tạo)"
+    },
+    {
+     "id": "c5-27",
+     "hoi": "What will happen at 9:30?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-09.mp3",
+      "loi": [
+       "M: Good morning. I'm Daniel Ross. Today's my first day in the accounting department.",
+       "W: Welcome, Daniel. I'm Hannah from Human Resources. Before you go upstairs, I need to take your photo for your employee ID card.",
+       "M: Sure. Will I get the card today?",
+       "W: It usually takes about an hour to print. In the meantime, here's a visitor's pass so you can get through the security gates.",
+       "M: Thanks. And where should I go after that?",
+       "W: Your manager, Ms. Liu, will meet you in the lobby at 9:30 to show you around."
+      ]
+     },
+     "dap_an": [
+      "The man will meet his manager.",
+      "An ID card will be printed.",
+      "A training session will begin.",
+      "The man will have his photo taken."
+     ],
+     "giai_thich": "“Your manager, Ms. Liu, will meet you in the lobby at 9:30”. Việc chụp ảnh diễn ra ngay lúc đó, thẻ thì in trong khoảng một tiếng.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, công sở (liên quan Từ vựng Bài 3 Nhân sự và đào tạo)"
+    },
+    {
+     "id": "c5-28",
+     "hoi": "What problem does the first woman mention?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-10.mp3",
+      "loi": [
+       "W: Jim, the projector in Room 4 isn't turning on, and my presentation to the board starts in twenty minutes.",
+       "M: Hmm, let me take a look. Oh, the bulb has burned out. And we don't have a spare one on this floor.",
+       "W2: Excuse me, I couldn't help overhearing. Room 6 has a big screen that you can connect your laptop to. It's free until noon.",
+       "W: That's perfect. Thanks, Emma.",
+       "M: I'll move the chairs over there and let the board members know about the change."
+      ]
+     },
+     "dap_an": [
+      "A projector does not work.",
+      "A laptop battery is dead.",
+      "A room has been double-booked.",
+      "A presentation file is missing."
+     ],
+     "giai_thich": "Người nữ thứ nhất nói “the projector in Room 4 isn't turning on”: máy chiếu không bật được, vì bóng đèn đã cháy.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, hội thoại 3 người (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c5-29",
+     "hoi": "What does Emma suggest?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-10.mp3",
+      "loi": [
+       "W: Jim, the projector in Room 4 isn't turning on, and my presentation to the board starts in twenty minutes.",
+       "M: Hmm, let me take a look. Oh, the bulb has burned out. And we don't have a spare one on this floor.",
+       "W2: Excuse me, I couldn't help overhearing. Room 6 has a big screen that you can connect your laptop to. It's free until noon.",
+       "W: That's perfect. Thanks, Emma.",
+       "M: I'll move the chairs over there and let the board members know about the change."
+      ]
+     },
+     "dap_an": [
+      "Using a different room",
+      "Buying a new bulb",
+      "Postponing a presentation",
+      "Borrowing a laptop"
+     ],
+     "giai_thich": "Emma cho biết phòng 6 có màn hình lớn nối được với laptop và đang trống đến trưa, tức gợi ý chuyển sang phòng khác.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, hội thoại 3 người (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c5-30",
+     "hoi": "What will the man most likely do next?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-doan-10.mp3",
+      "loi": [
+       "W: Jim, the projector in Room 4 isn't turning on, and my presentation to the board starts in twenty minutes.",
+       "M: Hmm, let me take a look. Oh, the bulb has burned out. And we don't have a spare one on this floor.",
+       "W2: Excuse me, I couldn't help overhearing. Room 6 has a big screen that you can connect your laptop to. It's free until noon.",
+       "W: That's perfect. Thanks, Emma.",
+       "M: I'll move the chairs over there and let the board members know about the change."
+      ]
+     },
+     "dap_an": [
+      "Tell some people about a room change",
+      "Replace a light bulb",
+      "Set up a television",
+      "Print some handouts"
+     ],
+     "giai_thich": "Người nam nói sẽ chuyển ghế sang phòng 6 “and let the board members know about the change”: báo cho thành viên hội đồng về việc đổi phòng. Tầng này không có bóng đèn dự phòng để thay.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, hội thoại 3 người (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c5-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The copier on the second floor is ------- again.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-51.mp3",
+      "loi": [
+       "The copier on the second floor is jammed again."
+      ]
+     },
+     "dap_an": [
+      "jammed"
+     ],
+     "giai_thich": "Từ cần điền: **jammed** (bị kẹt giấy).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: A ------- is supposed to come tomorrow morning.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-52.mp3",
+      "loi": [
+       "A technician is supposed to come tomorrow morning."
+      ]
+     },
+     "dap_an": [
+      "technician"
+     ],
+     "giai_thich": "Từ cần điền: **technician** (kỹ thuật viên).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I'd like to see his ------- before Thursday.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-53.mp3",
+      "loi": [
+       "I'd like to see his portfolio before Thursday."
+      ]
+     },
+     "dap_an": [
+      "portfolio"
+     ],
+     "giai_thich": "Từ cần điền: **portfolio** (tập tác phẩm, hồ sơ năng lực). Portfolio: tập sản phẩm tiêu biểu của người thiết kế, thường xin kèm hồ sơ xin việc.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We could do the first ------- by video call.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-54.mp3",
+      "loi": [
+       "We could do the first interview by video call."
+      ]
+     },
+     "dap_an": [
+      "interview"
+     ],
+     "giai_thich": "Từ cần điền: **interview** (buổi phỏng vấn).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The ------- is booked for the trade show.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-55.mp3",
+      "loi": [
+       "The booth is booked for the trade show."
+      ]
+     },
+     "dap_an": [
+      "booth"
+     ],
+     "giai_thich": "Từ cần điền: **booth** (gian hàng). Booth /buːθ/ là gian trưng bày ở hội chợ; trade show = hội chợ thương mại.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: You need your manager's ------- before you register.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-56.mp3",
+      "loi": [
+       "You need your manager's approval before you register."
+      ]
+     },
+     "dap_an": [
+      "approval"
+     ],
+     "giai_thich": "Từ cần điền: **approval** (sự chấp thuận).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We can lower the fee by -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-57.mp3",
+      "loi": [
+       "We can lower the fee by ten percent."
+      ]
+     },
+     "dap_an": [
+      "ten percent",
+      "10 percent",
+      "10%"
+     ],
+     "giai_thich": "Từ cần điền: **ten percent** (mười phần trăm). Lower the fee by = giảm phí đi bao nhiêu.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The setup link ------- after forty-eight hours.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-58.mp3",
+      "loi": [
+       "The setup link expires after forty-eight hours."
+      ]
+     },
+     "dap_an": [
+      "expires"
+     ],
+     "giai_thich": "Từ cần điền: **expires** (hết hạn). Expire = hết hiệu lực; đuôi -s đọc là /z/.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Our floor is going to be ------- next week.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-59.mp3",
+      "loi": [
+       "Our floor is going to be repainted next week."
+      ]
+     },
+     "dap_an": [
+      "repainted"
+     ],
+     "giai_thich": "Từ cần điền: **repainted** (được sơn lại).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We've already spent most of this quarter's travel -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-60.mp3",
+      "loi": [
+       "We've already spent most of this quarter's travel budget."
+      ]
+     },
+     "dap_an": [
+      "budget"
+     ],
+     "giai_thich": "Từ cần điền: **budget** (ngân sách).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-61",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Here's a pass for the ------- gates.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-61.mp3",
+      "loi": [
+       "Here's a pass for the security gates."
+      ]
+     },
+     "dap_an": [
+      "security"
+     ],
+     "giai_thich": "Từ cần điền: **security** (an ninh).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
+    },
+    {
+     "id": "c5-62",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The bulb has -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c5-62.mp3",
+      "loi": [
+       "The bulb has burned out."
+      ]
+     },
+     "dap_an": [
+      "burned out",
+      "burnt out"
+     ],
+     "giai_thich": "Từ cần điền: **burned out** (bị cháy (bóng đèn)).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề công sở, nghe chép chính tả"
     }
    ]
   },
@@ -3216,6 +5500,495 @@
      "giai_thich": "“I'll arrange for a van to take them over on Friday”: thứ Sáu ghế (đồ nội thất) được chở sang chi nhánh. Chi nhánh khai trương thứ Hai.",
      "kho": false,
      "nguon": "TOEIC Listening Part 3, đặt hàng và vận chuyển (liên quan Từ vựng Bài 8)"
+    },
+    {
+     "id": "c6-19",
+     "hoi": "Why is the man calling?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-07.mp3",
+      "loi": [
+       "M: Hi. I have a car reserved for pickup at the airport this Friday, but my flight's been changed. I won't land until 11 P.M.",
+       "W: That's not a problem. Our airport counter is open twenty-four hours. Could I have your reservation number?",
+       "M: It's R4729. Also, I originally booked a compact car, but I'll be traveling with two colleagues and all our luggage.",
+       "W: In that case, I'd suggest upgrading to a midsize model. It's only eight dollars more per day.",
+       "M: That's fine. Please go ahead and change it."
+      ]
+     },
+     "dap_an": [
+      "His travel plans have changed.",
+      "He lost his reservation number.",
+      "He wants to cancel his trip.",
+      "His rental car broke down."
+     ],
+     "giai_thich": "Người nam gọi vì “my flight's been changed”, anh sẽ hạ cánh lúc 11 giờ đêm: kế hoạch đi lại thay đổi.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, dịch vụ thuê xe (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c6-20",
+     "hoi": "What does the woman say about the airport counter?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-07.mp3",
+      "loi": [
+       "M: Hi. I have a car reserved for pickup at the airport this Friday, but my flight's been changed. I won't land until 11 P.M.",
+       "W: That's not a problem. Our airport counter is open twenty-four hours. Could I have your reservation number?",
+       "M: It's R4729. Also, I originally booked a compact car, but I'll be traveling with two colleagues and all our luggage.",
+       "W: In that case, I'd suggest upgrading to a midsize model. It's only eight dollars more per day.",
+       "M: That's fine. Please go ahead and change it."
+      ]
+     },
+     "dap_an": [
+      "It is always open.",
+      "It closes early on Friday.",
+      "It has moved to another terminal.",
+      "It accepts only cash."
+     ],
+     "giai_thich": "“Our airport counter is open twenty-four hours”, diễn đạt lại là luôn mở cửa, nên khách đến muộn cũng nhận xe được.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, dịch vụ thuê xe (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c6-21",
+     "hoi": "What does the man agree to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-07.mp3",
+      "loi": [
+       "M: Hi. I have a car reserved for pickup at the airport this Friday, but my flight's been changed. I won't land until 11 P.M.",
+       "W: That's not a problem. Our airport counter is open twenty-four hours. Could I have your reservation number?",
+       "M: It's R4729. Also, I originally booked a compact car, but I'll be traveling with two colleagues and all our luggage.",
+       "W: In that case, I'd suggest upgrading to a midsize model. It's only eight dollars more per day.",
+       "M: That's fine. Please go ahead and change it."
+      ]
+     },
+     "dap_an": [
+      "Pay more for a larger car",
+      "Pick up the car on Saturday",
+      "Return the car early",
+      "Take a taxi from the airport"
+     ],
+     "giai_thich": "Người nữ gợi ý đổi sang xe cỡ trung, đắt hơn 8 đô một ngày, và người nam đồng ý “Please go ahead and change it”.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, dịch vụ thuê xe (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c6-22",
+     "hoi": "What is the woman trying to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-08.mp3",
+      "loi": [
+       "W: Hello. I'm trying to pay a bill through your mobile app, but it keeps saying my session has expired.",
+       "M: I'm sorry about that. We updated the app last night. Have you installed the latest version?",
+       "W: Oh, I didn't know there was an update.",
+       "M: That's probably the cause. Once you update it, you'll need to log in again with your password. If it still doesn't work, you can always pay at any of our branches.",
+       "W: OK, I'll try updating it now. Thanks."
+      ]
+     },
+     "dap_an": [
+      "Pay a bill",
+      "Open an account",
+      "Apply for a loan",
+      "Change her password"
+     ],
+     "giai_thich": "“I'm trying to pay a bill through your mobile app”: cô đang thanh toán hóa đơn.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, ngân hàng (liên quan Từ vựng Bài 9 Tài chính và ngân hàng)"
+    },
+    {
+     "id": "c6-23",
+     "hoi": "According to the man, what happened last night?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-08.mp3",
+      "loi": [
+       "W: Hello. I'm trying to pay a bill through your mobile app, but it keeps saying my session has expired.",
+       "M: I'm sorry about that. We updated the app last night. Have you installed the latest version?",
+       "W: Oh, I didn't know there was an update.",
+       "M: That's probably the cause. Once you update it, you'll need to log in again with your password. If it still doesn't work, you can always pay at any of our branches.",
+       "W: OK, I'll try updating it now. Thanks."
+      ]
+     },
+     "dap_an": [
+      "An application was updated.",
+      "A branch closed early.",
+      "A payment was received.",
+      "A password was reset."
+     ],
+     "giai_thich": "“We updated the app last night”: ứng dụng được cập nhật tối qua, nên bản cũ của người nữ báo lỗi.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, ngân hàng (liên quan Từ vựng Bài 9 Tài chính và ngân hàng)"
+    },
+    {
+     "id": "c6-24",
+     "hoi": "What can the woman do if the problem continues?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-08.mp3",
+      "loi": [
+       "W: Hello. I'm trying to pay a bill through your mobile app, but it keeps saying my session has expired.",
+       "M: I'm sorry about that. We updated the app last night. Have you installed the latest version?",
+       "W: Oh, I didn't know there was an update.",
+       "M: That's probably the cause. Once you update it, you'll need to log in again with your password. If it still doesn't work, you can always pay at any of our branches.",
+       "W: OK, I'll try updating it now. Thanks."
+      ]
+     },
+     "dap_an": [
+      "Make a payment in person",
+      "Call back the next day",
+      "Download a different app",
+      "Speak to a manager"
+     ],
+     "giai_thich": "“You can always pay at any of our branches”: đến chi nhánh trả trực tiếp, diễn đạt lại là thanh toán tận nơi (in person).",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, ngân hàng (liên quan Từ vựng Bài 9 Tài chính và ngân hàng)"
+    },
+    {
+     "id": "c6-25",
+     "hoi": "Why does the man need a new office?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-09.mp3",
+      "loi": [
+       "M: Hi. I'm calling about the office space for rent on Maple Street. Is it still available?",
+       "W: Yes, it is. It's about two hundred square meters, with three private offices and a kitchen.",
+       "M: Sounds good. My company's growing, and we need more room. What's the monthly rent?",
+       "W: It's forty-five hundred dollars, which includes electricity and Internet.",
+       "M: Hmm, that's a little more than we'd planned to spend.",
+       "W: Well, the owner is offering the first month free to anyone who signs a two-year lease.",
+       "M: OK. Could I come and see it tomorrow morning?"
+      ]
+     },
+     "dap_an": [
+      "His company is expanding.",
+      "His current lease is ending.",
+      "His office is being renovated.",
+      "He wants to be closer to clients."
+     ],
+     "giai_thich": "“My company's growing, and we need more room”: công ty đang mở rộng.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, bất động sản (liên quan Từ vựng Bài 16 Bất động sản và sức khỏe)"
+    },
+    {
+     "id": "c6-26",
+     "hoi": "Why does the man say, “that's a little more than we'd planned to spend”?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-09.mp3",
+      "loi": [
+       "M: Hi. I'm calling about the office space for rent on Maple Street. Is it still available?",
+       "W: Yes, it is. It's about two hundred square meters, with three private offices and a kitchen.",
+       "M: Sounds good. My company's growing, and we need more room. What's the monthly rent?",
+       "W: It's forty-five hundred dollars, which includes electricity and Internet.",
+       "M: Hmm, that's a little more than we'd planned to spend.",
+       "W: Well, the owner is offering the first month free to anyone who signs a two-year lease.",
+       "M: OK. Could I come and see it tomorrow morning?"
+      ]
+     },
+     "dap_an": [
+      "To express concern about the price",
+      "To ask for a larger office",
+      "To explain a late payment",
+      "To refuse to sign a lease"
+     ],
+     "giai_thich": "Câu này đáp lại giá thuê 4.500 đô một tháng, nên là bày tỏ lo ngại về giá. Người nữ hiểu vậy nên đưa ra ưu đãi tháng đầu miễn phí.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, bất động sản (liên quan Từ vựng Bài 16 Bất động sản và sức khỏe)"
+    },
+    {
+     "id": "c6-27",
+     "hoi": "What does the man ask to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-09.mp3",
+      "loi": [
+       "M: Hi. I'm calling about the office space for rent on Maple Street. Is it still available?",
+       "W: Yes, it is. It's about two hundred square meters, with three private offices and a kitchen.",
+       "M: Sounds good. My company's growing, and we need more room. What's the monthly rent?",
+       "W: It's forty-five hundred dollars, which includes electricity and Internet.",
+       "M: Hmm, that's a little more than we'd planned to spend.",
+       "W: Well, the owner is offering the first month free to anyone who signs a two-year lease.",
+       "M: OK. Could I come and see it tomorrow morning?"
+      ]
+     },
+     "dap_an": [
+      "Visit the property",
+      "Speak with the owner",
+      "Pay a deposit",
+      "Sign a lease today"
+     ],
+     "giai_thich": "“Could I come and see it tomorrow morning?”: xin đến xem văn phòng.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, bất động sản (liên quan Từ vựng Bài 16 Bất động sản và sức khỏe)"
+    },
+    {
+     "id": "c6-28",
+     "hoi": "What did many customers complain about?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-10.mp3",
+      "loi": [
+       "W: Ryan, Tom, have you seen the results of last month's customer survey?",
+       "M: Yes. Most customers were happy with our products, but a lot of them complained about slow delivery.",
+       "M2: That's because we're still using only one warehouse. Orders from the west coast take almost a week to arrive.",
+       "W: Then maybe it's time to consider a second warehouse. Tom, could you look into the cost of renting space in that area?",
+       "M2: Sure. I'll have some numbers for you by the end of the week."
+      ]
+     },
+     "dap_an": [
+      "Delivery times",
+      "Product quality",
+      "Prices",
+      "Customer service"
+     ],
+     "giai_thich": "Ryan nói nhiều khách “complained about slow delivery”: giao hàng chậm. Khách hài lòng về sản phẩm.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, hội thoại 3 người (liên quan Từ vựng Bài 8 Đặt hàng và vận chuyển)"
+    },
+    {
+     "id": "c6-29",
+     "hoi": "According to Tom, what is the cause of the problem?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-10.mp3",
+      "loi": [
+       "W: Ryan, Tom, have you seen the results of last month's customer survey?",
+       "M: Yes. Most customers were happy with our products, but a lot of them complained about slow delivery.",
+       "M2: That's because we're still using only one warehouse. Orders from the west coast take almost a week to arrive.",
+       "W: Then maybe it's time to consider a second warehouse. Tom, could you look into the cost of renting space in that area?",
+       "M2: Sure. I'll have some numbers for you by the end of the week."
+      ]
+     },
+     "dap_an": [
+      "The company has only one warehouse.",
+      "A delivery company closed.",
+      "There are not enough drivers.",
+      "Orders are processed by hand."
+     ],
+     "giai_thich": "Tom giải thích “we're still using only one warehouse”, nên hàng đi bờ tây mất gần một tuần.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, hội thoại 3 người (liên quan Từ vựng Bài 8 Đặt hàng và vận chuyển)"
+    },
+    {
+     "id": "c6-30",
+     "hoi": "What is Tom asked to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-doan-10.mp3",
+      "loi": [
+       "W: Ryan, Tom, have you seen the results of last month's customer survey?",
+       "M: Yes. Most customers were happy with our products, but a lot of them complained about slow delivery.",
+       "M2: That's because we're still using only one warehouse. Orders from the west coast take almost a week to arrive.",
+       "W: Then maybe it's time to consider a second warehouse. Tom, could you look into the cost of renting space in that area?",
+       "M2: Sure. I'll have some numbers for you by the end of the week."
+      ]
+     },
+     "dap_an": [
+      "Research rental costs",
+      "Conduct another survey",
+      "Hire new drivers",
+      "Visit the west coast"
+     ],
+     "giai_thich": "Người nữ nhờ Tom “look into the cost of renting space in that area”: tìm hiểu chi phí thuê kho.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, hội thoại 3 người (liên quan Từ vựng Bài 8 Đặt hàng và vận chuyển)"
+    },
+    {
+     "id": "c6-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I bought this ------- here last week.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-51.mp3",
+      "loi": [
+       "I bought this coffee maker here last week."
+      ]
+     },
+     "dap_an": [
+      "coffee maker"
+     ],
+     "giai_thich": "Từ cần điền: **coffee maker** (máy pha cà phê).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We're ------- of that model right now.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-52.mp3",
+      "loi": [
+       "We're sold out of that model right now."
+      ]
+     },
+     "dap_an": [
+      "sold out"
+     ],
+     "giai_thich": "Từ cần điền: **sold out** (bán hết). Sold out đọc nối thành “sol-dout”.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I could set one ------- for you.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-53.mp3",
+      "loi": [
+       "I could set one aside for you."
+      ]
+     },
+     "dap_an": [
+      "aside"
+     ],
+     "giai_thich": "Từ cần điền: **aside** (để riêng). Set something aside = để dành riêng cho ai.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Your order hasn't been ------- yet.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-54.mp3",
+      "loi": [
+       "Your order hasn't been packed yet."
+      ]
+     },
+     "dap_an": [
+      "packed"
+     ],
+     "giai_thich": "Từ cần điền: **packed** (được đóng gói).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I'll ------- the difference to your card.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-55.mp3",
+      "loi": [
+       "I'll charge the difference to your card."
+      ]
+     },
+     "dap_an": [
+      "charge"
+     ],
+     "giai_thich": "Từ cần điền: **charge** (tính tiền).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We're ------- until Thursday.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-56.mp3",
+      "loi": [
+       "We're fully booked until Thursday."
+      ]
+     },
+     "dap_an": [
+      "fully booked"
+     ],
+     "giai_thich": "Từ cần điền: **fully booked** (kín lịch).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: There's an ------- fee for weekend appointments.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-57.mp3",
+      "loi": [
+       "There's an additional fee for weekend appointments."
+      ]
+     },
+     "dap_an": [
+      "additional"
+     ],
+     "giai_thich": "Từ cần điền: **additional** (thêm, phụ thu).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Sales of our new running shoes have been lower than -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-58.mp3",
+      "loi": [
+       "Sales of our new running shoes have been lower than expected."
+      ]
+     },
+     "dap_an": [
+      "expected"
+     ],
+     "giai_thich": "Từ cần điền: **expected** (dự kiến).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: You'll need your business ------- and a photo ID.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-59.mp3",
+      "loi": [
+       "You'll need your business license and a photo ID."
+      ]
+     },
+     "dap_an": [
+      "license",
+      "licence"
+     ],
+     "giai_thich": "Từ cần điền: **license** (giấy phép).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The monthly fee is ------- if you keep a minimum balance.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-60.mp3",
+      "loi": [
+       "The monthly fee is waived if you keep a minimum balance."
+      ]
+     },
+     "dap_an": [
+      "waived"
+     ],
+     "giai_thich": "Từ cần điền: **waived** (được miễn). Waive /weɪv/ = miễn; đọc giống wave (vẫy tay).",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-61",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Our airport counter is open ------- hours.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-61.mp3",
+      "loi": [
+       "Our airport counter is open twenty-four hours."
+      ]
+     },
+     "dap_an": [
+      "twenty-four",
+      "24",
+      "twenty four"
+     ],
+     "giai_thich": "Từ cần điền: **twenty-four** (hai mươi tư).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
+    },
+    {
+     "id": "c6-62",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Most customers ------- about slow delivery.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c6-62.mp3",
+      "loi": [
+       "Most customers complained about slow delivery."
+      ]
+     },
+     "dap_an": [
+      "complained"
+     ],
+     "giai_thich": "Từ cần điền: **complained** (phàn nàn).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề mua sắm và dịch vụ, nghe chép chính tả"
     }
    ]
   },
@@ -3690,6 +6463,501 @@
      "giai_thich": "“Please remember to bring your new insurance card” vì gói bảo hiểm đổi tháng trước, nên là thẻ bảo hiểm mới (updated).",
      "kho": false,
      "nguon": "TOEIC Listening Part 3, sức khỏe (liên quan Từ vựng Bài 16 Bất động sản và sức khỏe)"
+    },
+    {
+     "id": "c7-19",
+     "hoi": "What does the woman want to buy?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-07.mp3",
+      "loi": [
+       "W: Hi. I'd like a round-trip ticket to Brighton for tomorrow, please.",
+       "M: Sure. Would you like the 7:15 or the 8:40 train? The earlier one is a bit cheaper because it makes more stops.",
+       "W: I'll take the 8:40. I have a meeting at eleven, and I'd like to review my notes on the way.",
+       "M: OK. The 8:40 has a quiet car with power outlets, if you'd like a seat there.",
+       "W: Yes, please. That would be perfect."
+      ]
+     },
+     "dap_an": [
+      "A train ticket",
+      "A bus pass",
+      "A plane ticket",
+      "A concert ticket"
+     ],
+     "giai_thich": "Người nữ mua vé khứ hồi đi Brighton và chọn giữa hai chuyến tàu 7:15 và 8:40.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, nhà ga (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c7-20",
+     "hoi": "Why is the earlier train cheaper?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-07.mp3",
+      "loi": [
+       "W: Hi. I'd like a round-trip ticket to Brighton for tomorrow, please.",
+       "M: Sure. Would you like the 7:15 or the 8:40 train? The earlier one is a bit cheaper because it makes more stops.",
+       "W: I'll take the 8:40. I have a meeting at eleven, and I'd like to review my notes on the way.",
+       "M: OK. The 8:40 has a quiet car with power outlets, if you'd like a seat there.",
+       "W: Yes, please. That would be perfect."
+      ]
+     },
+     "dap_an": [
+      "It stops at more stations.",
+      "It has fewer seats.",
+      "It is part of a promotion.",
+      "It has no food service."
+     ],
+     "giai_thich": "“The earlier one is a bit cheaper because it makes more stops”: chuyến sớm dừng nhiều ga hơn.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, nhà ga (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c7-21",
+     "hoi": "What does the man offer the woman?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-07.mp3",
+      "loi": [
+       "W: Hi. I'd like a round-trip ticket to Brighton for tomorrow, please.",
+       "M: Sure. Would you like the 7:15 or the 8:40 train? The earlier one is a bit cheaper because it makes more stops.",
+       "W: I'll take the 8:40. I have a meeting at eleven, and I'd like to review my notes on the way.",
+       "M: OK. The 8:40 has a quiet car with power outlets, if you'd like a seat there.",
+       "W: Yes, please. That would be perfect."
+      ]
+     },
+     "dap_an": [
+      "A seat in a quiet area",
+      "A discount on a return trip",
+      "A free meal",
+      "An earlier departure"
+     ],
+     "giai_thich": "Chuyến 8:40 có “a quiet car with power outlets” (toa yên tĩnh có ổ cắm), và nhân viên hỏi cô có muốn ngồi đó không.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, nhà ga (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c7-22",
+     "hoi": "What is the man complaining about?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-08.mp3",
+      "loi": [
+       "M: Hi. I'm in Room 512, and I'm afraid there's a lot of construction noise outside my window.",
+       "W: I'm so sorry, sir. The building next door is being renovated. The work usually stops at five, though.",
+       "M: I'm here on business, and I need to work in my room this afternoon.",
+       "W: I understand. Let me see what I can do. We have a room available on the other side of the hotel, facing the park.",
+       "M: That would be much better. Should I pack my things now?",
+       "W: Yes, and I'll send someone up to help you with your bags."
+      ]
+     },
+     "dap_an": [
+      "Noise",
+      "A broken air conditioner",
+      "The price of his room",
+      "A slow Internet connection"
+     ],
+     "giai_thich": "Người nam phàn nàn “a lot of construction noise outside my window”: tiếng ồn công trình.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, khách sạn (liên quan Từ vựng Bài 14 Khách sạn và nhà hàng)"
+    },
+    {
+     "id": "c7-23",
+     "hoi": "Why does the man say, “I need to work in my room this afternoon”?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-08.mp3",
+      "loi": [
+       "M: Hi. I'm in Room 512, and I'm afraid there's a lot of construction noise outside my window.",
+       "W: I'm so sorry, sir. The building next door is being renovated. The work usually stops at five, though.",
+       "M: I'm here on business, and I need to work in my room this afternoon.",
+       "W: I understand. Let me see what I can do. We have a room available on the other side of the hotel, facing the park.",
+       "M: That would be much better. Should I pack my things now?",
+       "W: Yes, and I'll send someone up to help you with your bags."
+      ]
+     },
+     "dap_an": [
+      "To explain why the noise is a problem",
+      "To ask for a business center",
+      "To request a late checkout",
+      "To complain about the Internet"
+     ],
+     "giai_thich": "Lễ tân nói công trình thường dừng lúc 5 giờ; người nam đáp chiều nay anh phải làm việc trong phòng, tức không thể chờ đến 5 giờ, nên tiếng ồn là vấn đề thật.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, khách sạn (liên quan Từ vựng Bài 14 Khách sạn và nhà hàng)"
+    },
+    {
+     "id": "c7-24",
+     "hoi": "What will the woman do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-08.mp3",
+      "loi": [
+       "M: Hi. I'm in Room 512, and I'm afraid there's a lot of construction noise outside my window.",
+       "W: I'm so sorry, sir. The building next door is being renovated. The work usually stops at five, though.",
+       "M: I'm here on business, and I need to work in my room this afternoon.",
+       "W: I understand. Let me see what I can do. We have a room available on the other side of the hotel, facing the park.",
+       "M: That would be much better. Should I pack my things now?",
+       "W: Yes, and I'll send someone up to help you with your bags."
+      ]
+     },
+     "dap_an": [
+      "Send someone to help with luggage",
+      "Call the construction company",
+      "Give the man a refund",
+      "Bring a fan to his room"
+     ],
+     "giai_thich": "Lễ tân đổi phòng cho khách và nói “I'll send someone up to help you with your bags”.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, khách sạn (liên quan Từ vựng Bài 14 Khách sạn và nhà hàng)"
+    },
+    {
+     "id": "c7-25",
+     "hoi": "What is the woman planning?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-09.mp3",
+      "loi": [
+       "W: Hi. I'm organizing a visit to your museum next Thursday for a group of twenty-five clients. Do you offer guided tours?",
+       "M: We do. Our guided tours last ninety minutes and are available in English, Spanish, and Japanese.",
+       "W: Great. Most of our clients are from Japan, so a tour in Japanese would be ideal.",
+       "M: No problem. For groups larger than twenty, we require a deposit of half the total cost when you book.",
+       "W: That's fine. Can I pay by credit card over the phone?",
+       "M: Of course."
+      ]
+     },
+     "dap_an": [
+      "A group visit to a museum",
+      "A business trip to Japan",
+      "A language class",
+      "A client dinner"
+     ],
+     "giai_thich": "Người nữ tổ chức cho 25 khách hàng tham quan bảo tàng và hỏi về tour có hướng dẫn viên.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, sự kiện (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c7-26",
+     "hoi": "What does the man say about large groups?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-09.mp3",
+      "loi": [
+       "W: Hi. I'm organizing a visit to your museum next Thursday for a group of twenty-five clients. Do you offer guided tours?",
+       "M: We do. Our guided tours last ninety minutes and are available in English, Spanish, and Japanese.",
+       "W: Great. Most of our clients are from Japan, so a tour in Japanese would be ideal.",
+       "M: No problem. For groups larger than twenty, we require a deposit of half the total cost when you book.",
+       "W: That's fine. Can I pay by credit card over the phone?",
+       "M: Of course."
+      ]
+     },
+     "dap_an": [
+      "They must pay a deposit.",
+      "They receive a discount.",
+      "They need two guides.",
+      "They must book a month ahead."
+     ],
+     "giai_thich": "“For groups larger than twenty, we require a deposit of half the total cost”: nhóm lớn phải đặt cọc một nửa.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, sự kiện (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c7-27",
+     "hoi": "How will the woman most likely pay?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-09.mp3",
+      "loi": [
+       "W: Hi. I'm organizing a visit to your museum next Thursday for a group of twenty-five clients. Do you offer guided tours?",
+       "M: We do. Our guided tours last ninety minutes and are available in English, Spanish, and Japanese.",
+       "W: Great. Most of our clients are from Japan, so a tour in Japanese would be ideal.",
+       "M: No problem. For groups larger than twenty, we require a deposit of half the total cost when you book.",
+       "W: That's fine. Can I pay by credit card over the phone?",
+       "M: Of course."
+      ]
+     },
+     "dap_an": [
+      "By credit card",
+      "In cash",
+      "By bank transfer",
+      "By check"
+     ],
+     "giai_thich": "Người nữ hỏi “Can I pay by credit card over the phone?” và được đồng ý.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, sự kiện (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c7-28",
+     "hoi": "Where does the woman most likely work?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-10.mp3",
+      "loi": [
+       "M: Hi. I'm interested in joining the gym. Could you tell me about your membership options?",
+       "W: Sure. We have a standard membership for forty dollars a month, and a premium one for sixty that includes unlimited fitness classes.",
+       "M: I mostly want to use the swimming pool. Is that included in the standard membership?",
+       "W: It is. But the pool is closed for maintenance until the fifteenth.",
+       "M: Oh, then maybe I'll wait and sign up next month.",
+       "W: Actually, if you join today, we'll waive the registration fee. That offer ends this week."
+      ]
+     },
+     "dap_an": [
+      "At a fitness center",
+      "At a hotel",
+      "At a swimming school",
+      "At a medical clinic"
+     ],
+     "giai_thich": "Người nam muốn “join the gym” và người nữ giới thiệu các gói hội viên: cô làm ở phòng tập.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, sức khỏe (liên quan Từ vựng Bài 16 Bất động sản và sức khỏe)"
+    },
+    {
+     "id": "c7-29",
+     "hoi": "What does the woman say about the pool?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-10.mp3",
+      "loi": [
+       "M: Hi. I'm interested in joining the gym. Could you tell me about your membership options?",
+       "W: Sure. We have a standard membership for forty dollars a month, and a premium one for sixty that includes unlimited fitness classes.",
+       "M: I mostly want to use the swimming pool. Is that included in the standard membership?",
+       "W: It is. But the pool is closed for maintenance until the fifteenth.",
+       "M: Oh, then maybe I'll wait and sign up next month.",
+       "W: Actually, if you join today, we'll waive the registration fee. That offer ends this week."
+      ]
+     },
+     "dap_an": [
+      "It is temporarily closed.",
+      "It requires a premium membership.",
+      "It was recently built.",
+      "It is open only on weekends."
+     ],
+     "giai_thich": "Hồ bơi “closed for maintenance until the fifteenth”: đóng để bảo trì đến ngày 15, tức đóng tạm thời. Gói thường đã gồm hồ bơi.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, sức khỏe (liên quan Từ vựng Bài 16 Bất động sản và sức khỏe)"
+    },
+    {
+     "id": "c7-30",
+     "hoi": "Why does the woman mention a registration fee?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-doan-10.mp3",
+      "loi": [
+       "M: Hi. I'm interested in joining the gym. Could you tell me about your membership options?",
+       "W: Sure. We have a standard membership for forty dollars a month, and a premium one for sixty that includes unlimited fitness classes.",
+       "M: I mostly want to use the swimming pool. Is that included in the standard membership?",
+       "W: It is. But the pool is closed for maintenance until the fifteenth.",
+       "M: Oh, then maybe I'll wait and sign up next month.",
+       "W: Actually, if you join today, we'll waive the registration fee. That offer ends this week."
+      ]
+     },
+     "dap_an": [
+      "To encourage the man to join now",
+      "To explain a price increase",
+      "To correct a billing error",
+      "To describe a premium membership"
+     ],
+     "giai_thich": "Người nam định chờ tháng sau; người nữ nói đăng ký hôm nay thì được miễn phí đăng ký và ưu đãi hết trong tuần, tức thuyết phục anh đăng ký ngay.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, sức khỏe (liên quan Từ vựng Bài 16 Bất động sản và sức khỏe)"
+    },
+    {
+     "id": "c7-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: There's a ------- problem with the aircraft.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-51.mp3",
+      "loi": [
+       "There's a mechanical problem with the aircraft."
+      ]
+     },
+     "dap_an": [
+      "mechanical"
+     ],
+     "giai_thich": "Từ cần điền: **mechanical** (thuộc máy móc, kỹ thuật). Mechanical /mɪˈkænɪkl/, chữ ch đọc là /k/.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We're ------- everyone on the evening flight.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-52.mp3",
+      "loi": [
+       "We're rebooking everyone on the evening flight."
+      ]
+     },
+     "dap_an": [
+      "rebooking"
+     ],
+     "giai_thich": "Từ cần điền: **rebooking** (đặt lại chỗ). Rebook = đặt lại vé, chuyển sang chuyến khác.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: It has a ------- in Salt Lake City.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-53.mp3",
+      "loi": [
+       "It has a connection in Salt Lake City."
+      ]
+     },
+     "dap_an": [
+      "connection"
+     ],
+     "giai_thich": "Từ cần điền: **connection** (chuyến nối).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: You can ------- to a room with a balcony.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-54.mp3",
+      "loi": [
+       "You can upgrade to a room with a balcony."
+      ]
+     },
+     "dap_an": [
+      "upgrade"
+     ],
+     "giai_thich": "Từ cần điền: **upgrade** (nâng hạng).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Our business center is next to the -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-55.mp3",
+      "loi": [
+       "Our business center is next to the lobby."
+      ]
+     },
+     "dap_an": [
+      "lobby"
+     ],
+     "giai_thich": "Từ cần điền: **lobby** (sảnh).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Several of our trainees are -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-56.mp3",
+      "loi": [
+       "Several of our trainees are vegetarian."
+      ]
+     },
+     "dap_an": [
+      "vegetarian"
+     ],
+     "giai_thich": "Từ cần điền: **vegetarian** (người ăn chay).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I'll e-mail you a ------- this afternoon.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-57.mp3",
+      "loi": [
+       "I'll e-mail you a quote this afternoon."
+      ]
+     },
+     "dap_an": [
+      "quote"
+     ],
+     "giai_thich": "Từ cần điền: **quote** (bảng báo giá). Quote ở đây là danh từ = báo giá, không phải trích dẫn.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We need to finalize the plans for the ------- conference.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-58.mp3",
+      "loi": [
+       "We need to finalize the plans for the annual conference."
+      ]
+     },
+     "dap_an": [
+      "annual"
+     ],
+     "giai_thich": "Từ cần điền: **annual** (thường niên).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: There are only ------- seats left.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-59.mp3",
+      "loi": [
+       "There are only four seats left."
+      ]
+     },
+     "dap_an": [
+      "four",
+      "4"
+     ],
+     "giai_thich": "Từ cần điền: **four** (bốn).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Dr. Kwan has an opening at ------- tomorrow.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-60.mp3",
+      "loi": [
+       "Dr. Kwan has an opening at 4:15 tomorrow."
+      ]
+     },
+     "dap_an": [
+      "4:15",
+      "four fifteen",
+      "4.15",
+      "4h15"
+     ],
+     "giai_thich": "Từ cần điền: **4:15** (bốn giờ mười lăm). Giờ đọc tách hai số: 4:15 = “four fifteen”; an opening = một chỗ trống trong lịch hẹn.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-61",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I'd like a ------- ticket to Brighton.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-61.mp3",
+      "loi": [
+       "I'd like a round-trip ticket to Brighton."
+      ]
+     },
+     "dap_an": [
+      "round-trip",
+      "round trip",
+      "roundtrip"
+     ],
+     "giai_thich": "Từ cần điền: **round-trip** (khứ hồi).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
+    },
+    {
+     "id": "c7-62",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The pool is closed for -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c7-62.mp3",
+      "loi": [
+       "The pool is closed for maintenance."
+      ]
+     },
+     "dap_an": [
+      "maintenance"
+     ],
+     "giai_thich": "Từ cần điền: **maintenance** (bảo trì).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 3, chủ đề du lịch và sự kiện, nghe chép chính tả"
     }
    ]
   },
@@ -4077,6 +7345,439 @@
      "giai_thich": "Đường ray mới ở tầng dưới, cần thêm thời gian để đến; nhắc tàu sắp chạy là để giục hành khách nhanh chân.",
      "kho": true,
      "nguon": "TOEIC Listening Part 4, thông báo nhà ga (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c8-19",
+     "hoi": "What will happen tomorrow?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-07.mp3",
+      "loi": [
+       "W: Attention, all employees. This is a reminder that the building's annual fire drill will take place tomorrow at 10 A.M. When the alarm sounds, please leave the building using the nearest stairway. Do not use the elevators. Once you're outside, go to the parking lot across the street and wait for your department manager to check your name. The drill should take about twenty minutes. Thank you for your cooperation."
+      ]
+     },
+     "dap_an": [
+      "A safety drill will be held.",
+      "The elevators will be repaired.",
+      "A new parking lot will open.",
+      "A manager will retire."
+     ],
+     "giai_thich": "“The building's annual fire drill will take place tomorrow”: buổi diễn tập cứu hỏa, tức diễn tập an toàn.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo nội bộ (liên quan Từ vựng Bài 1 Văn phòng)"
+    },
+    {
+     "id": "c8-20",
+     "hoi": "What are listeners told not to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-07.mp3",
+      "loi": [
+       "W: Attention, all employees. This is a reminder that the building's annual fire drill will take place tomorrow at 10 A.M. When the alarm sounds, please leave the building using the nearest stairway. Do not use the elevators. Once you're outside, go to the parking lot across the street and wait for your department manager to check your name. The drill should take about twenty minutes. Thank you for your cooperation."
+      ]
+     },
+     "dap_an": [
+      "Use the elevators",
+      "Leave the building",
+      "Go to the parking lot",
+      "Speak to their managers"
+     ],
+     "giai_thich": "“Do not use the elevators”. Ra khỏi tòa nhà và tập trung ở bãi đỗ xe là những việc người nghe được dặn PHẢI làm.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo nội bộ (liên quan Từ vựng Bài 1 Văn phòng)"
+    },
+    {
+     "id": "c8-21",
+     "hoi": "What will department managers do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-07.mp3",
+      "loi": [
+       "W: Attention, all employees. This is a reminder that the building's annual fire drill will take place tomorrow at 10 A.M. When the alarm sounds, please leave the building using the nearest stairway. Do not use the elevators. Once you're outside, go to the parking lot across the street and wait for your department manager to check your name. The drill should take about twenty minutes. Thank you for your cooperation."
+      ]
+     },
+     "dap_an": [
+      "Check attendance",
+      "Sound the alarm",
+      "Lead groups down the stairs",
+      "Give a safety talk"
+     ],
+     "giai_thich": "Nhân viên chờ “for your department manager to check your name”: quản lý điểm danh, diễn đạt lại thành check attendance.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, thông báo nội bộ (liên quan Từ vựng Bài 1 Văn phòng)"
+    },
+    {
+     "id": "c8-22",
+     "hoi": "Why is the speaker calling?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-08.mp3",
+      "loi": [
+       "M: Hi, Ms. Duncan. This is Rick from Fairview Auto Repair, calling about your car. We finished the oil change and the brake inspection. The brakes are fine, but we noticed that one of your rear tires is quite worn. I'd recommend replacing it soon, especially before winter. We have that tire in stock, so we could do it today if you'd like. It would take about thirty minutes. Otherwise, your car is ready to be picked up anytime before 6 P.M. Please give us a call."
+      ]
+     },
+     "dap_an": [
+      "To give an update on a car service",
+      "To schedule an oil change",
+      "To confirm a payment",
+      "To apologize for a delay"
+     ],
+     "giai_thich": "Rick gọi báo kết quả: đã thay dầu, kiểm tra phanh xong, và phát hiện lốp mòn. Việc thay dầu đã làm rồi, không phải đặt lịch.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, tin nhắn thoại (liên quan Từ vựng Bài 7 Mua sắm và dịch vụ khách hàng)"
+    },
+    {
+     "id": "c8-23",
+     "hoi": "What problem does the speaker mention?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-08.mp3",
+      "loi": [
+       "M: Hi, Ms. Duncan. This is Rick from Fairview Auto Repair, calling about your car. We finished the oil change and the brake inspection. The brakes are fine, but we noticed that one of your rear tires is quite worn. I'd recommend replacing it soon, especially before winter. We have that tire in stock, so we could do it today if you'd like. It would take about thirty minutes. Otherwise, your car is ready to be picked up anytime before 6 P.M. Please give us a call."
+      ]
+     },
+     "dap_an": [
+      "A tire needs to be replaced.",
+      "The brakes are damaged.",
+      "A part is out of stock.",
+      "The car will not start."
+     ],
+     "giai_thich": "“One of your rear tires is quite worn. I'd recommend replacing it soon”. Phanh vẫn tốt, lốp thì có sẵn hàng.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, tin nhắn thoại (liên quan Từ vựng Bài 7 Mua sắm và dịch vụ khách hàng)"
+    },
+    {
+     "id": "c8-24",
+     "hoi": "What does the speaker say about the work he recommends?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-08.mp3",
+      "loi": [
+       "M: Hi, Ms. Duncan. This is Rick from Fairview Auto Repair, calling about your car. We finished the oil change and the brake inspection. The brakes are fine, but we noticed that one of your rear tires is quite worn. I'd recommend replacing it soon, especially before winter. We have that tire in stock, so we could do it today if you'd like. It would take about thirty minutes. Otherwise, your car is ready to be picked up anytime before 6 P.M. Please give us a call."
+      ]
+     },
+     "dap_an": [
+      "It can be done the same day.",
+      "It is covered by a warranty.",
+      "It will be very expensive.",
+      "It must wait until winter."
+     ],
+     "giai_thich": "Lốp có sẵn nên “we could do it today if you'd like”, mất khoảng 30 phút: làm được ngay trong ngày. Winter chỉ là lý do nên thay sớm.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, tin nhắn thoại (liên quan Từ vựng Bài 7 Mua sắm và dịch vụ khách hàng)"
+    },
+    {
+     "id": "c8-25",
+     "hoi": "Where is the announcement being made?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-09.mp3",
+      "loi": [
+       "W: Good evening, ladies and gentlemen, and welcome to the Riverside Theater. Tonight's performance of The Lost Garden will begin in five minutes. Please turn off your mobile phones, and remember that photography and video recording are not permitted during the show. There will be one fifteen-minute intermission, when drinks will be available in the lobby. And for those of you sitting in the balcony, the elevator is currently out of service. Staff are available at the stairs to help anyone who needs it."
+      ]
+     },
+     "dap_an": [
+      "At a theater",
+      "At a museum",
+      "At a hotel",
+      "At an airport"
+     ],
+     "giai_thich": "“Welcome to the Riverside Theater. Tonight's performance...”: thông báo trong nhà hát trước buổi diễn.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo nơi công cộng (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c8-26",
+     "hoi": "What can listeners do during the intermission?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-09.mp3",
+      "loi": [
+       "W: Good evening, ladies and gentlemen, and welcome to the Riverside Theater. Tonight's performance of The Lost Garden will begin in five minutes. Please turn off your mobile phones, and remember that photography and video recording are not permitted during the show. There will be one fifteen-minute intermission, when drinks will be available in the lobby. And for those of you sitting in the balcony, the elevator is currently out of service. Staff are available at the stairs to help anyone who needs it."
+      ]
+     },
+     "dap_an": [
+      "Buy drinks",
+      "Take photos",
+      "Meet the actors",
+      "Change seats"
+     ],
+     "giai_thich": "Trong giờ nghỉ giữa buổi “drinks will be available in the lobby”. Chụp ảnh bị cấm trong suốt buổi diễn.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo nơi công cộng (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c8-27",
+     "hoi": "Why does the speaker say, “Staff are available at the stairs to help anyone who needs it”?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-09.mp3",
+      "loi": [
+       "W: Good evening, ladies and gentlemen, and welcome to the Riverside Theater. Tonight's performance of The Lost Garden will begin in five minutes. Please turn off your mobile phones, and remember that photography and video recording are not permitted during the show. There will be one fifteen-minute intermission, when drinks will be available in the lobby. And for those of you sitting in the balcony, the elevator is currently out of service. Staff are available at the stairs to help anyone who needs it."
+      ]
+     },
+     "dap_an": [
+      "Because an elevator is not working",
+      "Because the show will start late",
+      "Because the lobby is crowded",
+      "Because some seats have changed"
+     ],
+     "giai_thich": "Ngay trước đó người nói báo “the elevator is currently out of service” cho khán giả ngồi tầng trên, nên nhân viên đứng ở cầu thang để giúp người cần.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, thông báo nơi công cộng (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c8-28",
+     "hoi": "Why is the speaker calling?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-10.mp3",
+      "loi": [
+       "W: Hello, Mr. Okafor. This is Linda Park from Delmont Engineering. Thank you for applying for the project manager position. We were very impressed with your résumé, and we'd like to invite you for an interview next week. We have openings on Tuesday at 2 P.M. or Wednesday at 10 A.M. Please let me know which time works for you. Also, please bring copies of your professional certificates to the interview. You can reach me at 555-0192."
+      ]
+     },
+     "dap_an": [
+      "To invite the listener to an interview",
+      "To offer the listener a job",
+      "To ask for a résumé",
+      "To cancel a meeting"
+     ],
+     "giai_thich": "“We'd like to invite you for an interview next week”: mời phỏng vấn, chưa phải nhận vào làm. Công ty đã có résumé của ông.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, tin nhắn thoại (liên quan Từ vựng Bài 2 Tuyển dụng)"
+    },
+    {
+     "id": "c8-29",
+     "hoi": "What does the speaker ask the listener to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-10.mp3",
+      "loi": [
+       "W: Hello, Mr. Okafor. This is Linda Park from Delmont Engineering. Thank you for applying for the project manager position. We were very impressed with your résumé, and we'd like to invite you for an interview next week. We have openings on Tuesday at 2 P.M. or Wednesday at 10 A.M. Please let me know which time works for you. Also, please bring copies of your professional certificates to the interview. You can reach me at 555-0192."
+      ]
+     },
+     "dap_an": [
+      "Choose an interview time",
+      "Send some references",
+      "Visit the company Web site",
+      "Fill out an application"
+     ],
+     "giai_thich": "Có hai khung giờ thứ Ba và thứ Tư, người nói xin “let me know which time works for you”: chọn giờ phỏng vấn.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, tin nhắn thoại (liên quan Từ vựng Bài 2 Tuyển dụng)"
+    },
+    {
+     "id": "c8-30",
+     "hoi": "What should the listener bring to the interview?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-doan-10.mp3",
+      "loi": [
+       "W: Hello, Mr. Okafor. This is Linda Park from Delmont Engineering. Thank you for applying for the project manager position. We were very impressed with your résumé, and we'd like to invite you for an interview next week. We have openings on Tuesday at 2 P.M. or Wednesday at 10 A.M. Please let me know which time works for you. Also, please bring copies of your professional certificates to the interview. You can reach me at 555-0192."
+      ]
+     },
+     "dap_an": [
+      "Copies of some certificates",
+      "A recent résumé",
+      "A list of references",
+      "Samples of his work"
+     ],
+     "giai_thich": "“Please bring copies of your professional certificates”: bản sao chứng chỉ. Résumé là bẫy vì được nhắc ở đầu bài nhưng công ty đã nhận rồi.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, tin nhắn thoại (liên quan Từ vựng Bài 2 Tuyển dụng)"
+    },
+    {
+     "id": "c8-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Due to heavy -------, this flight will depart ninety minutes late.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-51.mp3",
+      "loi": [
+       "Due to heavy fog, this flight will depart ninety minutes late."
+      ]
+     },
+     "dap_an": [
+      "fog"
+     ],
+     "giai_thich": "Từ cần điền: **fog** (sương mù).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Passengers can pick up a meal ------- at the service desk.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-52.mp3",
+      "loi": [
+       "Passengers can pick up a meal voucher at the service desk."
+      ]
+     },
+     "dap_an": [
+      "voucher"
+     ],
+     "giai_thich": "Từ cần điền: **voucher** (phiếu (đổi đồ ăn)). Voucher /ˈvaʊtʃər/ = phiếu dùng thay tiền.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The glossy paper you chose is -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-53.mp3",
+      "loi": [
+       "The glossy paper you chose is out of stock."
+      ]
+     },
+     "dap_an": [
+      "out of stock"
+     ],
+     "giai_thich": "Từ cần điền: **out of stock** (hết hàng).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: I'm sending you a sample by ------- today.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-54.mp3",
+      "loi": [
+       "I'm sending you a sample by courier today."
+      ]
+     },
+     "dap_an": [
+      "courier"
+     ],
+     "giai_thich": "Từ cần điền: **courier** (dịch vụ chuyển phát). Courier /ˈkʊriər/ = chuyển phát nhanh, người giao hàng.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Please bring your final ------- to the registers.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-55.mp3",
+      "loi": [
+       "Please bring your final purchases to the registers."
+      ]
+     },
+     "dap_an": [
+      "purchases"
+     ],
+     "giai_thich": "Từ cần điền: **purchases** (món hàng mua).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Download the app to receive weekly -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-56.mp3",
+      "loi": [
+       "Download the app to receive weekly coupons."
+      ]
+     },
+     "dap_an": [
+      "coupons"
+     ],
+     "giai_thich": "Từ cần điền: **coupons** (phiếu giảm giá).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Her flight ------- later than expected.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-57.mp3",
+      "loi": [
+       "Her flight lands later than expected."
+      ]
+     },
+     "dap_an": [
+      "lands"
+     ],
+     "giai_thich": "Từ cần điền: **lands** (hạ cánh).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Our office is closed for the -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-58.mp3",
+      "loi": [
+       "Our office is closed for the holiday."
+      ]
+     },
+     "dap_an": [
+      "holiday"
+     ],
+     "giai_thich": "Từ cần điền: **holiday** (kỳ nghỉ lễ).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The express train will now depart from -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-59.mp3",
+      "loi": [
+       "The express train will now depart from Track 9."
+      ]
+     },
+     "dap_an": [
+      "Track 9",
+      "track nine"
+     ],
+     "giai_thich": "Từ cần điền: **Track 9** (đường ray số 9).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The ------- will take place tomorrow at 10 A.M.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-60.mp3",
+      "loi": [
+       "The fire drill will take place tomorrow at 10 A.M."
+      ]
+     },
+     "dap_an": [
+      "fire drill"
+     ],
+     "giai_thich": "Từ cần điền: **fire drill** (buổi diễn tập cứu hỏa). Drill = buổi tập dượt; take place = diễn ra.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-61",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: One of your rear tires is quite -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-61.mp3",
+      "loi": [
+       "One of your rear tires is quite worn."
+      ]
+     },
+     "dap_an": [
+      "worn"
+     ],
+     "giai_thich": "Từ cần điền: **worn** (bị mòn). Worn /wɔːrn/ (quá khứ phân từ của wear) = mòn, cũ; rear tires = lốp sau.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
+    },
+    {
+     "id": "c8-62",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: There will be one fifteen-minute -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c8-62.mp3",
+      "loi": [
+       "There will be one fifteen-minute intermission."
+      ]
+     },
+     "dap_an": [
+      "intermission"
+     ],
+     "giai_thich": "Từ cần điền: **intermission** (giờ nghỉ giữa buổi diễn).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, thông báo và tin nhắn thoại, nghe chép chính tả"
     }
    ]
   },
@@ -4465,6 +8166,445 @@
      "giai_thich": "“Every table that makes a reservation for opening weekend will receive a free dessert”: phải đặt bàn trước cho cuối tuần khai trương. Make a reservation được diễn đạt lại thành book a table.",
      "kho": true,
      "nguon": "TOEIC Listening Part 4, quảng cáo (liên quan Từ vựng Bài 14 Khách sạn và nhà hàng)"
+    },
+    {
+     "id": "c9-19",
+     "hoi": "What is being advertised?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-07.mp3",
+      "loi": [
+       "M: Too busy to keep your office clean? Sparkle Pro Cleaning has been serving businesses in Lakewood for over fifteen years. Our trained staff can clean your office in the evenings or on weekends, so your work is never interrupted. We use only environmentally friendly products that are safe for people and pets. And right now, new customers who sign a six-month contract will receive their first cleaning free. Call us today for a free estimate."
+      ]
+     },
+     "dap_an": [
+      "A cleaning service",
+      "An office supply store",
+      "A pet store",
+      "A moving company"
+     ],
+     "giai_thich": "Quảng cáo dịch vụ dọn dẹp văn phòng Sparkle Pro Cleaning.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo (liên quan Từ vựng Bài 5 Hợp đồng và đàm phán)"
+    },
+    {
+     "id": "c9-20",
+     "hoi": "What does the speaker say about the products the company uses?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-07.mp3",
+      "loi": [
+       "M: Too busy to keep your office clean? Sparkle Pro Cleaning has been serving businesses in Lakewood for over fifteen years. Our trained staff can clean your office in the evenings or on weekends, so your work is never interrupted. We use only environmentally friendly products that are safe for people and pets. And right now, new customers who sign a six-month contract will receive their first cleaning free. Call us today for a free estimate."
+      ]
+     },
+     "dap_an": [
+      "They are environmentally friendly.",
+      "They are made locally.",
+      "They are sold online.",
+      "They are on sale this month."
+     ],
+     "giai_thich": "“We use only environmentally friendly products”: sản phẩm thân thiện môi trường.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo (liên quan Từ vựng Bài 5 Hợp đồng và đàm phán)"
+    },
+    {
+     "id": "c9-21",
+     "hoi": "What will new customers who sign a contract receive?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-07.mp3",
+      "loi": [
+       "M: Too busy to keep your office clean? Sparkle Pro Cleaning has been serving businesses in Lakewood for over fifteen years. Our trained staff can clean your office in the evenings or on weekends, so your work is never interrupted. We use only environmentally friendly products that are safe for people and pets. And right now, new customers who sign a six-month contract will receive their first cleaning free. Call us today for a free estimate."
+      ]
+     },
+     "dap_an": [
+      "A free cleaning",
+      "A free estimate",
+      "A discount on products",
+      "Weekend service at no cost"
+     ],
+     "giai_thich": "Khách mới ký hợp đồng 6 tháng “will receive their first cleaning free”. Báo giá miễn phí (free estimate) thì ai gọi cũng được, không phải ưu đãi khi ký hợp đồng.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, quảng cáo (liên quan Từ vựng Bài 5 Hợp đồng và đàm phán)"
+    },
+    {
+     "id": "c9-22",
+     "hoi": "What has caused a delay on Highway 5?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-08.mp3",
+      "loi": [
+       "W: This is Amy Torres with your morning traffic report. If you're heading downtown on Highway 5, expect delays of up to thirty minutes. A truck broke down in the left lane near Exit 12, and crews are working to move it. Drivers should consider taking Bayview Road instead. Also, a reminder that Central Avenue will be closed all weekend for the city marathon. Public buses will follow a different route during that time. I'll be back with another update in fifteen minutes."
+      ]
+     },
+     "dap_an": [
+      "A vehicle has broken down.",
+      "The road is being repaired.",
+      "There was heavy snow.",
+      "A marathon is taking place."
+     ],
+     "giai_thich": "“A truck broke down in the left lane near Exit 12”: một xe tải bị hỏng. Cuộc thi marathon là lý do đóng đường Central Avenue cuối tuần.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, bản tin giao thông (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c9-23",
+     "hoi": "What does the speaker recommend?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-08.mp3",
+      "loi": [
+       "W: This is Amy Torres with your morning traffic report. If you're heading downtown on Highway 5, expect delays of up to thirty minutes. A truck broke down in the left lane near Exit 12, and crews are working to move it. Drivers should consider taking Bayview Road instead. Also, a reminder that Central Avenue will be closed all weekend for the city marathon. Public buses will follow a different route during that time. I'll be back with another update in fifteen minutes."
+      ]
+     },
+     "dap_an": [
+      "Using a different road",
+      "Taking a public bus",
+      "Leaving home early",
+      "Working from home"
+     ],
+     "giai_thich": "“Drivers should consider taking Bayview Road instead”: đi đường khác.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, bản tin giao thông (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c9-24",
+     "hoi": "Why will Central Avenue be closed?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-08.mp3",
+      "loi": [
+       "W: This is Amy Torres with your morning traffic report. If you're heading downtown on Highway 5, expect delays of up to thirty minutes. A truck broke down in the left lane near Exit 12, and crews are working to move it. Drivers should consider taking Bayview Road instead. Also, a reminder that Central Avenue will be closed all weekend for the city marathon. Public buses will follow a different route during that time. I'll be back with another update in fifteen minutes."
+      ]
+     },
+     "dap_an": [
+      "A sports event will be held.",
+      "Construction work will begin.",
+      "A parade will take place.",
+      "Bus stops are being moved."
+     ],
+     "giai_thich": "Đường đóng “for the city marathon”, diễn đạt lại là có sự kiện thể thao. Xe buýt đổi lộ trình là hệ quả, không phải lý do.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, bản tin giao thông (liên quan Từ vựng Bài 13 Du lịch và sân bay)"
+    },
+    {
+     "id": "c9-25",
+     "hoi": "What is the report mainly about?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-09.mp3",
+      "loi": [
+       "M: In business news today, the electronics company Novatek reported record profits for the third quarter, thanks mainly to strong sales of its new tablet computer. The company's shares rose eight percent this morning. Chief executive officer Maria Santos said Novatek plans to open two new factories in Asia next year. Analysts had been doubtful about the tablet when it launched in March. Clearly, customers felt differently. Novatek's next product, a smartwatch, is expected to be released in the spring."
+      ]
+     },
+     "dap_an": [
+      "A company's financial results",
+      "A new trade agreement",
+      "A change in management",
+      "A factory closure"
+     ],
+     "giai_thich": "Bản tin nói Novatek “reported record profits for the third quarter”: kết quả kinh doanh. Công ty mở thêm nhà máy chứ không đóng cửa.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, tin kinh doanh (liên quan Từ vựng Bài 9 Tài chính và ngân hàng)"
+    },
+    {
+     "id": "c9-26",
+     "hoi": "Why does the speaker say, “Clearly, customers felt differently”?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-09.mp3",
+      "loi": [
+       "M: In business news today, the electronics company Novatek reported record profits for the third quarter, thanks mainly to strong sales of its new tablet computer. The company's shares rose eight percent this morning. Chief executive officer Maria Santos said Novatek plans to open two new factories in Asia next year. Analysts had been doubtful about the tablet when it launched in March. Clearly, customers felt differently. Novatek's next product, a smartwatch, is expected to be released in the spring."
+      ]
+     },
+     "dap_an": [
+      "To point out that a product sold well",
+      "To criticize the analysts' methods",
+      "To explain a drop in share prices",
+      "To introduce a customer survey"
+     ],
+     "giai_thich": "Giới phân tích từng nghi ngờ chiếc máy tính bảng, nhưng nó bán rất chạy và đem lại lợi nhuận kỷ lục. Câu này nhấn mạnh sản phẩm được khách hàng đón nhận.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, tin kinh doanh (liên quan Từ vựng Bài 9 Tài chính và ngân hàng)"
+    },
+    {
+     "id": "c9-27",
+     "hoi": "What will Novatek release in the spring?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-09.mp3",
+      "loi": [
+       "M: In business news today, the electronics company Novatek reported record profits for the third quarter, thanks mainly to strong sales of its new tablet computer. The company's shares rose eight percent this morning. Chief executive officer Maria Santos said Novatek plans to open two new factories in Asia next year. Analysts had been doubtful about the tablet when it launched in March. Clearly, customers felt differently. Novatek's next product, a smartwatch, is expected to be released in the spring."
+      ]
+     },
+     "dap_an": [
+      "A smartwatch",
+      "A tablet computer",
+      "A laptop",
+      "A smartphone"
+     ],
+     "giai_thich": "“Novatek's next product, a smartwatch, is expected to be released in the spring”. Máy tính bảng đã ra mắt từ tháng Ba.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, tin kinh doanh (liên quan Từ vựng Bài 9 Tài chính và ngân hàng)"
+    },
+    {
+     "id": "c9-28",
+     "hoi": "What is being advertised?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-10.mp3",
+      "loi": [
+       "W: The Greenfield Arts Festival returns this summer, July 10th to 13th, in Central Park! Enjoy live music, local food, and art from over one hundred artists. Tickets are available now on our Web site. If you're planning to come for more than one day, the thirty-five-dollar pass is the best value. Children under twelve get in free. And this year, festival-goers can take a free shuttle bus from the Main Street train station."
+      ]
+     },
+     "dap_an": [
+      "An arts festival",
+      "A concert hall",
+      "A food delivery service",
+      "A park opening"
+     ],
+     "giai_thich": "Quảng cáo lễ hội nghệ thuật Greenfield Arts Festival với âm nhạc, ẩm thực và tác phẩm của hơn 100 nghệ sĩ.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo có bảng (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c9-29",
+     "hoi": "Look at the graphic. Which ticket does the speaker recommend?",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/c9-gia-ve-le-hoi.svg",
+      "chu_thich": "Bảng giá vé lễ hội (bảng in trong đề)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-10.mp3",
+      "loi": [
+       "W: The Greenfield Arts Festival returns this summer, July 10th to 13th, in Central Park! Enjoy live music, local food, and art from over one hundred artists. Tickets are available now on our Web site. If you're planning to come for more than one day, the thirty-five-dollar pass is the best value. Children under twelve get in free. And this year, festival-goers can take a free shuttle bus from the Main Street train station."
+      ]
+     },
+     "dap_an": [
+      "Weekend Pass",
+      "Weekday Pass",
+      "Weekend Day Pass",
+      "Four-Day Pass"
+     ],
+     "giai_thich": "Người nói khuyên vé giá 35 đô cho ai đi hơn một ngày. Trên bảng, vé 35 đô là Weekend Pass (thứ Bảy và Chủ nhật).",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, quảng cáo có bảng (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c9-30",
+     "hoi": "How can visitors travel to the festival at no cost?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-doan-10.mp3",
+      "loi": [
+       "W: The Greenfield Arts Festival returns this summer, July 10th to 13th, in Central Park! Enjoy live music, local food, and art from over one hundred artists. Tickets are available now on our Web site. If you're planning to come for more than one day, the thirty-five-dollar pass is the best value. Children under twelve get in free. And this year, festival-goers can take a free shuttle bus from the Main Street train station."
+      ]
+     },
+     "dap_an": [
+      "By taking a shuttle bus",
+      "By buying tickets online",
+      "By riding a bicycle",
+      "By parking on Main Street"
+     ],
+     "giai_thich": "“Festival-goers can take a free shuttle bus from the Main Street train station”: xe buýt đưa đón miễn phí.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo có bảng (liên quan Từ vựng Bài 15 Sự kiện và hội nghị)"
+    },
+    {
+     "id": "c9-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: All desks and office chairs are ------- off.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-51.mp3",
+      "loi": [
+       "All desks and office chairs are thirty percent off."
+      ]
+     },
+     "dap_an": [
+      "thirty percent",
+      "30 percent",
+      "30%"
+     ],
+     "giai_thich": "Từ cần điền: **thirty percent** (ba mươi phần trăm). Thirty (30) nhấn âm đầu THIR-ty, khác thirteen (13); percent off = giảm giá bao nhiêu phần trăm.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: We'll ------- your purchase for free anywhere in the city.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-52.mp3",
+      "loi": [
+       "We'll deliver your purchase for free anywhere in the city."
+      ]
+     },
+     "dap_an": [
+      "deliver"
+     ],
+     "giai_thich": "Từ cần điền: **deliver** (giao hàng).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The plant is expected to create about ------- jobs.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-53.mp3",
+      "loi": [
+       "The plant is expected to create about eight hundred jobs."
+      ]
+     },
+     "dap_an": [
+      "eight hundred",
+      "800"
+     ],
+     "giai_thich": "Từ cần điền: **eight hundred** (tám trăm). Plant ở đây là nhà máy, không phải cây.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Some residents have raised ------- about traffic.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-54.mp3",
+      "loi": [
+       "Some residents have raised concerns about traffic."
+      ]
+     },
+     "dap_an": [
+      "concerns"
+     ],
+     "giai_thich": "Từ cần điền: **concerns** (mối lo ngại).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The event will go ahead -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-55.mp3",
+      "loi": [
+       "The event will go ahead rain or shine."
+      ]
+     },
+     "dap_an": [
+      "rain or shine"
+     ],
+     "giai_thich": "Từ cần điền: **rain or shine** (dù mưa hay nắng). Go ahead = vẫn diễn ra; rain or shine = bất kể thời tiết.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Our courses are designed for busy -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-56.mp3",
+      "loi": [
+       "Our courses are designed for busy professionals."
+      ]
+     },
+     "dap_an": [
+      "professionals"
+     ],
+     "giai_thich": "Từ cần điền: **professionals** (người đi làm chuyên nghiệp).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Visit our Web site to take a free -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-57.mp3",
+      "loi": [
+       "Visit our Web site to take a free placement test."
+      ]
+     },
+     "dap_an": [
+      "placement test"
+     ],
+     "giai_thich": "Từ cần điền: **placement test** (bài kiểm tra xếp lớp). Placement test dùng để xếp học viên vào lớp đúng trình độ.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The bike-sharing program ------- this morning.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-58.mp3",
+      "loi": [
+       "The bike-sharing program launched this morning."
+      ]
+     },
+     "dap_an": [
+      "launched"
+     ],
+     "giai_thich": "Từ cần điền: **launched** (ra mắt, bắt đầu).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The restaurant is ------- after three months of renovations.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-59.mp3",
+      "loi": [
+       "The restaurant is reopening after three months of renovations."
+      ]
+     },
+     "dap_an": [
+      "reopening"
+     ],
+     "giai_thich": "Từ cần điền: **reopening** (mở cửa lại).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Call us today for a free -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-60.mp3",
+      "loi": [
+       "Call us today for a free estimate."
+      ]
+     },
+     "dap_an": [
+      "estimate"
+     ],
+     "giai_thich": "Từ cần điền: **estimate** (báo giá ước tính).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-61",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Expect ------- of up to thirty minutes.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-61.mp3",
+      "loi": [
+       "Expect delays of up to thirty minutes."
+      ]
+     },
+     "dap_an": [
+      "delays"
+     ],
+     "giai_thich": "Từ cần điền: **delays** (sự chậm trễ).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
+    },
+    {
+     "id": "c9-62",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The company's ------- rose eight percent this morning.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c9-62.mp3",
+      "loi": [
+       "The company's shares rose eight percent this morning."
+      ]
+     },
+     "dap_an": [
+      "shares"
+     ],
+     "giai_thich": "Từ cần điền: **shares** (cổ phiếu).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, quảng cáo và tin tức, nghe chép chính tả"
     }
    ]
   },
@@ -4853,6 +8993,448 @@
      "giai_thich": "“Later in the show, Laura will answer questions sent in by our listeners”.",
      "kho": false,
      "nguon": "TOEIC Listening Part 4, podcast (liên quan Từ vựng Bài 2 Tuyển dụng)"
+    },
+    {
+     "id": "c10-19",
+     "hoi": "Who most likely are the listeners?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-07.mp3",
+      "loi": [
+       "W: Welcome to the Hillside Public Library. Before you start using our computers, here are a few quick instructions. To log in, enter the number on the back of your library card. Each session lasts one hour, but you can extend it if no one is waiting. Printing costs ten cents per page, and you can pay at the front desk. Please save your files to a USB drive or e-mail them to yourself, because everything is deleted when you log out."
+      ]
+     },
+     "dap_an": [
+      "Library users",
+      "Library staff",
+      "Computer technicians",
+      "Bookstore customers"
+     ],
+     "giai_thich": "Lời hướng dẫn dùng máy tính cho người đến thư viện: đăng nhập bằng thẻ thư viện, in tài liệu, lưu tệp.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c10-20",
+     "hoi": "How can listeners log in to the computers?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-07.mp3",
+      "loi": [
+       "W: Welcome to the Hillside Public Library. Before you start using our computers, here are a few quick instructions. To log in, enter the number on the back of your library card. Each session lasts one hour, but you can extend it if no one is waiting. Printing costs ten cents per page, and you can pay at the front desk. Please save your files to a USB drive or e-mail them to yourself, because everything is deleted when you log out."
+      ]
+     },
+     "dap_an": [
+      "By entering a card number",
+      "By asking a librarian",
+      "By using a password from an e-mail",
+      "By paying a fee"
+     ],
+     "giai_thich": "“To log in, enter the number on the back of your library card”: nhập số ở mặt sau thẻ thư viện.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c10-21",
+     "hoi": "Why should listeners save their files?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-07.mp3",
+      "loi": [
+       "W: Welcome to the Hillside Public Library. Before you start using our computers, here are a few quick instructions. To log in, enter the number on the back of your library card. Each session lasts one hour, but you can extend it if no one is waiting. Printing costs ten cents per page, and you can pay at the front desk. Please save your files to a USB drive or e-mail them to yourself, because everything is deleted when you log out."
+      ]
+     },
+     "dap_an": [
+      "Files are removed after each session.",
+      "The printers are not working.",
+      "The computers are very old.",
+      "Sessions last only ten minutes."
+     ],
+     "giai_thich": "“Everything is deleted when you log out”: mọi tệp bị xóa khi đăng xuất, diễn đạt lại là bị xóa sau mỗi phiên. Mỗi phiên dài một tiếng chứ không phải 10 phút.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c10-22",
+     "hoi": "What is the purpose of the event?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-08.mp3",
+      "loi": [
+       "M: Thank you all for coming this afternoon to celebrate Margaret Hill's retirement. Margaret joined our company thirty-two years ago as a sales assistant, and she has been our head of sales for the last ten years. Under her leadership, our sales team grew from six people to more than forty. Many of you were trained by Margaret yourselves. Margaret, we've prepared a small gift for you, and there's cake in the break room for everyone after the speeches."
+      ]
+     },
+     "dap_an": [
+      "To celebrate a retirement",
+      "To welcome new employees",
+      "To announce a promotion",
+      "To present a sales award"
+     ],
+     "giai_thich": "“Celebrate Margaret Hill's retirement”: buổi chia tay nghỉ hưu.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, bài phát biểu (liên quan Từ vựng Bài 3 Nhân sự và đào tạo)"
+    },
+    {
+     "id": "c10-23",
+     "hoi": "What does the speaker say about the sales team?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-08.mp3",
+      "loi": [
+       "M: Thank you all for coming this afternoon to celebrate Margaret Hill's retirement. Margaret joined our company thirty-two years ago as a sales assistant, and she has been our head of sales for the last ten years. Under her leadership, our sales team grew from six people to more than forty. Many of you were trained by Margaret yourselves. Margaret, we've prepared a small gift for you, and there's cake in the break room for everyone after the speeches."
+      ]
+     },
+     "dap_an": [
+      "It became much larger.",
+      "It moved to a new office.",
+      "It won an award.",
+      "It will be reorganized."
+     ],
+     "giai_thich": "Đội bán hàng “grew from six people to more than forty”, diễn đạt lại là lớn hơn nhiều.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, bài phát biểu (liên quan Từ vựng Bài 3 Nhân sự và đào tạo)"
+    },
+    {
+     "id": "c10-24",
+     "hoi": "Why does the speaker say, “Many of you were trained by Margaret yourselves”?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-08.mp3",
+      "loi": [
+       "M: Thank you all for coming this afternoon to celebrate Margaret Hill's retirement. Margaret joined our company thirty-two years ago as a sales assistant, and she has been our head of sales for the last ten years. Under her leadership, our sales team grew from six people to more than forty. Many of you were trained by Margaret yourselves. Margaret, we've prepared a small gift for you, and there's cake in the break room for everyone after the speeches."
+      ]
+     },
+     "dap_an": [
+      "To emphasize her influence on the staff",
+      "To announce a new training program",
+      "To ask employees to give speeches",
+      "To explain why the team is small"
+     ],
+     "giai_thich": "Sau khi kể Margaret xây dựng đội từ 6 lên hơn 40 người, nhắc nhiều người ở đây do bà đào tạo là để nhấn mạnh ảnh hưởng lớn của bà với nhân viên.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, bài phát biểu (liên quan Từ vựng Bài 3 Nhân sự và đào tạo)"
+    },
+    {
+     "id": "c10-25",
+     "hoi": "What project are the listeners working on?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-09.mp3",
+      "loi": [
+       "W: Thanks for joining this update on the new customer database project. The design work was completed on time, which is great news. However, the testing team found more problems than we expected, so testing will need one more week. Because of that, the phase that was supposed to start on May 1st will now start on May 8th. The launch date will not change. Now, Carlos, I'd like you to send everyone the updated schedule by tomorrow."
+      ]
+     },
+     "dap_an": [
+      "A customer database",
+      "A new office building",
+      "A marketing campaign",
+      "A training manual"
+     ],
+     "giai_thich": "Cuộc họp cập nhật “the new customer database project”: dự án cơ sở dữ liệu khách hàng.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, cuộc họp có bảng (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c10-26",
+     "hoi": "Look at the graphic. Which phase has been rescheduled?",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-nghe/c10-tien-do-du-an.svg",
+      "chu_thich": "Tiến độ dự án (bảng in trong đề)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-09.mp3",
+      "loi": [
+       "W: Thanks for joining this update on the new customer database project. The design work was completed on time, which is great news. However, the testing team found more problems than we expected, so testing will need one more week. Because of that, the phase that was supposed to start on May 1st will now start on May 8th. The launch date will not change. Now, Carlos, I'd like you to send everyone the updated schedule by tomorrow."
+      ]
+     },
+     "dap_an": [
+      "Staff Training",
+      "Design",
+      "Testing",
+      "Launch"
+     ],
+     "giai_thich": "Giai đoạn định bắt đầu ngày 1 tháng 5 bị dời sang ngày 8. Trên bảng, giai đoạn bắt đầu May 1 là Staff Training. Testing chỉ kéo dài thêm, còn Launch giữ nguyên ngày.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, cuộc họp có bảng (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c10-27",
+     "hoi": "What is Carlos asked to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-09.mp3",
+      "loi": [
+       "W: Thanks for joining this update on the new customer database project. The design work was completed on time, which is great news. However, the testing team found more problems than we expected, so testing will need one more week. Because of that, the phase that was supposed to start on May 1st will now start on May 8th. The launch date will not change. Now, Carlos, I'd like you to send everyone the updated schedule by tomorrow."
+      ]
+     },
+     "dap_an": [
+      "Send an updated schedule",
+      "Lead the testing team",
+      "Contact some customers",
+      "Book a training room"
+     ],
+     "giai_thich": "“Carlos, I'd like you to send everyone the updated schedule by tomorrow”.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, cuộc họp có bảng (liên quan Từ vựng Bài 12 Công nghệ và máy văn phòng)"
+    },
+    {
+     "id": "c10-28",
+     "hoi": "What is the topic of the workshop?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-10.mp3",
+      "loi": [
+       "M: Good morning, and welcome to today's workshop on writing effective business e-mails. I'm Paul Bennett, and I've been teaching communication skills for over ten years. This morning, we'll look at common mistakes people make in e-mails, such as unclear subject lines and messages that are too long. After the break, you'll work in pairs to rewrite some real examples. Please make sure you've picked up a handout from the table by the door. It contains all of the examples we'll be using today."
+      ]
+     },
+     "dap_an": [
+      "Writing business e-mails",
+      "Giving presentations",
+      "Managing time",
+      "Using new software"
+     ],
+     "giai_thich": "“Today's workshop on writing effective business e-mails”: viết email công việc.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, giới thiệu hội thảo (liên quan Từ vựng Bài 4 Họp và thuyết trình)"
+    },
+    {
+     "id": "c10-29",
+     "hoi": "What will listeners do after the break?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-10.mp3",
+      "loi": [
+       "M: Good morning, and welcome to today's workshop on writing effective business e-mails. I'm Paul Bennett, and I've been teaching communication skills for over ten years. This morning, we'll look at common mistakes people make in e-mails, such as unclear subject lines and messages that are too long. After the break, you'll work in pairs to rewrite some real examples. Please make sure you've picked up a handout from the table by the door. It contains all of the examples we'll be using today."
+      ]
+     },
+     "dap_an": [
+      "Work with a partner",
+      "Watch a video",
+      "Take a test",
+      "Listen to a guest speaker"
+     ],
+     "giai_thich": "“After the break, you'll work in pairs”: làm theo cặp, diễn đạt lại là làm với một bạn cùng nhóm.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, giới thiệu hội thảo (liên quan Từ vựng Bài 4 Họp và thuyết trình)"
+    },
+    {
+     "id": "c10-30",
+     "hoi": "What does the speaker ask listeners to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-doan-10.mp3",
+      "loi": [
+       "M: Good morning, and welcome to today's workshop on writing effective business e-mails. I'm Paul Bennett, and I've been teaching communication skills for over ten years. This morning, we'll look at common mistakes people make in e-mails, such as unclear subject lines and messages that are too long. After the break, you'll work in pairs to rewrite some real examples. Please make sure you've picked up a handout from the table by the door. It contains all of the examples we'll be using today."
+      ]
+     },
+     "dap_an": [
+      "Pick up a handout",
+      "Turn off their phones",
+      "Sign an attendance sheet",
+      "Introduce themselves"
+     ],
+     "giai_thich": "“Please make sure you've picked up a handout from the table by the door”: lấy tài liệu phát tay.",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, giới thiệu hội thảo (liên quan Từ vựng Bài 4 Họp và thuyết trình)"
+    },
+    {
+     "id": "c10-51",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Our tour will ------- about an hour.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-51.mp3",
+      "loi": [
+       "Our tour will last about an hour."
+      ]
+     },
+     "dap_an": [
+      "last"
+     ],
+     "giai_thich": "Từ cần điền: **last** (kéo dài).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-52",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Photography isn't allowed inside the ------- area.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-52.mp3",
+      "loi": [
+       "Photography isn't allowed inside the production area."
+      ]
+     },
+     "dap_an": [
+      "production"
+     ],
+     "giai_thich": "Từ cần điền: **production** (sản xuất).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-53",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Sales in our weakest region ------- again.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-53.mp3",
+      "loi": [
+       "Sales in our weakest region dropped again."
+      ]
+     },
+     "dap_an": [
+      "dropped"
+     ],
+     "giai_thich": "Từ cần điền: **dropped** (giảm).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-54",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The new product ------- will be released on the fifteenth.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-54.mp3",
+      "loi": [
+       "The new product catalog will be released on the fifteenth."
+      ]
+     },
+     "dap_an": [
+      "catalog",
+      "catalogue"
+     ],
+     "giai_thich": "Từ cần điền: **catalog** (danh mục sản phẩm).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-55",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: He is the author of a ------- book.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-55.mp3",
+      "loi": [
+       "He is the author of a best-selling book."
+      ]
+     },
+     "dap_an": [
+      "best-selling",
+      "bestselling",
+      "best selling"
+     ],
+     "giai_thich": "Từ cần điền: **best-selling** (bán chạy). Best-selling = bán chạy nhất; the author of = tác giả của.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-56",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Payments will be made within five -------.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-56.mp3",
+      "loi": [
+       "Payments will be made within five business days."
+      ]
+     },
+     "dap_an": [
+      "business days"
+     ],
+     "giai_thich": "Từ cần điền: **business days** (ngày làm việc). Business days = ngày làm việc, không tính cuối tuần và ngày lễ.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-57",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The ------- will pack the furniture and computers.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-57.mp3",
+      "loi": [
+       "The movers will pack the furniture and computers."
+      ]
+     },
+     "dap_an": [
+      "movers"
+     ],
+     "giai_thich": "Từ cần điền: **movers** (nhân viên chuyển đồ).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-58",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: The building has an ------- garage.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-58.mp3",
+      "loi": [
+       "The building has an underground garage."
+      ]
+     },
+     "dap_an": [
+      "underground"
+     ],
+     "giai_thich": "Từ cần điền: **underground** (dưới mặt đất, ngầm).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-59",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: My guest has worked in ------- for over twenty years.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-59.mp3",
+      "loi": [
+       "My guest has worked in human resources for over twenty years."
+      ]
+     },
+     "dap_an": [
+      "human resources"
+     ],
+     "giai_thich": "Từ cần điền: **human resources** (nhân sự). Human resources (HR) = phòng hoặc ngành nhân sự.",
+     "kho": true,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-60",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Printing costs ------- per page.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-60.mp3",
+      "loi": [
+       "Printing costs ten cents per page."
+      ]
+     },
+     "dap_an": [
+      "ten cents",
+      "10 cents"
+     ],
+     "giai_thich": "Từ cần điền: **ten cents** (mười xu).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-61",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: Margaret joined our company ------- years ago.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-61.mp3",
+      "loi": [
+       "Margaret joined our company thirty-two years ago."
+      ]
+     },
+     "dap_an": [
+      "thirty-two",
+      "32",
+      "thirty two"
+     ],
+     "giai_thich": "Từ cần điền: **thirty-two** (ba mươi hai).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
+    },
+    {
+     "id": "c10-62",
+     "loai": "dien",
+     "hoi": "Nghe và điền từ còn thiếu: You'll work in ------- to rewrite some real examples.",
+     "nghe": {
+      "file": "am-thanh/toeic-nghe/c10-62.mp3",
+      "loi": [
+       "You'll work in pairs to rewrite some real examples."
+      ]
+     },
+     "dap_an": [
+      "pairs"
+     ],
+     "giai_thich": "Từ cần điền: **pairs** (theo cặp).",
+     "kho": false,
+     "nguon": "TOEIC Listening Part 4, hướng dẫn và giới thiệu, nghe chép chính tả"
     }
    ]
   }

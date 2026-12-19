@@ -133,6 +133,23 @@
       return "<p>" + (m ? "<b>" + esc(m[1]) + ":</b> " + bold(m[2]) : bold(l)) + "</p>";
     }).join("") + "</details>";
   }
+  /* Câu điền chữ ("loai":"dien"): dap_an = các đáp án được chấp nhận, dap_an[0] là đáp án chuẩn.
+     order luôn [0, 1] để chấm như câu trắc nghiệm: pick 0 = đúng, 1 = sai; chữ đã gõ nằm ở it.text. */
+  function isFill(q) { return q.loai === "dien"; }
+  function normFill(a) { return String(a).replace(/\u2019/g, "'").toLowerCase().replace(/\s+/g, " ").replace(/^[ .,!?;:"']+|[ .,!?;:"']+$/g, ""); }
+  function fillPick(q, t) { var n = normFill(t); return n && q.dap_an.some(function (a) { return normFill(a) === n; }) ? 0 : 1; }
+  function fillAlt(q) { return q.dap_an.length > 1 ? '<span class="small muted fill-alt">Cũng đúng: ' + q.dap_an.slice(1).map(esc).join(", ") + "</span>" : ""; }
+  /* Đoạn văn TOEIC Reading ("doan": {tieu_de, dong[]} hoặc mảng đoạn): hiện trước câu hỏi; fold = thu gọn (kết quả, Sổ ôn tập). */
+  function doanHTML(q, fold) {
+    if (!q.doan) return "";
+    var body = '<div class="doan" lang="en">' + [].concat(q.doan).map(function (p) {
+      return '<div class="doan-part">' + (p.tieu_de ? '<div class="doan-tag">' + esc(p.tieu_de) + "</div>" : "")
+        + (p.dong || []).map(function (l) { return l ? "<p>" + bold(l) + "</p>" : '<p class="gap"></p>'; }).join("") + "</div>";
+    }).join("") + "</div>";
+    return fold ? '<details class="doan-fold"><summary>Đoạn văn</summary>' + body + "</details>" : body;
+  }
+  /* Đoạn văn, rồi hình (bảng, quảng cáo) của câu Reading đi ngay dưới đoạn văn; câu khác hình đi sau câu hỏi như cũ. */
+  function qbody(q, fold, textHTML) { return doanHTML(q, fold) + (q.doan ? qfig(q) : "") + textHTML + qaudio(q) + (q.doan ? "" : qfig(q)); }
   document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("[data-rate]"); if (!b) return;
     var r = +b.getAttribute("data-rate"); store("toc-do-nghe", r);
@@ -189,7 +206,11 @@
   }
   function getSubject(m) {
     if (subjects[m.ma_mon]) return Promise.resolve(subjects[m.ma_mon]);
-    return fetchJSON(m.file_cau_hoi).then(function (d) { subjects[m.ma_mon] = d; return d; });
+    return fetchJSON(m.file_cau_hoi).then(function (d) {
+      /* TOEIC không có công thức: mọi dấu $ là tiền ($500), đổi thành \$ để rich() không mở công thức. */
+      if (khuOf(m) === "toeic") d = JSON.parse(JSON.stringify(d).replace(/(?:\\\\)?\$/g, function () { return "\\\\$"; }));
+      subjects[m.ma_mon] = d; return d;
+    });
   }
   function findSubject(ma) { return (registry.mon || []).filter(function (m) { return m.ma_mon === ma; })[0]; }
   function findChapter(d, id) { return d ? d.chuong.filter(function (c) { return c.id === id; })[0] : null; }
@@ -344,7 +365,7 @@
             nC++; nQ += c.cau.length;
             c.cau.forEach(function (q) {
               if (q.kho) nHard++;
-              if (!q.hinh && !q.nghe && q.hoi.length < 120 && !/[$\n]/.test(q.hoi + q.dap_an.join("")) && q.dap_an.every(function (a) { return a.length <= 70; }))
+              if (!q.hinh && !q.nghe && !q.loai && !q.doan && q.hoi.length < 120 && !/[$\n]/.test(q.hoi + q.dap_an.join("")) && q.dap_an.every(function (a) { return a.length <= 70; }))
                 pool.push({ q: q, m: withQ[i], d: d, ch: c });
             });
           });
@@ -583,12 +604,12 @@
   function save() {
     var s = quiz.s; if (!s || s.finished) return;
     var o = { ids: s.items.map(function (it) { return it.q.id; }), orders: s.items.map(function (it) { return it.order; }),
-      picks: s.items.map(function (it) { return it.pick; }), cur: s.cur, retry: s.retry, streak: s.streak, ms: s.ms || 0 };
+      picks: s.items.map(function (it) { return it.pick; }), texts: s.items.map(function (it) { return it.text || null; }), cur: s.cur, retry: s.retry, streak: s.streak, ms: s.ms || 0 };
     if (s.kind === "thi") { o.kind = "thi"; o.mode = s.mode; o.title = s.title; o.exam = s.exam; }
     store(s.key, o);
   }
   /* Thứ tự đáp án đã lưu còn hợp với câu hiện tại không (câu bị sửa số đáp án hoặc thu_tu thì bỏ câu đó khỏi bài dở). */
-  function orderOk(q, o) { return !!o && o.length === q.dap_an.length && (!q.thu_tu || o.join() === q.thu_tu.join()); }
+  function orderOk(q, o) { return !!o && o.length === (isFill(q) ? 2 : q.dap_an.length) && (!q.thu_tu || o.join() === q.thu_tu.join()); }
   function validProgress(d, ch) {
     var p = load(progKey(d, ch));
     if (!p || !Array.isArray(p.ids) || !p.ids.length) return null;
@@ -599,6 +620,7 @@
       p.ids = keep.map(function (i) { return p.ids[i]; });
       p.orders = keep.map(function (i) { return p.orders[i]; });
       p.picks = keep.map(function (i) { return p.picks[i]; });
+      if (p.texts) p.texts = keep.map(function (i) { return p.texts[i]; });
       p.cur = Math.min(p.cur, p.ids.length - 1);
     }
     if (p.picks.every(function (x) { return x !== null; })) return null;
@@ -615,6 +637,7 @@
     var byId = questionIndex(d), keep = p.ids.map(function (id, i) { return byId[id] && orderOk(byId[id].q, p.orders[i]) ? i : -1; }).filter(function (i) { return i >= 0; });
     if (!keep.length) return null;
     p.ids = keep.map(function (i) { return p.ids[i]; }); p.orders = keep.map(function (i) { return p.orders[i]; }); p.picks = keep.map(function (i) { return p.picks[i]; });
+    if (p.texts) p.texts = keep.map(function (i) { return p.texts[i]; });
     p.cur = Math.min(p.cur, p.ids.length - 1);
     if (p.mode !== "that" && p.picks.every(function (x) { return x !== null; })) return null;
     return p;
@@ -623,7 +646,7 @@
     var byId = questionIndex(d);
     return { d: d, kind: kind, ch: ch, title: kind === "thi" ? p.title : ch.ten + (p.retry ? " (làm lại câu sai)" : ""), mode: p.mode || "luyen", retry: !!p.retry,
       cur: p.cur, streak: p.streak || 0, ms: p.ms || 0, exam: p.exam, key: kind === "thi" ? examKey(d) : progKey(d, ch),
-      items: p.ids.map(function (id, i) { return { q: byId[id].q, chId: byId[id].chId, order: p.orders[i], pick: p.picks[i] }; }) };
+      items: p.ids.map(function (id, i) { return { q: byId[id].q, chId: byId[id].chId, order: p.orders[i], pick: p.picks[i], text: p.texts ? p.texts[i] : null }; }) };
   }
 
   function resumeView(d, ch, p) {
@@ -646,7 +669,7 @@
 
   function openChapter(d, ch) { var prog = validProgress(d, ch); if (prog) resumeView(d, ch, prog); else start(d, ch); }
   /* Thứ tự đáp án hiện ra: "thu_tu" cố định (TOEIC Part 1-2, lựa chọn được đọc trong audio) hoặc đảo ngẫu nhiên. */
-  function orderOf(q) { return q.thu_tu ? q.thu_tu.slice() : shuffle(q.dap_an.map(function (a, i) { return i; })); }
+  function orderOf(q) { return isFill(q) ? [0, 1] : q.thu_tu ? q.thu_tu.slice() : shuffle(q.dap_an.map(function (a, i) { return i; })); }
   /* Trang lý thuyết của một bài (TOEIC): trường "ly_thuyet" {y_chinh, muc[{tieu_de, dong}], vi_du[{en, vi}], meo_toeic}
      và "tu_vung" [{tu, loai, ipa, nghia, vi_du, vi_du_nghia}]. Có chế độ che nghĩa để tự kiểm tra. */
   function lessonView(d, ch) {
@@ -897,7 +920,7 @@
   }
   function explainHTML(it) {
     var q = it.q, ok = it.order[it.pick] === 0;
-    return '<div class="explain ' + (ok ? "yes" : "no") + '" role="status"><span class="verdict">' + (ok ? "Chính xác!" : "Chưa đúng. Đáp án đúng là " + KEYS[it.order.indexOf(0)] + ".") + "</span>"
+    return '<div class="explain ' + (ok ? "yes" : "no") + '" role="status"><span class="verdict">' + (ok ? "Chính xác!" : isFill(q) ? "Chưa đúng. Đáp án: " + esc(q.dap_an[0]) : "Chưa đúng. Đáp án đúng là " + KEYS[it.order.indexOf(0)] + ".") + "</span>" + (isFill(q) ? fillAlt(q) : "")
       + "<span>" + bold(q.giai_thich) + "</span>" + loiHTML(q, !sameAudioLeft(it)) + (q.nguon ? '<span class="source">Nguồn: ' + esc(q.nguon) + "</span>" : "") + "</div>";
   }
   /* Part 3-4: một audio cho nhiều câu, lời thoại mở sẵn sẽ lộ đáp án các câu cùng đoạn chưa làm. */
@@ -928,9 +951,11 @@
     h += '</div></div><article class="panel qcard' + (dir > 0 ? " from-next" : dir < 0 ? " from-prev" : "") + '" id="qcard">'
       + '<div class="qtags"><span class="qnum">Câu <b>' + (s.cur + 1) + "</b></span>" + (q.kho ? '<span class="tag">Khó</span>' : "") + chapTag(s, it)
       + heartBtn(s.d.ma_mon, q.id) + "</div>"
-      + '<div class="qtext">' + qrich(q.hoi) + "</div>" + qaudio(q) + qfig(q) + '<div class="opts">';
-    var hide = q.an_lua_chon && !locked;
-    it.order.forEach(function (dIdx, pos) {
+      + qbody(q, false, '<div class="qtext">' + qrich(q.hoi) + "</div>") + '<div class="opts">';
+    var hide = q.an_lua_chon && !locked, fill = isFill(q);
+    if (fill) h += '<div class="fill' + (locked ? (it.pick === 0 ? " right" : " wrong") : "") + '"><input id="dien" type="text" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Đáp án điền" placeholder="Gõ đáp án"'
+      + ' value="' + esc(it.text || "") + '"' + (locked ? " disabled" : "") + ">" + (ex || locked ? "" : '<button class="btn primary" id="dien-ok">Kiểm tra</button>') + "</div>";
+    if (!fill) it.order.forEach(function (dIdx, pos) {
       var c = "opt";
       if (locked) c += dIdx === 0 ? " right" : (pos === it.pick ? " wrong" : " dim");
       else if (ex && pos === it.pick) c += " chosen";
@@ -941,7 +966,8 @@
     h += "</div>" + (locked ? explainHTML(it) : "") + "</article>"
       + '<div class="nav"><button class="btn" id="truoc"' + (s.cur === 0 ? " disabled" : "") + ">Câu trước</button>"
       + (s.cur === total - 1 ? lastBtn : '<button class="btn primary" id="sau">Câu sau</button>') + "</div>"
-      + '<p class="hint">' + (ex ? "Thi thật: bấm đáp án khác để đổi. Đúng sai và điểm hiện sau khi nộp bài. " : "") + "Phím tắt: " + KEYS.slice(0, it.order.length).join(", ") + " (hoặc 1-" + it.order.length + ") để chọn; mũi tên trái, phải để chuyển câu.</p>";
+      + '<p class="hint">' + (ex ? "Thi thật: bấm đáp án khác để đổi. Đúng sai và điểm hiện sau khi nộp bài. " : "") + (fill ? (ex ? "Chữ bạn gõ được lưu ngay. " : "Gõ xong nhấn Enter. ") + "Không phân biệt chữ hoa, chữ thường.</p>"
+        : "Phím tắt: " + KEYS.slice(0, it.order.length).join(", ") + " (hoặc 1-" + it.order.length + ") để chọn; mũi tên trái, phải để chuyển câu.</p>");
     render(h, "quiz");
     // Khi xem lại câu đã làm thì không chạy lại hiệu ứng đúng/sai
     if (locked) main.querySelectorAll(".opt").forEach(function (o) { o.style.animation = "none"; o.querySelectorAll("path").forEach(function (p) { p.style.animation = "none"; p.style.strokeDashoffset = "0"; }); });
@@ -953,6 +979,13 @@
     b = document.getElementById("xem-kq"); if (b) b.onclick = results;
     b = document.getElementById("nop-cuoi"); if (b) b.onclick = confirmSubmit;
     main.querySelectorAll(".opt").forEach(function (o) { o.addEventListener("click", function () { choose(+o.getAttribute("data-p")); }); });
+    var inp = document.getElementById("dien");
+    if (inp && !locked) {
+      if (ex) inp.addEventListener("input", submitFill);
+      else inp.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); submitFill(); } });
+      b = document.getElementById("dien-ok"); if (b) b.onclick = submitFill;
+      if (window.matchMedia && matchMedia("(pointer: fine)").matches) inp.focus({ preventScroll: true });
+    }
     main.querySelectorAll(".hop").forEach(function (o) {
       o.addEventListener("click", function () { var i = +o.getAttribute("data-i"); if (i === s.cur) return; var d = i > s.cur ? 1 : -1; s.cur = i; save(); renderQuiz(d); });
     });
@@ -970,7 +1003,7 @@
   /* Chọn đáp án: cập nhật ngay trên trang (không vẽ lại) để hiệu ứng chạy mượt. */
   function choose(pos) {
     var s = quiz.s, it = s.items[s.cur];
-    if (!main.querySelector(".qcard") || pos >= it.order.length) return;
+    if (!main.querySelector(".qcard") || pos >= it.order.length || isFill(it.q)) return;
     if (isExam(s)) {
       /* Thi thật: chỉ ghi lựa chọn, đổi được, chưa cho biết đúng sai */
       it.pick = pos; save();
@@ -1005,6 +1038,24 @@
     setTimeout(function () {
       if (ex && ex.getBoundingClientRect().bottom > window.innerHeight) ex.scrollIntoView({ block: "nearest", behavior: REDUCED ? "auto" : "smooth" });
     }, 120);
+  }
+  function submitFill() {
+    var s = quiz.s, it = s.items[s.cur], inp = document.getElementById("dien"), t = inp ? inp.value.trim() : "";
+    if (!inp || !isFill(it.q)) return;
+    if (isExam(s)) {
+      /* Thi thật: lưu chữ đang gõ, chưa cho biết đúng sai */
+      it.text = t || null; it.pick = t ? fillPick(it.q, t) : null; save();
+      var hp = main.querySelector('.hop[data-i="' + s.cur + '"]'); if (hp) hp.className = hopClass(it, s.cur);
+      document.getElementById("counter").textContent = counterText();
+      return;
+    }
+    if (it.pick !== null || !t) { inp.focus(); return; }
+    it.text = t; it.pick = fillPick(it.q, t);
+    var ok = it.pick === 0;
+    s.streak = ok ? (s.streak || 0) + 1 : 0;
+    recordAnswer(s.d.ma_mon, it.q.id, ok);
+    save(); renderQuiz(0);
+    var ex = main.querySelector(".explain"); if (ex && ex.getBoundingClientRect().bottom > window.innerHeight) ex.scrollIntoView({ block: "nearest" });
   }
   function go(d) {
     var s = quiz.s, n = s.cur + d;
@@ -1091,9 +1142,9 @@
       h += '<section class="stack"><h2>Cần xem lại</h2><div class="review">';
       review.forEach(function (it) {
         var q = it.q, sk = it.pick === null;
-        h += '<div class="panel review-item' + (sk && !ex ? " skip" : "") + '"><div class="review-top"><div class="review-q">' + qrich(q.hoi) + "</div>" + heartBtn(s.d.ma_mon, q.id) + "</div>" + qaudio(q) + qfig(q)
-          + (sk ? '<div class="small ' + (ex ? "ans-bad" : "muted") + '">' + (ex ? "Bỏ trống (tính là sai)" : "Chưa làm") + "</div>" : '<div class="small ans-bad">Bạn chọn: ' + fixedKey(q, it.order[it.pick]) + rich(q.dap_an[it.order[it.pick]]) + "</div>")
-          + '<div class="small ans-ok">Đáp án đúng: ' + fixedKey(q, 0) + rich(q.dap_an[0]) + '</div><div class="small">' + bold(q.giai_thich) + "</div>" + loiHTML(q) + "</div>";
+        h += '<div class="panel review-item' + (sk && !ex ? " skip" : "") + '"><div class="review-top"><div class="review-q">' + qrich(q.hoi) + "</div>" + heartBtn(s.d.ma_mon, q.id) + "</div>" + qbody(q, true, "")
+          + (sk ? '<div class="small ' + (ex ? "ans-bad" : "muted") + '">' + (ex ? "Bỏ trống (tính là sai)" : "Chưa làm") + "</div>" : '<div class="small ans-bad">' + (isFill(q) ? "Bạn viết: " + esc(it.text || "") : "Bạn chọn: " + fixedKey(q, it.order[it.pick]) + rich(q.dap_an[it.order[it.pick]])) + "</div>")
+          + '<div class="small ans-ok">Đáp án đúng: ' + fixedKey(q, 0) + rich(q.dap_an[0]) + "</div>" + (isFill(q) ? fillAlt(q) : "") + '<div class="small">' + bold(q.giai_thich) + "</div>" + loiHTML(q) + "</div>";
       });
       h += "</div></section>";
     }
@@ -1216,7 +1267,7 @@
             + '<span class="nb-actions">' + heartBtn(g.m.ma_mon, q.id)
             + (!isLuu ? '<button class="icon-btn" data-bo-sai="' + key + '" title="Bỏ khỏi danh sách hay sai" aria-label="Bỏ khỏi danh sách hay sai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>' : "")
             + "</span></div>"
-            + '<div class="nb-q">' + qrich(q.hoi) + "</div>" + qaudio(q) + qfig(q)
+            + qbody(q, true, '<div class="nb-q">' + qrich(q.hoi) + "</div>")
             + '<div class="nb-ans"><span class="nb-lbl">Đáp án</span><span class="nb-ans-txt">' + fixedKey(q, 0) + rich(q.dap_an[0]) + "</span></div>"
             + '<button class="link-btn nb-toggle" aria-expanded="false">Xem giải thích</button>'
             + '<div class="nb-gt" hidden><span>' + bold(q.giai_thich) + "</span>" + loiHTML(q) + (q.nguon ? '<span class="source">Nguồn: ' + esc(q.nguon) + "</span>" : "") + "</div></article>";

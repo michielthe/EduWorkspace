@@ -633,3 +633,20 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .vocab.che .vc-row{cursor:pointer}
 .vocab.che .vc-hide{filter:blur(6px);user-select:none;transition:filter .2s}
 .vocab.che .vc-row.mo .vc-hide{filter:none;user-select:auto}
+
+/* ---------- TOEIC đợt 2: câu điền chữ, đoạn văn Reading ---------- */
+.fill{display:flex;gap:10px;flex-wrap:wrap}
+.fill input{flex:1 1 220px;min-width:0;min-height:48px;padding:10px 14px;font:inherit;font-size:1.05rem;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:12px}
+.fill input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--accent-soft)}
+.fill.right input{border-color:var(--ok);background:var(--ok-soft);color:var(--ink)}
+.fill.wrong input{border-color:var(--bad);background:var(--bad-soft);color:var(--ink);text-decoration:line-through;text-decoration-color:var(--bad)}
+.fill input:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+.fill-alt{display:block}
+.doan{display:flex;flex-direction:column;gap:12px;margin:2px 0 14px;max-height:62vh;overflow:auto;overscroll-behavior:contain}
+.doan-part{padding:14px 16px;background:var(--sunk);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;font-size:.98rem;line-height:1.6}
+.doan-part p{margin:0;overflow-wrap:anywhere}
+.doan-part p.gap{height:.7em}
+.doan-tag{display:inline-block;margin-bottom:6px;padding:1px 8px;border-radius:6px;background:var(--teal-soft);color:var(--teal);font-size:.8rem;font-weight:600}
+.doan-fold{margin:6px 0;font-size:.92rem}
+.doan-fold summary{cursor:pointer;font-weight:600;color:var(--muted);width:max-content}
+.doan-fold .doan{margin:8px 0 4px;max-height:none}

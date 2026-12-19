@@ -1,5 +1,5 @@
 {
-  "phien_ban": 3,
+  "phien_ban": 4,
   "mon": [
     {
       "ma_mon": "mang-may-tinh",
@@ -601,6 +601,14 @@
       "khu": "toeic",
       "icon": "hinh/mon/toeic-nghe.svg",
       "file_cau_hoi": "du-lieu/toeic-nghe.json",
+      "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-doc",
+      "ten": "TOEIC - Đọc",
+      "khu": "toeic",
+      "icon": "hinh/mon/toeic-doc.svg",
+      "file_cau_hoi": "du-lieu/toeic-doc.json",
       "tai_lieu": []
     }
   ]

@@ -1,0 +1,2372 @@
+{
+ "mon": "TOEIC - Đọc",
+ "ma_mon": "toeic-doc",
+ "phien_ban": 1,
+ "chuong": [
+  {
+   "id": "c1",
+   "nhom": "Part 5 - Hoàn thành câu",
+   "ten": "Bài 1 - Đề luyện Part 5 số 1",
+   "ly_thuyet": {
+    "y_chinh": "Part 5 có 30 câu (101-130): mỗi câu một chỗ trống, chọn 1 trong 4 từ. Nên làm mỗi câu dưới 20 giây để dành thời gian cho Part 7.",
+    "muc": [
+     {
+      "tieu_de": "Bốn dạng câu hay gặp",
+      "dong": [
+       "**Từ loại**: 4 đáp án cùng gốc (decide, decision, decisive, decisively). Nhìn từ đứng trước và sau chỗ trống.",
+       "**Ngữ pháp**: thì, chủ động/bị động, hòa hợp chủ vị, đại từ (him/his/himself).",
+       "**Liên từ, giới từ**: although/despite, because/because of, during/while. Sau chỗ trống là mệnh đề hay cụm danh từ?",
+       "**Từ vựng**: 4 từ cùng loại, khác nghĩa. Đọc cả câu và tìm cụm từ cố định (meet a deadline, place an order)."
+      ]
+     },
+     {
+      "tieu_de": "Vị trí của từ loại",
+      "dong": [
+       "Mạo từ / tính từ sở hữu + ___ + giới từ: **danh từ** (the approval of).",
+       "be / become / seem + ___: **tính từ** (is responsible).",
+       "Trước danh từ: **tính từ** (a reliable supplier).",
+       "Trước động từ, sau trợ động từ, đầu câu + dấu phẩy, trước tính từ: **trạng từ** (has recently opened, highly qualified)."
+      ]
+     },
+     {
+      "tieu_de": "Câu điền chữ trên web",
+      "dong": [
+       "Câu có ô nhập thì gõ đúng dạng của từ trong ngoặc, ví dụ (approve) thành **approval**.",
+       "Không phân biệt chữ hoa, chữ thường. Viết đúng chính tả: đây là cách luyện nhớ đuôi từ tốt nhất."
+      ]
+     }
+    ],
+    "vi_du": [
+     {
+      "en": "The new policy will take effect **immediately**.",
+      "vi": "Chính sách mới có hiệu lực ngay lập tức. (trạng từ bổ nghĩa động từ)"
+     },
+     {
+      "en": "**Despite** the heavy rain, the event was a success.",
+      "vi": "Dù mưa lớn, sự kiện vẫn thành công. (sau là cụm danh từ)"
+     }
+    ],
+    "meo_toeic": [
+     "Nhìn 4 đáp án trước: cùng gốc thì là câu từ loại, chỉ cần đọc quanh chỗ trống.",
+     "Câu từ vựng không chắc thì đánh dấu và đi tiếp, đừng tốn quá 30 giây.",
+     "Đuôi danh từ: -tion, -ment, -ance/-ence, -ity, -ness, -er/-or (người), -ee (người được). Đuôi tính từ: -ive, -able, -ful, -ous, -al, -ic."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c1-01",
+     "hoi": "Ms. Patel has been ------- for organizing the annual sales conference since 2022.",
+     "dap_an": [
+      "responsible",
+      "responsibly",
+      "responsibility",
+      "responsibilities"
+     ],
+     "giai_thich": "Sau “has been” cần tính từ làm vị ngữ; cụm cố định là “be responsible for” (chịu trách nhiệm về).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-02",
+     "hoi": "Please submit your travel receipts to the accounting department ------- Friday.",
+     "dap_an": [
+      "by",
+      "until",
+      "within",
+      "since"
+     ],
+     "giai_thich": "“by + mốc thời gian” = trước hạn đó (hạn chót nộp). “until” chỉ việc kéo dài liên tục, “within” đi với khoảng thời gian, “since” dùng với thì hoàn thành.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-03",
+     "loai": "dien",
+     "hoi": "The company's ------- to expand into Asia was announced at the shareholders' meeting. (decide)",
+     "dap_an": [
+      "decision"
+     ],
+     "giai_thich": "Sau sở hữu cách “The company's” cần danh từ; danh từ của decide là **decision** (quyết định).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-04",
+     "hoi": "Mr. Kim asked his assistant to send the contract to ------- before noon.",
+     "dap_an": [
+      "him",
+      "he",
+      "his",
+      "himself"
+     ],
+     "giai_thich": "Sau giới từ “to” cần đại từ tân ngữ “him”. “himself” chỉ dùng khi chủ ngữ và tân ngữ cùng một người, ở đây người gửi là trợ lý.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-05",
+     "hoi": "The new software allows employees to track their working hours more -------.",
+     "dap_an": [
+      "accurately",
+      "accurate",
+      "accuracy",
+      "accuracies"
+     ],
+     "giai_thich": "Sau “more” đứng sau động từ track ... cần trạng từ bổ nghĩa cho động từ: “more accurately” (chính xác hơn).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-06",
+     "hoi": "All visitors must sign in at the front desk ------- entering the laboratory.",
+     "dap_an": [
+      "before",
+      "during",
+      "unless",
+      "despite"
+     ],
+     "giai_thich": "“before + V-ing” = trước khi vào phòng thí nghiệm. “during” cần danh từ, “unless” cần mệnh đề, “despite” mang nghĩa nhượng bộ không hợp.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-07",
+     "loai": "dien",
+     "hoi": "Our customer service team is ------- available by phone from 8 A.M. to 6 P.M. (general)",
+     "dap_an": [
+      "generally"
+     ],
+     "giai_thich": "Đứng giữa “is” và tính từ “available” cần trạng từ bổ nghĩa cho tính từ: **generally** (thường thì).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-08",
+     "hoi": "The marketing team ------- the results of the customer survey at next Tuesday's meeting.",
+     "dap_an": [
+      "will present",
+      "presented",
+      "has presented",
+      "was presenting"
+     ],
+     "giai_thich": "“next Tuesday” là mốc tương lai nên dùng “will present”; các đáp án còn lại là quá khứ hoặc hoàn thành.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-09",
+     "hoi": "------- the delivery truck broke down, the shipment arrived only one hour late.",
+     "dap_an": [
+      "Although",
+      "Despite",
+      "Because of",
+      "However"
+     ],
+     "giai_thich": "Sau chỗ trống là mệnh đề đủ chủ vị (the delivery truck broke down) và hai vế trái ngược nhau nên dùng liên từ “Although”. “Despite”, “Because of” cần cụm danh từ; “However” là trạng từ, không nối hai mệnh đề.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-10",
+     "hoi": "Applicants for the position should have at least three years of ------- in project management.",
+     "dap_an": [
+      "experience",
+      "experienced",
+      "experiencing",
+      "experiences"
+     ],
+     "giai_thich": "Sau “years of” cần danh từ; “experience” (kinh nghiệm) là danh từ không đếm được nên không thêm s.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-11",
+     "loai": "dien",
+     "hoi": "The hotel offers a ------- shuttle service to and from the airport. (compliment)",
+     "dap_an": [
+      "complimentary"
+     ],
+     "giai_thich": "Trước danh từ “shuttle service” cần tính từ: **complimentary** (miễn phí, tặng kèm). Đây là từ rất hay gặp trong TOEIC.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-12",
+     "hoi": "The board of directors ------- the proposal after a long discussion yesterday.",
+     "dap_an": [
+      "approved",
+      "approves",
+      "will approve",
+      "is approving"
+     ],
+     "giai_thich": "“yesterday” là quá khứ nên dùng quá khứ đơn “approved”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-13",
+     "hoi": "The museum's new exhibit has attracted ------- visitors than the organizers had expected.",
+     "dap_an": [
+      "more",
+      "most",
+      "many",
+      "much"
+     ],
+     "giai_thich": "Có “than” phía sau nên cần so sánh hơn: “more visitors”. “most” là so sánh nhất; “much” dùng với danh từ không đếm được.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-14",
+     "hoi": "Employees who wish to work from home must obtain ------- from their supervisors.",
+     "dap_an": [
+      "permission",
+      "permit",
+      "permissive",
+      "permitted"
+     ],
+     "giai_thich": "Sau động từ “obtain” cần danh từ làm tân ngữ: “permission” (sự cho phép, không đếm được). “permit” là giấy phép và là danh từ đếm được, cần mạo từ “a”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-15",
+     "loai": "dien",
+     "hoi": "The renovation of the lobby was completed ------- ahead of schedule. (surprise)",
+     "dap_an": [
+      "surprisingly"
+     ],
+     "giai_thich": "Bổ nghĩa cho cụm “ahead of schedule” (sớm hơn kế hoạch) cần trạng từ: **surprisingly** (bất ngờ là).",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-16",
+     "hoi": "The conference room on the third floor ------- every Monday morning for staff meetings.",
+     "dap_an": [
+      "is reserved",
+      "reserves",
+      "reserving",
+      "has reserving"
+     ],
+     "giai_thich": "Phòng họp không tự đặt mình nên dùng bị động; “every Monday” là thói quen nên dùng hiện tại đơn bị động “is reserved”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-17",
+     "hoi": "Mr. Lopez will be out of the office this week, so please contact ------- assistant with any questions.",
+     "dap_an": [
+      "his",
+      "him",
+      "he",
+      "himself"
+     ],
+     "giai_thich": "Trước danh từ “assistant” cần tính từ sở hữu “his” (trợ lý của ông ấy).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-18",
+     "hoi": "The restaurant is popular with tourists ------- its location near the central station.",
+     "dap_an": [
+      "because of",
+      "because",
+      "although",
+      "so that"
+     ],
+     "giai_thich": "Sau chỗ trống là cụm danh từ “its location” và nghĩa là nguyên nhân nên dùng “because of”. “because”, “although”, “so that” cần mệnh đề.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-19",
+     "loai": "dien",
+     "hoi": "Ms. Chen gave a very ------- presentation on the company's financial goals. (inform)",
+     "dap_an": [
+      "informative"
+     ],
+     "giai_thich": "Giữa “very” và danh từ “presentation” cần tính từ: **informative** (nhiều thông tin, bổ ích).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-20",
+     "hoi": "Neither the manager nor the employees ------- aware of the change in the delivery schedule.",
+     "dap_an": [
+      "were",
+      "was",
+      "is",
+      "has been"
+     ],
+     "giai_thich": "Với “neither ... nor ...”, động từ chia theo chủ ngữ gần nhất là “the employees” (số nhiều) nên dùng “were”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-21",
+     "hoi": "The library will be closed ------- the national holiday.",
+     "dap_an": [
+      "during",
+      "while",
+      "when",
+      "as soon as"
+     ],
+     "giai_thich": "Sau chỗ trống là cụm danh từ “the national holiday” nên dùng giới từ “during” (trong suốt). “while”, “when”, “as soon as” đi với mệnh đề.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-22",
+     "hoi": "Customers can ------- their orders online and pick them up at any of our stores.",
+     "dap_an": [
+      "place",
+      "make up",
+      "take",
+      "set"
+     ],
+     "giai_thich": "Cụm cố định “place an order” = đặt hàng. Các động từ khác không đi với order theo nghĩa này.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-23",
+     "loai": "dien",
+     "hoi": "The ------- of the new factory will create more than 200 jobs in the region. (construct)",
+     "dap_an": [
+      "construction"
+     ],
+     "giai_thich": "Sau mạo từ “The” và trước “of” cần danh từ: **construction** (việc xây dựng).",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-24",
+     "hoi": "Mr. Grant has worked at the firm for twenty years and knows the industry very -------.",
+     "dap_an": [
+      "well",
+      "good",
+      "best",
+      "better"
+     ],
+     "giai_thich": "Bổ nghĩa cho động từ “knows” cần trạng từ “well”; “good” là tính từ. Không có so sánh nên không dùng better, best.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-25",
+     "hoi": "The report must be revised ------- it can be sent to the client.",
+     "dap_an": [
+      "before",
+      "unless",
+      "despite",
+      "whether"
+     ],
+     "giai_thich": "Báo cáo phải sửa xong rồi mới gửi được: “before” (trước khi). “unless” (trừ khi) làm câu vô nghĩa; “despite” cần danh từ.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-26",
+     "hoi": "The seminar is designed for small business owners who want to improve their ------- skills.",
+     "dap_an": [
+      "marketing",
+      "market",
+      "marketed",
+      "marketer"
+     ],
+     "giai_thich": "“marketing skills” là danh từ ghép (kỹ năng tiếp thị). “marketer” là người làm tiếp thị, “marketed” là phân từ, đều không ghép với skills theo nghĩa này.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-27",
+     "loai": "dien",
+     "hoi": "Please read the safety instructions ------- before operating the machine. (care)",
+     "dap_an": [
+      "carefully"
+     ],
+     "giai_thich": "Sau tân ngữ “the safety instructions”, bổ nghĩa cho động từ “read” cần trạng từ **carefully** (cẩn thận).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-28",
+     "hoi": "The sales figures for the third quarter were ------- higher than last year's.",
+     "dap_an": [
+      "significantly",
+      "significant",
+      "significance",
+      "signify"
+     ],
+     "giai_thich": "Đứng trước tính từ so sánh “higher” cần trạng từ: “significantly higher” (cao hơn đáng kể).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-29",
+     "hoi": "Ms. Romero, ------- has managed the Toronto branch for five years, will be promoted to regional director.",
+     "dap_an": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+     ],
+     "giai_thich": "Đại từ quan hệ thay cho người (Ms. Romero) và làm chủ ngữ của “has managed” nên dùng “who”. “whom” làm tân ngữ, “whose” cần danh từ theo sau.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-30",
+     "hoi": "Our technicians will ------- the air-conditioning system on Saturday.",
+     "dap_an": [
+      "inspect",
+      "inspection",
+      "inspector",
+      "inspected"
+     ],
+     "giai_thich": "Sau “will” cần động từ nguyên mẫu “inspect” (kiểm tra).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-31",
+     "hoi": "Due to high demand, the concert tickets were sold out ------- two hours.",
+     "dap_an": [
+      "within",
+      "by",
+      "since",
+      "until"
+     ],
+     "giai_thich": "“within + khoảng thời gian” = trong vòng 2 giờ. “by” đi với mốc giờ, “since” với thì hoàn thành.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-32",
+     "loai": "dien",
+     "hoi": "Mr. Davis was ------- by the high quality of the samples the supplier sent. (impress)",
+     "dap_an": [
+      "impressed"
+     ],
+     "giai_thich": "Sau “was” và có “by” phía sau là bị động, hoặc tính từ chỉ cảm xúc của người: **impressed** (ấn tượng). “impressive” dùng cho vật gây ấn tượng.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-33",
+     "hoi": "The company offers a discount to customers who pay their bills -------.",
+     "dap_an": [
+      "promptly",
+      "prompt",
+      "prompted",
+      "promptness"
+     ],
+     "giai_thich": "Bổ nghĩa cho động từ “pay” cần trạng từ “promptly” (đúng hạn, ngay).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-34",
+     "hoi": "If the shipment ------- by Thursday, we will have to cancel the order.",
+     "dap_an": [
+      "does not arrive",
+      "will not arrive",
+      "did not arrive",
+      "has not been arrived"
+     ],
+     "giai_thich": "Câu điều kiện loại 1: vế if dùng hiện tại đơn “does not arrive”, vế chính dùng will. “arrive” là nội động từ nên không có bị động.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-35",
+     "hoi": "The new assistant is ------- efficient and will be a great addition to the team.",
+     "dap_an": [
+      "highly",
+      "high",
+      "height",
+      "higher"
+     ],
+     "giai_thich": "Đứng trước tính từ “efficient” cần trạng từ; “highly” nghĩa là rất (highly efficient, highly recommended).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-36",
+     "hoi": "Each department manager must submit a budget ------- for the coming year.",
+     "dap_an": [
+      "proposal",
+      "propose",
+      "proposed",
+      "proposing"
+     ],
+     "giai_thich": "Sau mạo từ “a” và “budget” cần danh từ ghép “budget proposal” (bản đề xuất ngân sách).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-37",
+     "loai": "dien",
+     "hoi": "The training session was so ------- that many employees asked for a second one. (success)",
+     "dap_an": [
+      "successful"
+     ],
+     "giai_thich": "Sau “so” và trước “that” trong cấu trúc so ... that cần tính từ: **successful** (thành công).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-38",
+     "hoi": "The project was delayed, and ------- the client asked for a revised schedule.",
+     "dap_an": [
+      "consequently",
+      "although",
+      "despite",
+      "because"
+     ],
+     "giai_thich": "Sau “and” cần trạng từ nối chỉ kết quả: “consequently” (vì thế). “although”, “because” là liên từ và không đứng sau and như vậy; “despite” cần danh từ.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-39",
+     "hoi": "Visitors are reminded to keep their belongings with them ------- times.",
+     "dap_an": [
+      "at all",
+      "in all",
+      "on all",
+      "for all"
+     ],
+     "giai_thich": "Cụm cố định “at all times” = lúc nào cũng phải.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-40",
+     "hoi": "The marketing director has asked for a ------- analysis of last month's advertising campaign.",
+     "dap_an": [
+      "detailed",
+      "detail",
+      "detailing",
+      "details"
+     ],
+     "giai_thich": "Trước danh từ “analysis” cần tính từ: “detailed” (chi tiết).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-41",
+     "loai": "dien",
+     "hoi": "Sales of electric cars have increased ------- over the past five years. (dramatic)",
+     "dap_an": [
+      "dramatically"
+     ],
+     "giai_thich": "Bổ nghĩa cho động từ “have increased” cần trạng từ **dramatically** (mạnh, đột biến). Tính từ đuôi -ic thêm -ally.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-42",
+     "hoi": "By the time the CEO arrived, the guests ------- the meeting room.",
+     "dap_an": [
+      "had already left",
+      "already leave",
+      "have already left",
+      "will already leave"
+     ],
+     "giai_thich": "“By the time + quá khứ” thì hành động xảy ra trước dùng quá khứ hoàn thành “had already left”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-43",
+     "hoi": "Please let us know ------- you will attend the dinner by replying to this e-mail.",
+     "dap_an": [
+      "whether",
+      "unless",
+      "despite",
+      "even"
+     ],
+     "giai_thich": "“let us know whether ...” = cho biết có ... hay không. “unless” (trừ khi) không hợp nghĩa.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-44",
+     "hoi": "The hotel's rooms are spacious, ------- the restaurant is small.",
+     "dap_an": [
+      "but",
+      "so",
+      "because",
+      "or"
+     ],
+     "giai_thich": "Hai vế trái ngược (phòng rộng / nhà hàng nhỏ) nên dùng “but”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    },
+    {
+     "id": "c1-45",
+     "loai": "dien",
+     "hoi": "Mr. Wong will retire next month after thirty years of ------- to the company. (dedicate)",
+     "dap_an": [
+      "dedication"
+     ],
+     "giai_thich": "Sau giới từ “of” cần danh từ: **dedication** (sự cống hiến). Cụm “dedication to” = cống hiến cho.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 1 Đề luyện Part 5 số 1, mục Từ loại, thì, đại từ, liên từ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "nhom": "Part 5 - Hoàn thành câu",
+   "ten": "Bài 2 - Đề luyện Part 5 số 2",
+   "ly_thuyet": {
+    "y_chinh": "Đề 2 nặng hơn về câu từ vựng và các cụm từ cố định. Khi 4 đáp án khác gốc, đọc cả câu để tìm từ đi kèm.",
+    "muc": [
+     {
+      "tieu_de": "Cụm từ cố định hay gặp",
+      "dong": [
+       "meet a deadline / meet requirements (đáp ứng), place an order (đặt hàng), make a reservation (đặt chỗ).",
+       "be eligible for (đủ điều kiện), be in charge of (phụ trách), be subject to (có thể bị), be aware of (biết).",
+       "in advance (trước), on time (đúng giờ), in time for (kịp cho), at your earliest convenience (sớm nhất có thể).",
+       "take place (diễn ra), take effect (có hiệu lực), carry out (thực hiện), set up (thiết lập), look forward to + V-ing."
+      ]
+     },
+     {
+      "tieu_de": "Chủ động hay bị động",
+      "dong": [
+       "Sau chỗ trống có tân ngữ: thường chủ động. Không có tân ngữ, có by: bị động.",
+       "Chủ ngữ là vật (report, package, meeting) với động từ cần tác nhân (send, approve, hold): bị động."
+      ]
+     },
+     {
+      "tieu_de": "So sánh",
+      "dong": [
+       "than → so sánh hơn (more/-er); the + ... + in/of → so sánh nhất.",
+       "as + tính từ/trạng từ + as: so sánh bằng (as soon as possible)."
+      ]
+     }
+    ],
+    "vi_du": [
+     {
+      "en": "The workshop will **take place** in Room 204.",
+      "vi": "Buổi hội thảo sẽ diễn ra ở phòng 204."
+     },
+     {
+      "en": "All employees are **eligible for** the annual bonus.",
+      "vi": "Mọi nhân viên đều đủ điều kiện nhận thưởng năm."
+     }
+    ],
+    "meo_toeic": [
+     "Câu từ vựng: dịch nhanh cụm quanh chỗ trống, không cần dịch cả câu.",
+     "Gặp “-ing” và “-ed” trước danh từ: -ing là vật gây ra (an exciting offer), -ed là người cảm thấy (excited customers)."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c2-01",
+     "hoi": "The quarterly report must be submitted ------- the end of the month.",
+     "dap_an": [
+      "by",
+      "in",
+      "at",
+      "on"
+     ],
+     "giai_thich": "“by the end of the month” = chậm nhất là cuối tháng (hạn chót).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-02",
+     "hoi": "All employees are ------- for the annual performance bonus after one year of service.",
+     "dap_an": [
+      "eligible",
+      "possible",
+      "available",
+      "capable"
+     ],
+     "giai_thich": "Cụm cố định “be eligible for” = đủ điều kiện được hưởng. “capable of”, “available for” không mang nghĩa này.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-03",
+     "loai": "dien",
+     "hoi": "The museum is ------- to the public every day except Monday. (open)",
+     "dap_an": [
+      "open"
+     ],
+     "giai_thich": "Sau “is” cần tính từ **open** (mở cửa); từ gốc đã là tính từ nên giữ nguyên. Đây là bẫy: không phải câu nào cũng cần đổi dạng.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-04",
+     "hoi": "The package ------- to your office by express mail yesterday afternoon.",
+     "dap_an": [
+      "was sent",
+      "sent",
+      "has sent",
+      "is sending"
+     ],
+     "giai_thich": "Gói hàng không tự gửi nên dùng bị động; “yesterday” là quá khứ nên chọn “was sent”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-05",
+     "hoi": "We must ------- the deadline set by the client, or we will lose the contract.",
+     "dap_an": [
+      "meet",
+      "reach",
+      "arrive",
+      "attend"
+     ],
+     "giai_thich": "Cụm cố định “meet a deadline” = kịp hạn chót. “reach” đi với goal, agreement; “arrive” là nội động từ.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-06",
+     "hoi": "The annual technology fair will ------- place at the convention center in March.",
+     "dap_an": [
+      "take",
+      "make",
+      "have",
+      "hold"
+     ],
+     "giai_thich": "“take place” = diễn ra. “hold” cũng nói về sự kiện nhưng dùng “be held”, không đi với place.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-07",
+     "loai": "dien",
+     "hoi": "Our ------- will contact you within 24 hours to confirm your booking. (represent)",
+     "dap_an": [
+      "representative",
+      "representatives"
+     ],
+     "giai_thich": "Sau tính từ sở hữu “Our” và làm chủ ngữ cần danh từ chỉ người: **representative** (người đại diện, nhân viên). Số nhiều representatives cũng đúng.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-08",
+     "hoi": "This is the ------- popular product in our entire spring catalog.",
+     "dap_an": [
+      "most",
+      "more",
+      "very",
+      "much"
+     ],
+     "giai_thich": "Có “the” và phạm vi “in our entire spring catalog” nên dùng so sánh nhất “the most popular”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-09",
+     "hoi": "Ms. Hall is in ------- of training all new staff in the customer service department.",
+     "dap_an": [
+      "charge",
+      "control",
+      "care",
+      "command"
+     ],
+     "giai_thich": "Cụm cố định “be in charge of” = phụ trách.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-10",
+     "hoi": "Please make a reservation at least two weeks in -------.",
+     "dap_an": [
+      "advance",
+      "front",
+      "ahead",
+      "early"
+     ],
+     "giai_thich": "“in advance” = trước, sớm. “ahead” dùng là “ahead of time”, không có “in ahead”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-11",
+     "loai": "dien",
+     "hoi": "Prices are ------- to change without notice. (subject)",
+     "dap_an": [
+      "subject"
+     ],
+     "giai_thich": "Cụm cố định “be subject to + danh từ” = có thể bị (thay đổi). Từ gốc đã đúng dạng tính từ nên giữ nguyên **subject**.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-12",
+     "hoi": "The new branch office will be ------- located near the subway station.",
+     "dap_an": [
+      "conveniently",
+      "convenient",
+      "convenience",
+      "conveniences"
+     ],
+     "giai_thich": "Đứng giữa “be” và phân từ “located” cần trạng từ “conveniently” (ở vị trí thuận tiện).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-13",
+     "hoi": "The CEO's speech was ------- than the audience had expected.",
+     "dap_an": [
+      "shorter",
+      "shortest",
+      "short",
+      "more short"
+     ],
+     "giai_thich": "Có “than” nên dùng so sánh hơn; tính từ ngắn một âm tiết thêm -er: “shorter”. “more short” sai dạng.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-14",
+     "hoi": "Could you send me the updated price list at your earliest -------?",
+     "dap_an": [
+      "convenience",
+      "convenient",
+      "conveniently",
+      "convene"
+     ],
+     "giai_thich": "Cụm lịch sự “at your earliest convenience” = sớm nhất khi bạn tiện. Sau tính từ “earliest” cần danh từ.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-15",
+     "loai": "dien",
+     "hoi": "The ------- of the meeting is to discuss next year's budget. (purposeful)",
+     "dap_an": [
+      "purpose"
+     ],
+     "giai_thich": "Sau “The” và trước “of” cần danh từ: **purpose** (mục đích). Đề cho tính từ purposeful, cần bỏ đuôi -ful.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-16",
+     "hoi": "Customers who are not ------- with their purchase may return it within 30 days.",
+     "dap_an": [
+      "satisfied",
+      "satisfying",
+      "satisfaction",
+      "satisfy"
+     ],
+     "giai_thich": "Tính từ chỉ cảm xúc của người dùng đuôi -ed và đi với with: “be satisfied with” (hài lòng với).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-17",
+     "hoi": "The factory has reduced its energy costs ------- installing solar panels on the roof.",
+     "dap_an": [
+      "by",
+      "with",
+      "for",
+      "from"
+     ],
+     "giai_thich": "“by + V-ing” = bằng cách (lắp pin mặt trời). Đây là cấu trúc chỉ phương thức hay gặp.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-18",
+     "hoi": "The manager ------- the staff that the office would close early on Friday.",
+     "dap_an": [
+      "informed",
+      "said",
+      "spoke",
+      "talked"
+     ],
+     "giai_thich": "“inform + người + that ...” = thông báo cho ai rằng. “said” không có tân ngữ người trực tiếp; “spoke/talked” cần to/with.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-19",
+     "loai": "dien",
+     "hoi": "The hotel received many ------- reviews from guests last summer. (favor)",
+     "dap_an": [
+      "favorable",
+      "favourable"
+     ],
+     "giai_thich": "Trước danh từ “reviews” cần tính từ: **favorable** (tích cực, thuận lợi). Viết kiểu Anh favourable cũng đúng.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-20",
+     "hoi": "Mr. Russo ------- in the sales department since he joined the company.",
+     "dap_an": [
+      "has worked",
+      "works",
+      "worked",
+      "is working"
+     ],
+     "giai_thich": "Có “since + mốc quá khứ” nên dùng hiện tại hoàn thành “has worked”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-21",
+     "hoi": "The software update will take ------- at midnight tonight.",
+     "dap_an": [
+      "effect",
+      "affect",
+      "effective",
+      "effectively"
+     ],
+     "giai_thich": "“take effect” = có hiệu lực. “affect” là động từ, không đứng sau take.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-22",
+     "hoi": "Ms. Lee is looking forward to ------- with the new design team.",
+     "dap_an": [
+      "working",
+      "work",
+      "worked",
+      "be working"
+     ],
+     "giai_thich": "“look forward to” có “to” là giới từ nên theo sau là V-ing: “looking forward to working”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-23",
+     "loai": "dien",
+     "hoi": "Please keep your receipt as ------- of purchase. (prove)",
+     "dap_an": [
+      "proof"
+     ],
+     "giai_thich": "Sau giới từ “as” cần danh từ: **proof** (bằng chứng). “proof of purchase” = bằng chứng đã mua hàng.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-24",
+     "hoi": "The marketing campaign was ------- successful that it was extended for another month.",
+     "dap_an": [
+      "so",
+      "such",
+      "too",
+      "very"
+     ],
+     "giai_thich": "“so + tính từ + that” = quá ... đến nỗi. “such” cần danh từ (such a success that).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-25",
+     "hoi": "------- the heavy snow, most employees arrived at work on time.",
+     "dap_an": [
+      "Despite",
+      "Although",
+      "Because",
+      "Even though"
+     ],
+     "giai_thich": "Sau chỗ trống là cụm danh từ “the heavy snow”, nghĩa trái ngược (tuyết lớn / vẫn đến đúng giờ) nên dùng giới từ “Despite”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-26",
+     "hoi": "The company will ------- a new training program for managers next year.",
+     "dap_an": [
+      "launch",
+      "launching",
+      "launched",
+      "launches"
+     ],
+     "giai_thich": "Sau “will” dùng động từ nguyên mẫu “launch” (ra mắt, khởi động).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-27",
+     "loai": "dien",
+     "hoi": "The two companies reached an ------- after months of negotiation. (agree)",
+     "dap_an": [
+      "agreement"
+     ],
+     "giai_thich": "Sau mạo từ “an” cần danh từ: **agreement** (thỏa thuận). “reach an agreement” là cụm cố định.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-28",
+     "hoi": "The repairs to the bridge are ------- to be finished by the end of June.",
+     "dap_an": [
+      "expected",
+      "expecting",
+      "expectation",
+      "expect"
+     ],
+     "giai_thich": "“be expected to + V” = được dự kiến sẽ. Bị động vì công việc sửa chữa được người khác dự kiến.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-29",
+     "hoi": "The position requires someone ------- can speak both English and Spanish fluently.",
+     "dap_an": [
+      "who",
+      "which",
+      "whom",
+      "what"
+     ],
+     "giai_thich": "Thay cho người (someone) và làm chủ ngữ của “can speak” nên dùng “who”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-30",
+     "hoi": "Mr. Ahmed was ------- to the position of head accountant last month.",
+     "dap_an": [
+      "promoted",
+      "advanced",
+      "raised",
+      "lifted"
+     ],
+     "giai_thich": "“be promoted to + vị trí” = được thăng chức lên.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-31",
+     "loai": "dien",
+     "hoi": "The airline apologized for the ------- caused by the flight delay. (convenient)",
+     "dap_an": [
+      "inconvenience"
+     ],
+     "giai_thich": "Sau “the” cần danh từ và nghĩa là sự phiền toái: **inconvenience** (thêm tiền tố in-, đổi -ent thành -ence).",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-32",
+     "hoi": "Interested candidates should send their résumés ------- Ms. Clark in Human Resources.",
+     "dap_an": [
+      "to",
+      "for",
+      "at",
+      "with"
+     ],
+     "giai_thich": "“send something to someone” = gửi cho ai.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-33",
+     "hoi": "Not only ------- the new printer faster, but it is also cheaper to operate.",
+     "dap_an": [
+      "is",
+      "it is",
+      "does",
+      "has"
+     ],
+     "giai_thich": "“Not only” đứng đầu câu thì đảo trợ động từ lên trước chủ ngữ: “Not only is the new printer faster”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-34",
+     "hoi": "The seminar was cancelled because ------- few people had registered.",
+     "dap_an": [
+      "too",
+      "so",
+      "very",
+      "much"
+     ],
+     "giai_thich": "“too few people” = quá ít người (đến mức hủy). “so few” cần “that” theo sau.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-35",
+     "loai": "dien",
+     "hoi": "The ------- for the marketing position will be interviewed next week. (apply)",
+     "dap_an": [
+      "applicants",
+      "applicant"
+     ],
+     "giai_thich": "Sau “The” làm chủ ngữ và là người được phỏng vấn nên cần danh từ chỉ người: **applicants** (ứng viên). “application” là đơn, không được phỏng vấn.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-36",
+     "hoi": "The company's profits rose ------- 15 percent in the second quarter.",
+     "dap_an": [
+      "by",
+      "to",
+      "at",
+      "with"
+     ],
+     "giai_thich": "“rise by + mức tăng” = tăng thêm 15%. “rise to” đi với mức đạt tới (rose to 2 million dollars).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-37",
+     "hoi": "Had we known about the traffic, we ------- earlier.",
+     "dap_an": [
+      "would have left",
+      "will leave",
+      "would leave",
+      "had left"
+     ],
+     "giai_thich": "Câu đảo của điều kiện loại 3 (Had we known = If we had known), vế chính dùng “would have + V3”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-38",
+     "hoi": "The instructions are written in simple language so that ------- can understand them.",
+     "dap_an": [
+      "everyone",
+      "every",
+      "each other",
+      "all of"
+     ],
+     "giai_thich": "Làm chủ ngữ một mình cần đại từ “everyone”. “every” phải có danh từ theo sau, “all of” cần tân ngữ.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-39",
+     "loai": "dien",
+     "hoi": "The new manager is known for her ------- to detail. (attend)",
+     "dap_an": [
+      "attention"
+     ],
+     "giai_thich": "Sau tính từ sở hữu “her” cần danh từ: **attention** (sự chú ý). Cụm “attention to detail” = tỉ mỉ.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-40",
+     "hoi": "The shipment was delayed; -------, the store was unable to open on schedule.",
+     "dap_an": [
+      "as a result",
+      "even so",
+      "in contrast",
+      "for example"
+     ],
+     "giai_thich": "Vế sau là hậu quả của vế trước (hàng trễ nên cửa hàng không mở đúng lịch) nên dùng “as a result”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-41",
+     "hoi": "All staff members are required to ------- the safety training session.",
+     "dap_an": [
+      "attend",
+      "participate",
+      "join in",
+      "go"
+     ],
+     "giai_thich": "“attend + sự kiện” (không cần giới từ). “participate” cần “in”, “go” cần “to”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-42",
+     "loai": "dien",
+     "hoi": "Ms. Ito spoke so ------- that everyone in the hall could understand her. (clear)",
+     "dap_an": [
+      "clearly"
+     ],
+     "giai_thich": "Sau “so” và bổ nghĩa cho động từ “spoke” cần trạng từ **clearly** (rõ ràng).",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-43",
+     "hoi": "The office supplies are kept in the cabinet ------- the photocopier.",
+     "dap_an": [
+      "next to",
+      "between",
+      "among",
+      "along"
+     ],
+     "giai_thich": "“next to” = bên cạnh (một vật). “between” cần hai vật, “among” cần nhiều vật.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-44",
+     "hoi": "------- of the two proposals was accepted, so the team must start over.",
+     "dap_an": [
+      "Neither",
+      "Either",
+      "Both",
+      "None"
+     ],
+     "giai_thich": "Động từ số ít “was” và nghĩa là phải làm lại từ đầu nên cả hai đều bị từ chối: “Neither of the two”. “Both” cần động từ số nhiều; “None” dùng cho từ ba trở lên.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    },
+    {
+     "id": "c2-45",
+     "loai": "dien",
+     "hoi": "The store manager offered a full ------- to the unhappy customer. (refundable)",
+     "dap_an": [
+      "refund"
+     ],
+     "giai_thich": "Sau mạo từ “a” và tính từ “full” cần danh từ: **refund** (tiền hoàn lại). Đề cho tính từ refundable, cần bỏ -able.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "nhom": "Part 6 - Hoàn thành đoạn văn",
+   "ten": "Bài 3 - Đề luyện Part 6",
+   "ly_thuyet": {
+    "y_chinh": "Part 6 có 4 đoạn văn (câu 131-146), mỗi đoạn 4 chỗ trống: 3 chỗ điền từ hoặc cụm từ, 1 chỗ điền cả câu. Khác Part 5 ở chỗ phải đọc câu trước và câu sau mới chọn đúng.",
+    "muc": [
+     {
+      "tieu_de": "Ba dạng chỗ trống",
+      "dong": [
+       "**Ngữ pháp, từ loại**: giống Part 5 nhưng thì động từ thường phụ thuộc ngữ cảnh cả đoạn (sự kiện đã xảy ra hay sắp tới).",
+       "**Từ nối**: however, therefore, in addition, for example, as a result. Xem quan hệ giữa câu trước và câu sau.",
+       "**Chọn câu**: câu đúng nối được ý câu trước và câu sau, thường có từ chỉ lại (this, these, such, it) khớp với đoạn."
+      ]
+     },
+     {
+      "tieu_de": "Cách đọc",
+      "dong": [
+       "Đọc tiêu đề và dòng đầu để biết loại văn bản (e-mail, thông báo, quảng cáo, bài báo) và ai viết cho ai.",
+       "Gặp chỗ trống thì đọc trọn câu đó và ít nhất một câu sau rồi mới chọn.",
+       "Ngày tháng trong đoạn (dòng ngày gửi, “next week”, “last month”) quyết định thì của động từ."
+      ]
+     },
+     {
+      "tieu_de": "Câu điền chữ trên web",
+      "dong": [
+       "Câu có ô nhập: gõ đúng dạng của từ gốc trong ngoặc cho hợp chỗ trống trong đoạn."
+      ]
+     }
+    ],
+    "vi_du": [
+     {
+      "en": "The new system is easy to use. **In addition**, it saves time.",
+      "vi": "Hệ thống mới dễ dùng. Ngoài ra, nó còn tiết kiệm thời gian. (thêm ý cùng chiều)"
+     },
+     {
+      "en": "The store was crowded. **However**, the staff remained calm.",
+      "vi": "Cửa hàng đông. Tuy nhiên, nhân viên vẫn bình tĩnh. (ý trái ngược)"
+     }
+    ],
+    "meo_toeic": [
+     "Câu chọn câu: loại ngay đáp án nói chuyện lạc đề hoặc nhắc tới thứ chưa xuất hiện trong đoạn.",
+     "Đáp án thì động từ đúng ngữ pháp trong câu nhưng sai với ngày tháng của e-mail là bẫy phổ biến nhất Part 6."
+    ]
+   },
+   "cau": [
+    {
+     "id": "c3-01",
+     "hoi": "[131] -------",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All Staff",
+       "From: Facilities Department",
+       "Subject: Elevator maintenance",
+       "",
+       "Please be advised that the main elevator in Building A [131] ------- out of service from Monday, May 6, to Wednesday, May 8. During this period, technicians will replace the cables and update the control panel.",
+       "[132] ------- Employees with mobility concerns may use the freight elevator at the rear of the building. To use it, please [133] ------- the security desk at extension 221.",
+       "We apologize for the inconvenience and thank you for your [134] -------."
+      ]
+     },
+     "dap_an": [
+      "will be",
+      "was",
+      "has been",
+      "had been"
+     ],
+     "giai_thich": "Thông báo báo trước lịch bảo trì từ thứ Hai tới (technicians will replace) nên dùng tương lai “will be”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-02",
+     "hoi": "[132] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All Staff",
+       "From: Facilities Department",
+       "Subject: Elevator maintenance",
+       "",
+       "Please be advised that the main elevator in Building A [131] ------- out of service from Monday, May 6, to Wednesday, May 8. During this period, technicians will replace the cables and update the control panel.",
+       "[132] ------- Employees with mobility concerns may use the freight elevator at the rear of the building. To use it, please [133] ------- the security desk at extension 221.",
+       "We apologize for the inconvenience and thank you for your [134] -------."
+      ]
+     },
+     "dap_an": [
+      "The stairways on both sides of the building will remain open.",
+      "The new elevator was installed last year.",
+      "Technicians are available on weekends only.",
+      "The control panel is easy to operate."
+     ],
+     "giai_thich": "Câu trước nói thang máy chính ngừng chạy, câu sau nói người đi lại khó khăn có thể dùng thang chở hàng; câu về cầu thang bộ vẫn mở là lựa chọn thay thế hợp lý nối hai ý. Các câu khác không liên quan đến việc đi lại trong thời gian bảo trì.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-03",
+     "hoi": "[133] -------",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All Staff",
+       "From: Facilities Department",
+       "Subject: Elevator maintenance",
+       "",
+       "Please be advised that the main elevator in Building A [131] ------- out of service from Monday, May 6, to Wednesday, May 8. During this period, technicians will replace the cables and update the control panel.",
+       "[132] ------- Employees with mobility concerns may use the freight elevator at the rear of the building. To use it, please [133] ------- the security desk at extension 221.",
+       "We apologize for the inconvenience and thank you for your [134] -------."
+      ]
+     },
+     "dap_an": [
+      "contact",
+      "contacting",
+      "contacted",
+      "to contact"
+     ],
+     "giai_thich": "Sau “please” dùng động từ nguyên mẫu (câu mệnh lệnh lịch sự): “please contact”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-04",
+     "loai": "dien",
+     "hoi": "[134] ------- (patient)",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All Staff",
+       "From: Facilities Department",
+       "Subject: Elevator maintenance",
+       "",
+       "Please be advised that the main elevator in Building A [131] ------- out of service from Monday, May 6, to Wednesday, May 8. During this period, technicians will replace the cables and update the control panel.",
+       "[132] ------- Employees with mobility concerns may use the freight elevator at the rear of the building. To use it, please [133] ------- the security desk at extension 221.",
+       "We apologize for the inconvenience and thank you for your [134] -------."
+      ]
+     },
+     "dap_an": [
+      "patience"
+     ],
+     "giai_thich": "Sau tính từ sở hữu “your” cần danh từ: **patience** (sự kiên nhẫn). “thank you for your patience” là câu kết quen thuộc.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-05",
+     "hoi": "[135] -------",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Greenfield Public Library: New Opening Hours**",
+       "",
+       "Beginning July 1, the Greenfield Public Library will extend its weekday hours. The library will now open at 8:00 A.M. and close at 9:00 P.M., Monday through Friday. This change was made in [135] ------- to requests from students and working adults.",
+       "Weekend hours will remain the same. [136] -------, the children's reading room will now be open on Sunday afternoons.",
+       "[137] ------- Visit our Web site to see the full schedule of free events, which [138] ------- story time, computer classes, and author talks."
+      ]
+     },
+     "dap_an": [
+      "response",
+      "responsive",
+      "respond",
+      "responded"
+     ],
+     "giai_thich": "Cụm cố định “in response to” = để đáp lại (các yêu cầu). Sau giới từ “in” cần danh từ.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-06",
+     "hoi": "[136] -------",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Greenfield Public Library: New Opening Hours**",
+       "",
+       "Beginning July 1, the Greenfield Public Library will extend its weekday hours. The library will now open at 8:00 A.M. and close at 9:00 P.M., Monday through Friday. This change was made in [135] ------- to requests from students and working adults.",
+       "Weekend hours will remain the same. [136] -------, the children's reading room will now be open on Sunday afternoons.",
+       "[137] ------- Visit our Web site to see the full schedule of free events, which [138] ------- story time, computer classes, and author talks."
+      ]
+     },
+     "dap_an": [
+      "In addition",
+      "However",
+      "Instead",
+      "Otherwise"
+     ],
+     "giai_thich": "Câu trước nói giờ cuối tuần giữ nguyên, câu sau thêm một thay đổi tích cực nữa (phòng đọc thiếu nhi mở chiều Chủ nhật); “In addition” (ngoài ra) thêm thông tin. “However” không hợp vì giữ giờ và mở thêm không trái nhau.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-07",
+     "hoi": "[137] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Greenfield Public Library: New Opening Hours**",
+       "",
+       "Beginning July 1, the Greenfield Public Library will extend its weekday hours. The library will now open at 8:00 A.M. and close at 9:00 P.M., Monday through Friday. This change was made in [135] ------- to requests from students and working adults.",
+       "Weekend hours will remain the same. [136] -------, the children's reading room will now be open on Sunday afternoons.",
+       "[137] ------- Visit our Web site to see the full schedule of free events, which [138] ------- story time, computer classes, and author talks."
+      ]
+     },
+     "dap_an": [
+      "The library also offers a variety of programs for all ages.",
+      "The library will be closed for renovations in July.",
+      "Library cards can no longer be renewed online.",
+      "Many books were damaged during the storm."
+     ],
+     "giai_thich": "Câu sau nói về lịch các sự kiện miễn phí (story time, lớp máy tính, buổi gặp tác giả), nên câu giới thiệu thư viện có nhiều chương trình cho mọi lứa tuổi nối đúng. Câu thư viện đóng cửa tháng 7 mâu thuẫn với giờ mở rộng từ 1/7.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-08",
+     "loai": "dien",
+     "hoi": "[138] ------- (include)",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Greenfield Public Library: New Opening Hours**",
+       "",
+       "Beginning July 1, the Greenfield Public Library will extend its weekday hours. The library will now open at 8:00 A.M. and close at 9:00 P.M., Monday through Friday. This change was made in [135] ------- to requests from students and working adults.",
+       "Weekend hours will remain the same. [136] -------, the children's reading room will now be open on Sunday afternoons.",
+       "[137] ------- Visit our Web site to see the full schedule of free events, which [138] ------- story time, computer classes, and author talks."
+      ]
+     },
+     "dap_an": [
+      "include"
+     ],
+     "giai_thich": "Sau đại từ quan hệ “which” (thay cho events, số nhiều) cần động từ chia hiện tại số nhiều: **include**. Từ gốc giữ nguyên.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-09",
+     "hoi": "[139] -------",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Dear Mr. Hoffman,",
+       "",
+       "Thank you for choosing Lakeside Hotel for your stay last weekend. We hope that you [139] ------- your time with us.",
+       "We noticed that you left a black umbrella in Room 412. It is being kept at our front desk. [140] -------",
+       "As a valued guest, you are also [141] ------- for a 15 percent discount on your next reservation. Simply enter the code LAKE15 when booking online. This offer is valid [142] ------- December 31.",
+       "",
+       "Sincerely,",
+       "Rita Mendez, Guest Services Manager"
+      ]
+     },
+     "dap_an": [
+      "enjoyed",
+      "will enjoy",
+      "are enjoying",
+      "enjoy"
+     ],
+     "giai_thich": "Kỳ nghỉ đã kết thúc (last weekend) nên dùng quá khứ đơn “enjoyed”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-10",
+     "hoi": "[140] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Dear Mr. Hoffman,",
+       "",
+       "Thank you for choosing Lakeside Hotel for your stay last weekend. We hope that you [139] ------- your time with us.",
+       "We noticed that you left a black umbrella in Room 412. It is being kept at our front desk. [140] -------",
+       "As a valued guest, you are also [141] ------- for a 15 percent discount on your next reservation. Simply enter the code LAKE15 when booking online. This offer is valid [142] ------- December 31.",
+       "",
+       "Sincerely,",
+       "Rita Mendez, Guest Services Manager"
+      ]
+     },
+     "dap_an": [
+      "Please let us know whether you would like us to mail it to you.",
+      "Our umbrellas are available for purchase in the gift shop.",
+      "The weather is expected to improve next week.",
+      "Room 412 has recently been renovated."
+     ],
+     "giai_thich": "Câu trước nói khách để quên ô ở quầy lễ tân; câu hỏi khách có muốn gửi ô qua bưu điện là bước tiếp theo hợp lý. Các câu còn lại lạc đề.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-11",
+     "loai": "dien",
+     "hoi": "[141] ------- (eligibility)",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Dear Mr. Hoffman,",
+       "",
+       "Thank you for choosing Lakeside Hotel for your stay last weekend. We hope that you [139] ------- your time with us.",
+       "We noticed that you left a black umbrella in Room 412. It is being kept at our front desk. [140] -------",
+       "As a valued guest, you are also [141] ------- for a 15 percent discount on your next reservation. Simply enter the code LAKE15 when booking online. This offer is valid [142] ------- December 31.",
+       "",
+       "Sincerely,",
+       "Rita Mendez, Guest Services Manager"
+      ]
+     },
+     "dap_an": [
+      "eligible"
+     ],
+     "giai_thich": "Sau “are also” cần tính từ, cụm cố định “be eligible for” = đủ điều kiện hưởng: **eligible**.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-12",
+     "hoi": "[142] -------",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Dear Mr. Hoffman,",
+       "",
+       "Thank you for choosing Lakeside Hotel for your stay last weekend. We hope that you [139] ------- your time with us.",
+       "We noticed that you left a black umbrella in Room 412. It is being kept at our front desk. [140] -------",
+       "As a valued guest, you are also [141] ------- for a 15 percent discount on your next reservation. Simply enter the code LAKE15 when booking online. This offer is valid [142] ------- December 31.",
+       "",
+       "Sincerely,",
+       "Rita Mendez, Guest Services Manager"
+      ]
+     },
+     "dap_an": [
+      "until",
+      "during",
+      "since",
+      "between"
+     ],
+     "giai_thich": "“valid until December 31” = có hiệu lực đến hết 31/12. “since” cần thì hoàn thành, “between” cần hai mốc.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-13",
+     "hoi": "[143] -------",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Local Bakery Expands**",
+       "",
+       "RIVERTON (March 3) - Sweet Crumb Bakery, a family-owned business on Main Street, will open a second location next month. The new store will be [143] ------- in the Hillview Shopping Center.",
+       "Owner Daniel Ortiz started the bakery in his garage ten years ago. Since then, the business [144] ------- steadily. \"Our customers kept asking us to open a shop closer to their homes,\" Mr. Ortiz said. [145] -------",
+       "The Hillview store will offer the same menu as the original bakery. [146] -------, it will have a seating area where customers can enjoy coffee and pastries."
+      ]
+     },
+     "dap_an": [
+      "located",
+      "locating",
+      "location",
+      "locates"
+     ],
+     "giai_thich": "“be located in” = nằm ở. Sau “will be” cần phân từ bị động “located”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-14",
+     "hoi": "[144] -------",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Local Bakery Expands**",
+       "",
+       "RIVERTON (March 3) - Sweet Crumb Bakery, a family-owned business on Main Street, will open a second location next month. The new store will be [143] ------- in the Hillview Shopping Center.",
+       "Owner Daniel Ortiz started the bakery in his garage ten years ago. Since then, the business [144] ------- steadily. \"Our customers kept asking us to open a shop closer to their homes,\" Mr. Ortiz said. [145] -------",
+       "The Hillview store will offer the same menu as the original bakery. [146] -------, it will have a seating area where customers can enjoy coffee and pastries."
+      ]
+     },
+     "dap_an": [
+      "has grown",
+      "grows",
+      "will grow",
+      "is growing"
+     ],
+     "giai_thich": "“Since then” (từ đó đến nay) đi với hiện tại hoàn thành “has grown”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-15",
+     "hoi": "[145] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Local Bakery Expands**",
+       "",
+       "RIVERTON (March 3) - Sweet Crumb Bakery, a family-owned business on Main Street, will open a second location next month. The new store will be [143] ------- in the Hillview Shopping Center.",
+       "Owner Daniel Ortiz started the bakery in his garage ten years ago. Since then, the business [144] ------- steadily. \"Our customers kept asking us to open a shop closer to their homes,\" Mr. Ortiz said. [145] -------",
+       "The Hillview store will offer the same menu as the original bakery. [146] -------, it will have a seating area where customers can enjoy coffee and pastries."
+      ]
+     },
+     "dap_an": [
+      "Hillview was the most frequently requested area.",
+      "He plans to close the Main Street shop.",
+      "The garage has been turned into an office.",
+      "Coffee prices rose sharply last year."
+     ],
+     "giai_thich": "Câu trước nói khách muốn có cửa hàng gần nhà hơn; câu nói Hillview là khu được yêu cầu nhiều nhất giải thích vì sao chọn chỗ mới. Câu đóng cửa hàng Main Street mâu thuẫn với “second location”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-16",
+     "hoi": "[146] -------",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Local Bakery Expands**",
+       "",
+       "RIVERTON (March 3) - Sweet Crumb Bakery, a family-owned business on Main Street, will open a second location next month. The new store will be [143] ------- in the Hillview Shopping Center.",
+       "Owner Daniel Ortiz started the bakery in his garage ten years ago. Since then, the business [144] ------- steadily. \"Our customers kept asking us to open a shop closer to their homes,\" Mr. Ortiz said. [145] -------",
+       "The Hillview store will offer the same menu as the original bakery. [146] -------, it will have a seating area where customers can enjoy coffee and pastries."
+      ]
+     },
+     "dap_an": [
+      "In addition",
+      "For example",
+      "Nevertheless",
+      "As a result"
+     ],
+     "giai_thich": "Câu trước nói thực đơn giống cửa hàng cũ, câu sau thêm điểm mới (có chỗ ngồi): “In addition” (ngoài ra).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-17",
+     "hoi": "[147] -------",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "MEMO",
+       "To: Sales Team",
+       "From: Karen Liu, Sales Director",
+       "Date: October 14",
+       "",
+       "As you know, our annual client appreciation event will be held on November 20. This year, we have decided to hold it at the Marlow Art Gallery [147] ------- our usual conference hall.",
+       "Each team member may invite up to three clients. Please send me your guest list [148] ------- October 31 so that I can give the final number to the caterer.",
+       "[149] ------- If you have any suggestions for the program, I would be happy to hear them. Thank you for your [150] ------- help in making this event a success."
+      ]
+     },
+     "dap_an": [
+      "instead of",
+      "because of",
+      "in case of",
+      "as well as"
+     ],
+     "giai_thich": "Đổi địa điểm sang phòng tranh thay cho hội trường quen thuộc: “instead of” (thay vì). “as well as” nghĩa là cả hai nơi, không hợp.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-18",
+     "hoi": "[148] -------",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "MEMO",
+       "To: Sales Team",
+       "From: Karen Liu, Sales Director",
+       "Date: October 14",
+       "",
+       "As you know, our annual client appreciation event will be held on November 20. This year, we have decided to hold it at the Marlow Art Gallery [147] ------- our usual conference hall.",
+       "Each team member may invite up to three clients. Please send me your guest list [148] ------- October 31 so that I can give the final number to the caterer.",
+       "[149] ------- If you have any suggestions for the program, I would be happy to hear them. Thank you for your [150] ------- help in making this event a success."
+      ]
+     },
+     "dap_an": [
+      "by",
+      "on",
+      "in",
+      "for"
+     ],
+     "giai_thich": "“by October 31” = chậm nhất là 31/10 (hạn chót).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-19",
+     "hoi": "[149] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "MEMO",
+       "To: Sales Team",
+       "From: Karen Liu, Sales Director",
+       "Date: October 14",
+       "",
+       "As you know, our annual client appreciation event will be held on November 20. This year, we have decided to hold it at the Marlow Art Gallery [147] ------- our usual conference hall.",
+       "Each team member may invite up to three clients. Please send me your guest list [148] ------- October 31 so that I can give the final number to the caterer.",
+       "[149] ------- If you have any suggestions for the program, I would be happy to hear them. Thank you for your [150] ------- help in making this event a success."
+      ]
+     },
+     "dap_an": [
+      "The caterer needs at least two weeks to prepare.",
+      "The gallery will be closed in November.",
+      "Last year's event was held in the spring.",
+      "Clients may bring as many guests as they want."
+     ],
+     "giai_thich": "Câu trước giải thích phải gửi danh sách để báo số khách cho bên nấu ăn; câu bên nấu ăn cần ít nhất hai tuần chuẩn bị giải thích tiếp lý do của hạn 31/10. Câu khách mang bao nhiêu người cũng được mâu thuẫn với giới hạn ba khách.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-20",
+     "loai": "dien",
+     "hoi": "[150] ------- (continue)",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "MEMO",
+       "To: Sales Team",
+       "From: Karen Liu, Sales Director",
+       "Date: October 14",
+       "",
+       "As you know, our annual client appreciation event will be held on November 20. This year, we have decided to hold it at the Marlow Art Gallery [147] ------- our usual conference hall.",
+       "Each team member may invite up to three clients. Please send me your guest list [148] ------- October 31 so that I can give the final number to the caterer.",
+       "[149] ------- If you have any suggestions for the program, I would be happy to hear them. Thank you for your [150] ------- help in making this event a success."
+      ]
+     },
+     "dap_an": [
+      "continued"
+     ],
+     "giai_thich": "Đứng giữa “your” và danh từ “help” cần tính từ: **continued** (tiếp tục, không ngừng).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-21",
+     "loai": "dien",
+     "hoi": "[151] ------- (convenience)",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**FitLife Gym - Grand Opening Special!**",
+       "",
+       "Are you looking for a [151] ------- way to stay in shape? FitLife Gym on Pine Avenue is now open seven days a week from 5 A.M. to 11 P.M.",
+       "Members have access to modern equipment, a heated pool, and more than 40 group classes each week. [152] -------",
+       "Sign up before April 30 and pay no registration fee. [153] -------, the first ten people to join each day will receive a free FitLife water bottle.",
+       "Visit www.fitlifegym.com or stop by the front desk [154] ------- more information."
+      ]
+     },
+     "dap_an": [
+      "convenient"
+     ],
+     "giai_thich": "Sau mạo từ “a” và trước danh từ “way” cần tính từ: **convenient** (tiện lợi).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-22",
+     "hoi": "[152] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**FitLife Gym - Grand Opening Special!**",
+       "",
+       "Are you looking for a [151] ------- way to stay in shape? FitLife Gym on Pine Avenue is now open seven days a week from 5 A.M. to 11 P.M.",
+       "Members have access to modern equipment, a heated pool, and more than 40 group classes each week. [152] -------",
+       "Sign up before April 30 and pay no registration fee. [153] -------, the first ten people to join each day will receive a free FitLife water bottle.",
+       "Visit www.fitlifegym.com or stop by the front desk [154] ------- more information."
+      ]
+     },
+     "dap_an": [
+      "Personal trainers are also available for an additional fee.",
+      "The gym will close permanently at the end of the year.",
+      "Our pool is currently not open to members.",
+      "Classes have been canceled until further notice."
+     ],
+     "giai_thich": "Đoạn đang liệt kê tiện ích của phòng tập; câu có thêm huấn luyện viên riêng (trả thêm phí) nối tiếp tự nhiên. Các câu khác nói phòng tập đóng hay hủy lớp, trái với quảng cáo khai trương.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-23",
+     "hoi": "[153] -------",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**FitLife Gym - Grand Opening Special!**",
+       "",
+       "Are you looking for a [151] ------- way to stay in shape? FitLife Gym on Pine Avenue is now open seven days a week from 5 A.M. to 11 P.M.",
+       "Members have access to modern equipment, a heated pool, and more than 40 group classes each week. [152] -------",
+       "Sign up before April 30 and pay no registration fee. [153] -------, the first ten people to join each day will receive a free FitLife water bottle.",
+       "Visit www.fitlifegym.com or stop by the front desk [154] ------- more information."
+      ]
+     },
+     "dap_an": [
+      "Plus",
+      "Instead",
+      "Otherwise",
+      "However"
+     ],
+     "giai_thich": "Thêm một ưu đãi nữa sau ưu đãi miễn phí đăng ký: “Plus” (thêm vào đó).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-24",
+     "hoi": "[154] -------",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**FitLife Gym - Grand Opening Special!**",
+       "",
+       "Are you looking for a [151] ------- way to stay in shape? FitLife Gym on Pine Avenue is now open seven days a week from 5 A.M. to 11 P.M.",
+       "Members have access to modern equipment, a heated pool, and more than 40 group classes each week. [152] -------",
+       "Sign up before April 30 and pay no registration fee. [153] -------, the first ten people to join each day will receive a free FitLife water bottle.",
+       "Visit www.fitlifegym.com or stop by the front desk [154] ------- more information."
+      ]
+     },
+     "dap_an": [
+      "for",
+      "to",
+      "of",
+      "at"
+     ],
+     "giai_thich": "“for more information” = để biết thêm thông tin.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-25",
+     "hoi": "[155] -------",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Paula Grant <pgrant@mailbox.com>",
+       "From: Orders <orders@homewarehub.com>",
+       "Date: June 2",
+       "Subject: Your order #58213",
+       "",
+       "Dear Ms. Grant,",
+       "",
+       "Thank you for your recent purchase from HomeWare Hub. Unfortunately, the blue table lamp you ordered is [155] ------- out of stock. We expect to receive more by June 16.",
+       "You may wait for the lamp to arrive, or you may choose a different color. [156] ------- We will ship the rest of your order, the curtains and the rug, tomorrow.",
+       "If you would like to change your order, simply [157] ------- to this e-mail. We apologize for the [158] -------.",
+       "",
+       "Customer Service Team"
+      ]
+     },
+     "dap_an": [
+      "temporarily",
+      "temporary",
+      "temporaries",
+      "temporariness"
+     ],
+     "giai_thich": "Bổ nghĩa cho cụm “out of stock” sau “is” cần trạng từ: “temporarily” (tạm thời hết hàng).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-26",
+     "hoi": "[156] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Paula Grant <pgrant@mailbox.com>",
+       "From: Orders <orders@homewarehub.com>",
+       "Date: June 2",
+       "Subject: Your order #58213",
+       "",
+       "Dear Ms. Grant,",
+       "",
+       "Thank you for your recent purchase from HomeWare Hub. Unfortunately, the blue table lamp you ordered is [155] ------- out of stock. We expect to receive more by June 16.",
+       "You may wait for the lamp to arrive, or you may choose a different color. [156] ------- We will ship the rest of your order, the curtains and the rug, tomorrow.",
+       "If you would like to change your order, simply [157] ------- to this e-mail. We apologize for the [158] -------.",
+       "",
+       "Customer Service Team"
+      ]
+     },
+     "dap_an": [
+      "The same lamp is available in white and green.",
+      "All of our lamps come with a five-year warranty.",
+      "Your order was delivered on June 1.",
+      "We no longer sell curtains."
+     ],
+     "giai_thich": "Câu trước nói khách có thể chọn màu khác, câu cho biết đèn có màu trắng và xanh lá là thông tin cần thiết để chọn. Câu “đã giao 1/6” mâu thuẫn với việc hàng còn chưa gửi; câu không bán rèm mâu thuẫn với câu sau.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-27",
+     "loai": "dien",
+     "hoi": "[157] ------- (reply)",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Paula Grant <pgrant@mailbox.com>",
+       "From: Orders <orders@homewarehub.com>",
+       "Date: June 2",
+       "Subject: Your order #58213",
+       "",
+       "Dear Ms. Grant,",
+       "",
+       "Thank you for your recent purchase from HomeWare Hub. Unfortunately, the blue table lamp you ordered is [155] ------- out of stock. We expect to receive more by June 16.",
+       "You may wait for the lamp to arrive, or you may choose a different color. [156] ------- We will ship the rest of your order, the curtains and the rug, tomorrow.",
+       "If you would like to change your order, simply [157] ------- to this e-mail. We apologize for the [158] -------.",
+       "",
+       "Customer Service Team"
+      ]
+     },
+     "dap_an": [
+      "reply"
+     ],
+     "giai_thich": "Sau “simply” trong câu mệnh lệnh cần động từ nguyên mẫu: **reply** (trả lời) to this e-mail.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-28",
+     "hoi": "[158] -------",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Paula Grant <pgrant@mailbox.com>",
+       "From: Orders <orders@homewarehub.com>",
+       "Date: June 2",
+       "Subject: Your order #58213",
+       "",
+       "Dear Ms. Grant,",
+       "",
+       "Thank you for your recent purchase from HomeWare Hub. Unfortunately, the blue table lamp you ordered is [155] ------- out of stock. We expect to receive more by June 16.",
+       "You may wait for the lamp to arrive, or you may choose a different color. [156] ------- We will ship the rest of your order, the curtains and the rug, tomorrow.",
+       "If you would like to change your order, simply [157] ------- to this e-mail. We apologize for the [158] -------.",
+       "",
+       "Customer Service Team"
+      ]
+     },
+     "dap_an": [
+      "delay",
+      "delays",
+      "delayed",
+      "delaying"
+     ],
+     "giai_thich": "Sau “the” cần danh từ số ít “delay” (sự chậm trễ); chỉ một sự chậm trễ của một món hàng.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-29",
+     "hoi": "[159] -------",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Attention, Riverside Apartment Residents**",
+       "",
+       "The parking garage will be cleaned on Saturday, August 10, from 7:00 A.M. to 3:00 P.M. All vehicles must be [159] ------- from the garage by 6:30 A.M. that day.",
+       "Cars that remain in the garage may be towed [160] ------- the owner's expense. Residents may park on Elm Street or in the lot behind the community center.",
+       "[161] ------- We will send a reminder by text message on Friday evening. If you have any questions, please contact the building [162] ------- at 555-0187."
+      ]
+     },
+     "dap_an": [
+      "removed",
+      "removing",
+      "remove",
+      "removal"
+     ],
+     "giai_thich": "Sau “must be” cần phân từ bị động: xe phải được dời đi “removed”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-30",
+     "hoi": "[160] -------",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Attention, Riverside Apartment Residents**",
+       "",
+       "The parking garage will be cleaned on Saturday, August 10, from 7:00 A.M. to 3:00 P.M. All vehicles must be [159] ------- from the garage by 6:30 A.M. that day.",
+       "Cars that remain in the garage may be towed [160] ------- the owner's expense. Residents may park on Elm Street or in the lot behind the community center.",
+       "[161] ------- We will send a reminder by text message on Friday evening. If you have any questions, please contact the building [162] ------- at 555-0187."
+      ]
+     },
+     "dap_an": [
+      "at",
+      "on",
+      "by",
+      "with"
+     ],
+     "giai_thich": "Cụm cố định “at the owner's expense” = chủ xe chịu chi phí.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-31",
+     "hoi": "[161] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Attention, Riverside Apartment Residents**",
+       "",
+       "The parking garage will be cleaned on Saturday, August 10, from 7:00 A.M. to 3:00 P.M. All vehicles must be [159] ------- from the garage by 6:30 A.M. that day.",
+       "Cars that remain in the garage may be towed [160] ------- the owner's expense. Residents may park on Elm Street or in the lot behind the community center.",
+       "[161] ------- We will send a reminder by text message on Friday evening. If you have any questions, please contact the building [162] ------- at 555-0187."
+      ]
+     },
+     "dap_an": [
+      "Parking on these streets is free on weekends.",
+      "The garage was built twenty years ago.",
+      "Residents should lock their doors at night.",
+      "The community center offers yoga classes."
+     ],
+     "giai_thich": "Câu trước chỉ chỗ đỗ thay thế (Elm Street, bãi sau trung tâm cộng đồng); câu nói đỗ trên các phố này miễn phí cuối tuần bổ sung đúng ý. Các câu khác lạc đề.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-32",
+     "loai": "dien",
+     "hoi": "[162] ------- (manage)",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Attention, Riverside Apartment Residents**",
+       "",
+       "The parking garage will be cleaned on Saturday, August 10, from 7:00 A.M. to 3:00 P.M. All vehicles must be [159] ------- from the garage by 6:30 A.M. that day.",
+       "Cars that remain in the garage may be towed [160] ------- the owner's expense. Residents may park on Elm Street or in the lot behind the community center.",
+       "[161] ------- We will send a reminder by text message on Friday evening. If you have any questions, please contact the building [162] ------- at 555-0187."
+      ]
+     },
+     "dap_an": [
+      "manager",
+      "management"
+     ],
+     "giai_thich": "Sau “the building” cần danh từ chỉ người hoặc bộ phận để liên hệ: **manager** (quản lý tòa nhà); “management” (ban quản lý) cũng đúng.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-33",
+     "loai": "dien",
+     "hoi": "[163] ------- (extend)",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**About Us - Bright Path Consulting**",
+       "",
+       "Founded in 2010, Bright Path Consulting helps small and medium-sized businesses improve their operations. Our consultants have [163] ------- experience in finance, marketing, and human resources.",
+       "We begin every project by meeting with the client to understand their goals. [164] ------- we create a detailed plan with clear steps and deadlines.",
+       "[165] ------- In fact, more than 80 percent of our clients have worked with us on more than one project. Contact us today to schedule a free [166] -------."
+      ]
+     },
+     "dap_an": [
+      "extensive"
+     ],
+     "giai_thich": "Trước danh từ “experience” cần tính từ: **extensive** (sâu rộng, nhiều).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-34",
+     "hoi": "[164] -------",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**About Us - Bright Path Consulting**",
+       "",
+       "Founded in 2010, Bright Path Consulting helps small and medium-sized businesses improve their operations. Our consultants have [163] ------- experience in finance, marketing, and human resources.",
+       "We begin every project by meeting with the client to understand their goals. [164] ------- we create a detailed plan with clear steps and deadlines.",
+       "[165] ------- In fact, more than 80 percent of our clients have worked with us on more than one project. Contact us today to schedule a free [166] -------."
+      ]
+     },
+     "dap_an": [
+      "Then",
+      "Although",
+      "Unless",
+      "Even"
+     ],
+     "giai_thich": "Trình tự các bước: gặp khách trước, “Then” (sau đó) lập kế hoạch.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-35",
+     "hoi": "[165] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**About Us - Bright Path Consulting**",
+       "",
+       "Founded in 2010, Bright Path Consulting helps small and medium-sized businesses improve their operations. Our consultants have [163] ------- experience in finance, marketing, and human resources.",
+       "We begin every project by meeting with the client to understand their goals. [164] ------- we create a detailed plan with clear steps and deadlines.",
+       "[165] ------- In fact, more than 80 percent of our clients have worked with us on more than one project. Contact us today to schedule a free [166] -------."
+      ]
+     },
+     "dap_an": [
+      "Our clients value the results we deliver.",
+      "We do not accept clients outside the city.",
+      "The company was sold to a larger firm in 2015.",
+      "Most of our consultants have just graduated."
+     ],
+     "giai_thich": "Câu sau “In fact, hơn 80% khách quay lại” là bằng chứng cho một nhận định tích cực, nên câu “khách hàng đánh giá cao kết quả của chúng tôi” đúng. “Most of our consultants have just graduated” mâu thuẫn với kinh nghiệm sâu rộng.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-36",
+     "hoi": "[166] -------",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**About Us - Bright Path Consulting**",
+       "",
+       "Founded in 2010, Bright Path Consulting helps small and medium-sized businesses improve their operations. Our consultants have [163] ------- experience in finance, marketing, and human resources.",
+       "We begin every project by meeting with the client to understand their goals. [164] ------- we create a detailed plan with clear steps and deadlines.",
+       "[165] ------- In fact, more than 80 percent of our clients have worked with us on more than one project. Contact us today to schedule a free [166] -------."
+      ]
+     },
+     "dap_an": [
+      "consultation",
+      "consult",
+      "consultant",
+      "consulted"
+     ],
+     "giai_thich": "Sau tính từ “free” cần danh từ chỉ việc được đặt lịch: “consultation” (buổi tư vấn). “consultant” là người tư vấn, không “schedule” được.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-37",
+     "hoi": "[167] -------",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Marcus Bell",
+       "From: Hana Sato",
+       "Date: September 9",
+       "Subject: Training workshop",
+       "",
+       "Hi Marcus,",
+       "",
+       "I am writing to let you know that the customer service workshop has been moved from Thursday to Friday. The trainer had a scheduling conflict and asked [167] ------- we could change the date.",
+       "The workshop will still begin at 9:00 A.M. in Room 3B. [168] ------- Please bring your laptop, since we [169] ------- the new booking software during the afternoon session.",
+       "Let me know if Friday does not work for you. I will ask the trainer to [170] ------- a second session next week if necessary.",
+       "",
+       "Thanks,",
+       "Hana"
+      ]
+     },
+     "dap_an": [
+      "whether",
+      "that",
+      "what",
+      "unless"
+     ],
+     "giai_thich": "“asked whether we could ...” = hỏi xem có thể ... hay không. “asked that” cần động từ nguyên mẫu (asked that we change); “what” không hợp.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-38",
+     "hoi": "[168] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Marcus Bell",
+       "From: Hana Sato",
+       "Date: September 9",
+       "Subject: Training workshop",
+       "",
+       "Hi Marcus,",
+       "",
+       "I am writing to let you know that the customer service workshop has been moved from Thursday to Friday. The trainer had a scheduling conflict and asked [167] ------- we could change the date.",
+       "The workshop will still begin at 9:00 A.M. in Room 3B. [168] ------- Please bring your laptop, since we [169] ------- the new booking software during the afternoon session.",
+       "Let me know if Friday does not work for you. I will ask the trainer to [170] ------- a second session next week if necessary.",
+       "",
+       "Thanks,",
+       "Hana"
+      ]
+     },
+     "dap_an": [
+      "The location and start time have not changed.",
+      "The workshop has been canceled.",
+      "Room 3B is being painted this week.",
+      "Thursday is a public holiday."
+     ],
+     "giai_thich": "Câu trước nói buổi học vẫn bắt đầu 9 giờ ở phòng 3B; câu tóm lại “địa điểm và giờ không đổi” khớp ý. “The workshop has been canceled” mâu thuẫn với cả e-mail.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-39",
+     "hoi": "[169] -------",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Marcus Bell",
+       "From: Hana Sato",
+       "Date: September 9",
+       "Subject: Training workshop",
+       "",
+       "Hi Marcus,",
+       "",
+       "I am writing to let you know that the customer service workshop has been moved from Thursday to Friday. The trainer had a scheduling conflict and asked [167] ------- we could change the date.",
+       "The workshop will still begin at 9:00 A.M. in Room 3B. [168] ------- Please bring your laptop, since we [169] ------- the new booking software during the afternoon session.",
+       "Let me know if Friday does not work for you. I will ask the trainer to [170] ------- a second session next week if necessary.",
+       "",
+       "Thanks,",
+       "Hana"
+      ]
+     },
+     "dap_an": [
+      "will practice",
+      "practiced",
+      "have practiced",
+      "were practicing"
+     ],
+     "giai_thich": "Buổi học diễn ra thứ Sáu tới nên dùng tương lai “will practice”.",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-40",
+     "loai": "dien",
+     "hoi": "[170] ------- (arrangement)",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Marcus Bell",
+       "From: Hana Sato",
+       "Date: September 9",
+       "Subject: Training workshop",
+       "",
+       "Hi Marcus,",
+       "",
+       "I am writing to let you know that the customer service workshop has been moved from Thursday to Friday. The trainer had a scheduling conflict and asked [167] ------- we could change the date.",
+       "The workshop will still begin at 9:00 A.M. in Room 3B. [168] ------- Please bring your laptop, since we [169] ------- the new booking software during the afternoon session.",
+       "Let me know if Friday does not work for you. I will ask the trainer to [170] ------- a second session next week if necessary.",
+       "",
+       "Thanks,",
+       "Hana"
+      ]
+     },
+     "dap_an": [
+      "arrange"
+     ],
+     "giai_thich": "Sau “to” trong “ask somebody to + V” cần động từ nguyên mẫu: **arrange** (sắp xếp) a second session.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-41",
+     "hoi": "[171] -------",
+     "doan": {
+      "tieu_de": "Press release",
+      "dong": [
+       "FOR IMMEDIATE RELEASE",
+       "",
+       "SEATTLE (January 15) - Northwind Airlines today announced that it will begin direct flights between Seattle and Tokyo on April 1. The flights will [171] ------- five times a week.",
+       "\"Many of our passengers travel to Japan for business,\" said CEO Linda Park. \"Until now, [172] ------- had to change planes in San Francisco.\"",
+       "[173] ------- To celebrate the new route, Northwind is offering round-trip tickets for as low as 650 dollars. This price is [174] ------- only for bookings made before February 28."
+      ]
+     },
+     "dap_an": [
+      "operate",
+      "operation",
+      "operator",
+      "operational"
+     ],
+     "giai_thich": "Sau “will” cần động từ nguyên mẫu: “operate” (hoạt động, khai thác chuyến bay).",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-42",
+     "hoi": "[172] -------",
+     "doan": {
+      "tieu_de": "Press release",
+      "dong": [
+       "FOR IMMEDIATE RELEASE",
+       "",
+       "SEATTLE (January 15) - Northwind Airlines today announced that it will begin direct flights between Seattle and Tokyo on April 1. The flights will [171] ------- five times a week.",
+       "\"Many of our passengers travel to Japan for business,\" said CEO Linda Park. \"Until now, [172] ------- had to change planes in San Francisco.\"",
+       "[173] ------- To celebrate the new route, Northwind is offering round-trip tickets for as low as 650 dollars. This price is [174] ------- only for bookings made before February 28."
+      ]
+     },
+     "dap_an": [
+      "they",
+      "we",
+      "it",
+      "you"
+     ],
+     "giai_thich": "Đại từ thay cho “many of our passengers” (số nhiều, ngôi thứ ba) là “they”.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-43",
+     "hoi": "[173] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "doan": {
+      "tieu_de": "Press release",
+      "dong": [
+       "FOR IMMEDIATE RELEASE",
+       "",
+       "SEATTLE (January 15) - Northwind Airlines today announced that it will begin direct flights between Seattle and Tokyo on April 1. The flights will [171] ------- five times a week.",
+       "\"Many of our passengers travel to Japan for business,\" said CEO Linda Park. \"Until now, [172] ------- had to change planes in San Francisco.\"",
+       "[173] ------- To celebrate the new route, Northwind is offering round-trip tickets for as low as 650 dollars. This price is [174] ------- only for bookings made before February 28."
+      ]
+     },
+     "dap_an": [
+      "The new service will reduce travel time by about four hours.",
+      "Northwind was founded in Tokyo.",
+      "All flights to San Francisco will be canceled.",
+      "Passengers must pay extra for meals on short flights."
+     ],
+     "giai_thich": "Câu trước nói trước đây phải đổi máy bay ở San Francisco; câu nói đường bay thẳng rút ngắn bốn giờ là lợi ích trực tiếp. Câu hủy mọi chuyến tới San Francisco không có căn cứ trong bài.",
+     "kho": true,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    },
+    {
+     "id": "c3-44",
+     "loai": "dien",
+     "hoi": "[174] ------- (avail)",
+     "doan": {
+      "tieu_de": "Press release",
+      "dong": [
+       "FOR IMMEDIATE RELEASE",
+       "",
+       "SEATTLE (January 15) - Northwind Airlines today announced that it will begin direct flights between Seattle and Tokyo on April 1. The flights will [171] ------- five times a week.",
+       "\"Many of our passengers travel to Japan for business,\" said CEO Linda Park. \"Until now, [172] ------- had to change planes in San Francisco.\"",
+       "[173] ------- To celebrate the new route, Northwind is offering round-trip tickets for as low as 650 dollars. This price is [174] ------- only for bookings made before February 28."
+      ]
+     },
+     "dap_an": [
+      "available"
+     ],
+     "giai_thich": "Sau “is” cần tính từ: **available** (có sẵn, áp dụng) only for bookings ...",
+     "kho": false,
+     "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
+    }
+   ]
+  }
+ ]
+}

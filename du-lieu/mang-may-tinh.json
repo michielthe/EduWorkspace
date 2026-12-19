@@ -1,7 +1,7 @@
 {
   "mon": "Mạng máy tính",
   "ma_mon": "mang-may-tinh",
-  "phien_ban": 8,
+  "phien_ban": 9,
   "chuong": [
     {
       "id": "c1",
@@ -9421,6 +9421,481 @@
           "giai_thich": "Mỗi giao diện (interface) của router thuộc một mạng khác nhau nên có địa chỉ IP riêng thuộc mạng đó.",
           "kho": true,
           "nguon": "Đề giữa kỳ CSC10008 mã 240 câu 3, 66"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "nhom": "Vấn đáp",
+      "ten": "Chương 12 - Vấn đáp Project 1: phần Xuân Tùng",
+      "cau": [
+        {
+          "id": "c12-01",
+          "hoi": "Project LAN Chat của nhóm chia mã nguồn thành những module nào?",
+          "dap_an": [
+            "Common, Console, Discovery, Connection, ChatManager và main.cpp",
+            "Client, Server, Protocol, FileTransfer, UI và main.cpp",
+            "UdpSocket, TcpSocket, Message, Peer, Logger và main.cpp",
+            "Network, Storage, Console, Discovery, Crypto và main.cpp"
+          ],
+          "giai_thich": "6 module: Common (hằng số, tiện ích), Console (giao diện), Discovery (UDP), Connection (một kết nối TCP và đóng khung), ChatManager (chat, file) và main.cpp (vòng lặp lệnh).",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B1; Tóm tắt Đồ án 1, mục 4"
+        },
+        {
+          "id": "c12-02",
+          "hoi": "Chương trình LAN Chat có bao nhiêu luồng chạy cố định (không tính luồng theo kết nối và theo file)?",
+          "dap_an": [
+            "4 luồng: main, UDP sender, UDP listener, TCP acceptor",
+            "2 luồng: main và một luồng mạng chung cho UDP lẫn TCP",
+            "3 luồng: main, UDP listener và TCP acceptor",
+            "5 luồng: main, UDP sender, UDP listener, TCP acceptor, file sender"
+          ],
+          "giai_thich": "Có 4 luồng cố định: main, UDP sender, UDP listener, TCP acceptor. Mỗi kết nối TCP có thêm 1 luồng nhận, mỗi file đang gửi có thêm 1 luồng gửi, nên file sender không phải luồng cố định.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B1; Tóm tắt Đồ án 1, mục 4"
+        },
+        {
+          "id": "c12-03",
+          "hoi": "Một người đang chat với đúng một người khác (chưa gửi file). Tiến trình của người đó có bao nhiêu luồng?",
+          "dap_an": [
+            "5 luồng",
+            "4 luồng",
+            "6 luồng",
+            "3 luồng"
+          ],
+          "giai_thich": "4 luồng cố định (main, UDP sender, UDP listener, TCP acceptor) cộng 1 luồng nhận cho kết nối chat là 5. Khi gửi file mới có thêm luồng gửi và luồng nhận của kết nối file.",
+          "kho": true,
+          "nguon": "Tóm tắt Đồ án 1, mục 4"
+        },
+        {
+          "id": "c12-04",
+          "hoi": "Trong main(), các bước khởi động diễn ra theo thứ tự nào?",
+          "dap_an": [
+            "WSAStartup, kiểm tra tên, chat.startServer(), discovery.start(), vòng lặp readLine",
+            "WSAStartup, discovery.start(), kiểm tra tên, chat.startServer(), vòng lặp readLine",
+            "Kiểm tra tên, discovery.start(), WSAStartup, chat.startServer(), vòng lặp readLine",
+            "WSAStartup, chat.startServer(), vòng lặp readLine, rồi discovery.start() khi có lệnh /list"
+          ],
+          "giai_thich": "main() gọi WSAStartup, kiểm tra tên, mở cổng TCP bằng chat.startServer(), rồi mới discovery.start() để phát HELLO, sau đó vào vòng lặp readLine. Khi thoát: chat.stop(), discovery.stop(), WSACleanup.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B2"
+        },
+        {
+          "id": "c12-05",
+          "hoi": "Vì sao main() mở cổng TCP (startServer) trước khi bắt đầu phát HELLO qua UDP?",
+          "dap_an": [
+            "Gói HELLO phải mang cổng TCP thật, mà cổng thật chỉ biết sau khi mở xong",
+            "Winsock bắt buộc phải có một socket TCP trước khi được tạo socket UDP",
+            "UDP broadcast chỉ được gửi khi máy đã có một kết nối TCP đang mở",
+            "Mở TCP trước giúp tường lửa Windows cho phép luôn cả cổng UDP 9999"
+          ],
+          "giai_thich": "HELLO có dạng HELLO|tên|cổng TCP|trạng thái. Cổng 5000 có thể đã bị chiếm, khi đó chương trình lấy 5001, 5002…, nên phải mở TCP xong mới biết cổng thật để gửi đi.",
+          "kho": true,
+          "nguon": "Kịch bản vấn đáp XTung, câu B2"
+        },
+        {
+          "id": "c12-06",
+          "hoi": "Hai người chạy LAN Chat trên cùng một máy: XTung chạy trước. Người thứ hai (HPhuc) nhận cổng TCP nào và vì sao?",
+          "dap_an": [
+            "Cổng 5001, vì cổng TCP đang listen chỉ có một chủ nên phải thử cổng kế tiếp",
+            "Cổng 5000, vì SO_REUSEADDR cho hai chương trình listen chung một cổng TCP",
+            "Cổng 9999, vì khi cổng 5000 bận chương trình dùng lại cổng UDP",
+            "Cổng ngẫu nhiên do hệ điều hành chọn, vì chương trình gọi bind với cổng 0"
+          ],
+          "giai_thich": "Cổng UDP 9999 dùng chung được nhờ SO_REUSEADDR (broadcast chép cho mọi socket đang nghe), còn cổng TCP đang listen chỉ một chương trình giữ, nên người thứ hai lấy 5001.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, bảng demo; Tóm tắt Đồ án 1, mục 3"
+        },
+        {
+          "id": "c12-07",
+          "hoi": "Vòng lặp lệnh trong main.cpp phân biệt lệnh với tin nhắn thế nào?",
+          "dap_an": [
+            "Ký tự đầu là / thì là lệnh, tách cmd đến dấu cách đầu và arg là phần còn lại",
+            "Dòng nào khớp một tên lệnh trong danh sách thì là lệnh, không cần dấu /",
+            "Ký tự đầu là / thì là lệnh, tách cmd và arg theo dấu | giống giao thức",
+            "Đang có bạn chat thì mọi dòng là tin nhắn, chưa có bạn chat thì là lệnh"
+          ],
+          "giai_thich": "Dòng bắt đầu bằng / là lệnh: cmd là phần đến dấu cách đầu tiên, arg là phần còn lại. Không có / thì gọi chat.sendText(line).",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B3"
+        },
+        {
+          "id": "c12-08",
+          "hoi": "Đang gõ dở một câu thì có tin nhắn đến. printLine() làm những bước nào để chữ đang gõ không bị mất?",
+          "dap_an": [
+            "Trong screenMutex: in \\r\\033[K xóa dòng nhập, in tin mới rồi xuống dòng, vẽ lại \"> \" + inputBuffer",
+            "Tạm dừng luồng main, in tin mới, rồi cho luồng main chạy tiếp để nó tự in lại dòng nhập",
+            "Lưu tin vào hàng đợi và chỉ in ra sau khi người dùng bấm Enter xong câu đang gõ",
+            "In tin mới ở dòng trên cùng của màn hình bằng mã di chuyển con trỏ, dòng nhập không bị đụng tới"
+          ],
+          "giai_thich": "Chương trình đọc từng phím bằng _getch() và giữ chữ đang gõ trong inputBuffer. Khi có tin, printLine() (giữ screenMutex) về đầu dòng và xóa dòng nhập bằng \\r\\033[K, in tin, rồi vẽ lại dấu nhắc và inputBuffer. Ý tưởng lấy từ chat_redraw.cpp của thầy.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B4 (câu chắc chắn bị hỏi)"
+        },
+        {
+          "id": "c12-09",
+          "hoi": "Chương trình đọc bàn phím bằng hàm nào để có thể giữ chữ đang gõ trong inputBuffer?",
+          "dap_an": [
+            "_getch(), đọc từng phím một",
+            "getline(cin, line), đọc cả dòng",
+            "scanf(\"%s\"), đọc từng từ",
+            "ReadConsole, đọc cả dòng có sẵn chỉnh sửa"
+          ],
+          "giai_thich": "Đọc cả dòng (getline, ReadConsole) thì chương trình không biết người dùng đang gõ gì cho tới khi bấm Enter. Đọc từng phím bằng _getch() mới tự giữ được inputBuffer để vẽ lại.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B4, B9"
+        },
+        {
+          "id": "c12-10",
+          "hoi": "Vì sao cần khóa screenMutex trong Console?",
+          "dap_an": [
+            "Luồng nhận và luồng main cùng ghi màn hình và cùng đọc/sửa inputBuffer",
+            "Để chỉ một kết nối TCP được gửi dữ liệu tại một thời điểm",
+            "Để danh sách người online không bị sửa trong lúc lệnh /list đang in",
+            "Vì cout của C++ không thể gọi từ luồng khác ngoài luồng main"
+          ],
+          "giai_thich": "Không khóa thì chữ của hai luồng in xen vào nhau và dòng nhập bị vẽ sai. Danh sách online được bảo vệ bởi _peersMutex, việc gửi bởi _sendMutex.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B5"
+        },
+        {
+          "id": "c12-11",
+          "hoi": "Cờ ENABLE_VIRTUAL_TERMINAL_PROCESSING được bật cho console để làm gì?",
+          "dap_an": [
+            "Để console Windows hiểu mã ANSI \\033[K thay vì in ký tự rác",
+            "Để console hiển thị được chữ tiếng Việt có dấu theo UTF-8",
+            "Để _getch() đọc được các phím mũi tên và phím F1",
+            "Để nhiều luồng ghi ra console cùng lúc mà không cần khóa"
+          ],
+          "giai_thich": "Mã \\033[K (xóa tới cuối dòng) là mã ANSI; không bật xử lý virtual terminal thì console in ra ký tự rác. Hiển thị UTF-8 là nhờ SetConsoleOutputCP(CP_UTF8), không phải cờ này.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B6"
+        },
+        {
+          "id": "c12-12",
+          "hoi": "Người dùng gõ một câu dài hơn chiều rộng cửa sổ. visibleInput() xử lý thế nào và vì sao?",
+          "dap_an": [
+            "Chỉ hiện phần cuối kèm dấu < ở đầu, vì chữ tràn dòng thì \\r\\033[K chỉ xóa được dòng cuối",
+            "Tự xuống dòng như bình thường, vì printLine() xóa được mọi dòng của dòng nhập",
+            "Chặn không cho gõ thêm khi đầy dòng, vì inputBuffer có kích thước cố định",
+            "Tự gửi phần đã đầy dòng đi như một tin riêng, rồi gõ tiếp phần còn lại"
+          ],
+          "giai_thich": "visibleInput() cuộn ngang: chỉ hiện phần cuối và đánh dấu < ở đầu. Nếu để chữ tràn sang dòng thứ hai thì \\r\\033[K chỉ xóa dòng cuối, màn hình sẽ còn rác khi vẽ lại.",
+          "kho": true,
+          "nguon": "Kịch bản vấn đáp XTung, câu B7"
+        },
+        {
+          "id": "c12-13",
+          "hoi": "Gõ tiếng Việt có dấu trong LAN Chat thì sao?",
+          "dap_an": [
+            "Chữ có dấu bị bỏ qua vì readLine chỉ nhận ký tự mã 32–126",
+            "Chữ có dấu được gửi đi nhưng bên nhận thấy ký tự rác",
+            "Chương trình báo lỗi \"Lenh khong hop le\" và xóa dòng đang gõ",
+            "Chữ có dấu được tự đổi sang không dấu trước khi gửi"
+          ],
+          "giai_thich": "_getch() đọc từng byte và readLine chỉ nhận ASCII 32–126, nên ký tự có dấu bị bỏ (hạn chế của nhóm). Phía hiển thị đã có SetConsoleOutputCP(CP_UTF8) nên tin có dấu từ máy khác vẫn hiện đúng.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B8"
+        },
+        {
+          "id": "c12-14",
+          "hoi": "Muốn LAN Chat cho gõ tiếng Việt có dấu thì cách sửa phù hợp là gì?",
+          "dap_an": [
+            "Đọc bằng _getwch() rồi đổi sang UTF-8 bằng WideCharToMultiByte",
+            "Chỉ cần gọi SetConsoleOutputCP(CP_UTF8) ở đầu main() là đủ",
+            "Đổi khoảng ký tự nhận trong readLine từ 32–126 thành 32–255",
+            "Gửi tin bằng UDP thay vì TCP để không bị giới hạn mã ký tự"
+          ],
+          "giai_thich": "Cần đọc ký tự rộng bằng _getwch(), chuyển sang UTF-8 bằng WideCharToMultiByte, và Backspace phải xóa đủ các byte của một ký tự. SetConsoleOutputCP chỉ lo phần hiển thị, đã có sẵn.",
+          "kho": true,
+          "nguon": "Kịch bản vấn đáp XTung, câu B8"
+        },
+        {
+          "id": "c12-15",
+          "hoi": "Người dùng bấm phím mũi tên hoặc F1 khi đang gõ. Chương trình xử lý thế nào?",
+          "dap_an": [
+            "getKey() đọc bỏ mã thứ hai (sau 0 hoặc 0xE0) và trả -1, readLine bỏ qua",
+            "readLine đưa cả hai mã vào inputBuffer như ký tự thường",
+            "Phím mũi tên lên gọi lại dòng lệnh trước đó, F1 in trợ giúp",
+            "Chương trình coi đó là Enter và gửi dòng đang gõ đi"
+          ],
+          "giai_thich": "Các phím đặc biệt gửi 2 mã: 0 hoặc 0xE0 rồi một mã thứ hai. getKey() đọc bỏ mã thứ hai và trả -1 để readLine bỏ qua. Chương trình không có lịch sử lệnh.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B9"
+        },
+        {
+          "id": "c12-16",
+          "hoi": "/list đang hiện: 1. HPhuc, 2. XTung. MPhuc gõ /chat 2. Chương trình chọn người thế nào?",
+          "dap_an": [
+            "isNumber(arg) đúng nên lấy người thứ 2 trong getPeers() xếp theo tên, tức XTung",
+            "Tìm người có tên là \"2\", không thấy nên báo \"2 is not online\"",
+            "Lấy người thứ 2 theo thứ tự online sớm nhất, có thể khác thứ tự của /list",
+            "Lấy người có cổng TCP kết thúc bằng 2, ví dụ 5002"
+          ],
+          "giai_thich": "Khi arg là số, main lấy danh sách getPeers() (xếp theo tên, giống thứ tự /list) và chọn người thứ k. Số ngoài khoảng thì báo \"No user with that number\".",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B10; bảng demo bước 3"
+        },
+        {
+          "id": "c12-17",
+          "hoi": "Gõ /chat 7 khi /list chỉ có 2 người thì chương trình in gì?",
+          "dap_an": [
+            "No user with that number",
+            "7 is not online",
+            "Lenh khong hop le: /chat 7",
+            "No current chat"
+          ],
+          "giai_thich": "Nhánh /chat thấy arg là số nhưng ngoài khoảng 1..số người nên báo \"No user with that number\". \"is not online\" là khi gõ tên không có trong danh sách.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B10"
+        },
+        {
+          "id": "c12-18",
+          "hoi": "Khi demo phần xử lý lỗi, XTung gõ lần lượt /send khongco.txt, /abc, /chat ABC, /leave rồi gõ chữ. Bộ thông báo nào đúng?",
+          "dap_an": [
+            "File not found; Lenh khong hop le; ABC is not online; No current chat",
+            "File not found; Unknown command; No user with that number; Connection lost",
+            "Cannot open file; Lenh khong hop le; ABC went offline; No current chat",
+            "File not found; Lenh khong hop le; Connecting to ABC... timeout; Chat closed"
+          ],
+          "giai_thich": "/send file không có báo File not found; lệnh lạ rơi vào nhánh else cuối báo Lenh khong hop le kèm tóm tắt lệnh; tên không online báo ABC is not online; sau /leave gõ chữ thì báo No current chat. Chương trình vẫn chạy tiếp.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, demo bước 7, câu B11"
+        },
+        {
+          "id": "c12-19",
+          "hoi": "Khi người dùng gõ /quit, chat.stop() làm những gì?",
+          "dap_an": [
+            "Gửi BYE| qua TCP, đóng socket listen, chờ các luồng nhận tối đa 2 giây",
+            "Phát BYE|tên qua UDP, rồi gọi WSACleanup ngay để đóng mọi socket một lượt",
+            "Gửi FIN cho từng kết nối bằng hàm riêng của ứng dụng, rồi chờ người kia trả OK",
+            "Gọi TerminateThread cho các luồng nhận, rồi đóng socket listen"
+          ],
+          "giai_thich": "chat.stop() gửi BYE| qua TCP, đóng socket đang listen để accept() trả lỗi và luồng acceptor thoát, rồi chờ luồng nhận tối đa 2 giây. Sau đó discovery.stop() mới phát BYE|tên qua UDP, đóng socket UDP và join 2 luồng; cuối cùng WSACleanup().",
+          "kho": true,
+          "nguon": "Kịch bản vấn đáp XTung, câu B12"
+        },
+        {
+          "id": "c12-20",
+          "hoi": "Vì sao chat.stop() đóng socket đang listen?",
+          "dap_an": [
+            "Để accept() đang chờ trả lỗi và luồng acceptor thoát",
+            "Để giải phóng cổng 9999 cho chương trình khác dùng",
+            "Để hệ điều hành tự gửi BYE| cho các kết nối còn mở",
+            "Để bên kia nhận được gói SYN báo kết thúc kết nối"
+          ],
+          "giai_thich": "accept() chặn cho tới khi có kết nối mới. Đóng socket listen làm accept() trả lỗi, nhờ đó luồng acceptor thoát. Cổng 9999 là UDP; BYE| là khung của ứng dụng, không do hệ điều hành gửi.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B12"
+        },
+        {
+          "id": "c12-21",
+          "hoi": "Đóng cửa sổ LAN Chat bằng nút X (hoặc Ctrl+C) thì các máy khác biết người đó offline khi nào?",
+          "dap_an": [
+            "Khoảng 7–11 giây sau, nhờ timeout 10 giây vì không có BYE được gửi",
+            "Ngay lập tức, vì Windows vẫn cho chương trình gửi BYE trước khi tắt",
+            "Đúng 10 giây sau khi đóng, vì timeout tính từ lúc đóng cửa sổ",
+            "Không bao giờ, người đó còn trong danh sách tới khi máy kia khởi động lại"
+          ],
+          "giai_thich": "Windows dừng chương trình ngay nên không gửi BYE. Mốc 10 giây tính từ HELLO cuối (gửi trước lúc tắt 0–3 giây), cộng tối đa 1 giây do chu kỳ kiểm tra mỗi giây, nên ra khoảng 7–11 giây.",
+          "kho": true,
+          "nguon": "Kịch bản vấn đáp XTung, câu B13; Tóm tắt Đồ án 1, mục 6"
+        },
+        {
+          "id": "c12-22",
+          "hoi": "Luồng nào kiểm tra và xóa người im lặng quá 10 giây khỏi danh sách online?",
+          "dap_an": [
+            "Luồng UDP sender (luồng phát), mỗi giây kiểm tra một lần",
+            "Luồng UDP listener, mỗi khi nhận một gói HELLO",
+            "Luồng main, mỗi khi người dùng gõ /list",
+            "Luồng TCP acceptor, khi không có kết nối mới trong 10 giây"
+          ],
+          "giai_thich": "Câu dễ nhầm: kiểm tra timeout là việc của luồng phát. Luồng nghe chỉ nhận HELLO/BYE; nếu không ai gửi gì thì luồng nghe đứng chờ và không xóa được ai.",
+          "kho": true,
+          "nguon": "Tóm tắt Đồ án 1, mục 4, 10"
+        },
+        {
+          "id": "c12-23",
+          "hoi": "Vì sao chia ChatManager và Discovery thành hai module riêng?",
+          "dap_an": [
+            "Mỗi module một việc, nên sửa phần UDP không ảnh hưởng phần chat",
+            "Vì Winsock không cho một lớp dùng cả socket UDP và socket TCP",
+            "Để hai module chạy trong hai tiến trình riêng và giao tiếp qua cổng 9999",
+            "Vì ChatManager cần khóa _peersMutex còn Discovery thì không cần khóa nào"
+          ],
+          "giai_thich": "Discovery không biết gì về TCP; ChatManager chỉ gọi findPeer để lấy IP, cổng. Nhờ vậy sửa phần UDP không ảnh hưởng phần chat. Cả hai vẫn ở cùng một tiến trình.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B14"
+        },
+        {
+          "id": "c12-24",
+          "hoi": "Vì sao các thông báo được in bằng printLine() chứ không dùng cout trực tiếp?",
+          "dap_an": [
+            "cout làm vỡ dòng đang gõ, còn printLine() có khóa và vẽ lại dòng nhập",
+            "cout không in được chuỗi UTF-8 trên console Windows",
+            "cout chậm hơn printLine() vì phải đồng bộ với printf",
+            "cout chỉ được gọi từ luồng main, còn printLine() dùng được ở mọi luồng mà không cần khóa"
+          ],
+          "giai_thich": "printLine() giữ screenMutex, xóa dòng nhập, in, rồi vẽ lại; nên gọi từ luồng nào cũng an toàn và không làm mất chữ đang gõ. cout in thẳng sẽ chen vào giữa dòng đang gõ.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu B15"
+        },
+        {
+          "id": "c12-25",
+          "hoi": "Quy tắc chung về khóa mà nhóm áp dụng để tránh deadlock là gì?",
+          "dap_an": [
+            "Không gọi printLine() khi đang giữ khóa dữ liệu",
+            "Luôn khóa screenMutex trước rồi mới khóa _peersMutex và _mutex",
+            "Mỗi luồng chỉ được dùng đúng một khóa trong suốt thời gian chạy",
+            "Dùng recursive_mutex cho mọi khóa để một luồng khóa lại nhiều lần được"
+          ],
+          "giai_thich": "printLine() tự lấy screenMutex. Nếu gọi khi đang giữ khóa dữ liệu thì một luồng giữ hai khóa cùng lúc, dễ deadlock. Nhóm chép dữ liệu ra, mở khóa, rồi mới in, nên không bao giờ giữ hai khóa.",
+          "kho": true,
+          "nguon": "Kịch bản vấn đáp XTung, câu chung, bảng khóa"
+        },
+        {
+          "id": "c12-26",
+          "hoi": "Theo bảng khóa của nhóm, luồng UDP listener (nhận HELLO/BYE) dùng khóa nào?",
+          "dap_an": [
+            "_peersMutex",
+            "screenMutex và _mutex",
+            "_sendMutex",
+            "Không dùng khóa nào"
+          ],
+          "giai_thich": "UDP sender và UDP listener đều chỉ dùng _peersMutex để sửa danh sách online. Luồng không giữ khóa nào là TCP acceptor, nó chỉ tạo luồng nhận.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, bảng khóa"
+        },
+        {
+          "id": "c12-27",
+          "hoi": "Vì sao dùng UDP để tìm nhau nhưng dùng TCP để chat và gửi file?",
+          "dap_an": [
+            "Chỉ UDP broadcast được; chat và file không được mất hay sai thứ tự",
+            "UDP nhanh hơn nên dùng cho việc cần nhanh; TCP chậm hơn nên dùng cho tin nhắn",
+            "TCP không gửi được tới địa chỉ 255.255.255.255 vì header TCP không có trường IP đích",
+            "UDP không có cổng nên không chat được; TCP có cổng nên phân biệt được từng người"
+          ],
+          "giai_thich": "Chỉ UDP mới broadcast được; HELLO 3 giây phát lại một lần nên mất một gói không sao. Tin chat và file phải đến đủ, đúng thứ tự nên dùng TCP. (IP đích nằm ở header IP, không ở header TCP hay UDP.)",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu chung"
+        },
+        {
+          "id": "c12-28",
+          "hoi": "Vì sao phải gọi recv() lặp (recvLine, recvExact) khi đọc khung tin?",
+          "dap_an": [
+            "TCP là dòng byte, một lần recv() có thể được nửa tin hoặc hai tin dính nhau",
+            "recv() chỉ đọc tối đa 1 byte mỗi lần gọi nên phải lặp đủ N lần",
+            "Để TCP biết bên nhận còn sống và không đóng kết nối do timeout",
+            "Vì mỗi lần recv() chỉ nhận đúng một gói IP, mà tin luôn bị chia thành nhiều gói"
+          ],
+          "giai_thich": "TCP chỉ đảm bảo dòng byte đến đủ và đúng thứ tự. Ứng dụng tự đóng khung: đọc header tới \\n bằng recvLine, rồi đọc lặp cho đủ N byte bằng recvExact.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu chung; Tóm tắt Đồ án 1, mục 3"
+        },
+        {
+          "id": "c12-29",
+          "hoi": "LAN Chat là P2P hay client–server?",
+          "dap_an": [
+            "Cả hệ thống là P2P, nhưng mỗi kết nối TCP có một bên connect, một bên accept",
+            "Client–server: máy chạy trước làm server cho tất cả, các máy sau là client",
+            "Client–server: mỗi máy là client của UDP và server của TCP",
+            "P2P hoàn toàn: không bên nào gọi connect, hai bên cùng gọi accept"
+          ],
+          "giai_thich": "Ai cũng chạy cùng một chương trình nên là P2P. Mỗi kết nối TCP vẫn có một bên connect và một bên listen/accept; nối xong thì song công, hai chiều như nhau.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, câu chung; Tóm tắt Đồ án 1, mục 3"
+        },
+        {
+          "id": "c12-30",
+          "hoi": "Wireshark: XTung mở kết nối tới MPhuc, sau bắt tay Seq = 1. Gói dữ liệu đầu tiên mang HI|XTung|chat\\n. MPhuc trả Ack bằng bao nhiêu?",
+          "dap_an": [
+            "15",
+            "14",
+            "1",
+            "16"
+          ],
+          "giai_thich": "HI|XTung|chat\\n dài 14 byte (13 ký tự + \\n). Seq bắt đầu ở 1 nên Ack = 1 + 14 = 15. Đáp án 14 là quên cộng số thứ tự ban đầu, 16 là đếm \\n thành 2 byte.",
+          "kho": true,
+          "nguon": "Kịch bản vấn đáp XTung, demo bước 9; Tóm tắt Đồ án 1, mục 8"
+        },
+        {
+          "id": "c12-31",
+          "hoi": "Khung HI|<tên>|chat hoặc HI|<tên>|file gửi đầu mỗi kết nối TCP để làm gì?",
+          "dap_an": [
+            "Báo tên và cho luồng nhận biết sẽ nhận tin hay nhận file",
+            "Để hoàn tất bắt tay 3 bước thay cho gói ACK",
+            "Để xin phép bên kia, bên kia trả OK thì mới được chat",
+            "Để báo trạng thái online/away cho người kia"
+          ],
+          "giai_thich": "SYN, SYN-ACK, ACK do hệ điều hành tạo khi connect(); HI là khung đầu của ứng dụng, cho biết ai đang nối và kết nối này dùng để chat hay gửi file. Trạng thái nằm trong HELLO qua UDP.",
+          "kho": false,
+          "nguon": "Tóm tắt Đồ án 1, mục 5, 10"
+        },
+        {
+          "id": "c12-32",
+          "hoi": "Gói HELLO|XTung|5000|online (23 byte) gửi broadcast qua Wi-Fi. Trường Length trong header UDP bằng bao nhiêu?",
+          "dap_an": [
+            "31",
+            "23",
+            "51",
+            "65"
+          ],
+          "giai_thich": "UDP Length = 8 byte header + 23 byte dữ liệu = 31. Cả khung Ethernet là 65 byte (thêm 20 byte IP và 14 byte Ethernet).",
+          "kho": true,
+          "nguon": "Tóm tắt Đồ án 1, mục 8"
+        },
+        {
+          "id": "c12-33",
+          "hoi": "Khi gửi file, vì sao chỉ in \"100% Done\" khi nhận được OK|<size> chứ không in ngay khi gửi xong byte cuối?",
+          "dap_an": [
+            "TCP ACK chỉ báo byte đã tới bên kia; OK báo file đã lưu xong",
+            "Vì TCP không có ACK nên ứng dụng phải tự gửi OK",
+            "Vì OK yêu cầu bên gửi truyền lại các khối bị mất",
+            "Vì send() trả về trước khi gói SYN cuối được gửi"
+          ],
+          "giai_thich": "TCP ACK chỉ nói dữ liệu đã tới hệ điều hành bên nhận, chưa chắc đã ghi ra đĩa. OK|<size> là xác nhận của ứng dụng rằng file đã lưu xong; truyền lại vẫn là việc của TCP.",
+          "kho": false,
+          "nguon": "Tóm tắt Đồ án 1, mục 3, 5"
+        },
+        {
+          "id": "c12-34",
+          "hoi": "Thầy yêu cầu thêm lệnh /history <tên> in lại toàn bộ tin với một người. Cách viết nào đúng quy tắc khóa của nhóm?\n\nvoid ChatManager::showHistory(const string& name){\n    vector<string> lines;\n    {\n        lock_guard<mutex> lock(_mutex);\n        if(_history.count(name)) lines = _history[name];\n    }\n    for(const string& l : lines) printLine(l);\n}",
+          "dap_an": [
+            "Đúng: chép dữ liệu trong khóa, ra khỏi khối {} mới in",
+            "Sai: phải gọi printLine() bên trong khối có lock_guard để tin không bị đổi",
+            "Sai: phải khóa screenMutex thay cho _mutex vì đang in ra màn hình",
+            "Sai: _history[name] tự tạo khóa riêng nên không cần lock_guard"
+          ],
+          "giai_thich": "lock_guard nhả _mutex khi ra khỏi khối {}. Dữ liệu đã chép sang lines, nên in sau đó không giữ hai khóa cùng lúc, đúng quy tắc tránh deadlock. printLine() tự lấy screenMutex.",
+          "kho": true,
+          "nguon": "Kịch bản vấn đáp XTung, mục C, X4"
+        },
+        {
+          "id": "c12-35",
+          "hoi": "Thầy yêu cầu thêm lệnh /me in tên và cổng của mình. Đoạn else if(cmd == \"/me\"){...} nên đặt ở đâu trong main.cpp?",
+          "dap_an": [
+            "Trong chuỗi else if xử lý lệnh, trước nhánh else cuối cùng",
+            "Sau nhánh else cuối cùng in \"Lenh khong hop le\"",
+            "Trong hàm printLine() của Console.cpp",
+            "Trong luồng UDP listener, khi nhận HELLO của chính mình"
+          ],
+          "giai_thich": "Nhánh else cuối bắt mọi lệnh lạ, nên lệnh mới phải nằm trong chuỗi else if phía trên nó. Kịch bản đặt /me ngay trước else if(cmd == \"/help\").",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, mục C, X1"
+        },
+        {
+          "id": "c12-36",
+          "hoi": "Thầy yêu cầu thêm giờ (HH:MM) vào đầu mỗi tin nhắn. Cần sửa những chỗ nào?",
+          "dap_an": [
+            "Thêm nowTime() vào Common, sửa onMessage và sendText trong ChatManager",
+            "Chỉ sửa printLine() trong Console để in giờ trước mọi dòng",
+            "Thêm trường giờ vào khung MSG|<n>|<giờ> và sửa Connection",
+            "Thêm giờ vào gói HELLO để mọi máy đồng bộ đồng hồ"
+          ],
+          "giai_thich": "nowTime() dùng time() và strftime(\"%H:%M\"). Dòng tin được tạo ở 2 chỗ: onMessage (tin đến) và sendText (tin mình gửi). Sửa printLine() sẽ gắn giờ cả vào thông báo hệ thống, không cần đổi giao thức.",
+          "kho": false,
+          "nguon": "Kịch bản vấn đáp XTung, mục C, X3"
         }
       ]
     }

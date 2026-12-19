@@ -136,9 +136,9 @@
   /* Câu điền chữ ("loai":"dien"): dap_an = các đáp án được chấp nhận, dap_an[0] là đáp án chuẩn.
      order luôn [0, 1] để chấm như câu trắc nghiệm: pick 0 = đúng, 1 = sai; chữ đã gõ nằm ở it.text. */
   function isFill(q) { return q.loai === "dien"; }
-  function normFill(a) { return String(a).replace(/\u2019/g, "'").toLowerCase().replace(/\s+/g, " ").replace(/^[ .,!?;:"']+|[ .,!?;:"']+$/g, ""); }
+  function normFill(a) { return String(a).replace(/\\\$/g, "$").replace(/\u2019/g, "'").toLowerCase().replace(/\s+/g, " ").replace(/ %/g, "%").replace(/^[ .,!?;:"'$]+|[ .,!?;:"'$]+$/g, ""); }
   function fillPick(q, t) { var n = normFill(t); return n && q.dap_an.some(function (a) { return normFill(a) === n; }) ? 0 : 1; }
-  function fillAlt(q) { return q.dap_an.length > 1 ? '<span class="small muted fill-alt">Cũng đúng: ' + q.dap_an.slice(1).map(esc).join(", ") + "</span>" : ""; }
+  function fillAlt(q) { return q.dap_an.length > 1 ? '<span class="small muted fill-alt">Cũng đúng: ' + q.dap_an.slice(1).map(rich).join(", ") + "</span>" : ""; }
   /* Đoạn văn TOEIC Reading ("doan": {tieu_de, dong[]} hoặc mảng đoạn): hiện trước câu hỏi; fold = thu gọn (kết quả, Sổ ôn tập). */
   function doanHTML(q, fold) {
     if (!q.doan) return "";
@@ -920,7 +920,7 @@
   }
   function explainHTML(it) {
     var q = it.q, ok = it.order[it.pick] === 0;
-    return '<div class="explain ' + (ok ? "yes" : "no") + '" role="status"><span class="verdict">' + (ok ? "Chính xác!" : isFill(q) ? "Chưa đúng. Đáp án: " + esc(q.dap_an[0]) : "Chưa đúng. Đáp án đúng là " + KEYS[it.order.indexOf(0)] + ".") + "</span>" + (isFill(q) ? fillAlt(q) : "")
+    return '<div class="explain ' + (ok ? "yes" : "no") + '" role="status"><span class="verdict">' + (ok ? "Chính xác!" : isFill(q) ? "Chưa đúng. Đáp án: " + rich(q.dap_an[0]) : "Chưa đúng. Đáp án đúng là " + KEYS[it.order.indexOf(0)] + ".") + "</span>" + (isFill(q) ? fillAlt(q) : "")
       + "<span>" + bold(q.giai_thich) + "</span>" + loiHTML(q, !sameAudioLeft(it)) + (q.nguon ? '<span class="source">Nguồn: ' + esc(q.nguon) + "</span>" : "") + "</div>";
   }
   /* Part 3-4: một audio cho nhiều câu, lời thoại mở sẵn sẽ lộ đáp án các câu cùng đoạn chưa làm. */

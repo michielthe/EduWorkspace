@@ -1,7 +1,7 @@
 {
  "mon": "TOEIC - Ngữ pháp",
  "ma_mon": "toeic-ngu-phap",
- "phien_ban": 2,
+ "phien_ban": 3,
  "chuong": [
   {
    "id": "c1",
@@ -3989,9 +3989,10 @@
      "hoi": "The supervisor said that the machine ------- (be) broken.",
      "dap_an": [
       "was",
-      "had been"
+      "had been",
+      "is"
      ],
-     "giai_thich": "Động từ tường thuật “said” ở quá khứ nên lùi thì: “was” (hoặc “had been”).",
+     "giai_thich": "Động từ tường thuật “said” ở quá khứ nên lùi thì: “was” (hoặc “had been”); nếu máy vẫn còn hỏng lúc nói thì giữ “is” cũng được.",
      "kho": false,
      "nguon": "Ngữ pháp TOEIC, Bài 7 Mệnh đề thời gian và hòa hợp thì, mục Hòa hợp thì và câu tường thuật"
     },
@@ -7454,9 +7455,10 @@
      "loai": "dien",
      "hoi": "The package ------- (already / deliver).",
      "dap_an": [
-      "has already been delivered"
+      "has already been delivered",
+      "was already delivered"
      ],
-     "giai_thich": "Gói hàng được giao (bị động), kết quả đến nay: “has already been delivered”.",
+     "giai_thich": "Gói hàng được giao (bị động), kết quả đến nay: “has already been delivered” (tiếng Anh Mỹ cũng dùng “was already delivered”).",
      "kho": false,
      "nguon": "Ngữ pháp TOEIC, Bài 13 Câu bị động, mục Công thức theo thì"
     },
@@ -13339,7 +13341,7 @@
     },
     {
      "id": "c23-33",
-     "hoi": "[131] -------",
+     "hoi": "[147] -------",
      "dap_an": [
       "opened",
       "opens",
@@ -13354,15 +13356,15 @@
       "dong": [
        "**Peak Fitness Center — Now Open in Riverside!**",
        "",
-       "Looking for a convenient place to stay in shape? Peak Fitness Center [131] ------- its doors at 220 Riverside Avenue last week.",
-       "Our center offers modern equipment, a heated pool, and more than 40 group classes each week. All classes are led by [132] ------- trained instructors. Members can also book sessions with a personal trainer, [133] ------- will design a program to fit their goals.",
-       "Sign up before May 31 and pay no registration fee. [134] -------"
+       "Looking for a convenient place to stay in shape? Peak Fitness Center [147] ------- its doors at 220 Riverside Avenue last week.",
+       "Our center offers modern equipment, a heated pool, and more than 40 group classes each week. All classes are led by [148] ------- trained instructors. Members can also book sessions with a personal trainer, [149] ------- will design a program to fit their goals.",
+       "Sign up before May 31 and pay no registration fee. [150] -------"
       ]
      }
     },
     {
      "id": "c23-34",
-     "hoi": "[132] -------",
+     "hoi": "[148] -------",
      "dap_an": [
       "highly",
       "high",
@@ -13377,15 +13379,15 @@
       "dong": [
        "**Peak Fitness Center — Now Open in Riverside!**",
        "",
-       "Looking for a convenient place to stay in shape? Peak Fitness Center [131] ------- its doors at 220 Riverside Avenue last week.",
-       "Our center offers modern equipment, a heated pool, and more than 40 group classes each week. All classes are led by [132] ------- trained instructors. Members can also book sessions with a personal trainer, [133] ------- will design a program to fit their goals.",
-       "Sign up before May 31 and pay no registration fee. [134] -------"
+       "Looking for a convenient place to stay in shape? Peak Fitness Center [147] ------- its doors at 220 Riverside Avenue last week.",
+       "Our center offers modern equipment, a heated pool, and more than 40 group classes each week. All classes are led by [148] ------- trained instructors. Members can also book sessions with a personal trainer, [149] ------- will design a program to fit their goals.",
+       "Sign up before May 31 and pay no registration fee. [150] -------"
       ]
      }
     },
     {
      "id": "c23-35",
-     "hoi": "[133] -------",
+     "hoi": "[149] -------",
      "dap_an": [
       "who",
       "which",
@@ -13400,15 +13402,15 @@
       "dong": [
        "**Peak Fitness Center — Now Open in Riverside!**",
        "",
-       "Looking for a convenient place to stay in shape? Peak Fitness Center [131] ------- its doors at 220 Riverside Avenue last week.",
-       "Our center offers modern equipment, a heated pool, and more than 40 group classes each week. All classes are led by [132] ------- trained instructors. Members can also book sessions with a personal trainer, [133] ------- will design a program to fit their goals.",
-       "Sign up before May 31 and pay no registration fee. [134] -------"
+       "Looking for a convenient place to stay in shape? Peak Fitness Center [147] ------- its doors at 220 Riverside Avenue last week.",
+       "Our center offers modern equipment, a heated pool, and more than 40 group classes each week. All classes are led by [148] ------- trained instructors. Members can also book sessions with a personal trainer, [149] ------- will design a program to fit their goals.",
+       "Sign up before May 31 and pay no registration fee. [150] -------"
       ]
      }
     },
     {
      "id": "c23-36",
-     "hoi": "[134] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "hoi": "[150] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
      "dap_an": [
       "Visit our Web site or stop by the front desk to learn more.",
       "Unfortunately, the pool is closed to members.",
@@ -13423,15 +13425,15 @@
       "dong": [
        "**Peak Fitness Center — Now Open in Riverside!**",
        "",
-       "Looking for a convenient place to stay in shape? Peak Fitness Center [131] ------- its doors at 220 Riverside Avenue last week.",
-       "Our center offers modern equipment, a heated pool, and more than 40 group classes each week. All classes are led by [132] ------- trained instructors. Members can also book sessions with a personal trainer, [133] ------- will design a program to fit their goals.",
-       "Sign up before May 31 and pay no registration fee. [134] -------"
+       "Looking for a convenient place to stay in shape? Peak Fitness Center [147] ------- its doors at 220 Riverside Avenue last week.",
+       "Our center offers modern equipment, a heated pool, and more than 40 group classes each week. All classes are led by [148] ------- trained instructors. Members can also book sessions with a personal trainer, [149] ------- will design a program to fit their goals.",
+       "Sign up before May 31 and pay no registration fee. [150] -------"
       ]
      }
     },
     {
      "id": "c23-37",
-     "hoi": "[135] -------",
+     "hoi": "[151] -------",
      "dap_an": [
       "attracts",
       "attract",
@@ -13445,9 +13447,9 @@
       "tieu_de": "Letter",
       "dong": [
        "Dear Mr. Novak,",
-       "On behalf of the Westfield Business Association, I would like to invite you to speak at our annual conference. The event will take place on November 8 at the Grand Plaza Hotel. Each year, it [135] ------- more than 300 local business owners.",
-       "Many of our members have read your book on small business marketing, and they are eager to hear your [136] -------. We would be happy to cover your travel and hotel expenses. [137] -------, we will offer a speaker's fee of $500.",
-       "Please let me know by September 30 whether you are available. [138] -------",
+       "On behalf of the Westfield Business Association, I would like to invite you to speak at our annual conference. The event will take place on November 8 at the Grand Plaza Hotel. Each year, it [151] ------- more than 300 local business owners.",
+       "Many of our members have read your book on small business marketing, and they are eager to hear your [152] -------. We would be happy to cover your travel and hotel expenses. [153] -------, we will offer a speaker's fee of $500.",
+       "Please let me know by September 30 whether you are available. [154] -------",
        "",
        "Sincerely,",
        "Helen Brooks, Event Coordinator"
@@ -13456,7 +13458,7 @@
     },
     {
      "id": "c23-38",
-     "hoi": "[136] -------",
+     "hoi": "[152] -------",
      "dap_an": [
       "advice",
       "advise",
@@ -13470,9 +13472,9 @@
       "tieu_de": "Letter",
       "dong": [
        "Dear Mr. Novak,",
-       "On behalf of the Westfield Business Association, I would like to invite you to speak at our annual conference. The event will take place on November 8 at the Grand Plaza Hotel. Each year, it [135] ------- more than 300 local business owners.",
-       "Many of our members have read your book on small business marketing, and they are eager to hear your [136] -------. We would be happy to cover your travel and hotel expenses. [137] -------, we will offer a speaker's fee of $500.",
-       "Please let me know by September 30 whether you are available. [138] -------",
+       "On behalf of the Westfield Business Association, I would like to invite you to speak at our annual conference. The event will take place on November 8 at the Grand Plaza Hotel. Each year, it [151] ------- more than 300 local business owners.",
+       "Many of our members have read your book on small business marketing, and they are eager to hear your [152] -------. We would be happy to cover your travel and hotel expenses. [153] -------, we will offer a speaker's fee of $500.",
+       "Please let me know by September 30 whether you are available. [154] -------",
        "",
        "Sincerely,",
        "Helen Brooks, Event Coordinator"
@@ -13481,7 +13483,7 @@
     },
     {
      "id": "c23-39",
-     "hoi": "[137] -------",
+     "hoi": "[153] -------",
      "dap_an": [
       "Furthermore",
       "However",
@@ -13495,9 +13497,9 @@
       "tieu_de": "Letter",
       "dong": [
        "Dear Mr. Novak,",
-       "On behalf of the Westfield Business Association, I would like to invite you to speak at our annual conference. The event will take place on November 8 at the Grand Plaza Hotel. Each year, it [135] ------- more than 300 local business owners.",
-       "Many of our members have read your book on small business marketing, and they are eager to hear your [136] -------. We would be happy to cover your travel and hotel expenses. [137] -------, we will offer a speaker's fee of $500.",
-       "Please let me know by September 30 whether you are available. [138] -------",
+       "On behalf of the Westfield Business Association, I would like to invite you to speak at our annual conference. The event will take place on November 8 at the Grand Plaza Hotel. Each year, it [151] ------- more than 300 local business owners.",
+       "Many of our members have read your book on small business marketing, and they are eager to hear your [152] -------. We would be happy to cover your travel and hotel expenses. [153] -------, we will offer a speaker's fee of $500.",
+       "Please let me know by September 30 whether you are available. [154] -------",
        "",
        "Sincerely,",
        "Helen Brooks, Event Coordinator"
@@ -13506,7 +13508,7 @@
     },
     {
      "id": "c23-40",
-     "hoi": "[138] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
+     "hoi": "[154] ------- Chọn câu phù hợp nhất để điền vào chỗ trống.",
      "dap_an": [
       "I look forward to your reply.",
       "Thank you for speaking at last week's conference.",
@@ -13520,9 +13522,9 @@
       "tieu_de": "Letter",
       "dong": [
        "Dear Mr. Novak,",
-       "On behalf of the Westfield Business Association, I would like to invite you to speak at our annual conference. The event will take place on November 8 at the Grand Plaza Hotel. Each year, it [135] ------- more than 300 local business owners.",
-       "Many of our members have read your book on small business marketing, and they are eager to hear your [136] -------. We would be happy to cover your travel and hotel expenses. [137] -------, we will offer a speaker's fee of $500.",
-       "Please let me know by September 30 whether you are available. [138] -------",
+       "On behalf of the Westfield Business Association, I would like to invite you to speak at our annual conference. The event will take place on November 8 at the Grand Plaza Hotel. Each year, it [151] ------- more than 300 local business owners.",
+       "Many of our members have read your book on small business marketing, and they are eager to hear your [152] -------. We would be happy to cover your travel and hotel expenses. [153] -------, we will offer a speaker's fee of $500.",
+       "Please let me know by September 30 whether you are available. [154] -------",
        "",
        "Sincerely,",
        "Helen Brooks, Event Coordinator"

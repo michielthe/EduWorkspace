@@ -1085,11 +1085,11 @@
      "hoi": "The seminar was cancelled because ------- few people had registered.",
      "dap_an": [
       "too",
-      "so",
-      "very",
-      "much"
+      "such",
+      "much",
+      "enough"
      ],
-     "giai_thich": "“too few people” = quá ít người (đến mức hủy). “so few” cần “that” theo sau.",
+     "giai_thich": "“too few people” = quá ít người (đến mức hủy). “such” không đứng trước few, “much” dùng với danh từ không đếm được, “enough” đứng sau tính từ (few enough) nên đều sai.",
      "kho": false,
      "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
     },
@@ -1174,10 +1174,10 @@
      "dap_an": [
       "attend",
       "participate",
-      "join in",
+      "take part",
       "go"
      ],
-     "giai_thich": "“attend + sự kiện” (không cần giới từ). “participate” cần “in”, “go” cần “to”.",
+     "giai_thich": "“attend + sự kiện” (không cần giới từ). “participate” và “take part” cần “in”, “go” cần “to”.",
      "kho": false,
      "nguon": "Đọc TOEIC, Bài 2 Đề luyện Part 5 số 2, mục Từ vựng, bị động, so sánh, mệnh đề"
     },
@@ -1413,11 +1413,11 @@
      },
      "dap_an": [
       "In addition",
-      "However",
+      "Therefore",
       "Instead",
-      "Otherwise"
+      "For example"
      ],
-     "giai_thich": "Câu trước nói giờ cuối tuần giữ nguyên, câu sau thêm một thay đổi tích cực nữa (phòng đọc thiếu nhi mở chiều Chủ nhật); “In addition” (ngoài ra) thêm thông tin. “However” không hợp vì giữ giờ và mở thêm không trái nhau.",
+     "giai_thich": "Câu trước là thông tin về giờ cuối tuần, câu sau thêm một thay đổi nữa (phòng đọc thiếu nhi mở chiều Chủ nhật); “In addition” (ngoài ra) thêm thông tin. “Therefore” chỉ kết quả, “For example” cần ví dụ cho câu trước, “Instead” chỉ sự thay thế, đều không hợp.",
      "kho": false,
      "nguon": "Đọc TOEIC, Bài 3 Đề luyện Part 6, mục Ngữ cảnh đoạn văn"
     },
@@ -1755,7 +1755,8 @@
       ]
      },
      "dap_an": [
-      "continued"
+      "continued",
+      "continuing"
      ],
      "giai_thich": "Đứng giữa “your” và danh từ “help” cần tính từ: **continued** (tiếp tục, không ngừng).",
      "kho": false,
@@ -3152,7 +3153,7 @@
     },
     {
      "id": "c4-29",
-     "hoi": "The word \"busy\" in paragraph 1, line 1, is closest in meaning to",
+     "hoi": "The word \"busy\" in paragraph 1 is closest in meaning to",
      "doan": {
       "tieu_de": "Online review",
       "dong": [
@@ -3235,7 +3236,7 @@
     {
      "id": "c4-32",
      "loai": "dien",
-     "hoi": "Mr. Martins's account number is CN--------. (Gõ con số)",
+     "hoi": "Mr. Martins's account number is CN- ------- (Gõ con số)",
      "doan": {
       "tieu_de": "E-mail",
       "dong": [
@@ -3253,7 +3254,9 @@
       ]
      },
      "dap_an": [
-      "30477"
+      "30477",
+      "CN-30477",
+      "-30477"
      ],
      "giai_thich": "“My account number is CN-**30477**.”",
      "kho": false,
@@ -3816,7 +3819,7 @@
     {
      "id": "c5-12",
      "loai": "dien",
-     "hoi": "How much would two adults pay for one day of the festival with their 10-year-old child? $------- (Gõ con số)",
+     "hoi": "How much would two adults pay for one day of the festival with their 10-year-old child? ------- dollars (Gõ con số)",
      "doan": {
       "tieu_de": "Advertisement",
       "dong": [
@@ -3883,7 +3886,7 @@
     {
      "id": "c5-15",
      "loai": "dien",
-     "hoi": "How much will Mr. Okafor pay if he sends the form on time? $------- (Gõ con số)",
+     "hoi": "How much will Mr. Okafor pay if he sends the form on time? ------- dollars (Gõ con số)",
      "doan": {
       "tieu_de": "Form",
       "dong": [
@@ -5964,7 +5967,7 @@
     {
      "id": "c6-32",
      "loai": "dien",
-     "hoi": "How much will Mr. Saleh pay for Excel for Beginners? $------- (Gõ con số)",
+     "hoi": "How much will Mr. Saleh pay for Excel for Beginners? ------- dollars (Gõ con số)",
      "doan": [
       {
        "tieu_de": "Course list",

@@ -1,7 +1,7 @@
 {
   "mon": "Sinh học phân tử đại cương",
   "ma_mon": "sinh-hoc-phan-tu",
-  "phien_ban": 3,
+  "phien_ban": 4,
   "chuong": [
     {
       "id": "c1",
@@ -4332,6 +4332,403 @@
           "giai_thich": "Protein bất thường được gắn ubiquitin (ubiquitylation, nhờ E1, E2, E3) rồi bị protease/proteasome phân hủy.",
           "kho": false,
           "nguon": "TT Chương 6, mục 14; slide Bài 6, trang 53"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "nhom": "Bài tập",
+      "ten": "Bài tập - Prelab Bài 4: Phản ứng PCR",
+      "cau": [
+        {
+          "id": "c7-01",
+          "hoi": "Mỗi chu kỳ PCR gồm ba bước theo thứ tự nào?",
+          "dap_an": [
+            "Biến tính, bắt cặp mồi, kéo dài",
+            "Bắt cặp mồi, biến tính, kéo dài",
+            "Kéo dài, biến tính, bắt cặp mồi",
+            "Biến tính, kéo dài, bắt cặp mồi"
+          ],
+          "giai_thich": "Đầu tiên tách mạch ở ~95°C, hạ nhiệt cho mồi bắt cặp, rồi 72°C để polymerase kéo dài từ mồi.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, mục A, Câu 3; slide TT SHPTĐC Bài 4-5 (2026), slide 5"
+        },
+        {
+          "id": "c7-02",
+          "hoi": "Trong PCR, bước nào thay cho vai trò của helicase trong sao chép ở tế bào?",
+          "dap_an": [
+            "Biến tính bằng nhiệt độ cao",
+            "Bắt cặp mồi ở 65°C",
+            "Kéo dài ở 72°C",
+            "Bổ sung MgCl$_2$"
+          ],
+          "giai_thich": "Nhiệt độ ~94–95°C phá liên kết hydro giữa hai mạch, việc mà helicase làm trong tế bào.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, mục A"
+        },
+        {
+          "id": "c7-03",
+          "hoi": "Trong bài 4, buổi thực hành nhân bản trình tự nào?",
+          "dap_an": [
+            "Locus D1S80 trên nhiễm sắc thể số 1",
+            "Gen 16S rRNA của E. coli",
+            "Vùng D-loop DNA ty thể",
+            "Plasmid pUC-19"
+          ],
+          "giai_thich": "Bài 4 nhân bản locus VNTR D1S80 từ DNA tế bào má để xác định kiểu alen (ứng dụng huyết thống).",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 5; slide TT SHPTĐC Bài 4-5 (2026), slide 14"
+        },
+        {
+          "id": "c7-04",
+          "hoi": "Đơn vị lặp của locus D1S80 dài bao nhiêu?",
+          "dap_an": [
+            "16 bp",
+            "2 bp",
+            "100 bp",
+            "4 bp"
+          ],
+          "giai_thich": "D1S80 là minisatellite (VNTR) với đơn vị lặp 16 bp; 2–4 bp là kiểu STR (microsatellite).",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 5; slide TT SHPTĐC Bài 4-5 (2026), slide 17"
+        },
+        {
+          "id": "c7-05",
+          "hoi": "Theo slide cập nhật, số lần lặp của các alen D1S80 nằm trong khoảng nào?",
+          "dap_an": [
+            "13–44 lần",
+            "1–5 lần",
+            "100–200 lần",
+            "5–10 lần"
+          ],
+          "giai_thich": "Slide 17 ghi 'Update: 13-44 repeats'.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 5; slide TT SHPTĐC Bài 4-5 (2026), slide 17"
+        },
+        {
+          "id": "c7-06",
+          "hoi": "Vì sao D1S80 dùng được để xác định huyết thống?",
+          "dap_an": [
+            "Rất đa hình, 1 alen từ bố, 1 từ mẹ",
+            "Mã hóa protein khác nhau ở mỗi người",
+            "Chỉ di truyền theo dòng mẹ",
+            "Có trình tự giống hệt nhau ở mọi người"
+          ],
+          "giai_thich": "Số lần lặp thay đổi nhiều giữa người; con nhận 1 alen từ bố và 1 từ mẹ, di truyền đồng trội theo Mendel.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 5; slide TT SHPTĐC Bài 4-5 (2026), slide 15"
+        },
+        {
+          "id": "c7-07",
+          "hoi": "Theo slide, phản ứng PCR điển hình dùng MgCl$_2$ ở nồng độ nào?",
+          "dap_an": [
+            "1,5 mM",
+            "15 mM",
+            "0,2 mM",
+            "50 mM"
+          ],
+          "giai_thich": "Bảng thành phần điển hình: 1,5 mM MgCl$_2$; 0,2 mM là dNTP, 50 mM là KCl.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 2; slide TT SHPTĐC Bài 4-5 (2026), slide 7"
+        },
+        {
+          "id": "c7-08",
+          "hoi": "Vai trò chính của Mg$^{2+}$ trong phản ứng PCR là gì?",
+          "dap_an": [
+            "Cofactor cần cho Taq polymerase",
+            "Cung cấp nguyên liệu tổng hợp mạch mới",
+            "Giữ pH tối ưu cho enzyme",
+            "Làm biến tính DNA khuôn"
+          ],
+          "giai_thich": "Mg$^{2+}$ là cation hóa trị 2 cần cho enzyme; nguyên liệu là dNTP, giữ pH là Tris.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 2; slide TT SHPTĐC Bài 4-5 (2026), slide 7"
+        },
+        {
+          "id": "c7-09",
+          "hoi": "Vì sao PCR dùng Taq polymerase mà không dùng DNA polymerase của E. coli?",
+          "dap_an": [
+            "Taq chịu nhiệt, không hỏng ở 95°C",
+            "Taq có hoạt tính sửa sai 3'→5' mạnh",
+            "Taq tổng hợp được theo chiều 3'→5'",
+            "Taq không cần mồi để khởi đầu"
+          ],
+          "giai_thich": "Taq từ Thermus aquaticus chịu được ~95°C lặp lại qua các chu kỳ; Taq không sửa sai 3'→5' và vẫn cần mồi.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 2"
+        },
+        {
+          "id": "c7-10",
+          "hoi": "Vai trò của KCl trong dung dịch đệm PCR là gì?",
+          "dap_an": [
+            "Tối ưu sự bắt cặp của mồi với khuôn",
+            "Là cofactor của Taq polymerase",
+            "Bất hoạt DNase",
+            "Nhuộm DNA khi điện di"
+          ],
+          "giai_thich": "K$^+$ (cation hóa trị 1) trung hòa điện tích âm khung phosphate, giúp mồi bắt cặp ổn định.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 2; slide TT SHPTĐC Bài 4-5 (2026), slide 7"
+        },
+        {
+          "id": "c7-11",
+          "hoi": "Trong chương trình nhiệt của bài, bước kéo dài trong mỗi chu kỳ là gì?",
+          "dap_an": [
+            "72°C trong 50 giây",
+            "94°C trong 15 giây",
+            "65°C trong 20 giây",
+            "95°C trong 15 phút"
+          ],
+          "giai_thich": "Chương trình: 95°C 15 phút; 30 chu kỳ (94°C 15 s, 65°C 20 s, 72°C 50 s); 72°C 1 phút.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 3; slide TT SHPTĐC Bài 4-5 (2026), slide 9"
+        },
+        {
+          "id": "c7-12",
+          "hoi": "Chương trình nhiệt trong bài lặp bao nhiêu chu kỳ?",
+          "dap_an": [
+            "30",
+            "15",
+            "50",
+            "4"
+          ],
+          "giai_thich": "Bước 2 gồm 30 chu kỳ 94/65/72°C.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 3; slide TT SHPTĐC Bài 4-5 (2026), slide 9"
+        },
+        {
+          "id": "c7-13",
+          "hoi": "Phản ứng chứng âm trong PCR gồm những gì?",
+          "dap_an": [
+            "Đủ thành phần, thay DNA bằng nước",
+            "Đủ mọi thành phần nhưng không có Taq",
+            "Chỉ có DNA khuôn và nước",
+            "Đủ mọi thành phần và DNA chuẩn đã biết"
+          ],
+          "giai_thich": "Chứng âm (NTC) chỉ bỏ DNA khuôn (bù bằng nước) để phát hiện ngoại nhiễm; DNA chuẩn là chứng dương.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 4"
+        },
+        {
+          "id": "c7-14",
+          "hoi": "Giếng chứng âm xuất hiện vạch đúng kích thước D1S80. Kết luận nào đúng?",
+          "dap_an": [
+            "Bị ngoại nhiễm, kết quả không tin được",
+            "Hệ thống PCR hoạt động tốt",
+            "Mồi bị hỏng",
+            "DNA mẫu quá ít"
+          ],
+          "giai_thich": "Không có khuôn mà vẫn có sản phẩm đích nghĩa là có DNA lạ lọt vào (hóa chất, tip, tay).",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 4, Câu 7"
+        },
+        {
+          "id": "c7-15",
+          "hoi": "Ý nghĩa của phản ứng chứng dương là gì?",
+          "dap_an": [
+            "Xác nhận hệ thống PCR hoạt động",
+            "Phát hiện ngoại nhiễm DNA",
+            "Ước lượng kích thước sản phẩm",
+            "Đo nồng độ DNA khuôn"
+          ],
+          "giai_thich": "Chứng dương dùng DNA đã biết khuếch đại được; có vạch đúng nghĩa là hệ thống PCR ổn.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 4"
+        },
+        {
+          "id": "c7-16",
+          "hoi": "Mồi trong phản ứng PCR là gì?",
+          "dap_an": [
+            "Oligonucleotide ngắn bổ sung hai đầu vùng đích",
+            "Đoạn RNA dài do primase tổng hợp trong ống",
+            "Enzyme mở xoắn DNA",
+            "Đoạn DNA có kích thước biết trước dùng làm thang"
+          ],
+          "giai_thich": "Mồi là oligodeoxynucleotide tổng hợp sẵn, cung cấp đầu 3'-OH cho polymerase và định hướng vùng nhân bản.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 6; slide TT SHPTĐC Bài 4-5 (2026), slide 7"
+        },
+        {
+          "id": "c7-17",
+          "hoi": "Vì sao PCR cần cả mồi xuôi lẫn mồi ngược?",
+          "dap_an": [
+            "Sản phẩm mồi này là khuôn cho mồi kia",
+            "Mồi xuôi nhân mạch trên, mồi ngược phân hủy mạch dưới",
+            "Mỗi mồi chỉ hoạt động ở một nhiệt độ khác nhau",
+            "Để Taq có thể tổng hợp theo chiều 3'→5'"
+          ],
+          "giai_thich": "Có 2 mồi ngược chiều, sản phẩm có 2 đầu cố định và tăng gấp đôi mỗi chu kỳ; 1 mồi chỉ tăng tuyến tính.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 6"
+        },
+        {
+          "id": "c7-18",
+          "hoi": "Primer dimer thường xuất hiện ở đâu trên gel?",
+          "dap_an": [
+            "Vạch mờ dưới 100 bp, gần đáy gel",
+            "Vạch ngay tại giếng",
+            "Vạch khoảng 500 bp",
+            "Vệt kéo dài suốt làn"
+          ],
+          "giai_thich": "Primer dimer do 2 mồi bắt cặp với nhau rồi được nhân lên, nên rất ngắn (<100 bp).",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Câu 7; slide TT SHPTĐC Bài 4-5 (2026), slide 12"
+        },
+        {
+          "id": "c7-19",
+          "hoi": "Mẫu của một nhóm cho 1 vạch duy nhất trong vùng 350–850 bp. Giải thích hợp lý nhất là gì?",
+          "dap_an": [
+            "Người cho mẫu đồng hợp ở locus D1S80",
+            "Người cho mẫu dị hợp ở locus D1S80",
+            "Phản ứng bị ngoại nhiễm",
+            "Đó là primer dimer"
+          ],
+          "giai_thich": "Đồng hợp có 2 alen cùng số lần lặp nên chỉ cho 1 kích thước sản phẩm; dị hợp cho 2 vạch.",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Thảo luận 2"
+        },
+        {
+          "id": "c7-20",
+          "hoi": "Khi phân tích gel PCR, nên đọc giếng nào trước để biết có phân tích tiếp được hay không?",
+          "dap_an": [
+            "Chứng âm",
+            "Mẫu của nhóm",
+            "Giếng trống cuối gel",
+            "Giếng có vạch sáng nhất"
+          ],
+          "giai_thich": "Chứng âm có vạch đích thì toàn bộ kết quả không tin được, nên kiểm tra đầu tiên (cùng với thang).",
+          "kho": false,
+          "nguon": "TT Prelab Bài 4, Bài tập 2"
+        },
+        {
+          "id": "c7-21",
+          "hoi": "Với thể tích phản ứng 25 µL, cần hút bao nhiêu µL dung dịch đệm 10X để có nồng độ 1X?",
+          "dap_an": [
+            "2,5 µL",
+            "10 µL",
+            "25 µL",
+            "0,4 µL"
+          ],
+          "giai_thich": "$10 \\cdot V = 1 \\cdot 25 \\Rightarrow V = 2{,}5$ µL.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Câu 1; slide TT SHPTĐC Bài 4-5 (2026), slide 8"
+        },
+        {
+          "id": "c7-22",
+          "hoi": "dNTP cung cấp 2,5 mM mỗi loại, cần 200 µM mỗi loại trong 25 µL. Hút bao nhiêu µL?",
+          "dap_an": [
+            "2 µL",
+            "0,2 µL",
+            "20 µL",
+            "5 µL"
+          ],
+          "giai_thich": "Đổi 2,5 mM = 2500 µM: $2500 \\cdot V = 200 \\cdot 25 \\Rightarrow V = 2$ µL. Quên đổi đơn vị sẽ ra số sai lệch 1000 lần.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Câu 1; slide TT SHPTĐC Bài 4-5 (2026), slide 8"
+        },
+        {
+          "id": "c7-23",
+          "hoi": "MgCl$_2$ cung cấp 7,5 mM, cần 1,5 mM trong 25 µL. Hút bao nhiêu µL?",
+          "dap_an": [
+            "5 µL",
+            "1,5 µL",
+            "7,5 µL",
+            "0,45 µL"
+          ],
+          "giai_thich": "$7{,}5 \\cdot V = 1{,}5 \\cdot 25 \\Rightarrow V = 5$ µL.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Câu 1; slide TT SHPTĐC Bài 4-5 (2026), slide 8"
+        },
+        {
+          "id": "c7-24",
+          "hoi": "Taq polymerase 0,2 U/µL, mỗi phản ứng cần 0,2 U. Hút bao nhiêu µL?",
+          "dap_an": [
+            "1 µL",
+            "0,2 µL",
+            "0,04 µL",
+            "5 µL"
+          ],
+          "giai_thich": "$V = 0{,}2 \\text{ U} \\div 0{,}2 \\text{ U/µL} = 1$ µL.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Câu 1; slide TT SHPTĐC Bài 4-5 (2026), slide 8"
+        },
+        {
+          "id": "c7-25",
+          "hoi": "Phản ứng 25 µL gồm đệm 2,5; dNTP 2; MgCl$_2$ 5; mồi 1; Taq 1 và DNA 2,5 µL. Cần thêm bao nhiêu µL nước?",
+          "dap_an": [
+            "11 µL",
+            "13,5 µL",
+            "8,5 µL",
+            "12 µL"
+          ],
+          "giai_thich": "$25 - 2{,}5 - 2 - 5 - 1 - 1 - 2{,}5 = 11$ µL. Quên trừ DNA ra 13,5 µL.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Câu 1"
+        },
+        {
+          "id": "c7-26",
+          "hoi": "DNA tế bào má pha loãng 5 lần có OD$_{260}$ = 0,08. Cần lấy 50 ng DNA cho phản ứng thì hút bao nhiêu µL?",
+          "dap_an": [
+            "2,5 µL",
+            "12,5 µL",
+            "0,5 µL",
+            "4 µL"
+          ],
+          "giai_thich": "$C = 0{,}08 \\times 50 \\times 5 = 20$ ng/µL; $V = 50/20 = 2{,}5$ µL. Quên nhân hệ số pha loãng ra $C = 4$ ng/µL và 12,5 µL.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Câu 1 (ví dụ)"
+        },
+        {
+          "id": "c7-27",
+          "hoi": "Sau 4 chu kỳ PCR lý tưởng từ 1 phân tử DNA khuôn, có bao nhiêu phân tử mạch đôi đúng kích thước đích?",
+          "dap_an": [
+            "8",
+            "16",
+            "4",
+            "2"
+          ],
+          "giai_thich": "Số phân tử đích $= 2^n - 2n = 16 - 8 = 8$; 16 là tổng số phân tử, 2 là số đích sau chu kỳ 3.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Thảo luận 1"
+        },
+        {
+          "id": "c7-28",
+          "hoi": "Sản phẩm mạch đôi đúng kích thước đích (cả 2 đầu do mồi quy định) xuất hiện lần đầu sau chu kỳ thứ mấy?",
+          "dap_an": [
+            "Chu kỳ 3",
+            "Chu kỳ 1",
+            "Chu kỳ 2",
+            "Chu kỳ 4"
+          ],
+          "giai_thich": "Chu kỳ 2 mới có mạch ngắn nhưng còn bắt cặp với mạch dài; chu kỳ 3 có 2 phân tử đích mạch đôi đầu tiên.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Thảo luận 1"
+        },
+        {
+          "id": "c7-29",
+          "hoi": "Một alen D1S80 cho sản phẩm khoảng 529 bp. Biết vùng biên khoảng 145 bp, alen này có bao nhiêu lần lặp?",
+          "dap_an": [
+            "24",
+            "33",
+            "18",
+            "529"
+          ],
+          "giai_thich": "$n \\approx (529 - 145)/16 = 24$; quên trừ vùng biên ra 33.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Câu 5, Câu 7"
+        },
+        {
+          "id": "c7-30",
+          "hoi": "Gel PCR có nhiều vạch lạ ngoài vùng 350–850 bp ở cả 5 nhóm, chứng âm sạch. Cách điều chỉnh hợp lý nhất là gì?",
+          "dap_an": [
+            "Tăng nhiệt độ bắt cặp mồi",
+            "Giảm nhiệt độ bắt cặp mồi",
+            "Tăng số chu kỳ lên 45",
+            "Tăng nồng độ mồi gấp đôi"
+          ],
+          "giai_thich": "Vạch lạ là sản phẩm ký sinh do mồi bắt cặp không đặc hiệu; tăng T$_a$ hoặc giảm Mg$^{2+}$ làm bắt cặp chặt hơn. Các cách còn lại làm ký sinh nhiều hơn.",
+          "kho": true,
+          "nguon": "TT Prelab Bài 4, Thảo luận 3; slide TT SHPTĐC Bài 4-5 (2026), slide 12"
         }
       ]
     }

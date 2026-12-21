@@ -1,5 +1,5 @@
 {
-  "phien_ban": 4,
+  "phien_ban": 5,
   "mon": [
     {
       "ma_mon": "mang-may-tinh",
@@ -537,6 +537,12 @@
           "loai": "Tóm tắt",
           "chuong": "c6",
           "file": "tai-lieu/sinh-hoc-phan-tu/tt-chuong-06-dieu-hoa-bieu-hien-gen.pdf"
+        },
+        {
+          "ten": "Bài tập - Prelab Bài 4: Phản ứng PCR",
+          "loai": "Tóm tắt",
+          "chuong": "c7",
+          "file": "tai-lieu/sinh-hoc-phan-tu/tt-bai-tap-prelab-bai-04-phan-ung-pcr.pdf"
         }
       ]
     },

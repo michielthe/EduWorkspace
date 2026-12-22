@@ -1,7 +1,7 @@
 {
  "mon": "TOEIC - Nghe",
  "ma_mon": "toeic-nghe",
- "phien_ban": 4,
+ "phien_ban": 5,
  "chuong": [
   {
    "id": "c1",
@@ -12,33 +12,171 @@
     "muc": [
      {
       "tieu_de": "Các thì hay gặp",
+      "bang": {
+       "cot": [
+        "Cấu trúc",
+        "Ý nghĩa",
+        "Ví dụ"
+       ],
+       "dong": [
+        [
+         "is / are + V-ing",
+         "người đang làm gì",
+         "She's **watering** some plants."
+        ],
+        [
+         "is / are being + V3",
+         "vật đang được ai đó tác động",
+         "A floor **is being mopped**."
+        ],
+        [
+         "has / have been + V3",
+         "trạng thái đã xong",
+         "Boxes **have been stacked**."
+        ],
+        [
+         "There is / are ...",
+         "có vật gì, ở đâu",
+         "**There are** some chairs by the wall."
+        ]
+       ]
+      },
       "dong": [
-       "**is/are + V-ing**: người đang làm gì (She's watering some plants)",
-       "**is/are being + V3**: vật đang được ai đó tác động, trong ảnh phải có người đang làm (A floor is being mopped)",
-       "**has/have been + V3**: trạng thái đã xong, thường không cần người (Boxes have been stacked on a hand truck)",
-       "**There is/are..., ... is/are + giới từ**: vị trí đồ vật"
+       "**is being + V3** cần có người đang làm việc đó trong ảnh.",
+       "Ngoại lệ: **are being displayed** (đang được trưng bày) không cần có người."
       ]
      },
      {
       "tieu_de": "Bẫy thường gặp",
-      "dong": [
-       "Nhắc đến vật CÓ trong ảnh nhưng hành động sai (có cái cốc nhưng người không uống)",
-       "Nhắc đến vật KHÔNG có trong ảnh (stairs, truck, stove...)",
-       "**putting on** (đang mặc vào) khác **wearing** (đang mặc sẵn); **taking off** (đang cởi ra)",
-       "is being + V3 khi trong ảnh không có ai làm việc đó là sai"
-      ]
+      "bang": {
+       "cot": [
+        "Bẫy",
+        "Ví dụ"
+       ],
+       "dong": [
+        [
+         "Vật có trong ảnh, hành động sai",
+         "có cái cốc nhưng cô ấy không uống"
+        ],
+        [
+         "Vật không có trong ảnh",
+         "nhắc tới stairs, truck, stove"
+        ],
+        [
+         "**putting on** và **wearing**",
+         "đang mặc vào / đang mặc sẵn trên người"
+        ],
+        [
+         "Nói quá điều thấy được",
+         "They're waiting for a client. (không thể biết)"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Câu đúng hay dùng từ khái quát",
+      "bang": {
+       "cot": [
+        "Trong ảnh",
+        "Câu mô tả nói"
+       ],
+       "dong": [
+        [
+         "apple, orange",
+         "a piece of fruit"
+        ],
+        [
+         "chairs, desks, sofa",
+         "furniture"
+        ],
+        [
+         "car, truck, bus",
+         "a vehicle"
+        ],
+        [
+         "hammer, drill",
+         "a tool, some equipment"
+        ],
+        [
+         "guitar, piano",
+         "a musical instrument"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Vị trí và trạng thái đồ vật",
+      "bang": {
+       "cot": [
+        "Cụm",
+        "Nghĩa"
+       ],
+       "dong": [
+        [
+         "be lined up / in a row",
+         "xếp thành hàng"
+        ],
+        [
+         "be leaning against",
+         "dựa vào"
+        ],
+        [
+         "be stacked / piled",
+         "chất chồng"
+        ],
+        [
+         "be hanging from / on",
+         "treo ở"
+        ],
+        [
+         "be unoccupied",
+         "không có ai ngồi, để trống"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Hành động hay gặp",
+      "bang": {
+       "cot": [
+        "Cụm",
+        "Nghĩa"
+       ],
+       "dong": [
+        [
+         "reach for",
+         "với tay lấy"
+        ],
+        [
+         "examine, look at",
+         "xem kỹ, nhìn vào"
+        ],
+        [
+         "bend over, kneel",
+         "cúi xuống, quỳ"
+        ],
+        [
+         "face each other",
+         "ngồi hoặc đứng đối diện nhau"
+        ],
+        [
+         "board / get off",
+         "lên / xuống xe, tàu"
+        ]
+       ]
+      }
      },
      {
       "tieu_de": "Cách làm",
       "dong": [
-       "Trước khi nghe, nhìn ảnh và tự hỏi: ai, đang làm gì, ở đâu, có vật gì nổi bật",
-       "Nghe đến đâu loại đến đó, giữ bút ở câu có vẻ đúng nhất"
+       "Trước khi nghe, tự hỏi: ai, đang làm gì, ở đâu, vật gì nổi bật.",
+       "Nghe đến đâu loại đến đó. Chú ý động từ trước, danh từ sau."
       ]
      }
     ],
     "meo_toeic": [
-     "Gặp câu có động từ lạ mà ảnh không có hành động đó thì loại ngay.",
-     "Đáp án đúng hay dùng từ khái quát: apple → a piece of fruit, chairs, desks → furniture."
+     "Câu có động từ mà ảnh không có hành động đó thì loại ngay.",
+     "Ảnh không có người: câu có **being** thường sai, trừ **being displayed**."
     ]
    },
    "cau": [
@@ -1294,37 +1432,158 @@
     "y_chinh": "Part 2 có 25 câu: nghe một câu hỏi hoặc câu nói rồi chọn 1 trong 3 câu đáp. Đề không in chữ, nên phải bắt được từ để hỏi ở đầu câu.",
     "muc": [
      {
-      "tieu_de": "Từ để hỏi và kiểu câu trả lời đúng",
-      "dong": [
-       "**Where** → nơi chốn: In the cabinet, Next to the copier, On the third floor",
-       "**When / What time** → thời gian: By Friday, At 2:30, Next week",
-       "**Who / Whose** → người, chức danh, phòng ban: Ms. Rivera, The HR department, Daniel's",
-       "**Why** → lý do: There was a problem..., To save money, Because...",
-       "**How** → cách thức (Take the bus); **How much / many / long** → giá, số lượng, thời lượng",
-       "**What / Which** → sự vật, lựa chọn: The one near the airport"
-      ]
+      "tieu_de": "Từ để hỏi và câu đáp đúng",
+      "bang": {
+       "cot": [
+        "Hỏi",
+        "Cần nghe",
+        "Ví dụ"
+       ],
+       "dong": [
+        [
+         "**Where**",
+         "nơi chốn",
+         "In the cabinet. / Next to the copier."
+        ],
+        [
+         "**When, What time**",
+         "thời gian",
+         "By Friday. / At 2:30."
+        ],
+        [
+         "**Who, Whose**",
+         "người, phòng ban",
+         "The HR department. / Daniel's."
+        ],
+        [
+         "**Why**",
+         "lý do, mục đích",
+         "To save money. / There was a problem."
+        ],
+        [
+         "**What, Which**",
+         "sự vật, lựa chọn",
+         "The one near the airport."
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Câu hỏi với How",
+      "bang": {
+       "cot": [
+        "Hỏi",
+        "Cần nghe"
+       ],
+       "dong": [
+        [
+         "How do I / can I ...?",
+         "cách làm, phương tiện"
+        ],
+        [
+         "How much / How many",
+         "giá tiền, số lượng"
+        ],
+        [
+         "How long / How often",
+         "khoảng thời gian / mấy lần"
+        ],
+        [
+         "How soon",
+         "bao lâu nữa: in two days"
+        ],
+        [
+         "How was / How did it go?",
+         "cảm nhận: It went very well."
+        ]
+       ]
+      }
      },
      {
       "tieu_de": "Bẫy thường gặp",
-      "dong": [
-       "Trả lời **Yes/No** cho câu hỏi Wh- gần như luôn sai",
-       "Lặp lại từ hoặc từ phát âm giống trong câu hỏi (printer / printed, close / closer)",
-       "Đúng chủ đề nhưng sai loại thông tin (hỏi Where mà đáp thời gian)",
-       "**How was...?** hỏi cảm nhận, không hỏi phương tiện (By plane là bẫy)"
-      ]
+      "bang": {
+       "cot": [
+        "Bẫy",
+        "Ví dụ"
+       ],
+       "dong": [
+        [
+         "Đáp Yes / No cho câu hỏi Wh-",
+         "Where ...? - Yes, it is."
+        ],
+        [
+         "Lặp từ hoặc âm gần giống",
+         "printer / printed, close / closer"
+        ],
+        [
+         "Đúng chủ đề, sai loại thông tin",
+         "Where ...? - At 3 o'clock."
+        ],
+        [
+         "Từ liên quan nhưng lạc ý",
+         "How was your flight? - By plane."
+        ]
+       ]
+      }
      },
      {
-      "tieu_de": "Câu trả lời gián tiếp (câu khó)",
-      "dong": [
-       "I wasn't at that meeting → không biết",
-       "Haven't you received my e-mail? → đã gửi rồi",
-       "The IT team is still testing it → chưa có lịch"
-      ]
+      "tieu_de": "Câu đáp gián tiếp (câu khó)",
+      "bang": {
+       "cot": [
+        "Câu đáp",
+        "Ý thật"
+       ],
+       "dong": [
+        [
+         "I wasn't at that meeting.",
+         "tôi không biết"
+        ],
+        [
+         "Haven't you received my e-mail?",
+         "tôi đã gửi thông tin rồi"
+        ],
+        [
+         "The IT team is still testing it.",
+         "chưa có lịch cụ thể"
+        ],
+        [
+         "Check with Ms. Park.",
+         "hỏi người khác đi"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Âm dễ nghe nhầm",
+      "bang": {
+       "cot": [
+        "Cặp từ",
+        "Cách phân biệt"
+       ],
+       "dong": [
+        [
+         "Where / When",
+         "When kết thúc bằng âm /n/"
+        ],
+        [
+         "Who's / Whose",
+         "đọc giống nhau; Whose có danh từ theo sau"
+        ],
+        [
+         "Why don't we / Why didn't",
+         "câu đầu là lời rủ, câu sau hỏi lý do"
+        ],
+        [
+         "How long / How large",
+         "nghe kỹ từ thứ hai"
+        ]
+       ]
+      }
      }
     ],
     "meo_toeic": [
-     "Nghe thật kỹ 2-3 từ đầu câu hỏi, đó là nửa đáp án.",
-     "Loại trừ trước: bỏ câu Yes/No và câu lặp âm, rồi chọn trong phần còn lại."
+     "Nghe thật kỹ 2-3 từ đầu câu hỏi, đó là nửa đáp án. Nhẩm lại từ để hỏi trong lúc nghe ba câu đáp.",
+     "Loại câu Yes/No và câu lặp âm trước, rồi chọn trong phần còn lại."
     ]
    },
    "cau": [
@@ -2370,35 +2629,135 @@
    "nhom": "Part 2 - Hỏi đáp",
    "ten": "Bài 3 - Câu hỏi Yes/No, câu hỏi đuôi và câu hỏi lựa chọn",
    "ly_thuyet": {
-    "y_chinh": "Câu hỏi bắt đầu bằng trợ động từ (Is, Do, Have, Can, Will...), câu hỏi đuôi (..., isn't it?) và câu hỏi lựa chọn (A or B?). Câu đáp đúng thường không có chữ Yes/No.",
+    "y_chinh": "Câu hỏi bắt đầu bằng trợ động từ (Is, Do, Have, Can, Will...), câu hỏi đuôi (..., isn't it?) và câu hỏi lựa chọn (A or B?). Câu đáp đúng nhiều khi không có chữ Yes/No.",
     "muc": [
      {
-      "tieu_de": "Câu hỏi Yes/No",
-      "dong": [
-       "Đáp án có thể có Yes/No kèm thông tin: No, it's been moved to Friday",
-       "Hay gặp hơn là bỏ Yes/No: Almost, I just need to add a chart",
-       "Câu đáp gián tiếp: Do you know if Mr. Park has arrived? → His car is in the parking lot"
-      ]
+      "tieu_de": "Ba kiểu câu hỏi",
+      "bang": {
+       "cot": [
+        "Kiểu",
+        "Nhận ra bằng",
+        "Đáp đúng thường là"
+       ],
+       "dong": [
+        [
+         "Yes / No",
+         "Is, Do, Have, Can, Will",
+         "Yes/No + thông tin, hoặc bỏ Yes/No"
+        ],
+        [
+         "Câu hỏi đuôi",
+         "..., isn't it? / right?",
+         "xác nhận + bổ sung thông tin"
+        ],
+        [
+         "Lựa chọn",
+         "A **or** B?",
+         "chọn một bên, cả hai, không bên nào"
+        ]
+       ]
+      }
      },
      {
-      "tieu_de": "Câu hỏi đuôi và câu hỏi phủ định",
+      "tieu_de": "Đáp Yes / No mà không nói Yes / No",
+      "bang": {
+       "cot": [
+        "Câu hỏi",
+        "Câu đáp",
+        "Nghĩa"
+       ],
+       "dong": [
+        [
+         "Is the report ready?",
+         "Almost. I need one more chart.",
+         "chưa"
+        ],
+        [
+         "Has Mr. Park arrived?",
+         "His car is outside.",
+         "rồi"
+        ],
+        [
+         "Can you attend?",
+         "I'll be out of town.",
+         "không"
+        ],
+        [
+         "Do we have more paper?",
+         "I'll check the closet.",
+         "chưa biết"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Câu hỏi phủ định và câu hỏi đuôi",
+      "bang": {
+       "cot": [
+        "Câu hỏi",
+        "Hiểu là"
+       ],
+       "dong": [
+        [
+         "Isn't she starting next week?",
+         "She is starting next week, right?"
+        ],
+        [
+         "You've met Ms. Cole, haven't you?",
+         "You've met Ms. Cole, right?"
+        ],
+        [
+         "The bank isn't open, is it?",
+         "Is the bank open?"
+        ]
+       ]
+      },
       "dong": [
-       "Isn't the new manager starting next week? = The new manager is starting next week, right?",
-       "Bỏ qua phần phủ định, chỉ xét nội dung: đúng thì Yes, sai thì No",
-       "Câu hỏi đuôi hay đáp bằng thông tin bổ sung: Yes, on the Hamilton project"
+       "Bỏ qua phần phủ định, chỉ xét sự việc: có thì **Yes**, không thì **No**."
       ]
      },
      {
       "tieu_de": "Câu hỏi lựa chọn (A or B?)",
+      "bang": {
+       "cot": [
+        "Kiểu đáp",
+        "Ví dụ"
+       ],
+       "dong": [
+        [
+         "Chọn một bên",
+         "The aisle, please."
+        ],
+        [
+         "Bên nào cũng được",
+         "Either is fine. / I don't have a preference."
+        ],
+        [
+         "Không bên nào",
+         "Neither, thanks."
+        ],
+        [
+         "Lựa chọn thứ ba",
+         "Could we meet on Thursday instead?"
+        ],
+        [
+         "Gián tiếp",
+         "It's a little cold for the patio. (chọn inside)"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Bẫy thường gặp",
       "dong": [
-       "Đáp **Yes/No** cho câu hỏi lựa chọn là sai",
-       "Đáp án đúng: chọn một bên (The aisle, please), cả hai, không bên nào (Either is fine), hoặc một lựa chọn thứ ba",
-       "Câu đáp gián tiếp: inside or on the patio? → It's a little cold for the patio (chọn inside)"
+       "Đáp **Yes/No** cho câu hỏi lựa chọn A or B gần như luôn sai.",
+       "Có Yes/No nhưng phần sau lạc đề: nghe hết câu rồi mới chọn.",
+       "Sai người, sai thì: hỏi về cô ấy mà đáp I did."
       ]
      }
     ],
     "meo_toeic": [
-     "Nghe xem câu hỏi có chữ “or” không: có thì loại ngay câu đáp bắt đầu bằng Yes/No.",
+     "Nghe xem câu hỏi có chữ “or” nối hai lựa chọn không: có thì loại ngay câu mở đầu bằng Yes/No.",
      "Câu hỏi phủ định đừng dịch từng chữ, cứ xem như câu hỏi khẳng định."
     ]
    },
@@ -3447,34 +3806,153 @@
     "y_chinh": "Không phải câu nào ở Part 2 cũng là câu hỏi lấy thông tin: có lời nhờ, lời mời, lời gợi ý và câu kể. Câu đáp đúng là phản ứng tự nhiên với lời nói đó.",
     "muc": [
      {
-      "tieu_de": "Nhận diện",
+      "tieu_de": "Nhận diện qua mấy từ đầu",
+      "bang": {
+       "cot": [
+        "Dạng",
+        "Mở đầu bằng",
+        "Đáp hợp lý"
+       ],
+       "dong": [
+        [
+         "Nhờ, yêu cầu",
+         "Could you, Would you mind",
+         "Sure. / No problem."
+        ],
+        [
+         "Gợi ý, rủ",
+         "Why don't we, How about, Let's",
+         "Sounds good. / Good idea."
+        ],
+        [
+         "Đề nghị giúp",
+         "Would you like me to",
+         "Thanks, that would help."
+        ],
+        [
+         "Câu kể",
+         "The elevator is broken again.",
+         "We'll have to take the stairs."
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Đồng ý và từ chối",
+      "bang": {
+       "cot": [
+        "Đồng ý",
+        "Từ chối lịch sự"
+       ],
+       "dong": [
+        [
+         "Sure, I'd be happy to.",
+         "I'm afraid I have a meeting then."
+        ],
+        [
+         "That's a good idea.",
+         "Thanks, but I've already eaten."
+        ],
+        [
+         "I'll take care of it.",
+         "That's OK. I've called a taxi."
+        ],
+        [
+         "I'd love to.",
+         "Maybe another time."
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Would you mind ...?",
+      "bang": {
+       "cot": [
+        "Câu đáp",
+        "Nghĩa"
+       ],
+       "dong": [
+        [
+         "Not at all. / No problem.",
+         "đồng ý giúp"
+        ],
+        [
+         "Of course not.",
+         "đồng ý giúp"
+        ],
+        [
+         "Actually, I'm quite busy now.",
+         "từ chối"
+        ]
+       ]
+      },
       "dong": [
-       "Nhờ, yêu cầu: Could you / Can you / Would you mind / Please ...",
-       "Gợi ý: Why don't we / How about / Let's / Shall we / You should ...",
-       "Đề nghị giúp: Would you like me to / Do you want me to / Can I get you ...",
-       "Câu kể: nêu vấn đề hoặc nhận xét (The elevator is out of order again.)"
+       "Would you mind = bạn có phiền không, nên **Not at all** nghĩa là sẵn lòng."
       ]
      },
      {
-      "tieu_de": "Câu đáp đúng thường gặp",
-      "dong": [
-       "Đồng ý: Sure / Sounds good / That's a good idea / I'll be sure to",
-       "Từ chối lịch sự kèm lý do: That's OK, I've already called a taxi",
-       "**Would you mind ...?** → đồng ý là “Not at all” / “No problem”",
-       "Câu kể nêu vấn đề → đáp bằng cách xử lý: Then we'll have to take the stairs"
-      ]
+      "tieu_de": "Phản ứng với câu kể",
+      "bang": {
+       "cot": [
+        "Câu kể",
+        "Kiểu đáp",
+        "Ví dụ"
+       ],
+       "dong": [
+        [
+         "Nêu vấn đề",
+         "cách xử lý",
+         "I'll call maintenance."
+        ],
+        [
+         "Báo tin",
+         "hỏi thêm",
+         "Really? When did you hear?"
+        ],
+        [
+         "Nhận xét",
+         "đồng tình",
+         "Yes, it was very helpful."
+        ],
+        [
+         "Nói điều nhầm",
+         "đính chính",
+         "Actually, it's on Tuesday."
+        ]
+       ]
+      }
      },
      {
       "tieu_de": "Bẫy",
-      "dong": [
-       "Why don't we ...? là lời gợi ý, đáp bằng Because ... là sai",
-       "How about ...? là gợi ý, không hỏi How long / How much",
-       "Từ lặp hoặc gần âm: fill / full, order (gọi món) / order (thứ tự)"
-      ]
+      "bang": {
+       "cot": [
+        "Bẫy",
+        "Vì sao sai"
+       ],
+       "dong": [
+        [
+         "Why don't we ...? - Because ...",
+         "đây là lời rủ, không hỏi lý do"
+        ],
+        [
+         "How about ...? - About an hour.",
+         "gợi ý, không hỏi bao lâu"
+        ],
+        [
+         "Từ gần âm: fill / full",
+         "nghe giống nhưng khác nghĩa"
+        ],
+        [
+         "order (gọi món) / order (thứ tự)",
+         "một từ, hai nghĩa"
+        ]
+       ]
+      }
      }
     ],
     "meo_toeic": [
-     "Hãy tự hỏi: nếu mình là người nghe trong tình huống đó, mình sẽ nói gì? Câu nào nghe tự nhiên nhất là đáp án."
+     "Tự hỏi: nếu mình là người nghe trong tình huống đó, mình sẽ nói gì? Câu nghe tự nhiên nhất là đáp án.",
+     "Câu kể không có dấu hiệu ngữ pháp để bám, nên phải hiểu ý cả câu."
     ]
    },
    "cau": [
@@ -4519,36 +4997,141 @@
    "nhom": "Part 3 - Hội thoại ngắn",
    "ten": "Bài 5 - Hội thoại nơi công sở",
    "ly_thuyet": {
-    "y_chinh": "Part 3 có 13 đoạn hội thoại (39 câu) giữa 2 hoặc 3 người. Bài này luyện các tình huống văn phòng: máy móc hỏng, tuyển dụng, họp, đào tạo, hợp đồng, phần mềm.",
+    "y_chinh": "Part 3 có 13 đoạn hội thoại (39 câu) giữa 2 hoặc 3 người. Bài này luyện tình huống văn phòng: máy móc hỏng, tuyển dụng, họp, đào tạo, hợp đồng, phần mềm.",
     "muc": [
      {
       "tieu_de": "Cách làm",
       "dong": [
-       "Mỗi đoạn hội thoại có 3 câu hỏi in sẵn. **Đọc lướt 3 câu hỏi trước khi nghe** và gạch từ khóa (who, why, what will... do next)",
-       "Thứ tự câu hỏi thường theo thứ tự thông tin trong bài: câu 1 ở đầu, câu 3 ở cuối",
-       "Câu 1 hay hỏi chủ đề, nơi chốn, nghề nghiệp; câu 3 hay hỏi việc sẽ làm tiếp theo"
+       "Mỗi đoạn có 3 câu hỏi in sẵn. **Đọc lướt 3 câu hỏi trước khi nghe**, chú ý who, why, what ... next.",
+       "Câu hỏi thường theo thứ tự thông tin: câu 1 ở đầu, câu 3 ở cuối đoạn.",
+       "Vừa nghe vừa chọn. Hết đoạn thì chuyển ngay sang đọc 3 câu của đoạn sau."
       ]
      },
      {
-      "tieu_de": "Đáp án được diễn đạt lại (paraphrase)",
-      "dong": [
-       "Bài nói: résumé, portfolio → đáp án: examples of work",
-       "Bài nói: vegetarian → đáp án: do not eat meat",
-       "Bài nói: approval → đáp án: permission; quote → price estimate",
-       "Đáp án lặp nguyên văn từ trong bài thường là bẫy"
-      ]
+      "tieu_de": "Loại câu hỏi và chỗ nghe",
+      "bang": {
+       "cot": [
+        "Câu hỏi",
+        "Nghe ở đâu"
+       ],
+       "dong": [
+        [
+         "What are the speakers discussing?",
+         "1-2 câu đầu"
+        ],
+        [
+         "Where do the speakers work?",
+         "từ chỉ nơi làm việc ở đầu đoạn"
+        ],
+        [
+         "What problem does the man mention?",
+         "sau but, unfortunately, however"
+        ],
+        [
+         "What does the woman suggest?",
+         "sau why don't we, you could, how about"
+        ],
+        [
+         "What will the man do next?",
+         "câu cuối: I'll ..., let me ..."
+        ]
+       ]
+      }
      },
      {
-      "tieu_de": "Câu hỏi đặc biệt (câu khó)",
-      "dong": [
-       "**What does the man mean when he says “...”?** hay **Why does the woman say “...”?**: nghe câu đó nằm trong ngữ cảnh nào, đừng dịch từng chữ",
-       "**Look at the graphic**: đáp án là thông tin trên bảng, còn bài nói cho thông tin ở cột khác. Nhìn bảng trước khi nghe",
-       "Hội thoại 3 người: để ý tên được gọi (Thomas, Nadia...) vì câu hỏi sẽ nhắc tên"
-      ]
+      "tieu_de": "Tình huống văn phòng",
+      "bang": {
+       "cot": [
+        "Tình huống",
+        "Từ hay nghe",
+        "Bước tiếp theo"
+       ],
+       "dong": [
+        [
+         "Máy hỏng",
+         "out of order, jammed, not working",
+         "gọi kỹ thuật, dùng máy khác"
+        ],
+        [
+         "Tuyển dụng",
+         "résumé, opening, applicant",
+         "hẹn phỏng vấn, gửi hồ sơ"
+        ],
+        [
+         "Họp",
+         "agenda, conference room, slides",
+         "đổi giờ, đặt phòng, gửi tài liệu"
+        ],
+        [
+         "Hợp đồng",
+         "terms, sign, legal department",
+         "sửa điều khoản, xin duyệt"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Cách nói lại (paraphrase)",
+      "bang": {
+       "cot": [
+        "Trong bài nghe",
+        "Trong đáp án"
+       ],
+       "dong": [
+        [
+         "résumé, portfolio",
+         "documents, examples of work"
+        ],
+        [
+         "approval, sign-off",
+         "permission"
+        ],
+        [
+         "quote",
+         "price estimate"
+        ],
+        [
+         "put off, push back",
+         "postpone, delay"
+        ],
+        [
+         "short-staffed",
+         "not enough employees"
+        ],
+        [
+         "give a hand",
+         "help, assist"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Câu khó",
+      "bang": {
+       "cot": [
+        "Dạng",
+        "Cách làm"
+       ],
+       "dong": [
+        [
+         "What does he mean when he says “...”?",
+         "Nghe câu ngay trước, đừng dịch từng chữ"
+        ],
+        [
+         "Look at the graphic",
+         "Nhìn bảng trước; bài nói cho cột này, đáp án ở cột kia"
+        ],
+        [
+         "Hội thoại 3 người",
+         "Để ý tên được gọi vì câu hỏi sẽ nhắc tên"
+        ]
+       ]
+      }
      }
     ],
     "meo_toeic": [
-     "Từ vựng đi kèm: xem Từ vựng Bài 1 Văn phòng, Bài 2 Tuyển dụng, Bài 3 Nhân sự và đào tạo, Bài 4 Họp, Bài 5 Hợp đồng, Bài 12 Công nghệ."
+     "Đáp án lặp nguyên văn một từ trong bài thường là bẫy, đáp án đúng hay dùng từ khác cùng nghĩa.",
+     "Từ vựng đi kèm: mục Từ vựng Bài 1 đến Bài 5 và Bài 12 Công nghệ."
     ]
    },
    "cau": [
@@ -5474,32 +6057,162 @@
      {
       "tieu_de": "Cách làm",
       "dong": [
-       "Mỗi đoạn hội thoại có 3 câu hỏi in sẵn. **Đọc lướt 3 câu hỏi trước khi nghe** và gạch từ khóa (who, why, what will... do next)",
-       "Thứ tự câu hỏi thường theo thứ tự thông tin trong bài: câu 1 ở đầu, câu 3 ở cuối",
-       "Câu 1 hay hỏi chủ đề, nơi chốn, nghề nghiệp; câu 3 hay hỏi việc sẽ làm tiếp theo"
+       "Mỗi đoạn có 3 câu hỏi in sẵn. **Đọc lướt 3 câu hỏi trước khi nghe**, chú ý who, why, what ... next.",
+       "Câu hỏi thường theo thứ tự thông tin: câu 1 ở đầu, câu 3 ở cuối đoạn.",
+       "Vừa nghe vừa chọn. Hết đoạn thì chuyển ngay sang đọc 3 câu của đoạn sau."
       ]
      },
      {
-      "tieu_de": "Đáp án được diễn đạt lại (paraphrase)",
-      "dong": [
-       "Bài nói: résumé, portfolio → đáp án: examples of work",
-       "Bài nói: vegetarian → đáp án: do not eat meat",
-       "Bài nói: approval → đáp án: permission; quote → price estimate",
-       "Đáp án lặp nguyên văn từ trong bài thường là bẫy"
-      ]
+      "tieu_de": "Loại câu hỏi và chỗ nghe",
+      "bang": {
+       "cot": [
+        "Câu hỏi",
+        "Nghe ở đâu"
+       ],
+       "dong": [
+        [
+         "What are the speakers discussing?",
+         "1-2 câu đầu"
+        ],
+        [
+         "Where do the speakers work?",
+         "từ chỉ nơi làm việc ở đầu đoạn"
+        ],
+        [
+         "What problem does the man mention?",
+         "sau but, unfortunately, however"
+        ],
+        [
+         "What does the woman suggest?",
+         "sau why don't we, you could, how about"
+        ],
+        [
+         "What will the man do next?",
+         "câu cuối: I'll ..., let me ..."
+        ]
+       ]
+      }
      },
      {
-      "tieu_de": "Câu hỏi đặc biệt (câu khó)",
-      "dong": [
-       "**What does the man mean when he says “...”?** hay **Why does the woman say “...”?**: nghe câu đó nằm trong ngữ cảnh nào, đừng dịch từng chữ",
-       "**Look at the graphic**: đáp án là thông tin trên bảng, còn bài nói cho thông tin ở cột khác. Nhìn bảng trước khi nghe",
-       "Hội thoại 3 người: để ý tên được gọi (Thomas, Nadia...) vì câu hỏi sẽ nhắc tên"
-      ]
+      "tieu_de": "Ai là khách, ai là nhân viên",
+      "bang": {
+       "cot": [
+        "Câu nghe được",
+        "Người nói"
+       ],
+       "dong": [
+        [
+         "How can I help you?",
+         "nhân viên"
+        ],
+        [
+         "Do you have your receipt?",
+         "nhân viên"
+        ],
+        [
+         "I'd like to return / exchange ...",
+         "khách"
+        ],
+        [
+         "I'm calling about my order.",
+         "khách"
+        ],
+        [
+         "Let me check our system.",
+         "nhân viên"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Cách nói lại (paraphrase)",
+      "bang": {
+       "cot": [
+        "Trong bài nghe",
+        "Trong đáp án"
+       ],
+       "dong": [
+        [
+         "get my money back",
+         "receive a refund"
+        ],
+        [
+         "out of stock, sold out",
+         "unavailable"
+        ],
+        [
+         "on sale, 20 percent off",
+         "discounted"
+        ],
+        [
+         "ship, send out",
+         "deliver"
+        ],
+        [
+         "bill",
+         "invoice, charge"
+        ],
+        [
+         "warranty",
+         "guarantee"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Vấn đề và cách giải quyết",
+      "bang": {
+       "cot": [
+        "Vấn đề",
+        "Nhân viên thường đề nghị"
+       ],
+       "dong": [
+        [
+         "hàng lỗi, sai màu",
+         "đổi hàng, hoàn tiền"
+        ],
+        [
+         "hàng chưa tới",
+         "kiểm tra mã đơn, gửi lại"
+        ],
+        [
+         "tính tiền sai",
+         "sửa hóa đơn, trừ vào kỳ sau"
+        ],
+        [
+         "hết hàng",
+         "đặt trước, tìm ở cửa hàng khác"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Câu khó",
+      "bang": {
+       "cot": [
+        "Dạng",
+        "Cách làm"
+       ],
+       "dong": [
+        [
+         "What does he mean when he says “...”?",
+         "Nghe câu ngay trước, đừng dịch từng chữ"
+        ],
+        [
+         "Look at the graphic",
+         "Nhìn bảng trước; bài nói cho cột này, đáp án ở cột kia"
+        ],
+        [
+         "Hội thoại 3 người",
+         "Để ý tên được gọi vì câu hỏi sẽ nhắc tên"
+        ]
+       ]
+      }
      }
     ],
     "meo_toeic": [
-     "Xác định ai là khách, ai là nhân viên ngay từ câu đầu: “How can I help you?” là nhân viên, “I'd like to...” thường là khách.",
-     "Từ vựng đi kèm: Từ vựng Bài 6 Marketing, Bài 7 Mua sắm, Bài 8 Đặt hàng và vận chuyển, Bài 9 Ngân hàng."
+     "Xác định ai là khách, ai là nhân viên ngay từ câu đầu, vì câu hỏi luôn ghi rõ the man hay the woman.",
+     "Từ vựng đi kèm: mục Từ vựng Bài 6 đến Bài 10."
     ]
    },
    "cau": [
@@ -6434,32 +7147,166 @@
      {
       "tieu_de": "Cách làm",
       "dong": [
-       "Mỗi đoạn hội thoại có 3 câu hỏi in sẵn. **Đọc lướt 3 câu hỏi trước khi nghe** và gạch từ khóa (who, why, what will... do next)",
-       "Thứ tự câu hỏi thường theo thứ tự thông tin trong bài: câu 1 ở đầu, câu 3 ở cuối",
-       "Câu 1 hay hỏi chủ đề, nơi chốn, nghề nghiệp; câu 3 hay hỏi việc sẽ làm tiếp theo"
+       "Mỗi đoạn có 3 câu hỏi in sẵn. **Đọc lướt 3 câu hỏi trước khi nghe**, chú ý who, why, what ... next.",
+       "Câu hỏi thường theo thứ tự thông tin: câu 1 ở đầu, câu 3 ở cuối đoạn.",
+       "Vừa nghe vừa chọn. Hết đoạn thì chuyển ngay sang đọc 3 câu của đoạn sau."
       ]
      },
      {
-      "tieu_de": "Đáp án được diễn đạt lại (paraphrase)",
-      "dong": [
-       "Bài nói: résumé, portfolio → đáp án: examples of work",
-       "Bài nói: vegetarian → đáp án: do not eat meat",
-       "Bài nói: approval → đáp án: permission; quote → price estimate",
-       "Đáp án lặp nguyên văn từ trong bài thường là bẫy"
-      ]
+      "tieu_de": "Loại câu hỏi và chỗ nghe",
+      "bang": {
+       "cot": [
+        "Câu hỏi",
+        "Nghe ở đâu"
+       ],
+       "dong": [
+        [
+         "What are the speakers discussing?",
+         "1-2 câu đầu"
+        ],
+        [
+         "Where do the speakers work?",
+         "từ chỉ nơi làm việc ở đầu đoạn"
+        ],
+        [
+         "What problem does the man mention?",
+         "sau but, unfortunately, however"
+        ],
+        [
+         "What does the woman suggest?",
+         "sau why don't we, you could, how about"
+        ],
+        [
+         "What will the man do next?",
+         "câu cuối: I'll ..., let me ..."
+        ]
+       ]
+      }
      },
      {
-      "tieu_de": "Câu hỏi đặc biệt (câu khó)",
-      "dong": [
-       "**What does the man mean when he says “...”?** hay **Why does the woman say “...”?**: nghe câu đó nằm trong ngữ cảnh nào, đừng dịch từng chữ",
-       "**Look at the graphic**: đáp án là thông tin trên bảng, còn bài nói cho thông tin ở cột khác. Nhìn bảng trước khi nghe",
-       "Hội thoại 3 người: để ý tên được gọi (Thomas, Nadia...) vì câu hỏi sẽ nhắc tên"
-      ]
+      "tieu_de": "Nơi chốn qua từ khóa",
+      "bang": {
+       "cot": [
+        "Nơi",
+        "Từ hay nghe"
+       ],
+       "dong": [
+        [
+         "Sân bay",
+         "gate, boarding pass, connection, aisle"
+        ],
+        [
+         "Khách sạn",
+         "check in, suite, front desk, reservation"
+        ],
+        [
+         "Nhà hàng",
+         "party of four, table, menu, dish"
+        ],
+        [
+         "Phòng khám",
+         "appointment, opening, patient, form"
+        ],
+        [
+         "Hội nghị",
+         "booth, keynote speaker, register, badge"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Cách nói lại (paraphrase)",
+      "bang": {
+       "cot": [
+        "Trong bài nghe",
+        "Trong đáp án"
+       ],
+       "dong": [
+        [
+         "vegetarian",
+         "does not eat meat"
+        ],
+        [
+         "flight, train, bus",
+         "transportation"
+        ],
+        [
+         "complimentary breakfast",
+         "free meal"
+        ],
+        [
+         "overbooked, full",
+         "no rooms / seats available"
+        ],
+        [
+         "fill out a form",
+         "complete some paperwork"
+        ],
+        [
+         "a colleague",
+         "a coworker"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Nghe giờ và ngày",
+      "bang": {
+       "cot": [
+        "Câu nghe được",
+        "Nghĩa"
+       ],
+       "dong": [
+        [
+         "a quarter to six",
+         "5:45"
+        ],
+        [
+         "half past nine",
+         "9:30"
+        ],
+        [
+         "the day after tomorrow",
+         "ngày kia"
+        ],
+        [
+         "moved up to three",
+         "dời sớm lên 3 giờ"
+        ],
+        [
+         "pushed back to four",
+         "lùi lại 4 giờ"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Câu khó",
+      "bang": {
+       "cot": [
+        "Dạng",
+        "Cách làm"
+       ],
+       "dong": [
+        [
+         "What does he mean when he says “...”?",
+         "Nghe câu ngay trước, đừng dịch từng chữ"
+        ],
+        [
+         "Look at the graphic",
+         "Nhìn bảng trước; bài nói cho cột này, đáp án ở cột kia"
+        ],
+        [
+         "Hội thoại 3 người",
+         "Để ý tên được gọi vì câu hỏi sẽ nhắc tên"
+        ]
+       ]
+      }
      }
     ],
     "meo_toeic": [
-     "Câu hỏi về giờ, ngày hay có bẫy: bài nói thường nhắc 2-3 mốc thời gian, chỉ một mốc đúng với câu hỏi.",
-     "Từ vựng đi kèm: Từ vựng Bài 13 Du lịch và sân bay, Bài 14 Khách sạn và nhà hàng, Bài 15 Sự kiện, Bài 16 Sức khỏe."
+     "Bài thường nhắc 2-3 mốc thời gian, chỉ một mốc đúng với câu hỏi. Nghe sau **actually, instead, but**.",
+     "Từ vựng đi kèm: mục Từ vựng Bài 13 đến Bài 16."
     ]
    },
    "cau": [
@@ -7398,37 +8245,167 @@
    "nhom": "Part 4 - Bài nói ngắn",
    "ten": "Bài 8 - Thông báo và tin nhắn thoại",
    "ly_thuyet": {
-    "y_chinh": "Part 4 có 10 bài nói (30 câu). Bài này luyện thông báo nơi công cộng (sân bay, nhà ga, cửa hàng) và tin nhắn thoại, lời nhắn tự động.",
+    "y_chinh": "Part 4 có 10 bài nói (30 câu). Bài này luyện thông báo nơi công cộng (sân bay, nhà ga, cửa hàng), tin nhắn thoại và lời nhắn tự động.",
     "muc": [
      {
       "tieu_de": "Cách làm",
       "dong": [
-       "Một người nói khoảng 30-45 giây, 3 câu hỏi in sẵn. **Đọc 3 câu hỏi trước** khi audio bắt đầu",
-       "Câu đầu bài cho biết loại bài nói: Attention, passengers (thông báo), Hello, this is... (tin nhắn thoại), Welcome to... (giới thiệu, hướng dẫn), In business news (tin tức)",
-       "Câu hỏi về việc người nghe được yêu cầu làm thường nằm ở cuối bài: please..., remember to..., don't forget to..."
+       "Một người nói khoảng 30-45 giây, có 3 câu hỏi in sẵn. **Đọc 3 câu hỏi trước** khi bài bắt đầu.",
+       "Câu đầu cho biết loại bài nói và người nói là ai.",
+       "Việc người nghe được yêu cầu làm thường nằm ở cuối bài: please ..., remember to ..., be sure to ..."
       ]
      },
      {
-      "tieu_de": "Dạng bài và câu hỏi hay gặp",
-      "dong": [
-       "Thông báo (sân bay, nhà ga, cửa hàng): lý do trễ, thay đổi gì, người nghe nên làm gì",
-       "Tin nhắn thoại: ai gọi, vì sao gọi, đề nghị người nghe làm gì",
-       "Quảng cáo: quảng cáo cái gì, ưu đãi gì, làm sao để được ưu đãi",
-       "Tin tức, dự báo: chuyện gì xảy ra, ai lo ngại điều gì, khi nào có sự kiện tiếp theo",
-       "Giới thiệu, hướng dẫn: người nói là ai, người nghe ở đâu, điều gì bị cấm"
-      ]
+      "tieu_de": "Câu mở đầu cho biết loại bài",
+      "bang": {
+       "cot": [
+        "Câu mở đầu",
+        "Loại bài"
+       ],
+       "dong": [
+        [
+         "Attention, passengers / shoppers",
+         "thông báo nơi công cộng"
+        ],
+        [
+         "Hi, this is ... calling from ...",
+         "tin nhắn thoại"
+        ],
+        [
+         "You've reached ...",
+         "lời nhắn tự động"
+        ],
+        [
+         "Are you tired of ...?",
+         "quảng cáo"
+        ],
+        [
+         "In business news / Good evening",
+         "bản tin"
+        ],
+        [
+         "Welcome to ...",
+         "hướng dẫn, giới thiệu"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Bố cục thông báo và tin nhắn",
+      "bang": {
+       "cot": [
+        "Loại",
+        "Thứ tự thông tin",
+        "Hay hỏi"
+       ],
+       "dong": [
+        [
+         "Thông báo",
+         "ai nghe, thay đổi, lý do, cần làm",
+         "vì sao đổi, người nghe làm gì"
+        ],
+        [
+         "Tin nhắn thoại",
+         "tên, lý do gọi, nhờ việc, số máy",
+         "vì sao gọi, nhờ việc gì"
+        ],
+        [
+         "Lời nhắn tự động",
+         "tên công ty, giờ mở cửa, phím bấm",
+         "bấm phím nào, vì sao đóng cửa"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Cách nói lại (paraphrase)",
+      "bang": {
+       "cot": [
+        "Trong bài nghe",
+        "Trong đáp án"
+       ],
+       "dong": [
+        [
+         "behind schedule, running late",
+         "delayed"
+        ],
+        [
+         "mechanical problem",
+         "equipment issue"
+        ],
+        [
+         "bad weather, heavy fog",
+         "weather conditions"
+        ],
+        [
+         "call me back",
+         "return a call"
+        ],
+        [
+         "stop by the office",
+         "visit in person"
+        ],
+        [
+         "closed for the holiday",
+         "not open"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Từ báo hiệu",
+      "bang": {
+       "cot": [
+        "Nghe thấy",
+        "Sắp có"
+       ],
+       "dong": [
+        [
+         "due to, because of",
+         "lý do"
+        ],
+        [
+         "unfortunately, I'm sorry to say",
+         "vấn đề"
+        ],
+        [
+         "please, make sure to",
+         "việc người nghe cần làm"
+        ],
+        [
+         "I'm calling to / about",
+         "mục đích cuộc gọi"
+        ]
+       ]
+      }
      },
      {
       "tieu_de": "Câu khó",
-      "dong": [
-       "**Why does the speaker say “...”?**: câu nói thường dùng để thúc giục, trấn an, nhấn mạnh hoặc giải thích lý do",
-       "**Look at the graphic**: bài nói nêu thông tin ở một cột (ngày, giờ, loại thời tiết), đáp án nằm ở cột còn lại của bảng",
-       "Đáp án được diễn đạt lại: coupons → discounts, taste → sample, call your gas company → contact another company"
-      ]
+      "bang": {
+       "cot": [
+        "Dạng",
+        "Cách làm"
+       ],
+       "dong": [
+        [
+         "Why does the speaker say “...”?",
+         "Xem để thúc giục, trấn an, nhấn mạnh hay giải thích"
+        ],
+        [
+         "Look at the graphic",
+         "Bài nói cho một cột (ngày, giờ), đáp án ở cột còn lại"
+        ],
+        [
+         "What does the speaker imply?",
+         "Ghép câu đó với câu ngay trước hoặc sau"
+        ]
+       ]
+      }
      }
     ],
     "meo_toeic": [
-     "Với thông báo, gần như luôn có câu hỏi “why” (lý do thay đổi) và “what should listeners do”."
+     "Thông báo gần như luôn có câu hỏi về lý do thay đổi và việc người nghe nên làm.",
+     "Số điện thoại hiếm khi được hỏi. Nghe đến đó thì tranh thủ đọc câu của bài sau."
     ]
    },
    "cau": [
@@ -8223,33 +9200,167 @@
      {
       "tieu_de": "Cách làm",
       "dong": [
-       "Một người nói khoảng 30-45 giây, 3 câu hỏi in sẵn. **Đọc 3 câu hỏi trước** khi audio bắt đầu",
-       "Câu đầu bài cho biết loại bài nói: Attention, passengers (thông báo), Hello, this is... (tin nhắn thoại), Welcome to... (giới thiệu, hướng dẫn), In business news (tin tức)",
-       "Câu hỏi về việc người nghe được yêu cầu làm thường nằm ở cuối bài: please..., remember to..., don't forget to..."
+       "Một người nói khoảng 30-45 giây, có 3 câu hỏi in sẵn. **Đọc 3 câu hỏi trước** khi bài bắt đầu.",
+       "Câu đầu cho biết loại bài nói và người nói là ai.",
+       "Việc người nghe được yêu cầu làm thường nằm ở cuối bài: please ..., remember to ..., be sure to ..."
       ]
      },
      {
-      "tieu_de": "Dạng bài và câu hỏi hay gặp",
-      "dong": [
-       "Thông báo (sân bay, nhà ga, cửa hàng): lý do trễ, thay đổi gì, người nghe nên làm gì",
-       "Tin nhắn thoại: ai gọi, vì sao gọi, đề nghị người nghe làm gì",
-       "Quảng cáo: quảng cáo cái gì, ưu đãi gì, làm sao để được ưu đãi",
-       "Tin tức, dự báo: chuyện gì xảy ra, ai lo ngại điều gì, khi nào có sự kiện tiếp theo",
-       "Giới thiệu, hướng dẫn: người nói là ai, người nghe ở đâu, điều gì bị cấm"
-      ]
+      "tieu_de": "Câu mở đầu cho biết loại bài",
+      "bang": {
+       "cot": [
+        "Câu mở đầu",
+        "Loại bài"
+       ],
+       "dong": [
+        [
+         "Attention, passengers / shoppers",
+         "thông báo nơi công cộng"
+        ],
+        [
+         "Hi, this is ... calling from ...",
+         "tin nhắn thoại"
+        ],
+        [
+         "You've reached ...",
+         "lời nhắn tự động"
+        ],
+        [
+         "Are you tired of ...?",
+         "quảng cáo"
+        ],
+        [
+         "In business news / Good evening",
+         "bản tin"
+        ],
+        [
+         "Welcome to ...",
+         "hướng dẫn, giới thiệu"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Bố cục từng loại",
+      "bang": {
+       "cot": [
+        "Loại",
+        "Thứ tự thông tin",
+        "Hay hỏi"
+       ],
+       "dong": [
+        [
+         "Quảng cáo",
+         "nhu cầu, sản phẩm, điểm hay, ưu đãi",
+         "bán gì, làm sao được giảm giá"
+        ],
+        [
+         "Tin tức",
+         "sự việc, tác động, ý kiến, bước tới",
+         "ai thông báo, ai lo ngại gì"
+        ],
+        [
+         "Thời tiết",
+         "hôm nay, ngày mai, cuối tuần",
+         "khi nào mưa, khuyên làm gì"
+        ],
+        [
+         "Giao thông",
+         "chỗ kẹt, lý do, đường khác",
+         "vì sao kẹt, nên đi đường nào"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Cách nói lại (paraphrase)",
+      "bang": {
+       "cot": [
+        "Trong bài nghe",
+        "Trong đáp án"
+       ],
+       "dong": [
+        [
+         "coupon, 20 percent off",
+         "a discount"
+        ],
+        [
+         "try it for free",
+         "a free trial, a sample"
+        ],
+        [
+         "new jobs",
+         "employment opportunities"
+        ],
+        [
+         "merge with, take over",
+         "combine with, acquire"
+        ],
+        [
+         "showers, storms",
+         "rain, bad weather"
+        ],
+        [
+         "take another road",
+         "use an alternate route"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Từ báo hiệu ưu đãi và điều kiện",
+      "bang": {
+       "cot": [
+        "Nghe thấy",
+        "Ý"
+       ],
+       "dong": [
+        [
+         "for a limited time, this week only",
+         "ưu đãi có hạn"
+        ],
+        [
+         "the first fifty customers",
+         "chỉ dành cho người đến sớm"
+        ],
+        [
+         "mention this ad",
+         "nhắc quảng cáo để được giảm"
+        ],
+        [
+         "visit our Web site to",
+         "cách nhận ưu đãi"
+        ]
+       ]
+      }
      },
      {
       "tieu_de": "Câu khó",
-      "dong": [
-       "**Why does the speaker say “...”?**: câu nói thường dùng để thúc giục, trấn an, nhấn mạnh hoặc giải thích lý do",
-       "**Look at the graphic**: bài nói nêu thông tin ở một cột (ngày, giờ, loại thời tiết), đáp án nằm ở cột còn lại của bảng",
-       "Đáp án được diễn đạt lại: coupons → discounts, taste → sample, call your gas company → contact another company"
-      ]
+      "bang": {
+       "cot": [
+        "Dạng",
+        "Cách làm"
+       ],
+       "dong": [
+        [
+         "Why does the speaker say “...”?",
+         "Xem để thúc giục, trấn an, nhấn mạnh hay giải thích"
+        ],
+        [
+         "Look at the graphic",
+         "Bài nói cho một cột (ngày, giờ), đáp án ở cột còn lại"
+        ],
+        [
+         "What does the speaker imply?",
+         "Ghép câu đó với câu ngay trước hoặc sau"
+        ]
+       ]
+      }
      }
     ],
     "meo_toeic": [
-     "Quảng cáo luôn có 3 ý: sản phẩm gì, điểm hay hoặc ưu đãi, cách liên hệ hoặc điều kiện nhận ưu đãi.",
-     "Tin tức hay hỏi: ai thông báo, tác động ra sao, ai lo ngại gì, sự kiện tiếp theo khi nào."
+     "Quảng cáo luôn có 3 ý: sản phẩm gì, điểm hay hoặc ưu đãi, cách nhận ưu đãi.",
+     "Tin tức nói nhanh và nhiều tên riêng: bám vào động từ và con số, đừng cố nhớ hết tên."
     ]
    },
    "cau": [
@@ -9050,33 +10161,171 @@
      {
       "tieu_de": "Cách làm",
       "dong": [
-       "Một người nói khoảng 30-45 giây, 3 câu hỏi in sẵn. **Đọc 3 câu hỏi trước** khi audio bắt đầu",
-       "Câu đầu bài cho biết loại bài nói: Attention, passengers (thông báo), Hello, this is... (tin nhắn thoại), Welcome to... (giới thiệu, hướng dẫn), In business news (tin tức)",
-       "Câu hỏi về việc người nghe được yêu cầu làm thường nằm ở cuối bài: please..., remember to..., don't forget to..."
+       "Một người nói khoảng 30-45 giây, có 3 câu hỏi in sẵn. **Đọc 3 câu hỏi trước** khi bài bắt đầu.",
+       "Câu đầu cho biết loại bài nói và người nói là ai.",
+       "Việc người nghe được yêu cầu làm thường nằm ở cuối bài: please ..., remember to ..., be sure to ..."
       ]
      },
      {
-      "tieu_de": "Dạng bài và câu hỏi hay gặp",
-      "dong": [
-       "Thông báo (sân bay, nhà ga, cửa hàng): lý do trễ, thay đổi gì, người nghe nên làm gì",
-       "Tin nhắn thoại: ai gọi, vì sao gọi, đề nghị người nghe làm gì",
-       "Quảng cáo: quảng cáo cái gì, ưu đãi gì, làm sao để được ưu đãi",
-       "Tin tức, dự báo: chuyện gì xảy ra, ai lo ngại điều gì, khi nào có sự kiện tiếp theo",
-       "Giới thiệu, hướng dẫn: người nói là ai, người nghe ở đâu, điều gì bị cấm"
-      ]
+      "tieu_de": "Câu mở đầu cho biết loại bài",
+      "bang": {
+       "cot": [
+        "Câu mở đầu",
+        "Loại bài"
+       ],
+       "dong": [
+        [
+         "Attention, passengers / shoppers",
+         "thông báo nơi công cộng"
+        ],
+        [
+         "Hi, this is ... calling from ...",
+         "tin nhắn thoại"
+        ],
+        [
+         "You've reached ...",
+         "lời nhắn tự động"
+        ],
+        [
+         "Are you tired of ...?",
+         "quảng cáo"
+        ],
+        [
+         "In business news / Good evening",
+         "bản tin"
+        ],
+        [
+         "Welcome to ...",
+         "hướng dẫn, giới thiệu"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Bố cục từng loại",
+      "bang": {
+       "cot": [
+        "Loại",
+        "Thứ tự thông tin",
+        "Hay hỏi"
+       ],
+       "dong": [
+        [
+         "Tham quan",
+         "chào, lịch trình, quy định",
+         "thấy gì trước, điều gì bị cấm"
+        ],
+        [
+         "Giới thiệu diễn giả",
+         "sự kiện, tên, thành tích, chủ đề",
+         "từng làm gì, sắp nói về gì"
+        ],
+        [
+         "Đào tạo",
+         "mục đích, các bước, tài liệu",
+         "người nghe là ai, làm gì trước"
+        ],
+        [
+         "Cuộc họp",
+         "tình hình, vấn đề, giao việc",
+         "ai làm gì, hạn chót khi nào"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Cách nói lại (paraphrase)",
+      "bang": {
+       "cot": [
+        "Trong bài nghe",
+        "Trong đáp án"
+       ],
+       "dong": [
+        [
+         "sales went up",
+         "sales increased"
+        ],
+        [
+         "feedback, comments",
+         "opinions"
+        ],
+        [
+         "taste",
+         "sample"
+        ],
+        [
+         "hand out",
+         "distribute"
+        ],
+        [
+         "split into groups",
+         "work in teams"
+        ],
+        [
+         "founded the company",
+         "started a business"
+        ]
+       ]
+      }
+     },
+     {
+      "tieu_de": "Từ báo hiệu",
+      "bang": {
+       "cot": [
+        "Nghe thấy",
+        "Sắp có"
+       ],
+       "dong": [
+        [
+         "please don't, is not allowed",
+         "điều bị cấm"
+        ],
+        [
+         "please join me in welcoming",
+         "diễn giả sắp lên"
+        ],
+        [
+         "first, then, after that",
+         "thứ tự các bước"
+        ],
+        [
+         "by the end of the week",
+         "hạn chót"
+        ],
+        [
+         "I'd like you to",
+         "việc được giao"
+        ]
+       ]
+      }
      },
      {
       "tieu_de": "Câu khó",
-      "dong": [
-       "**Why does the speaker say “...”?**: câu nói thường dùng để thúc giục, trấn an, nhấn mạnh hoặc giải thích lý do",
-       "**Look at the graphic**: bài nói nêu thông tin ở một cột (ngày, giờ, loại thời tiết), đáp án nằm ở cột còn lại của bảng",
-       "Đáp án được diễn đạt lại: coupons → discounts, taste → sample, call your gas company → contact another company"
-      ]
+      "bang": {
+       "cot": [
+        "Dạng",
+        "Cách làm"
+       ],
+       "dong": [
+        [
+         "Why does the speaker say “...”?",
+         "Xem để thúc giục, trấn an, nhấn mạnh hay giải thích"
+        ],
+        [
+         "Look at the graphic",
+         "Bài nói cho một cột (ngày, giờ), đáp án ở cột còn lại"
+        ],
+        [
+         "What does the speaker imply?",
+         "Ghép câu đó với câu ngay trước hoặc sau"
+        ]
+       ]
+      }
      }
     ],
     "meo_toeic": [
-     "Bài giới thiệu diễn giả hay hỏi: sự kiện gì, diễn giả từng làm gì, sau bài nói sẽ có gì.",
-     "Trích đoạn cuộc họp hay hỏi: ai được giao việc gì, hạn chót khi nào."
+     "Bài giới thiệu diễn giả hay hỏi: sự kiện gì, diễn giả từng làm gì, sau đó có gì.",
+     "Nghe **we, our team, our store** để đoán người nói và người nghe làm cùng nơi nào."
     ]
    },
    "cau": [

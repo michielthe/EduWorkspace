@@ -731,6 +731,7 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
   .tw-row{padding-right:12px}
   .tw-row .item{padding:16px 10px 16px 14px;gap:12px}
   .lt-sec{padding:20px 18px}
+  .lt-bang th,.lt-bang td{padding:10px;min-width:84px}
   .tw-card{padding:24px 18px;min-height:260px}
   .vc-row summary{grid-template-columns:minmax(0,1fr)}
 }

@@ -613,6 +613,7 @@
       "ten": "TOEIC - Viết",
       "khu": "toeic",
       "icon": "hinh/mon/toeic-viet.svg",
+      "file_cau_hoi": "du-lieu/toeic-viet.json",
       "tai_lieu": []
     },
     {

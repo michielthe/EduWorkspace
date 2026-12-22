@@ -632,6 +632,16 @@
       "icon": "hinh/mon/toeic-tu-vung.svg",
       "file_cau_hoi": "du-lieu/toeic-tu-vung.json",
       "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-de-1-doc",
+      "ten": "TOEIC - Đề 1, Đọc",
+      "khu": "toeic",
+      "de": 1,
+      "phan": "doc",
+      "icon": "hinh/mon/toeic-doc.svg",
+      "file_cau_hoi": "du-lieu/toeic-de-1-doc.json",
+      "tai_lieu": []
     }
   ]
 }

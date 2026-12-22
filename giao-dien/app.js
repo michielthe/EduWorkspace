@@ -799,7 +799,7 @@
     var yeu = deYeu([].concat.apply([], so.map(function (n) { return [n + "-nghe", n + "-doc"]; }))).slice(0, 3);
     return '<section class="stack"><h2>Thi thử</h2><div class="tw-skills">' + so.map(function (n) {
       var diem = deDiemText([n + "-nghe", n + "-doc"].filter(function (k) { return deMon(n, k.split("-")[1]); }));
-      return '<button class="panel tw-skill dt-card" data-de="' + n + '"><span class="tw-skill-body"><span class="tw-skill-name">Đề ' + n + '</span><span class="muted">Nghe, Đọc, Nói, Viết như đề thật</span><span class="tw-skill-prog">'
+      return '<button class="panel tw-skill dt-card" data-de="' + n + '"><span class="tw-skill-body"><span class="tw-skill-name">Đề ' + n + '</span><span class="muted">' + (deMon(n, "nghe") ? "Nghe, " : "") + (deMon(n, "doc") ? "Đọc, " : "") + 'Nói, Viết theo cấu trúc đề thật</span><span class="tw-skill-prog">'
         + (lam && lam.de === n ? '<span class="resume">Đang làm dở</span>' : diem ? "<span>Nghe và Đọc ước tính " + diem + " điểm</span>" : "<span>Chưa thi</span>") + "</span></span></button>";
     }).join("") + "</div></section>" + (yeu.length ? '<section class="stack"><h2>Nên ôn tiếp</h2>' + onHTML(yeu) + "</section>" : "");
   }

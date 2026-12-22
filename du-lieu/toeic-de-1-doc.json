@@ -1,0 +1,3465 @@
+{
+ "mon": "TOEIC - Đề 1 - Đọc",
+ "ma_mon": "toeic-de-1-doc",
+ "phien_ban": 1,
+ "chuong": [
+  {
+   "id": "c1",
+   "nhom": "Đề 1",
+   "ten": "Bài 1 - Đề 1, phần Đọc",
+   "thoi_gian": 75,
+   "cau": [
+    {
+     "id": "c1-01",
+     "part": 5,
+     "on": "toeic-ngu-phap:c9",
+     "hoi": "Ms. Albrecht asked the interns to submit ------- weekly reports by noon on Fridays.",
+     "dap_an": [
+      "their",
+      "them",
+      "they",
+      "themselves"
+     ],
+     "giai_thich": "Trước cụm danh từ “weekly reports” cần tính từ sở hữu “their”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-02",
+     "part": 5,
+     "on": "toeic-ngu-phap:c11",
+     "hoi": "The technician ------- replaced the damaged cable in the conference room.",
+     "dap_an": [
+      "quickly",
+      "quick",
+      "quicker",
+      "quickness"
+     ],
+     "giai_thich": "Đứng trước và bổ nghĩa cho động từ “replaced” cần trạng từ “quickly”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-03",
+     "part": 5,
+     "on": "toeic-ngu-phap:c21",
+     "hoi": "The pharmacy is located directly ------- the street from the main bus terminal.",
+     "dap_an": [
+      "across",
+      "among",
+      "during",
+      "into"
+     ],
+     "giai_thich": "“across the street from” = bên kia đường, đối diện.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-04",
+     "part": 5,
+     "on": "toeic-ngu-phap:c8",
+     "hoi": "Please allow three to five business days for the ------- of your order.",
+     "dap_an": [
+      "delivery",
+      "deliver",
+      "delivered",
+      "deliverable"
+     ],
+     "giai_thich": "Sau “the” và trước “of” cần danh từ “delivery” (việc giao hàng).",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-05",
+     "part": 5,
+     "on": "toeic-ngu-phap:c13",
+     "hoi": "All visitor badges must be ------- to the front desk at the end of the day.",
+     "dap_an": [
+      "returned",
+      "returning",
+      "return",
+      "returns"
+     ],
+     "giai_thich": "“must be + V3”: thẻ được trả lại nên dùng bị động.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-06",
+     "part": 5,
+     "on": "toeic-tu-vung:c2",
+     "hoi": "Candidates for the accounting position must have at least three years of relevant -------.",
+     "dap_an": [
+      "experience",
+      "attendance",
+      "permission",
+      "occasion"
+     ],
+     "giai_thich": "“three years of relevant experience” = ba năm kinh nghiệm liên quan.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-07",
+     "part": 5,
+     "on": "toeic-ngu-phap:c20",
+     "hoi": "------- his train was delayed, Mr. Osei arrived in time for the opening remarks.",
+     "dap_an": [
+      "Although",
+      "Despite",
+      "Because of",
+      "Unless"
+     ],
+     "giai_thich": "Sau chỗ trống là mệnh đề, hai vế trái ngược nhau nên dùng “Although”. “Despite” và “Because of” đi với danh từ.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-08",
+     "part": 5,
+     "on": "toeic-ngu-phap:c15",
+     "hoi": "The price of the new laptops ------- a two-year service plan.",
+     "dap_an": [
+      "includes",
+      "include",
+      "including",
+      "have included"
+     ],
+     "giai_thich": "Chủ ngữ chính là “The price” (số ít), không phải “laptops”, nên dùng “includes”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-09",
+     "part": 5,
+     "on": "toeic-ngu-phap:c10",
+     "hoi": "The Baxter Hotel offers ------- rooms with a view of the harbor.",
+     "dap_an": [
+      "spacious",
+      "spaciously",
+      "space",
+      "spaces"
+     ],
+     "giai_thich": "Trước danh từ “rooms” cần tính từ “spacious” (rộng rãi).",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-10",
+     "part": 5,
+     "on": "toeic-tu-vung:c6",
+     "hoi": "To attract younger shoppers, the company launched an online advertising -------.",
+     "dap_an": [
+      "campaign",
+      "warranty",
+      "inventory",
+      "recipe"
+     ],
+     "giai_thich": "“launch an advertising campaign” = tung ra chiến dịch quảng cáo.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-11",
+     "part": 5,
+     "on": "toeic-ngu-phap:c3",
+     "hoi": "Since opening its first store in 2015, Norvik Furniture ------- to twelve locations nationwide.",
+     "dap_an": [
+      "has expanded",
+      "expanded",
+      "expands",
+      "will expand"
+     ],
+     "giai_thich": "“Since + mốc quá khứ” ở đầu câu đi với hiện tại hoàn thành ở mệnh đề chính.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-12",
+     "part": 5,
+     "on": "toeic-tu-vung:c17",
+     "hoi": "The regional manager promised to look ------- the recent increase in customer complaints.",
+     "dap_an": [
+      "into",
+      "after",
+      "out",
+      "along"
+     ],
+     "giai_thich": "“look into” = điều tra, tìm hiểu nguyên nhân.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-13",
+     "part": 5,
+     "on": "toeic-ngu-phap:c12",
+     "hoi": "This year's trade fair attracted ------- exhibitors than any previous event.",
+     "dap_an": [
+      "more",
+      "most",
+      "much",
+      "many"
+     ],
+     "giai_thich": "Có “than” nên dùng so sánh hơn “more”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-14",
+     "part": 5,
+     "on": "toeic-ngu-phap:c20",
+     "hoi": "Employees may work from home on Fridays ------- they have obtained approval from their supervisor.",
+     "dap_an": [
+      "provided that",
+      "regardless of",
+      "in addition to",
+      "as well as"
+     ],
+     "giai_thich": "Sau chỗ trống là mệnh đề điều kiện: “provided that” (miễn là).",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-15",
+     "part": 5,
+     "on": "toeic-ngu-phap:c21",
+     "hoi": "The refund will be credited to your account ------- ten business days.",
+     "dap_an": [
+      "within",
+      "by",
+      "since",
+      "until"
+     ],
+     "giai_thich": "“within + khoảng thời gian” = trong vòng. “by” đi với một mốc thời gian.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-16",
+     "part": 5,
+     "on": "toeic-tu-vung:c5",
+     "hoi": "Both parties agreed to ------- the contract for another two years.",
+     "dap_an": [
+      "extend",
+      "attend",
+      "intend",
+      "pretend"
+     ],
+     "giai_thich": "“extend the contract” = gia hạn hợp đồng.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-17",
+     "part": 5,
+     "on": "toeic-ngu-phap:c8",
+     "hoi": "The city council granted ------- for the construction of a parking garage.",
+     "dap_an": [
+      "permission",
+      "permit",
+      "permissive",
+      "permitted"
+     ],
+     "giai_thich": "Sau “granted” cần danh từ. “permit” đếm được nên phải là “a permit”, còn “permission” không đếm được.",
+     "kho": true,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-18",
+     "part": 5,
+     "on": "toeic-ngu-phap:c14",
+     "hoi": "Ms. Farouk is considering ------- the warehouse to a site closer to the airport.",
+     "dap_an": [
+      "relocating",
+      "to relocate",
+      "relocate",
+      "relocated"
+     ],
+     "giai_thich": "“consider + V-ing”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-19",
+     "part": 5,
+     "on": "toeic-tu-vung:c7",
+     "hoi": "If you are not completely ------- with your purchase, you may return it for a full refund.",
+     "dap_an": [
+      "satisfied",
+      "delivered",
+      "crowded",
+      "intended"
+     ],
+     "giai_thich": "“satisfied with” = hài lòng với.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-20",
+     "part": 5,
+     "on": "toeic-ngu-phap:c17",
+     "hoi": "The consultant ------- report led to the reorganization has been invited to speak next month.",
+     "dap_an": [
+      "whose",
+      "who",
+      "which",
+      "that"
+     ],
+     "giai_thich": "Ngay sau chỗ trống là danh từ “report” thuộc về “consultant” nên dùng “whose”.",
+     "kho": true,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-21",
+     "part": 5,
+     "on": "toeic-ngu-phap:c11",
+     "hoi": "Sales of the new blender have been ------- strong, given that it has hardly been advertised.",
+     "dap_an": [
+      "surprisingly",
+      "surprised",
+      "surprise",
+      "surprising"
+     ],
+     "giai_thich": "Bổ nghĩa cho tính từ “strong” cần trạng từ “surprisingly”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-22",
+     "part": 5,
+     "on": "toeic-tu-vung:c22",
+     "hoi": "The board will ------- the issue of overtime pay at its next session.",
+     "dap_an": [
+      "address",
+      "remark",
+      "inquire",
+      "respond"
+     ],
+     "giai_thich": "“address an issue” = bàn và xử lý vấn đề. “inquire”, “respond” cần giới từ đi sau.",
+     "kho": true,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-23",
+     "part": 5,
+     "on": "toeic-ngu-phap:c19",
+     "hoi": "------- in 1962, the Linwood Theater is the oldest performance space in the city.",
+     "dap_an": [
+      "Built",
+      "Building",
+      "Having built",
+      "To build"
+     ],
+     "giai_thich": "Nhà hát được xây nên rút gọn bằng V3: “Built in 1962”.",
+     "kho": true,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-24",
+     "part": 5,
+     "on": "toeic-ngu-phap:c9",
+     "hoi": "The two departments share a printer but order their supplies independently of -------.",
+     "dap_an": [
+      "one another",
+      "another",
+      "other",
+      "itself"
+     ],
+     "giai_thich": "“independently of one another” = độc lập với nhau. “another” và “other” không diễn tả quan hệ qua lại.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-25",
+     "part": 5,
+     "on": "toeic-tu-vung:c19",
+     "hoi": "The finance team has ------- every effort to reduce travel costs.",
+     "dap_an": [
+      "made",
+      "done",
+      "taken",
+      "held"
+     ],
+     "giai_thich": "Cụm cố định “make every effort” = nỗ lực hết sức.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-26",
+     "part": 5,
+     "on": "toeic-tu-vung:c11",
+     "hoi": "Because of a ------- in one of the valves, production was halted for several hours.",
+     "dap_an": [
+      "defect",
+      "defeat",
+      "deficit",
+      "debate"
+     ],
+     "giai_thich": "“defect” = lỗi, khiếm khuyết của máy móc. “deficit” là thâm hụt, “defeat” là thất bại.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-27",
+     "part": 5,
+     "on": "toeic-ngu-phap:c27",
+     "hoi": "The software update was ------- complicated that the IT department scheduled an extra training session.",
+     "dap_an": [
+      "so",
+      "such",
+      "too",
+      "very"
+     ],
+     "giai_thich": "“so + tính từ + that” = quá đến nỗi. “such” đi với cụm danh từ.",
+     "kho": false,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-28",
+     "part": 5,
+     "on": "toeic-tu-vung:c21",
+     "hoi": "The new safety guidelines are ------- to all employees, including part-time staff.",
+     "dap_an": [
+      "applicable",
+      "responsible",
+      "capable",
+      "considerable"
+     ],
+     "giai_thich": "“applicable to” = áp dụng cho. “capable” đi với “of”.",
+     "kho": true,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-29",
+     "part": 5,
+     "on": "toeic-ngu-phap:c18",
+     "hoi": "Had the shipment arrived on time, the store ------- the promotion as planned.",
+     "dap_an": [
+      "would have launched",
+      "will launch",
+      "had launched",
+      "launches"
+     ],
+     "giai_thich": "“Had + S + V3” là đảo ngữ câu điều kiện loại 3, vế chính dùng “would have + V3”.",
+     "kho": true,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-30",
+     "part": 5,
+     "on": "toeic-ngu-phap:c11",
+     "hoi": "Because the renovation is ------- complete, the library will reopen ahead of schedule.",
+     "dap_an": [
+      "nearly",
+      "closely",
+      "hardly",
+      "rarely"
+     ],
+     "giai_thich": "“nearly complete” = gần xong, hợp với việc mở lại sớm. “hardly” (hầu như không) cho nghĩa ngược lại.",
+     "kho": true,
+     "nguon": "Đề 1, Part 5"
+    },
+    {
+     "id": "c1-31",
+     "part": 6,
+     "on": "toeic-ngu-phap:c13",
+     "hoi": "131.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Priya Nair",
+       "From: Member Services, Eastgate Fitness",
+       "Subject: Your membership",
+       "",
+       "Dear Ms. Nair,",
+       "",
+       "Thank you for joining Eastgate Fitness. Your membership card is now ready and can be [131] ------- at the reception desk. [132] -------. Please bring a photo ID when you come.",
+       "",
+       "As a new member, you are entitled to one free session with a personal trainer. To [133] ------- your session, call us at 555-0142. Sessions fill up quickly, [134] ------- we recommend booking at least a week in advance.",
+       "",
+       "Sincerely,",
+       "Member Services"
+      ]
+     },
+     "dap_an": [
+      "picked up",
+      "picking up",
+      "pick up",
+      "picks up"
+     ],
+     "giai_thich": "“can be + V3”: thẻ được nhận nên dùng bị động “picked up”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-32",
+     "part": 6,
+     "on": "toeic-doc:c3",
+     "hoi": "132.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Priya Nair",
+       "From: Member Services, Eastgate Fitness",
+       "Subject: Your membership",
+       "",
+       "Dear Ms. Nair,",
+       "",
+       "Thank you for joining Eastgate Fitness. Your membership card is now ready and can be [131] ------- at the reception desk. [132] -------. Please bring a photo ID when you come.",
+       "",
+       "As a new member, you are entitled to one free session with a personal trainer. To [133] ------- your session, call us at 555-0142. Sessions fill up quickly, [134] ------- we recommend booking at least a week in advance.",
+       "",
+       "Sincerely,",
+       "Member Services"
+      ]
+     },
+     "dap_an": [
+      "The desk is open daily from 6 A.M. to 10 P.M.",
+      "We are sorry that you have decided to cancel.",
+      "Your card will be mailed to you next month.",
+      "The swimming pool was built five years ago."
+     ],
+     "giai_thich": "Câu trước nói nhận thẻ ở quầy lễ tân, nên câu tiếp cho biết giờ mở cửa của quầy.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-33",
+     "part": 6,
+     "on": "toeic-tu-vung:c23",
+     "hoi": "133.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Priya Nair",
+       "From: Member Services, Eastgate Fitness",
+       "Subject: Your membership",
+       "",
+       "Dear Ms. Nair,",
+       "",
+       "Thank you for joining Eastgate Fitness. Your membership card is now ready and can be [131] ------- at the reception desk. [132] -------. Please bring a photo ID when you come.",
+       "",
+       "As a new member, you are entitled to one free session with a personal trainer. To [133] ------- your session, call us at 555-0142. Sessions fill up quickly, [134] ------- we recommend booking at least a week in advance.",
+       "",
+       "Sincerely,",
+       "Member Services"
+      ]
+     },
+     "dap_an": [
+      "arrange",
+      "inspect",
+      "refuse",
+      "translate"
+     ],
+     "giai_thich": "“arrange a session” = sắp xếp buổi tập, hợp với việc gọi điện đặt lịch.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-34",
+     "part": 6,
+     "on": "toeic-ngu-phap:c20",
+     "hoi": "134.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Priya Nair",
+       "From: Member Services, Eastgate Fitness",
+       "Subject: Your membership",
+       "",
+       "Dear Ms. Nair,",
+       "",
+       "Thank you for joining Eastgate Fitness. Your membership card is now ready and can be [131] ------- at the reception desk. [132] -------. Please bring a photo ID when you come.",
+       "",
+       "As a new member, you are entitled to one free session with a personal trainer. To [133] ------- your session, call us at 555-0142. Sessions fill up quickly, [134] ------- we recommend booking at least a week in advance.",
+       "",
+       "Sincerely,",
+       "Member Services"
+      ]
+     },
+     "dap_an": [
+      "so",
+      "but",
+      "or",
+      "nor"
+     ],
+     "giai_thich": "Vế trước là nguyên nhân (nhanh kín chỗ), vế sau là kết quả nên dùng “so”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-35",
+     "part": 6,
+     "on": "toeic-ngu-phap:c6",
+     "hoi": "135.",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "Posted February 24",
+       "",
+       "To all tenants of Harcourt Tower:",
+       "",
+       "The two elevators on the north side of the building [135] ------- for maintenance from Monday, March 3, to Friday, March 7. During this period, please use the elevators on the south side, [136] ------- will operate as usual.",
+       "",
+       "[137] -------. For this reason, we suggest allowing extra time when you arrive in the morning.",
+       "",
+       "Tenants who need to move furniture or other large items should contact the building office [138] -------.",
+       "",
+       "Harcourt Tower Management"
+      ]
+     },
+     "dap_an": [
+      "will be closed",
+      "were closed",
+      "closing",
+      "have closed"
+     ],
+     "giai_thich": "Thông báo dán ngày 24/2, việc bảo trì từ 3/3 nên dùng tương lai.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-36",
+     "part": 6,
+     "on": "toeic-ngu-phap:c17",
+     "hoi": "136.",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "Posted February 24",
+       "",
+       "To all tenants of Harcourt Tower:",
+       "",
+       "The two elevators on the north side of the building [135] ------- for maintenance from Monday, March 3, to Friday, March 7. During this period, please use the elevators on the south side, [136] ------- will operate as usual.",
+       "",
+       "[137] -------. For this reason, we suggest allowing extra time when you arrive in the morning.",
+       "",
+       "Tenants who need to move furniture or other large items should contact the building office [138] -------.",
+       "",
+       "Harcourt Tower Management"
+      ]
+     },
+     "dap_an": [
+      "which",
+      "who",
+      "where",
+      "what"
+     ],
+     "giai_thich": "“which” thay cho “the elevators” và làm chủ ngữ của “will operate”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-37",
+     "part": 6,
+     "on": "toeic-doc:c3",
+     "hoi": "137.",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "Posted February 24",
+       "",
+       "To all tenants of Harcourt Tower:",
+       "",
+       "The two elevators on the north side of the building [135] ------- for maintenance from Monday, March 3, to Friday, March 7. During this period, please use the elevators on the south side, [136] ------- will operate as usual.",
+       "",
+       "[137] -------. For this reason, we suggest allowing extra time when you arrive in the morning.",
+       "",
+       "Tenants who need to move furniture or other large items should contact the building office [138] -------.",
+       "",
+       "Harcourt Tower Management"
+      ]
+     },
+     "dap_an": [
+      "Waiting times may be longer than normal.",
+      "The stairs have recently been repainted.",
+      "Rent is due on the first day of each month.",
+      "The work was completed ahead of schedule."
+     ],
+     "giai_thich": "Câu sau có “For this reason ... extra time”, nên câu trước phải nêu lý do: phải chờ lâu hơn.",
+     "kho": true,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-38",
+     "part": 6,
+     "on": "toeic-tu-vung:c21",
+     "hoi": "138.",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "Posted February 24",
+       "",
+       "To all tenants of Harcourt Tower:",
+       "",
+       "The two elevators on the north side of the building [135] ------- for maintenance from Monday, March 3, to Friday, March 7. During this period, please use the elevators on the south side, [136] ------- will operate as usual.",
+       "",
+       "[137] -------. For this reason, we suggest allowing extra time when you arrive in the morning.",
+       "",
+       "Tenants who need to move furniture or other large items should contact the building office [138] -------.",
+       "",
+       "Harcourt Tower Management"
+      ]
+     },
+     "dap_an": [
+      "in advance",
+      "on average",
+      "at random",
+      "by chance"
+     ],
+     "giai_thich": "“contact the office in advance” = liên hệ trước.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-39",
+     "part": 6,
+     "on": "toeic-ngu-phap:c19",
+     "hoi": "139.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Corvane Foods to Open Plant in Delmont**",
+       "",
+       "DELMONT (May 9) - Corvane Foods announced yesterday that it will build a processing plant on the outskirts of Delmont. The company, best [139] ------- for its frozen vegetables, expects the facility to begin operating early next year.",
+       "",
+       "The plant will create about 150 jobs. [140] -------.",
+       "",
+       "\"We chose Delmont because of its [141] ------- to major highways,\" said company president Alan Whitlock. [142] -------, the city has agreed to improve the roads around the site."
+      ]
+     },
+     "dap_an": [
+      "known",
+      "know",
+      "knowing",
+      "knowledge"
+     ],
+     "giai_thich": "“best known for” = nổi tiếng nhất nhờ, rút gọn từ “which is best known for”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-40",
+     "part": 6,
+     "on": "toeic-doc:c3",
+     "hoi": "140.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Corvane Foods to Open Plant in Delmont**",
+       "",
+       "DELMONT (May 9) - Corvane Foods announced yesterday that it will build a processing plant on the outskirts of Delmont. The company, best [139] ------- for its frozen vegetables, expects the facility to begin operating early next year.",
+       "",
+       "The plant will create about 150 jobs. [140] -------.",
+       "",
+       "\"We chose Delmont because of its [141] ------- to major highways,\" said company president Alan Whitlock. [142] -------, the city has agreed to improve the roads around the site."
+      ]
+     },
+     "dap_an": [
+      "Most of them will be filled by local residents.",
+      "They were eliminated at the end of last year.",
+      "Frozen vegetables are easy to prepare at home.",
+      "The older plant is much smaller than this one."
+     ],
+     "giai_thich": "“them” thay cho “150 jobs” ở câu trước. Các việc làm này sắp được tạo ra nên không thể đã bị cắt.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-41",
+     "part": 6,
+     "on": "toeic-tu-vung:c21",
+     "hoi": "141.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Corvane Foods to Open Plant in Delmont**",
+       "",
+       "DELMONT (May 9) - Corvane Foods announced yesterday that it will build a processing plant on the outskirts of Delmont. The company, best [139] ------- for its frozen vegetables, expects the facility to begin operating early next year.",
+       "",
+       "The plant will create about 150 jobs. [140] -------.",
+       "",
+       "\"We chose Delmont because of its [141] ------- to major highways,\" said company president Alan Whitlock. [142] -------, the city has agreed to improve the roads around the site."
+      ]
+     },
+     "dap_an": [
+      "proximity",
+      "reputation",
+      "authority",
+      "tendency"
+     ],
+     "giai_thich": "“proximity to” = sự gần với. Ở gần đường cao tốc là lý do chọn địa điểm.",
+     "kho": true,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-42",
+     "part": 6,
+     "on": "toeic-ngu-phap:c20",
+     "hoi": "142.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Corvane Foods to Open Plant in Delmont**",
+       "",
+       "DELMONT (May 9) - Corvane Foods announced yesterday that it will build a processing plant on the outskirts of Delmont. The company, best [139] ------- for its frozen vegetables, expects the facility to begin operating early next year.",
+       "",
+       "The plant will create about 150 jobs. [140] -------.",
+       "",
+       "\"We chose Delmont because of its [141] ------- to major highways,\" said company president Alan Whitlock. [142] -------, the city has agreed to improve the roads around the site."
+      ]
+     },
+     "dap_an": [
+      "In addition",
+      "For example",
+      "Otherwise",
+      "On the contrary"
+     ],
+     "giai_thich": "Câu cuối thêm một thuận lợi nữa nên dùng “In addition”.",
+     "kho": true,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-43",
+     "part": 6,
+     "on": "toeic-tu-vung:c10",
+     "hoi": "143.",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All sales staff",
+       "From: Dana Whitfield, Accounting",
+       "Subject: Expense reports",
+       "",
+       "Starting on July 1, all expense reports must be submitted through our new online system, TrackPoint. Paper forms will no longer be [143] -------.",
+       "",
+       "TrackPoint allows you to photograph receipts with your phone and attach them [144] ------- to your report.",
+       "",
+       "[145] -------. The first will be held on June 18 at 10 A.M. in Room 204, and the second on June 20 at 2 P.M. in the same room. If you are unable to attend [146] ------- session, please let me know so that I can send you a recording."
+      ]
+     },
+     "dap_an": [
+      "accepted",
+      "reminded",
+      "invited",
+      "attracted"
+     ],
+     "giai_thich": "Từ 1/7 phải nộp trực tuyến, nên mẫu giấy không còn được chấp nhận (“accepted”).",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-44",
+     "part": 6,
+     "on": "toeic-ngu-phap:c11",
+     "hoi": "144.",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All sales staff",
+       "From: Dana Whitfield, Accounting",
+       "Subject: Expense reports",
+       "",
+       "Starting on July 1, all expense reports must be submitted through our new online system, TrackPoint. Paper forms will no longer be [143] -------.",
+       "",
+       "TrackPoint allows you to photograph receipts with your phone and attach them [144] ------- to your report.",
+       "",
+       "[145] -------. The first will be held on June 18 at 10 A.M. in Room 204, and the second on June 20 at 2 P.M. in the same room. If you are unable to attend [146] ------- session, please let me know so that I can send you a recording."
+      ]
+     },
+     "dap_an": [
+      "directly",
+      "direct",
+      "direction",
+      "directed"
+     ],
+     "giai_thich": "Bổ nghĩa cho động từ “attach” cần trạng từ “directly”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-45",
+     "part": 6,
+     "on": "toeic-doc:c3",
+     "hoi": "145.",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All sales staff",
+       "From: Dana Whitfield, Accounting",
+       "Subject: Expense reports",
+       "",
+       "Starting on July 1, all expense reports must be submitted through our new online system, TrackPoint. Paper forms will no longer be [143] -------.",
+       "",
+       "TrackPoint allows you to photograph receipts with your phone and attach them [144] ------- to your report.",
+       "",
+       "[145] -------. The first will be held on June 18 at 10 A.M. in Room 204, and the second on June 20 at 2 P.M. in the same room. If you are unable to attend [146] ------- session, please let me know so that I can send you a recording."
+      ]
+     },
+     "dap_an": [
+      "Two training sessions have been planned.",
+      "The current system has worked very well.",
+      "Receipts are needed for purchases over $25.",
+      "Room 204 is now used as a storage area."
+     ],
+     "giai_thich": "Câu sau nói “The first ... and the second ...”, nên câu trước phải giới thiệu hai buổi.",
+     "kho": false,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-46",
+     "part": 6,
+     "on": "toeic-ngu-phap:c24",
+     "hoi": "146.",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All sales staff",
+       "From: Dana Whitfield, Accounting",
+       "Subject: Expense reports",
+       "",
+       "Starting on July 1, all expense reports must be submitted through our new online system, TrackPoint. Paper forms will no longer be [143] -------.",
+       "",
+       "TrackPoint allows you to photograph receipts with your phone and attach them [144] ------- to your report.",
+       "",
+       "[145] -------. The first will be held on June 18 at 10 A.M. in Room 204, and the second on June 20 at 2 P.M. in the same room. If you are unable to attend [146] ------- session, please let me know so that I can send you a recording."
+      ]
+     },
+     "dap_an": [
+      "either",
+      "both",
+      "all",
+      "few"
+     ],
+     "giai_thich": "Danh từ “session” số ít nên dùng “either” (một trong hai). “both”, “all”, “few” đi với danh từ số nhiều.",
+     "kho": true,
+     "nguon": "Đề 1, Part 6"
+    },
+    {
+     "id": "c1-47",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What is indicated about the workshop?",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**Marlowe's Garden Center**",
+       "**Spring Sale: April 4-6**",
+       "",
+       "20% off all outdoor plants",
+       "Buy two bags of soil and get a third at no charge",
+       "Free workshop, \"Growing Herbs at Home,\" Saturday at 11 A.M. (Space is limited. Sign up at the service counter.)",
+       "",
+       "Members of our Green Thumb Club can shop the sale one day early, on April 3. Not a member? Join at any register. Membership is free.",
+       "",
+       "Sale prices do not apply to online orders."
+      ]
+     },
+     "dap_an": [
+      "Participants must register for it.",
+      "It will be held on all three sale days.",
+      "It is open only to club members.",
+      "It requires the purchase of a plant."
+     ],
+     "giai_thich": "“Space is limited. Sign up at the service counter.” nghĩa là phải đăng ký trước.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-48",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What benefit do Green Thumb Club members receive?",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**Marlowe's Garden Center**",
+       "**Spring Sale: April 4-6**",
+       "",
+       "20% off all outdoor plants",
+       "Buy two bags of soil and get a third at no charge",
+       "Free workshop, \"Growing Herbs at Home,\" Saturday at 11 A.M. (Space is limited. Sign up at the service counter.)",
+       "",
+       "Members of our Green Thumb Club can shop the sale one day early, on April 3. Not a member? Join at any register. Membership is free.",
+       "",
+       "Sale prices do not apply to online orders."
+      ]
+     },
+     "dap_an": [
+      "Early access to a sale",
+      "Free delivery of large orders",
+      "A discount on online orders",
+      "An extra bag of soil"
+     ],
+     "giai_thich": "Hội viên được mua “one day early, on April 3”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-49",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What problem does Mr. Barros have?",
+     "doan": {
+      "tieu_de": "Text message chain",
+      "dong": [
+       "**Leo Barros (9:12 A.M.)** Hi, Mina. I'm at the Kessler Building for the 9:30 client meeting, but the guard says my name isn't on the visitor list.",
+       "**Mina Cho (9:13 A.M.)** That's odd. I sent them the list yesterday. Let me call their office.",
+       "**Leo Barros (9:14 A.M.)** Thanks. I'm carrying all the product samples, and they're heavy.",
+       "**Mina Cho (9:17 A.M.)** OK, Ms. Ruiz from reception is coming down to let you in.",
+       "**Leo Barros (9:18 A.M.)** Great. Do you know if there's a projector in the room?",
+       "**Mina Cho (9:19 A.M.)** There should be, but I'd take the portable one from your car just in case.",
+       "**Leo Barros (9:20 A.M.)** Good thinking. I'm parked right outside."
+      ]
+     },
+     "dap_an": [
+      "He cannot enter a building.",
+      "He is late for a meeting.",
+      "He left some samples behind.",
+      "He cannot find a parking space."
+     ],
+     "giai_thich": "Bảo vệ nói tên anh “isn't on the visitor list” nên chưa vào được tòa nhà.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-50",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "At 9:20 A.M., what does Mr. Barros most likely mean when he writes, \"Good thinking\"?",
+     "doan": {
+      "tieu_de": "Text message chain",
+      "dong": [
+       "**Leo Barros (9:12 A.M.)** Hi, Mina. I'm at the Kessler Building for the 9:30 client meeting, but the guard says my name isn't on the visitor list.",
+       "**Mina Cho (9:13 A.M.)** That's odd. I sent them the list yesterday. Let me call their office.",
+       "**Leo Barros (9:14 A.M.)** Thanks. I'm carrying all the product samples, and they're heavy.",
+       "**Mina Cho (9:17 A.M.)** OK, Ms. Ruiz from reception is coming down to let you in.",
+       "**Leo Barros (9:18 A.M.)** Great. Do you know if there's a projector in the room?",
+       "**Mina Cho (9:19 A.M.)** There should be, but I'd take the portable one from your car just in case.",
+       "**Leo Barros (9:20 A.M.)** Good thinking. I'm parked right outside."
+      ]
+     },
+     "dap_an": [
+      "He will get some equipment from his car.",
+      "He will move his car closer to the entrance.",
+      "He is glad that a list was sent yesterday.",
+      "He wants Ms. Cho to come to the meeting."
+     ],
+     "giai_thich": "Ms. Cho khuyên lấy máy chiếu xách tay trong xe; anh đồng ý và nói xe đỗ ngay bên ngoài.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-51",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "How much will Ms. Petrova pay when she collects her item?",
+     "doan": {
+      "tieu_de": "Repair order",
+      "dong": [
+       "**Halloran Shoe and Bag Repair**",
+       "48 Finch Street",
+       "",
+       "Order number: 3317",
+       "Date received: October 8",
+       "Customer: Elena Petrova",
+       "",
+       "**Item:** Brown leather briefcase",
+       "Replace zipper: $24.00",
+       "Clean and polish leather: $15.00",
+       "**Total:** $39.00",
+       "**Deposit paid:** $10.00",
+       "**Balance due at pickup:** $29.00",
+       "",
+       "**Ready:** October 15, after 2 P.M.",
+       "**Notes:** Customer will be out of town until October 18. Please hold.",
+       "",
+       "Items left more than 30 days after the ready date will be charged a storage fee of $5.00 per week."
+      ]
+     },
+     "dap_an": [
+      "$29.00",
+      "$10.00",
+      "$24.00",
+      "$39.00"
+     ],
+     "giai_thich": "“Balance due at pickup: $29.00”, tức 39 trừ 10 đã đặt cọc.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-52",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What is suggested about Ms. Petrova?",
+     "doan": {
+      "tieu_de": "Repair order",
+      "dong": [
+       "**Halloran Shoe and Bag Repair**",
+       "48 Finch Street",
+       "",
+       "Order number: 3317",
+       "Date received: October 8",
+       "Customer: Elena Petrova",
+       "",
+       "**Item:** Brown leather briefcase",
+       "Replace zipper: $24.00",
+       "Clean and polish leather: $15.00",
+       "**Total:** $39.00",
+       "**Deposit paid:** $10.00",
+       "**Balance due at pickup:** $29.00",
+       "",
+       "**Ready:** October 15, after 2 P.M.",
+       "**Notes:** Customer will be out of town until October 18. Please hold.",
+       "",
+       "Items left more than 30 days after the ready date will be charged a storage fee of $5.00 per week."
+      ]
+     },
+     "dap_an": [
+      "She will not collect her item on October 15.",
+      "She requested that the work be done quickly.",
+      "She will be charged a storage fee.",
+      "She has used the repair shop before."
+     ],
+     "giai_thich": "Đồ xong ngày 15/10 nhưng cô đi vắng đến 18/10. Vẫn trong 30 ngày nên không mất phí lưu kho.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-53",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What is mentioned about tickets purchased online?",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Thornbury Maritime Museum**",
+       "Visit | Exhibits | Membership | Shop",
+       "",
+       "**Hours:** Tuesday to Sunday, 10 A.M. to 5 P.M. Closed on Mondays, except public holidays.",
+       "",
+       "**Tickets:** Adults $14, students with ID $9, children under 6 free. Tickets bought online are valid on any day within three months of purchase.",
+       "",
+       "**Please note:** The historic ship Adelaide, docked beside the museum, is closed to visitors for restoration until June. During this time, admission includes a 20-minute film about the ship, shown every hour in the Harbor Room.",
+       "",
+       "Large bags must be left in the lockers near the entrance."
+      ]
+     },
+     "dap_an": [
+      "They do not have to be used on a specific date.",
+      "They are cheaper than tickets sold at the door.",
+      "They cannot be used on public holidays.",
+      "They include a tour of the Adelaide."
+     ],
+     "giai_thich": "Vé trực tuyến “valid on any day within three months” nên không gắn với một ngày cố định.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-54",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "Why is a film being shown?",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Thornbury Maritime Museum**",
+       "Visit | Exhibits | Membership | Shop",
+       "",
+       "**Hours:** Tuesday to Sunday, 10 A.M. to 5 P.M. Closed on Mondays, except public holidays.",
+       "",
+       "**Tickets:** Adults $14, students with ID $9, children under 6 free. Tickets bought online are valid on any day within three months of purchase.",
+       "",
+       "**Please note:** The historic ship Adelaide, docked beside the museum, is closed to visitors for restoration until June. During this time, admission includes a 20-minute film about the ship, shown every hour in the Harbor Room.",
+       "",
+       "Large bags must be left in the lockers near the entrance."
+      ]
+     },
+     "dap_an": [
+      "An attraction is temporarily closed.",
+      "A new exhibit has just opened.",
+      "A guided tour has been canceled.",
+      "The museum is celebrating an anniversary."
+     ],
+     "giai_thich": "Tàu Adelaide đóng cửa để phục chế đến tháng 6, trong thời gian đó vé kèm phim về tàu.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-55",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What is one purpose of the e-mail?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Carla Mendes, Brightwell Printing",
+       "From: Tomas Lindqvist",
+       "Date: August 19",
+       "Subject: Menu order",
+       "",
+       "Dear Ms. Mendes,",
+       "",
+       "This morning we received the 200 menus we ordered from Brightwell Printing, three days earlier than promised. The paper is excellent, and the colors match our logo perfectly.",
+       "",
+       "While unpacking them, however, I noticed that the price of the grilled salmon is shown as $12 instead of $21. I checked the file I sent you on August 5, and I am afraid the mistake was mine. Since our new location opens on August 28, I would need corrected copies by August 26 at the latest.",
+       "",
+       "Could you tell me how much it would cost to reprint only the second page? The menus are held together with a removable clip, so we could change that page ourselves.",
+       "",
+       "Thank you,",
+       "",
+       "Tomas Lindqvist",
+       "Owner, Norr Cafe"
+      ]
+     },
+     "dap_an": [
+      "To ask about the cost of a service",
+      "To complain about a late delivery",
+      "To request a refund for an order",
+      "To suggest changes to a logo"
+     ],
+     "giai_thich": "“Could you tell me how much it would cost to reprint only the second page?”",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-56",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What does Mr. Lindqvist say about the error?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Carla Mendes, Brightwell Printing",
+       "From: Tomas Lindqvist",
+       "Date: August 19",
+       "Subject: Menu order",
+       "",
+       "Dear Ms. Mendes,",
+       "",
+       "This morning we received the 200 menus we ordered from Brightwell Printing, three days earlier than promised. The paper is excellent, and the colors match our logo perfectly.",
+       "",
+       "While unpacking them, however, I noticed that the price of the grilled salmon is shown as $12 instead of $21. I checked the file I sent you on August 5, and I am afraid the mistake was mine. Since our new location opens on August 28, I would need corrected copies by August 26 at the latest.",
+       "",
+       "Could you tell me how much it would cost to reprint only the second page? The menus are held together with a removable clip, so we could change that page ourselves.",
+       "",
+       "Thank you,",
+       "",
+       "Tomas Lindqvist",
+       "Owner, Norr Cafe"
+      ]
+     },
+     "dap_an": [
+      "It was in a file that he provided.",
+      "It appears on every page.",
+      "It was pointed out by a customer.",
+      "It was caused by a printing machine."
+     ],
+     "giai_thich": "Anh kiểm tra file đã gửi ngày 5/8 và thừa nhận “the mistake was mine”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-57",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What will happen on August 28?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Carla Mendes, Brightwell Printing",
+       "From: Tomas Lindqvist",
+       "Date: August 19",
+       "Subject: Menu order",
+       "",
+       "Dear Ms. Mendes,",
+       "",
+       "This morning we received the 200 menus we ordered from Brightwell Printing, three days earlier than promised. The paper is excellent, and the colors match our logo perfectly.",
+       "",
+       "While unpacking them, however, I noticed that the price of the grilled salmon is shown as $12 instead of $21. I checked the file I sent you on August 5, and I am afraid the mistake was mine. Since our new location opens on August 28, I would need corrected copies by August 26 at the latest.",
+       "",
+       "Could you tell me how much it would cost to reprint only the second page? The menus are held together with a removable clip, so we could change that page ourselves.",
+       "",
+       "Thank you,",
+       "",
+       "Tomas Lindqvist",
+       "Owner, Norr Cafe"
+      ]
+     },
+     "dap_an": [
+      "A cafe will open at a new location.",
+      "Some corrected menus will be delivered.",
+      "The price of a dish will be raised.",
+      "A page will be redesigned."
+     ],
+     "giai_thich": "“our new location opens on August 28”. Bản in lại phải có trước đó, ngày 26/8.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-58",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What are fourth-floor employees asked to do?",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All staff, Penrose Publishing",
+       "From: Facilities Department",
+       "Date: September 2",
+       "Subject: Fourth-floor kitchen",
+       "",
+       "Beginning on Monday, September 8, the fourth-floor kitchen will be closed while new cabinets and a larger refrigerator are installed. - [1] -. The work should take about two weeks.",
+       "",
+       "Please remove any personal items, including cups, dishes, and food, by 5 P.M. on Friday, September 5. - [2] -.",
+       "",
+       "During the closure, you are welcome to use the kitchen on the second floor. - [3] -. To avoid crowding, we ask that fourth-floor staff take their lunch break at either 11:30 A.M. or 1:00 P.M. - [4] -.",
+       "",
+       "If you are hosting clients during this time, coffee and snacks can be ordered from the Lobby Cafe. Simply give the cashier your department code, and the cost will be charged to your department."
+      ]
+     },
+     "dap_an": [
+      "Have lunch at certain times",
+      "Clean the second-floor kitchen",
+      "Put labels on their food",
+      "Avoid inviting clients to the office"
+     ],
+     "giai_thich": "Họ được yêu cầu nghỉ trưa lúc 11:30 hoặc 1:00 để tránh đông.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-59",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "How can employees pay for refreshments for clients?",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All staff, Penrose Publishing",
+       "From: Facilities Department",
+       "Date: September 2",
+       "Subject: Fourth-floor kitchen",
+       "",
+       "Beginning on Monday, September 8, the fourth-floor kitchen will be closed while new cabinets and a larger refrigerator are installed. - [1] -. The work should take about two weeks.",
+       "",
+       "Please remove any personal items, including cups, dishes, and food, by 5 P.M. on Friday, September 5. - [2] -.",
+       "",
+       "During the closure, you are welcome to use the kitchen on the second floor. - [3] -. To avoid crowding, we ask that fourth-floor staff take their lunch break at either 11:30 A.M. or 1:00 P.M. - [4] -.",
+       "",
+       "If you are hosting clients during this time, coffee and snacks can be ordered from the Lobby Cafe. Simply give the cashier your department code, and the cost will be charged to your department."
+      ]
+     },
+     "dap_an": [
+      "By providing a department code",
+      "By submitting a receipt",
+      "By using a personal credit card",
+      "By filling out an online form"
+     ],
+     "giai_thich": "“give the cashier your department code, and the cost will be charged to your department.”",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-60",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Anything left after that time will be thrown away.\"",
+     "doan": {
+      "tieu_de": "Memo",
+      "dong": [
+       "To: All staff, Penrose Publishing",
+       "From: Facilities Department",
+       "Date: September 2",
+       "Subject: Fourth-floor kitchen",
+       "",
+       "Beginning on Monday, September 8, the fourth-floor kitchen will be closed while new cabinets and a larger refrigerator are installed. - [1] -. The work should take about two weeks.",
+       "",
+       "Please remove any personal items, including cups, dishes, and food, by 5 P.M. on Friday, September 5. - [2] -.",
+       "",
+       "During the closure, you are welcome to use the kitchen on the second floor. - [3] -. To avoid crowding, we ask that fourth-floor staff take their lunch break at either 11:30 A.M. or 1:00 P.M. - [4] -.",
+       "",
+       "If you are hosting clients during this time, coffee and snacks can be ordered from the Lobby Cafe. Simply give the cashier your department code, and the cost will be charged to your department."
+      ]
+     },
+     "dap_an": [
+      "[2]",
+      "[1]",
+      "[3]",
+      "[4]"
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2,
+      3
+     ],
+     "giai_thich": "“that time” chỉ hạn “by 5 P.M. on Friday, September 5” ngay trước vị trí [2].",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-61",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What is the article mainly about?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Local Baker Turns Leftovers into a Business**",
+       "",
+       "GRANTHAM (February 11) - When Rosa Delgado opened her bakery on Mill Street six years ago, she was troubled by the amount of bread that went unsold each evening. Today that bread is the main ingredient in Second Slice, a line of crackers sold in more than forty shops across the region.",
+       "",
+       "Delgado began by drying slices of old bread in her oven and giving the crackers away to customers. \"People kept asking where they could buy them,\" she said. With a small loan from Grantham Credit Union, she bought packaging equipment and hired two employees.",
+       "",
+       "Demand has grown so fast that her own bakery no longer produces enough leftover bread. Delgado now collects unsold loaves from five other bakeries in the city, which are glad to avoid the cost of having them thrown away.",
+       "",
+       "In April, Second Slice will move its production to a former furniture factory on Dock Road. The Mill Street bakery will remain open."
+      ]
+     },
+     "dap_an": [
+      "How unsold goods led to a new product",
+      "Why a popular bakery is closing",
+      "How to make crackers at home",
+      "Why bread prices have increased"
+     ],
+     "giai_thich": "Bài kể bánh mì ế được làm thành dòng bánh quy giòn Second Slice.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-62",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What is indicated about the five other bakeries?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Local Baker Turns Leftovers into a Business**",
+       "",
+       "GRANTHAM (February 11) - When Rosa Delgado opened her bakery on Mill Street six years ago, she was troubled by the amount of bread that went unsold each evening. Today that bread is the main ingredient in Second Slice, a line of crackers sold in more than forty shops across the region.",
+       "",
+       "Delgado began by drying slices of old bread in her oven and giving the crackers away to customers. \"People kept asking where they could buy them,\" she said. With a small loan from Grantham Credit Union, she bought packaging equipment and hired two employees.",
+       "",
+       "Demand has grown so fast that her own bakery no longer produces enough leftover bread. Delgado now collects unsold loaves from five other bakeries in the city, which are glad to avoid the cost of having them thrown away.",
+       "",
+       "In April, Second Slice will move its production to a former furniture factory on Dock Road. The Mill Street bakery will remain open."
+      ]
+     },
+     "dap_an": [
+      "They save money by working with Ms. Delgado.",
+      "They sell Second Slice crackers in their shops.",
+      "They are planning to move to Dock Road.",
+      "They were bought by Ms. Delgado last year."
+     ],
+     "giai_thich": "Họ “glad to avoid the cost of having them thrown away”, tức là đỡ tốn tiền bỏ bánh.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-63",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What will happen in April?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Local Baker Turns Leftovers into a Business**",
+       "",
+       "GRANTHAM (February 11) - When Rosa Delgado opened her bakery on Mill Street six years ago, she was troubled by the amount of bread that went unsold each evening. Today that bread is the main ingredient in Second Slice, a line of crackers sold in more than forty shops across the region.",
+       "",
+       "Delgado began by drying slices of old bread in her oven and giving the crackers away to customers. \"People kept asking where they could buy them,\" she said. With a small loan from Grantham Credit Union, she bought packaging equipment and hired two employees.",
+       "",
+       "Demand has grown so fast that her own bakery no longer produces enough leftover bread. Delgado now collects unsold loaves from five other bakeries in the city, which are glad to avoid the cost of having them thrown away.",
+       "",
+       "In April, Second Slice will move its production to a former furniture factory on Dock Road. The Mill Street bakery will remain open."
+      ]
+     },
+     "dap_an": [
+      "Production will move to a new site.",
+      "The Mill Street bakery will close.",
+      "A furniture factory will reopen.",
+      "A loan will be paid back."
+     ],
+     "giai_thich": "“In April, Second Slice will move its production to a former furniture factory”. Tiệm Mill Street vẫn mở.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-64",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "Why does the location of the event have to change?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Hannah Weiss (2:04 P.M.)** Hi, everyone. The Alder Hotel just told me that its ballroom has flooded. We can't hold Thursday's awards dinner there.",
+       "**Omar Siddiqui (2:05 P.M.)** Oh, no. That's only three days away. Do they have another room?",
+       "**Hannah Weiss (2:06 P.M.)** Only one that seats 80. We have 130 guests.",
+       "**Jia Tan (2:08 P.M.)** What about the Fairmile Conference Center? We held our sales workshop there last spring. The main hall holds 200.",
+       "**Hannah Weiss (2:09 P.M.)** I thought of that, but they don't allow outside caterers, and we've already paid ours.",
+       "**Jia Tan (2:11 P.M.)** That rule was dropped in the fall. My sister's company brought in its own food in November.",
+       "**Hannah Weiss (2:12 P.M.)** That changes everything. Omar, could you call them and see whether Thursday is open?",
+       "**Omar Siddiqui (2:13 P.M.)** I'm on it.",
+       "**Omar Siddiqui (2:21 P.M.)** The hall is free from 4 P.M. on. They'll hold it for us until 5 today, but they need a signed form and a $500 deposit.",
+       "**Hannah Weiss (2:22 P.M.)** Perfect. I'll take care of the paperwork right now. Jia, please draft a message to the guests about the new location, but don't send it until I've heard back from Fairmile.",
+       "**Jia Tan (2:23 P.M.)** Will do."
+      ]
+     },
+     "dap_an": [
+      "A room has been damaged by water.",
+      "A hotel made a mistake with a booking.",
+      "The number of guests has increased.",
+      "The caterer is no longer available."
+     ],
+     "giai_thich": "“its ballroom has flooded” = phòng tiệc bị ngập nước.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-65",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "At 2:12 P.M., what does Ms. Weiss most likely mean when she writes, \"That changes everything\"?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Hannah Weiss (2:04 P.M.)** Hi, everyone. The Alder Hotel just told me that its ballroom has flooded. We can't hold Thursday's awards dinner there.",
+       "**Omar Siddiqui (2:05 P.M.)** Oh, no. That's only three days away. Do they have another room?",
+       "**Hannah Weiss (2:06 P.M.)** Only one that seats 80. We have 130 guests.",
+       "**Jia Tan (2:08 P.M.)** What about the Fairmile Conference Center? We held our sales workshop there last spring. The main hall holds 200.",
+       "**Hannah Weiss (2:09 P.M.)** I thought of that, but they don't allow outside caterers, and we've already paid ours.",
+       "**Jia Tan (2:11 P.M.)** That rule was dropped in the fall. My sister's company brought in its own food in November.",
+       "**Hannah Weiss (2:12 P.M.)** That changes everything. Omar, could you call them and see whether Thursday is open?",
+       "**Omar Siddiqui (2:13 P.M.)** I'm on it.",
+       "**Omar Siddiqui (2:21 P.M.)** The hall is free from 4 P.M. on. They'll hold it for us until 5 today, but they need a signed form and a $500 deposit.",
+       "**Hannah Weiss (2:22 P.M.)** Perfect. I'll take care of the paperwork right now. Jia, please draft a message to the guests about the new location, but don't send it until I've heard back from Fairmile.",
+       "**Jia Tan (2:23 P.M.)** Will do."
+      ]
+     },
+     "dap_an": [
+      "The conference center may now be suitable.",
+      "The dinner will have to be postponed.",
+      "A different caterer must be found.",
+      "The guest list needs to be shortened."
+     ],
+     "giai_thich": "Trở ngại duy nhất là quy định cấm dịch vụ ăn uống bên ngoài, nay đã bỏ, nên Fairmile dùng được.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-66",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What is indicated about the Fairmile Conference Center?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Hannah Weiss (2:04 P.M.)** Hi, everyone. The Alder Hotel just told me that its ballroom has flooded. We can't hold Thursday's awards dinner there.",
+       "**Omar Siddiqui (2:05 P.M.)** Oh, no. That's only three days away. Do they have another room?",
+       "**Hannah Weiss (2:06 P.M.)** Only one that seats 80. We have 130 guests.",
+       "**Jia Tan (2:08 P.M.)** What about the Fairmile Conference Center? We held our sales workshop there last spring. The main hall holds 200.",
+       "**Hannah Weiss (2:09 P.M.)** I thought of that, but they don't allow outside caterers, and we've already paid ours.",
+       "**Jia Tan (2:11 P.M.)** That rule was dropped in the fall. My sister's company brought in its own food in November.",
+       "**Hannah Weiss (2:12 P.M.)** That changes everything. Omar, could you call them and see whether Thursday is open?",
+       "**Omar Siddiqui (2:13 P.M.)** I'm on it.",
+       "**Omar Siddiqui (2:21 P.M.)** The hall is free from 4 P.M. on. They'll hold it for us until 5 today, but they need a signed form and a $500 deposit.",
+       "**Hannah Weiss (2:22 P.M.)** Perfect. I'll take care of the paperwork right now. Jia, please draft a message to the guests about the new location, but don't send it until I've heard back from Fairmile.",
+       "**Jia Tan (2:23 P.M.)** Will do."
+      ]
+     },
+     "dap_an": [
+      "The company has used it before.",
+      "It is managed by Ms. Tan's sister.",
+      "It is closed on Thursdays.",
+      "Its main hall seats 130 people."
+     ],
+     "giai_thich": "Jia viết “We held our sales workshop there last spring”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-67",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What will Ms. Weiss most likely do next?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Hannah Weiss (2:04 P.M.)** Hi, everyone. The Alder Hotel just told me that its ballroom has flooded. We can't hold Thursday's awards dinner there.",
+       "**Omar Siddiqui (2:05 P.M.)** Oh, no. That's only three days away. Do they have another room?",
+       "**Hannah Weiss (2:06 P.M.)** Only one that seats 80. We have 130 guests.",
+       "**Jia Tan (2:08 P.M.)** What about the Fairmile Conference Center? We held our sales workshop there last spring. The main hall holds 200.",
+       "**Hannah Weiss (2:09 P.M.)** I thought of that, but they don't allow outside caterers, and we've already paid ours.",
+       "**Jia Tan (2:11 P.M.)** That rule was dropped in the fall. My sister's company brought in its own food in November.",
+       "**Hannah Weiss (2:12 P.M.)** That changes everything. Omar, could you call them and see whether Thursday is open?",
+       "**Omar Siddiqui (2:13 P.M.)** I'm on it.",
+       "**Omar Siddiqui (2:21 P.M.)** The hall is free from 4 P.M. on. They'll hold it for us until 5 today, but they need a signed form and a $500 deposit.",
+       "**Hannah Weiss (2:22 P.M.)** Perfect. I'll take care of the paperwork right now. Jia, please draft a message to the guests about the new location, but don't send it until I've heard back from Fairmile.",
+       "**Jia Tan (2:23 P.M.)** Will do."
+      ]
+     },
+     "dap_an": [
+      "Complete a form",
+      "Call the Alder Hotel",
+      "Write to the guests",
+      "Visit the main hall"
+     ],
+     "giai_thich": "Cô nói “I'll take care of the paperwork right now”, tức là ký mẫu đơn. Việc soạn tin cho khách là của Jia.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-68",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What is NOT listed as a duty of the position?",
+     "doan": {
+      "tieu_de": "Job advertisement",
+      "dong": [
+       "**Front Desk Coordinator - Solwin Dental Group**",
+       "",
+       "Solwin Dental Group, with offices in Ashford, Brent, and Carrow, is looking for a front desk coordinator for its Brent office. The position is full-time, Monday to Friday, plus one Saturday morning each month.",
+       "",
+       "**Duties**",
+       "Greet patients and schedule appointments",
+       "Answer phone calls and e-mails",
+       "Prepare insurance forms",
+       "Order office supplies",
+       "",
+       "**Requirements**",
+       "At least one year of experience in customer service, good computer skills, and the ability to stay calm in a busy environment. Experience in a medical office is a plus but not necessary. Training on our scheduling software will be provided.",
+       "",
+       "**Benefits**",
+       "Paid holidays, free dental care for employees and their families, and a yearly allowance for professional courses",
+       "",
+       "To apply, send your resume and the names of two references to Paula Renner at careers@solwindental.com by May 16. Interviews will be held at our Ashford office during the week of May 26. The successful candidate will start on June 9."
+      ]
+     },
+     "dap_an": [
+      "Training new employees",
+      "Ordering supplies",
+      "Arranging appointments",
+      "Preparing forms"
+     ],
+     "giai_thich": "Phần “Duties” không có việc đào tạo nhân viên mới. Bài chỉ nói người trúng tuyển sẽ được đào tạo phần mềm.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-69",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What is a requirement of the position?",
+     "doan": {
+      "tieu_de": "Job advertisement",
+      "dong": [
+       "**Front Desk Coordinator - Solwin Dental Group**",
+       "",
+       "Solwin Dental Group, with offices in Ashford, Brent, and Carrow, is looking for a front desk coordinator for its Brent office. The position is full-time, Monday to Friday, plus one Saturday morning each month.",
+       "",
+       "**Duties**",
+       "Greet patients and schedule appointments",
+       "Answer phone calls and e-mails",
+       "Prepare insurance forms",
+       "Order office supplies",
+       "",
+       "**Requirements**",
+       "At least one year of experience in customer service, good computer skills, and the ability to stay calm in a busy environment. Experience in a medical office is a plus but not necessary. Training on our scheduling software will be provided.",
+       "",
+       "**Benefits**",
+       "Paid holidays, free dental care for employees and their families, and a yearly allowance for professional courses",
+       "",
+       "To apply, send your resume and the names of two references to Paula Renner at careers@solwindental.com by May 16. Interviews will be held at our Ashford office during the week of May 26. The successful candidate will start on June 9."
+      ]
+     },
+     "dap_an": [
+      "Experience dealing with customers",
+      "A degree in health care",
+      "Previous work in a medical office",
+      "Knowledge of a scheduling program"
+     ],
+     "giai_thich": "“At least one year of experience in customer service”. Kinh nghiệm phòng khám chỉ là “a plus”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-70",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What benefit is mentioned?",
+     "doan": {
+      "tieu_de": "Job advertisement",
+      "dong": [
+       "**Front Desk Coordinator - Solwin Dental Group**",
+       "",
+       "Solwin Dental Group, with offices in Ashford, Brent, and Carrow, is looking for a front desk coordinator for its Brent office. The position is full-time, Monday to Friday, plus one Saturday morning each month.",
+       "",
+       "**Duties**",
+       "Greet patients and schedule appointments",
+       "Answer phone calls and e-mails",
+       "Prepare insurance forms",
+       "Order office supplies",
+       "",
+       "**Requirements**",
+       "At least one year of experience in customer service, good computer skills, and the ability to stay calm in a busy environment. Experience in a medical office is a plus but not necessary. Training on our scheduling software will be provided.",
+       "",
+       "**Benefits**",
+       "Paid holidays, free dental care for employees and their families, and a yearly allowance for professional courses",
+       "",
+       "To apply, send your resume and the names of two references to Paula Renner at careers@solwindental.com by May 16. Interviews will be held at our Ashford office during the week of May 26. The successful candidate will start on June 9."
+      ]
+     },
+     "dap_an": [
+      "Financial support for further study",
+      "A flexible work schedule",
+      "An annual cash bonus",
+      "Free transportation to work"
+     ],
+     "giai_thich": "“a yearly allowance for professional courses” = tiền hỗ trợ học các khóa chuyên môn hằng năm.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-71",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What is indicated about the interviews?",
+     "doan": {
+      "tieu_de": "Job advertisement",
+      "dong": [
+       "**Front Desk Coordinator - Solwin Dental Group**",
+       "",
+       "Solwin Dental Group, with offices in Ashford, Brent, and Carrow, is looking for a front desk coordinator for its Brent office. The position is full-time, Monday to Friday, plus one Saturday morning each month.",
+       "",
+       "**Duties**",
+       "Greet patients and schedule appointments",
+       "Answer phone calls and e-mails",
+       "Prepare insurance forms",
+       "Order office supplies",
+       "",
+       "**Requirements**",
+       "At least one year of experience in customer service, good computer skills, and the ability to stay calm in a busy environment. Experience in a medical office is a plus but not necessary. Training on our scheduling software will be provided.",
+       "",
+       "**Benefits**",
+       "Paid holidays, free dental care for employees and their families, and a yearly allowance for professional courses",
+       "",
+       "To apply, send your resume and the names of two references to Paula Renner at careers@solwindental.com by May 16. Interviews will be held at our Ashford office during the week of May 26. The successful candidate will start on June 9."
+      ]
+     },
+     "dap_an": [
+      "They will not be held at the Brent office.",
+      "They will be conducted by telephone only.",
+      "They will begin in the middle of May.",
+      "They will last for two weeks."
+     ],
+     "giai_thich": "Phỏng vấn ở văn phòng Ashford, còn vị trí làm việc ở Brent.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-72",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "Why did the original ferry service most likely end?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Ferry Service Returns to Lake Orrin**",
+       "",
+       "(July 3) After an absence of more than thirty years, passenger ferries will once again cross Lake Orrin. - [1] -. Starting on July 20, the Orrin Star will carry up to 120 passengers at a time between Westport and Hale Bay, making six round trips a day.",
+       "",
+       "The original service ended in 1991, soon after the completion of the Orrin Bridge. For years, the bridge offered a faster and cheaper way across the lake. - [2] -. Now, however, heavy traffic means that the drive can take more than an hour in the summer. The ferry will make the trip in 25 minutes.",
+       "",
+       "\"We expect commuters to make up about half of our passengers,\" said Ingrid Solberg, director of Lake Orrin Transit. \"The rest will be tourists.\" A one-way ticket will cost $6, and a monthly pass will be $150. - [3] -. Bicycles may be brought on board at no extra charge, but the ferry cannot carry cars.",
+       "",
+       "Some residents of Hale Bay have raised concerns about parking near the dock. - [4] -. In response, the town has agreed to open a temporary lot on Shore Road, with a free shuttle bus to the dock. Officials will review the arrangement in October, when the ferry switches to its winter timetable."
+      ]
+     },
+     "dap_an": [
+      "A bridge had been built.",
+      "A boat had been damaged.",
+      "The number of tourists had fallen.",
+      "The lake had become too shallow."
+     ],
+     "giai_thich": "Dịch vụ dừng năm 1991 “soon after the completion of the Orrin Bridge”, cây cầu đi nhanh và rẻ hơn.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-73",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "What is indicated about the Orrin Star?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Ferry Service Returns to Lake Orrin**",
+       "",
+       "(July 3) After an absence of more than thirty years, passenger ferries will once again cross Lake Orrin. - [1] -. Starting on July 20, the Orrin Star will carry up to 120 passengers at a time between Westport and Hale Bay, making six round trips a day.",
+       "",
+       "The original service ended in 1991, soon after the completion of the Orrin Bridge. For years, the bridge offered a faster and cheaper way across the lake. - [2] -. Now, however, heavy traffic means that the drive can take more than an hour in the summer. The ferry will make the trip in 25 minutes.",
+       "",
+       "\"We expect commuters to make up about half of our passengers,\" said Ingrid Solberg, director of Lake Orrin Transit. \"The rest will be tourists.\" A one-way ticket will cost $6, and a monthly pass will be $150. - [3] -. Bicycles may be brought on board at no extra charge, but the ferry cannot carry cars.",
+       "",
+       "Some residents of Hale Bay have raised concerns about parking near the dock. - [4] -. In response, the town has agreed to open a temporary lot on Shore Road, with a free shuttle bus to the dock. Officials will review the arrangement in October, when the ferry switches to its winter timetable."
+      ]
+     },
+     "dap_an": [
+      "It will have a different winter schedule.",
+      "It will transport both people and cars.",
+      "It was first used in 1991.",
+      "It takes over an hour to cross the lake."
+     ],
+     "giai_thich": "Tháng 10 “the ferry switches to its winter timetable”. Một giờ là thời gian lái xe, không phải đi phà.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-74",
+     "part": 7,
+     "on": "toeic-tu-vung:c22",
+     "hoi": "The word \"raised\" in paragraph 4 is closest in meaning to",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Ferry Service Returns to Lake Orrin**",
+       "",
+       "(July 3) After an absence of more than thirty years, passenger ferries will once again cross Lake Orrin. - [1] -. Starting on July 20, the Orrin Star will carry up to 120 passengers at a time between Westport and Hale Bay, making six round trips a day.",
+       "",
+       "The original service ended in 1991, soon after the completion of the Orrin Bridge. For years, the bridge offered a faster and cheaper way across the lake. - [2] -. Now, however, heavy traffic means that the drive can take more than an hour in the summer. The ferry will make the trip in 25 minutes.",
+       "",
+       "\"We expect commuters to make up about half of our passengers,\" said Ingrid Solberg, director of Lake Orrin Transit. \"The rest will be tourists.\" A one-way ticket will cost $6, and a monthly pass will be $150. - [3] -. Bicycles may be brought on board at no extra charge, but the ferry cannot carry cars.",
+       "",
+       "Some residents of Hale Bay have raised concerns about parking near the dock. - [4] -. In response, the town has agreed to open a temporary lot on Shore Road, with a free shuttle bus to the dock. Officials will review the arrangement in October, when the ferry switches to its winter timetable."
+      ]
+     },
+     "dap_an": [
+      "expressed",
+      "increased",
+      "collected",
+      "lifted"
+     ],
+     "giai_thich": "“raise concerns” = nêu lên, bày tỏ lo ngại.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-75",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Discounts will be available for students and people over 65.\"",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Ferry Service Returns to Lake Orrin**",
+       "",
+       "(July 3) After an absence of more than thirty years, passenger ferries will once again cross Lake Orrin. - [1] -. Starting on July 20, the Orrin Star will carry up to 120 passengers at a time between Westport and Hale Bay, making six round trips a day.",
+       "",
+       "The original service ended in 1991, soon after the completion of the Orrin Bridge. For years, the bridge offered a faster and cheaper way across the lake. - [2] -. Now, however, heavy traffic means that the drive can take more than an hour in the summer. The ferry will make the trip in 25 minutes.",
+       "",
+       "\"We expect commuters to make up about half of our passengers,\" said Ingrid Solberg, director of Lake Orrin Transit. \"The rest will be tourists.\" A one-way ticket will cost $6, and a monthly pass will be $150. - [3] -. Bicycles may be brought on board at no extra charge, but the ferry cannot carry cars.",
+       "",
+       "Some residents of Hale Bay have raised concerns about parking near the dock. - [4] -. In response, the town has agreed to open a temporary lot on Shore Road, with a free shuttle bus to the dock. Officials will review the arrangement in October, when the ferry switches to its winter timetable."
+      ]
+     },
+     "dap_an": [
+      "[3]",
+      "[1]",
+      "[2]",
+      "[4]"
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "giai_thich": "Câu về giảm giá phải đi ngay sau câu nêu giá vé, tức vị trí [3].",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-76",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is indicated about the classes?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Copperleaf Cooking School - Evening Classes in October**",
+        "",
+        "**Fresh Pasta** - Tuesday, October 7, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "**Thai Street Food** - Thursday, October 9, 6-9 P.M. - Chef Anong Srisai - $65",
+        "**Bread Basics** - Tuesday, October 14, 6-9 P.M. - Chef Paul Whitaker - $50",
+        "**Vegetarian Dinners** - Thursday, October 23, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "",
+        "Prices are per person and include all ingredients and the use of our equipment. Each class is limited to 12 people. Groups of six or more receive a 10 percent discount. Groups of ten or more may instead book a private class on a date of their choice.",
+        "",
+        "Cancellations made at least seven days before a class will be refunded in full. After that, we offer a credit toward a future class."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Copperleaf Cooking School",
+        "From: Derek Nolan",
+        "Date: October 3",
+        "Subject: Group booking",
+        "",
+        "Hello,",
+        "",
+        "I organize social activities for the staff of Kemp Architects, and eight of us would like to take a class together this month. Two of my colleagues attended your soup class last winter and have not stopped talking about it.",
+        "",
+        "We were hoping to join Chef Bianchi's class on October 7, but I see online that only five places are left. Our second choice is her other class later in the month. Could you reserve eight places in it for us? Also, one of my coworkers is allergic to nuts. Will any of the dishes contain them?",
+        "",
+        "Finally, I would like to pay for everyone with a single company card. Can I do this online, or should I call you?",
+        "",
+        "Thank you,",
+        "",
+        "Derek Nolan"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Ingredients are provided.",
+      "They are held on weekends.",
+      "They all last three hours.",
+      "Participants must bring equipment."
+     ],
+     "giai_thich": "Giá “include all ingredients and the use of our equipment”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-77",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is suggested about Mr. Nolan's group?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Copperleaf Cooking School - Evening Classes in October**",
+        "",
+        "**Fresh Pasta** - Tuesday, October 7, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "**Thai Street Food** - Thursday, October 9, 6-9 P.M. - Chef Anong Srisai - $65",
+        "**Bread Basics** - Tuesday, October 14, 6-9 P.M. - Chef Paul Whitaker - $50",
+        "**Vegetarian Dinners** - Thursday, October 23, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "",
+        "Prices are per person and include all ingredients and the use of our equipment. Each class is limited to 12 people. Groups of six or more receive a 10 percent discount. Groups of ten or more may instead book a private class on a date of their choice.",
+        "",
+        "Cancellations made at least seven days before a class will be refunded in full. After that, we offer a credit toward a future class."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Copperleaf Cooking School",
+        "From: Derek Nolan",
+        "Date: October 3",
+        "Subject: Group booking",
+        "",
+        "Hello,",
+        "",
+        "I organize social activities for the staff of Kemp Architects, and eight of us would like to take a class together this month. Two of my colleagues attended your soup class last winter and have not stopped talking about it.",
+        "",
+        "We were hoping to join Chef Bianchi's class on October 7, but I see online that only five places are left. Our second choice is her other class later in the month. Could you reserve eight places in it for us? Also, one of my coworkers is allergic to nuts. Will any of the dishes contain them?",
+        "",
+        "Finally, I would like to pay for everyone with a single company card. Can I do this online, or should I call you?",
+        "",
+        "Thank you,",
+        "",
+        "Derek Nolan"
+       ]
+      }
+     ],
+     "dap_an": [
+      "It qualifies for a discount.",
+      "It is large enough for a private class.",
+      "It took a class together last winter.",
+      "It includes a professional chef."
+     ],
+     "giai_thich": "Nhóm 8 người, trang web giảm 10% cho nhóm từ 6 người. Lớp riêng cần ít nhất 10 người.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-78",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "Which class does Mr. Nolan want to reserve?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Copperleaf Cooking School - Evening Classes in October**",
+        "",
+        "**Fresh Pasta** - Tuesday, October 7, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "**Thai Street Food** - Thursday, October 9, 6-9 P.M. - Chef Anong Srisai - $65",
+        "**Bread Basics** - Tuesday, October 14, 6-9 P.M. - Chef Paul Whitaker - $50",
+        "**Vegetarian Dinners** - Thursday, October 23, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "",
+        "Prices are per person and include all ingredients and the use of our equipment. Each class is limited to 12 people. Groups of six or more receive a 10 percent discount. Groups of ten or more may instead book a private class on a date of their choice.",
+        "",
+        "Cancellations made at least seven days before a class will be refunded in full. After that, we offer a credit toward a future class."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Copperleaf Cooking School",
+        "From: Derek Nolan",
+        "Date: October 3",
+        "Subject: Group booking",
+        "",
+        "Hello,",
+        "",
+        "I organize social activities for the staff of Kemp Architects, and eight of us would like to take a class together this month. Two of my colleagues attended your soup class last winter and have not stopped talking about it.",
+        "",
+        "We were hoping to join Chef Bianchi's class on October 7, but I see online that only five places are left. Our second choice is her other class later in the month. Could you reserve eight places in it for us? Also, one of my coworkers is allergic to nuts. Will any of the dishes contain them?",
+        "",
+        "Finally, I would like to pay for everyone with a single company card. Can I do this online, or should I call you?",
+        "",
+        "Thank you,",
+        "",
+        "Derek Nolan"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Vegetarian Dinners",
+      "Fresh Pasta",
+      "Thai Street Food",
+      "Bread Basics"
+     ],
+     "giai_thich": "Anh chọn lớp còn lại của Chef Bianchi vào cuối tháng, theo lịch là Vegetarian Dinners ngày 23/10.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-79",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is true about the Fresh Pasta class?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Copperleaf Cooking School - Evening Classes in October**",
+        "",
+        "**Fresh Pasta** - Tuesday, October 7, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "**Thai Street Food** - Thursday, October 9, 6-9 P.M. - Chef Anong Srisai - $65",
+        "**Bread Basics** - Tuesday, October 14, 6-9 P.M. - Chef Paul Whitaker - $50",
+        "**Vegetarian Dinners** - Thursday, October 23, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "",
+        "Prices are per person and include all ingredients and the use of our equipment. Each class is limited to 12 people. Groups of six or more receive a 10 percent discount. Groups of ten or more may instead book a private class on a date of their choice.",
+        "",
+        "Cancellations made at least seven days before a class will be refunded in full. After that, we offer a credit toward a future class."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Copperleaf Cooking School",
+        "From: Derek Nolan",
+        "Date: October 3",
+        "Subject: Group booking",
+        "",
+        "Hello,",
+        "",
+        "I organize social activities for the staff of Kemp Architects, and eight of us would like to take a class together this month. Two of my colleagues attended your soup class last winter and have not stopped talking about it.",
+        "",
+        "We were hoping to join Chef Bianchi's class on October 7, but I see online that only five places are left. Our second choice is her other class later in the month. Could you reserve eight places in it for us? Also, one of my coworkers is allergic to nuts. Will any of the dishes contain them?",
+        "",
+        "Finally, I would like to pay for everyone with a single company card. Can I do this online, or should I call you?",
+        "",
+        "Thank you,",
+        "",
+        "Derek Nolan"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Seven people have already signed up for it.",
+      "It has been moved to a later date.",
+      "It is the most expensive class in October.",
+      "Its dishes will contain nuts."
+     ],
+     "giai_thich": "Mỗi lớp tối đa 12 người, e-mail nói còn 5 chỗ, vậy 7 người đã đăng ký.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-80",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What does Mr. Nolan ask about?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Copperleaf Cooking School - Evening Classes in October**",
+        "",
+        "**Fresh Pasta** - Tuesday, October 7, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "**Thai Street Food** - Thursday, October 9, 6-9 P.M. - Chef Anong Srisai - $65",
+        "**Bread Basics** - Tuesday, October 14, 6-9 P.M. - Chef Paul Whitaker - $50",
+        "**Vegetarian Dinners** - Thursday, October 23, 6-8 P.M. - Chef Lucia Bianchi - $55",
+        "",
+        "Prices are per person and include all ingredients and the use of our equipment. Each class is limited to 12 people. Groups of six or more receive a 10 percent discount. Groups of ten or more may instead book a private class on a date of their choice.",
+        "",
+        "Cancellations made at least seven days before a class will be refunded in full. After that, we offer a credit toward a future class."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Copperleaf Cooking School",
+        "From: Derek Nolan",
+        "Date: October 3",
+        "Subject: Group booking",
+        "",
+        "Hello,",
+        "",
+        "I organize social activities for the staff of Kemp Architects, and eight of us would like to take a class together this month. Two of my colleagues attended your soup class last winter and have not stopped talking about it.",
+        "",
+        "We were hoping to join Chef Bianchi's class on October 7, but I see online that only five places are left. Our second choice is her other class later in the month. Could you reserve eight places in it for us? Also, one of my coworkers is allergic to nuts. Will any of the dishes contain them?",
+        "",
+        "Finally, I would like to pay for everyone with a single company card. Can I do this online, or should I call you?",
+        "",
+        "Thank you,",
+        "",
+        "Derek Nolan"
+       ]
+      }
+     ],
+     "dap_an": [
+      "How to make a payment",
+      "Where the school is located",
+      "Whether a refund is possible",
+      "When a chef will be available"
+     ],
+     "giai_thich": "“Can I do this online, or should I call you?” là hỏi cách trả tiền bằng thẻ công ty.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-81",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "Why was there no charge for delivery?",
+     "doan": [
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "**Trellis Office Furniture**",
+        "Invoice number: 88214",
+        "Invoice date: March 12",
+        "Customer: Lumen Software, attention Grace Adeyemi",
+        "Delivery date: March 17",
+        "",
+        "Harlan desk, oak - 6 at $240 each - $1,440",
+        "Corso chair, gray - 10 at $95 each - $950",
+        "Vista bookshelf, white - 3 at $120 each - $360",
+        "Arc desk lamp, black - 6 at $35 each - $210",
+        "",
+        "Subtotal: $2,960",
+        "Delivery (free for orders over $2,000): $0",
+        "Assembly service: $150",
+        "**Total: $3,110**",
+        "",
+        "Payment is due within 30 days of delivery. Damaged or missing items must be reported within 5 days of delivery."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Trellis Office Furniture Customer Service",
+        "From: Grace Adeyemi",
+        "Date: March 19",
+        "Subject: Invoice 88214",
+        "",
+        "Hello,",
+        "",
+        "Our order arrived on schedule, and your crew put everything together in under three hours. They were polite and left the office spotless.",
+        "",
+        "When we looked more closely the next morning, however, we found two problems. First, one of the bookshelves has a long scratch on its side. Since that side will be against a wall, we are willing to keep it if you can offer a partial refund. Second, only eight chairs were delivered, although the invoice lists ten.",
+        "",
+        "We have new employees starting on March 31 and will need the missing chairs before then. Please let me know when we can expect them.",
+        "",
+        "We are also thinking of furnishing our second office this summer. Could you send me your latest catalog?",
+        "",
+        "Thank you,",
+        "",
+        "Grace Adeyemi"
+       ]
+      }
+     ],
+     "dap_an": [
+      "The order was large enough.",
+      "The delivery was made late.",
+      "The customer paid for assembly.",
+      "The customer had a coupon."
+     ],
+     "giai_thich": "Giao hàng miễn phí cho đơn trên $2,000, đơn này có tổng phụ $2,960.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-82",
+     "part": 7,
+     "on": "toeic-tu-vung:c22",
+     "hoi": "In the e-mail, the word \"spotless\" in paragraph 1 is closest in meaning to",
+     "doan": [
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "**Trellis Office Furniture**",
+        "Invoice number: 88214",
+        "Invoice date: March 12",
+        "Customer: Lumen Software, attention Grace Adeyemi",
+        "Delivery date: March 17",
+        "",
+        "Harlan desk, oak - 6 at $240 each - $1,440",
+        "Corso chair, gray - 10 at $95 each - $950",
+        "Vista bookshelf, white - 3 at $120 each - $360",
+        "Arc desk lamp, black - 6 at $35 each - $210",
+        "",
+        "Subtotal: $2,960",
+        "Delivery (free for orders over $2,000): $0",
+        "Assembly service: $150",
+        "**Total: $3,110**",
+        "",
+        "Payment is due within 30 days of delivery. Damaged or missing items must be reported within 5 days of delivery."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Trellis Office Furniture Customer Service",
+        "From: Grace Adeyemi",
+        "Date: March 19",
+        "Subject: Invoice 88214",
+        "",
+        "Hello,",
+        "",
+        "Our order arrived on schedule, and your crew put everything together in under three hours. They were polite and left the office spotless.",
+        "",
+        "When we looked more closely the next morning, however, we found two problems. First, one of the bookshelves has a long scratch on its side. Since that side will be against a wall, we are willing to keep it if you can offer a partial refund. Second, only eight chairs were delivered, although the invoice lists ten.",
+        "",
+        "We have new employees starting on March 31 and will need the missing chairs before then. Please let me know when we can expect them.",
+        "",
+        "We are also thinking of furnishing our second office this summer. Could you send me your latest catalog?",
+        "",
+        "Thank you,",
+        "",
+        "Grace Adeyemi"
+       ]
+      }
+     ],
+     "dap_an": [
+      "very clean",
+      "half empty",
+      "well lit",
+      "securely locked"
+     ],
+     "giai_thich": "“spotless” = không một vết bẩn, tức là rất sạch.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-83",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is the original price of the damaged item?",
+     "doan": [
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "**Trellis Office Furniture**",
+        "Invoice number: 88214",
+        "Invoice date: March 12",
+        "Customer: Lumen Software, attention Grace Adeyemi",
+        "Delivery date: March 17",
+        "",
+        "Harlan desk, oak - 6 at $240 each - $1,440",
+        "Corso chair, gray - 10 at $95 each - $950",
+        "Vista bookshelf, white - 3 at $120 each - $360",
+        "Arc desk lamp, black - 6 at $35 each - $210",
+        "",
+        "Subtotal: $2,960",
+        "Delivery (free for orders over $2,000): $0",
+        "Assembly service: $150",
+        "**Total: $3,110**",
+        "",
+        "Payment is due within 30 days of delivery. Damaged or missing items must be reported within 5 days of delivery."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Trellis Office Furniture Customer Service",
+        "From: Grace Adeyemi",
+        "Date: March 19",
+        "Subject: Invoice 88214",
+        "",
+        "Hello,",
+        "",
+        "Our order arrived on schedule, and your crew put everything together in under three hours. They were polite and left the office spotless.",
+        "",
+        "When we looked more closely the next morning, however, we found two problems. First, one of the bookshelves has a long scratch on its side. Since that side will be against a wall, we are willing to keep it if you can offer a partial refund. Second, only eight chairs were delivered, although the invoice lists ten.",
+        "",
+        "We have new employees starting on March 31 and will need the missing chairs before then. Please let me know when we can expect them.",
+        "",
+        "We are also thinking of furnishing our second office this summer. Could you send me your latest catalog?",
+        "",
+        "Thank you,",
+        "",
+        "Grace Adeyemi"
+       ]
+      }
+     ],
+     "dap_an": [
+      "$120",
+      "$35",
+      "$95",
+      "$240"
+     ],
+     "giai_thich": "Món bị trầy là một kệ sách; hóa đơn ghi Vista bookshelf $120 mỗi chiếc.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-84",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is true about Ms. Adeyemi's report of the problems?",
+     "doan": [
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "**Trellis Office Furniture**",
+        "Invoice number: 88214",
+        "Invoice date: March 12",
+        "Customer: Lumen Software, attention Grace Adeyemi",
+        "Delivery date: March 17",
+        "",
+        "Harlan desk, oak - 6 at $240 each - $1,440",
+        "Corso chair, gray - 10 at $95 each - $950",
+        "Vista bookshelf, white - 3 at $120 each - $360",
+        "Arc desk lamp, black - 6 at $35 each - $210",
+        "",
+        "Subtotal: $2,960",
+        "Delivery (free for orders over $2,000): $0",
+        "Assembly service: $150",
+        "**Total: $3,110**",
+        "",
+        "Payment is due within 30 days of delivery. Damaged or missing items must be reported within 5 days of delivery."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Trellis Office Furniture Customer Service",
+        "From: Grace Adeyemi",
+        "Date: March 19",
+        "Subject: Invoice 88214",
+        "",
+        "Hello,",
+        "",
+        "Our order arrived on schedule, and your crew put everything together in under three hours. They were polite and left the office spotless.",
+        "",
+        "When we looked more closely the next morning, however, we found two problems. First, one of the bookshelves has a long scratch on its side. Since that side will be against a wall, we are willing to keep it if you can offer a partial refund. Second, only eight chairs were delivered, although the invoice lists ten.",
+        "",
+        "We have new employees starting on March 31 and will need the missing chairs before then. Please let me know when we can expect them.",
+        "",
+        "We are also thinking of furnishing our second office this summer. Could you send me your latest catalog?",
+        "",
+        "Thank you,",
+        "",
+        "Grace Adeyemi"
+       ]
+      }
+     ],
+     "dap_an": [
+      "It was made within the required time.",
+      "It was made before the invoice was sent.",
+      "It concerns every type of item ordered.",
+      "It was first made by telephone."
+     ],
+     "giai_thich": "Hàng giao ngày 17/3, e-mail ngày 19/3, vẫn trong hạn 5 ngày ghi trên hóa đơn.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-85",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What does Ms. Adeyemi request?",
+     "doan": [
+      {
+       "tieu_de": "Invoice",
+       "dong": [
+        "**Trellis Office Furniture**",
+        "Invoice number: 88214",
+        "Invoice date: March 12",
+        "Customer: Lumen Software, attention Grace Adeyemi",
+        "Delivery date: March 17",
+        "",
+        "Harlan desk, oak - 6 at $240 each - $1,440",
+        "Corso chair, gray - 10 at $95 each - $950",
+        "Vista bookshelf, white - 3 at $120 each - $360",
+        "Arc desk lamp, black - 6 at $35 each - $210",
+        "",
+        "Subtotal: $2,960",
+        "Delivery (free for orders over $2,000): $0",
+        "Assembly service: $150",
+        "**Total: $3,110**",
+        "",
+        "Payment is due within 30 days of delivery. Damaged or missing items must be reported within 5 days of delivery."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Trellis Office Furniture Customer Service",
+        "From: Grace Adeyemi",
+        "Date: March 19",
+        "Subject: Invoice 88214",
+        "",
+        "Hello,",
+        "",
+        "Our order arrived on schedule, and your crew put everything together in under three hours. They were polite and left the office spotless.",
+        "",
+        "When we looked more closely the next morning, however, we found two problems. First, one of the bookshelves has a long scratch on its side. Since that side will be against a wall, we are willing to keep it if you can offer a partial refund. Second, only eight chairs were delivered, although the invoice lists ten.",
+        "",
+        "We have new employees starting on March 31 and will need the missing chairs before then. Please let me know when we can expect them.",
+        "",
+        "We are also thinking of furnishing our second office this summer. Could you send me your latest catalog?",
+        "",
+        "Thank you,",
+        "",
+        "Grace Adeyemi"
+       ]
+      }
+     ],
+     "dap_an": [
+      "A product catalog",
+      "A different color of chair",
+      "A copy of an invoice",
+      "A visit from the crew"
+     ],
+     "giai_thich": "“Could you send me your latest catalog?”",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-86",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "According to the Web page, what is included in every rental?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Pace Car Rental - Vehicles at Dunmore Airport**",
+        "",
+        "**Compact** - 4 seats, 2 small bags - $38 per day",
+        "**Sedan** - 5 seats, 3 bags - $49 per day",
+        "**SUV** - 5 seats, 5 bags - $66 per day",
+        "**Minivan** - 8 seats, 6 bags - $82 per day",
+        "",
+        "All rentals include unlimited mileage. Child seats are available for $7 per day. Please return your car with a full tank; otherwise, a $25 refueling charge will be added. Cars rented at the airport may be returned to any of our city branches for an additional $40."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Yusuf Karim",
+        "From: Pace Car Rental Reservations",
+        "Date: June 2",
+        "Subject: Reservation 60417",
+        "",
+        "Dear Mr. Karim,",
+        "",
+        "Thank you for choosing Pace Car Rental. The details of your reservation are below.",
+        "",
+        "Vehicle: Sedan",
+        "Pickup: Dunmore Airport, June 14, 10:00 A.M.",
+        "Return: Dunmore Airport, June 18, 10:00 A.M.",
+        "Extras: One child seat",
+        "",
+        "Please bring your driver's license and the credit card you used to make the reservation. If your flight is delayed, we will hold your car for up to three hours."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Pace Car Rental, Dunmore Airport - 4 out of 5 stars**",
+        "Posted by Yusuf Karim on June 20",
+        "",
+        "Overall, my family and I had a good experience. Our flight landed two hours late, but the staff had waited for us. Because all the cars of the type I had booked were out, the agent gave us a vehicle with room for five bags at no extra cost. It was comfortable and used less fuel than I expected.",
+        "",
+        "Our plans changed on the last day, so we dropped the car off at the Canal Street branch in the city. The staff there were friendly, but I was surprised to see a $25 charge on my bill. It was my own fault, but a reminder message before the return date would be helpful."
+       ]
+      }
+     ],
+     "dap_an": [
+      "Unlimited driving distance",
+      "A child seat",
+      "A full tank of fuel at no cost",
+      "Return to any branch"
+     ],
+     "giai_thich": "“All rentals include unlimited mileage.”",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-87",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is the purpose of the e-mail?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Pace Car Rental - Vehicles at Dunmore Airport**",
+        "",
+        "**Compact** - 4 seats, 2 small bags - $38 per day",
+        "**Sedan** - 5 seats, 3 bags - $49 per day",
+        "**SUV** - 5 seats, 5 bags - $66 per day",
+        "**Minivan** - 8 seats, 6 bags - $82 per day",
+        "",
+        "All rentals include unlimited mileage. Child seats are available for $7 per day. Please return your car with a full tank; otherwise, a $25 refueling charge will be added. Cars rented at the airport may be returned to any of our city branches for an additional $40."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Yusuf Karim",
+        "From: Pace Car Rental Reservations",
+        "Date: June 2",
+        "Subject: Reservation 60417",
+        "",
+        "Dear Mr. Karim,",
+        "",
+        "Thank you for choosing Pace Car Rental. The details of your reservation are below.",
+        "",
+        "Vehicle: Sedan",
+        "Pickup: Dunmore Airport, June 14, 10:00 A.M.",
+        "Return: Dunmore Airport, June 18, 10:00 A.M.",
+        "Extras: One child seat",
+        "",
+        "Please bring your driver's license and the credit card you used to make the reservation. If your flight is delayed, we will hold your car for up to three hours."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Pace Car Rental, Dunmore Airport - 4 out of 5 stars**",
+        "Posted by Yusuf Karim on June 20",
+        "",
+        "Overall, my family and I had a good experience. Our flight landed two hours late, but the staff had waited for us. Because all the cars of the type I had booked were out, the agent gave us a vehicle with room for five bags at no extra cost. It was comfortable and used less fuel than I expected.",
+        "",
+        "Our plans changed on the last day, so we dropped the car off at the Canal Street branch in the city. The staff there were friendly, but I was surprised to see a $25 charge on my bill. It was my own fault, but a reminder message before the return date would be helpful."
+       ]
+      }
+     ],
+     "dap_an": [
+      "To confirm a booking",
+      "To announce a flight delay",
+      "To request a payment",
+      "To offer a free upgrade"
+     ],
+     "giai_thich": "E-mail cảm ơn và liệt kê chi tiết đặt xe (“The details of your reservation are below”).",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-88",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What type of vehicle did Mr. Karim most likely receive?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Pace Car Rental - Vehicles at Dunmore Airport**",
+        "",
+        "**Compact** - 4 seats, 2 small bags - $38 per day",
+        "**Sedan** - 5 seats, 3 bags - $49 per day",
+        "**SUV** - 5 seats, 5 bags - $66 per day",
+        "**Minivan** - 8 seats, 6 bags - $82 per day",
+        "",
+        "All rentals include unlimited mileage. Child seats are available for $7 per day. Please return your car with a full tank; otherwise, a $25 refueling charge will be added. Cars rented at the airport may be returned to any of our city branches for an additional $40."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Yusuf Karim",
+        "From: Pace Car Rental Reservations",
+        "Date: June 2",
+        "Subject: Reservation 60417",
+        "",
+        "Dear Mr. Karim,",
+        "",
+        "Thank you for choosing Pace Car Rental. The details of your reservation are below.",
+        "",
+        "Vehicle: Sedan",
+        "Pickup: Dunmore Airport, June 14, 10:00 A.M.",
+        "Return: Dunmore Airport, June 18, 10:00 A.M.",
+        "Extras: One child seat",
+        "",
+        "Please bring your driver's license and the credit card you used to make the reservation. If your flight is delayed, we will hold your car for up to three hours."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Pace Car Rental, Dunmore Airport - 4 out of 5 stars**",
+        "Posted by Yusuf Karim on June 20",
+        "",
+        "Overall, my family and I had a good experience. Our flight landed two hours late, but the staff had waited for us. Because all the cars of the type I had booked were out, the agent gave us a vehicle with room for five bags at no extra cost. It was comfortable and used less fuel than I expected.",
+        "",
+        "Our plans changed on the last day, so we dropped the car off at the Canal Street branch in the city. The staff there were friendly, but I was surprised to see a $25 charge on my bill. It was my own fault, but a reminder message before the return date would be helpful."
+       ]
+      }
+     ],
+     "dap_an": [
+      "An SUV",
+      "A compact",
+      "A sedan",
+      "A minivan"
+     ],
+     "giai_thich": "Anh nhận xe chở được 5 túi, theo trang web đó là SUV.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-89",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is suggested about Mr. Karim?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Pace Car Rental - Vehicles at Dunmore Airport**",
+        "",
+        "**Compact** - 4 seats, 2 small bags - $38 per day",
+        "**Sedan** - 5 seats, 3 bags - $49 per day",
+        "**SUV** - 5 seats, 5 bags - $66 per day",
+        "**Minivan** - 8 seats, 6 bags - $82 per day",
+        "",
+        "All rentals include unlimited mileage. Child seats are available for $7 per day. Please return your car with a full tank; otherwise, a $25 refueling charge will be added. Cars rented at the airport may be returned to any of our city branches for an additional $40."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Yusuf Karim",
+        "From: Pace Car Rental Reservations",
+        "Date: June 2",
+        "Subject: Reservation 60417",
+        "",
+        "Dear Mr. Karim,",
+        "",
+        "Thank you for choosing Pace Car Rental. The details of your reservation are below.",
+        "",
+        "Vehicle: Sedan",
+        "Pickup: Dunmore Airport, June 14, 10:00 A.M.",
+        "Return: Dunmore Airport, June 18, 10:00 A.M.",
+        "Extras: One child seat",
+        "",
+        "Please bring your driver's license and the credit card you used to make the reservation. If your flight is delayed, we will hold your car for up to three hours."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Pace Car Rental, Dunmore Airport - 4 out of 5 stars**",
+        "Posted by Yusuf Karim on June 20",
+        "",
+        "Overall, my family and I had a good experience. Our flight landed two hours late, but the staff had waited for us. Because all the cars of the type I had booked were out, the agent gave us a vehicle with room for five bags at no extra cost. It was comfortable and used less fuel than I expected.",
+        "",
+        "Our plans changed on the last day, so we dropped the car off at the Canal Street branch in the city. The staff there were friendly, but I was surprised to see a $25 charge on my bill. It was my own fault, but a reminder message before the return date would be helpful."
+       ]
+      }
+     ],
+     "dap_an": [
+      "He had to pay an extra $40.",
+      "He returned the car a day late.",
+      "He was charged for the larger car.",
+      "He did not need the child seat."
+     ],
+     "giai_thich": "Anh trả xe ở chi nhánh Canal Street trong thành phố thay vì sân bay, nên chịu thêm $40 theo trang web.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-90",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "Why was Mr. Karim most likely charged $25?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Pace Car Rental - Vehicles at Dunmore Airport**",
+        "",
+        "**Compact** - 4 seats, 2 small bags - $38 per day",
+        "**Sedan** - 5 seats, 3 bags - $49 per day",
+        "**SUV** - 5 seats, 5 bags - $66 per day",
+        "**Minivan** - 8 seats, 6 bags - $82 per day",
+        "",
+        "All rentals include unlimited mileage. Child seats are available for $7 per day. Please return your car with a full tank; otherwise, a $25 refueling charge will be added. Cars rented at the airport may be returned to any of our city branches for an additional $40."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Yusuf Karim",
+        "From: Pace Car Rental Reservations",
+        "Date: June 2",
+        "Subject: Reservation 60417",
+        "",
+        "Dear Mr. Karim,",
+        "",
+        "Thank you for choosing Pace Car Rental. The details of your reservation are below.",
+        "",
+        "Vehicle: Sedan",
+        "Pickup: Dunmore Airport, June 14, 10:00 A.M.",
+        "Return: Dunmore Airport, June 18, 10:00 A.M.",
+        "Extras: One child seat",
+        "",
+        "Please bring your driver's license and the credit card you used to make the reservation. If your flight is delayed, we will hold your car for up to three hours."
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Pace Car Rental, Dunmore Airport - 4 out of 5 stars**",
+        "Posted by Yusuf Karim on June 20",
+        "",
+        "Overall, my family and I had a good experience. Our flight landed two hours late, but the staff had waited for us. Because all the cars of the type I had booked were out, the agent gave us a vehicle with room for five bags at no extra cost. It was comfortable and used less fuel than I expected.",
+        "",
+        "Our plans changed on the last day, so we dropped the car off at the Canal Street branch in the city. The staff there were friendly, but I was surprised to see a $25 charge on my bill. It was my own fault, but a reminder message before the return date would be helpful."
+       ]
+      }
+     ],
+     "dap_an": [
+      "He did not refill the tank.",
+      "He arrived late at the airport.",
+      "He drove too many miles.",
+      "He damaged a child seat."
+     ],
+     "giai_thich": "Trang web ghi phí $25 là phí đổ xăng khi trả xe mà bình không đầy.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-91",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is stated about all volunteers?",
+     "doan": [
+      {
+       "tieu_de": "Notice",
+       "dong": [
+        "**Volunteers Needed at Harwick Public Library**",
+        "Fall season: September 8 to December 12",
+        "",
+        "**Homework Helper** - Assist students aged 8 to 12. Weekdays, 3:30-5:30 P.M.",
+        "**Book Delivery Driver** - Take books to residents who cannot leave home. Saturdays, 9 A.M.-noon. Driver's license required.",
+        "**Computer Coach** - Teach basic computer skills to adults. Wednesdays, 6-8 P.M.",
+        "**Event Assistant** - Set up rooms for author talks. Times vary.",
+        "",
+        "All volunteers must attend one of two orientation sessions (September 3 or 4) and work for at least ten weeks. To apply, write to Ellen Marsh by August 22."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ellen Marsh",
+        "From: Victor Huang",
+        "Date: August 18",
+        "Subject: Volunteering",
+        "",
+        "Dear Ms. Marsh,",
+        "",
+        "I would like to volunteer this fall. I retired last month after 28 years as a network engineer, and I would enjoy helping people become comfortable with technology. I do not have a car, but I live within walking distance of the library and am free every weekday evening.",
+        "",
+        "I will be traveling from September 1 to 3, so I could attend only the later orientation session. I also expect to be away during the week of October 20. Would that be a problem?",
+        "",
+        "Sincerely,",
+        "",
+        "Victor Huang"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Victor Huang",
+        "From: Ellen Marsh",
+        "Date: August 20",
+        "Subject: Re: Volunteering",
+        "",
+        "Dear Mr. Huang,",
+        "",
+        "Thank you for your message. Your background is exactly what we need. The person who did this job last year has moved to another city, so we are delighted to hear from you. Missing one week is fine, since you would still be with us for much longer than the required period.",
+        "",
+        "I have put you down for the orientation session you asked for. It begins at 5 P.M. in Room 3. Please bring a photo ID so that we can make your volunteer badge.",
+        "",
+        "In the meantime, would you mind looking over the attached handbook, which we give to our learners? I would like to know which parts seem out of date to you.",
+        "",
+        "Best regards,",
+        "",
+        "Ellen Marsh"
+       ]
+      }
+     ],
+     "dap_an": [
+      "They must attend an orientation session.",
+      "They need to have a driver's license.",
+      "They must be members of the library.",
+      "They will work in the evening."
+     ],
+     "giai_thich": "“All volunteers must attend one of two orientation sessions”. Bằng lái chỉ cần cho người giao sách.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-92",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "Which position will Mr. Huang most likely have?",
+     "doan": [
+      {
+       "tieu_de": "Notice",
+       "dong": [
+        "**Volunteers Needed at Harwick Public Library**",
+        "Fall season: September 8 to December 12",
+        "",
+        "**Homework Helper** - Assist students aged 8 to 12. Weekdays, 3:30-5:30 P.M.",
+        "**Book Delivery Driver** - Take books to residents who cannot leave home. Saturdays, 9 A.M.-noon. Driver's license required.",
+        "**Computer Coach** - Teach basic computer skills to adults. Wednesdays, 6-8 P.M.",
+        "**Event Assistant** - Set up rooms for author talks. Times vary.",
+        "",
+        "All volunteers must attend one of two orientation sessions (September 3 or 4) and work for at least ten weeks. To apply, write to Ellen Marsh by August 22."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ellen Marsh",
+        "From: Victor Huang",
+        "Date: August 18",
+        "Subject: Volunteering",
+        "",
+        "Dear Ms. Marsh,",
+        "",
+        "I would like to volunteer this fall. I retired last month after 28 years as a network engineer, and I would enjoy helping people become comfortable with technology. I do not have a car, but I live within walking distance of the library and am free every weekday evening.",
+        "",
+        "I will be traveling from September 1 to 3, so I could attend only the later orientation session. I also expect to be away during the week of October 20. Would that be a problem?",
+        "",
+        "Sincerely,",
+        "",
+        "Victor Huang"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Victor Huang",
+        "From: Ellen Marsh",
+        "Date: August 20",
+        "Subject: Re: Volunteering",
+        "",
+        "Dear Mr. Huang,",
+        "",
+        "Thank you for your message. Your background is exactly what we need. The person who did this job last year has moved to another city, so we are delighted to hear from you. Missing one week is fine, since you would still be with us for much longer than the required period.",
+        "",
+        "I have put you down for the orientation session you asked for. It begins at 5 P.M. in Room 3. Please bring a photo ID so that we can make your volunteer badge.",
+        "",
+        "In the meantime, would you mind looking over the attached handbook, which we give to our learners? I would like to know which parts seem out of date to you.",
+        "",
+        "Best regards,",
+        "",
+        "Ellen Marsh"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Computer Coach",
+      "Homework Helper",
+      "Book Delivery Driver",
+      "Event Assistant"
+     ],
+     "giai_thich": "Ông muốn giúp mọi người dùng công nghệ và rảnh buổi tối, khớp với Computer Coach (thứ Tư, 6-8 giờ tối).",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-93",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "When will Mr. Huang attend an orientation session?",
+     "doan": [
+      {
+       "tieu_de": "Notice",
+       "dong": [
+        "**Volunteers Needed at Harwick Public Library**",
+        "Fall season: September 8 to December 12",
+        "",
+        "**Homework Helper** - Assist students aged 8 to 12. Weekdays, 3:30-5:30 P.M.",
+        "**Book Delivery Driver** - Take books to residents who cannot leave home. Saturdays, 9 A.M.-noon. Driver's license required.",
+        "**Computer Coach** - Teach basic computer skills to adults. Wednesdays, 6-8 P.M.",
+        "**Event Assistant** - Set up rooms for author talks. Times vary.",
+        "",
+        "All volunteers must attend one of two orientation sessions (September 3 or 4) and work for at least ten weeks. To apply, write to Ellen Marsh by August 22."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ellen Marsh",
+        "From: Victor Huang",
+        "Date: August 18",
+        "Subject: Volunteering",
+        "",
+        "Dear Ms. Marsh,",
+        "",
+        "I would like to volunteer this fall. I retired last month after 28 years as a network engineer, and I would enjoy helping people become comfortable with technology. I do not have a car, but I live within walking distance of the library and am free every weekday evening.",
+        "",
+        "I will be traveling from September 1 to 3, so I could attend only the later orientation session. I also expect to be away during the week of October 20. Would that be a problem?",
+        "",
+        "Sincerely,",
+        "",
+        "Victor Huang"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Victor Huang",
+        "From: Ellen Marsh",
+        "Date: August 20",
+        "Subject: Re: Volunteering",
+        "",
+        "Dear Mr. Huang,",
+        "",
+        "Thank you for your message. Your background is exactly what we need. The person who did this job last year has moved to another city, so we are delighted to hear from you. Missing one week is fine, since you would still be with us for much longer than the required period.",
+        "",
+        "I have put you down for the orientation session you asked for. It begins at 5 P.M. in Room 3. Please bring a photo ID so that we can make your volunteer badge.",
+        "",
+        "In the meantime, would you mind looking over the attached handbook, which we give to our learners? I would like to know which parts seem out of date to you.",
+        "",
+        "Best regards,",
+        "",
+        "Ellen Marsh"
+       ]
+      }
+     ],
+     "dap_an": [
+      "On September 4",
+      "On September 3",
+      "On September 8",
+      "On October 20"
+     ],
+     "giai_thich": "Có hai buổi 3/9 và 4/9; ông chỉ dự được buổi sau và Ms. Marsh đã xếp đúng buổi ông xin.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-94",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What does Ms. Marsh mention about last year's volunteer?",
+     "doan": [
+      {
+       "tieu_de": "Notice",
+       "dong": [
+        "**Volunteers Needed at Harwick Public Library**",
+        "Fall season: September 8 to December 12",
+        "",
+        "**Homework Helper** - Assist students aged 8 to 12. Weekdays, 3:30-5:30 P.M.",
+        "**Book Delivery Driver** - Take books to residents who cannot leave home. Saturdays, 9 A.M.-noon. Driver's license required.",
+        "**Computer Coach** - Teach basic computer skills to adults. Wednesdays, 6-8 P.M.",
+        "**Event Assistant** - Set up rooms for author talks. Times vary.",
+        "",
+        "All volunteers must attend one of two orientation sessions (September 3 or 4) and work for at least ten weeks. To apply, write to Ellen Marsh by August 22."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ellen Marsh",
+        "From: Victor Huang",
+        "Date: August 18",
+        "Subject: Volunteering",
+        "",
+        "Dear Ms. Marsh,",
+        "",
+        "I would like to volunteer this fall. I retired last month after 28 years as a network engineer, and I would enjoy helping people become comfortable with technology. I do not have a car, but I live within walking distance of the library and am free every weekday evening.",
+        "",
+        "I will be traveling from September 1 to 3, so I could attend only the later orientation session. I also expect to be away during the week of October 20. Would that be a problem?",
+        "",
+        "Sincerely,",
+        "",
+        "Victor Huang"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Victor Huang",
+        "From: Ellen Marsh",
+        "Date: August 20",
+        "Subject: Re: Volunteering",
+        "",
+        "Dear Mr. Huang,",
+        "",
+        "Thank you for your message. Your background is exactly what we need. The person who did this job last year has moved to another city, so we are delighted to hear from you. Missing one week is fine, since you would still be with us for much longer than the required period.",
+        "",
+        "I have put you down for the orientation session you asked for. It begins at 5 P.M. in Room 3. Please bring a photo ID so that we can make your volunteer badge.",
+        "",
+        "In the meantime, would you mind looking over the attached handbook, which we give to our learners? I would like to know which parts seem out of date to you.",
+        "",
+        "Best regards,",
+        "",
+        "Ellen Marsh"
+       ]
+      }
+     ],
+     "dap_an": [
+      "That person has moved away.",
+      "That person has recently retired.",
+      "That person wrote a handbook.",
+      "That person worked for ten weeks."
+     ],
+     "giai_thich": "“The person who did this job last year has moved to another city.” Người nghỉ hưu là Mr. Huang.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-95",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What does Ms. Marsh ask Mr. Huang to do?",
+     "doan": [
+      {
+       "tieu_de": "Notice",
+       "dong": [
+        "**Volunteers Needed at Harwick Public Library**",
+        "Fall season: September 8 to December 12",
+        "",
+        "**Homework Helper** - Assist students aged 8 to 12. Weekdays, 3:30-5:30 P.M.",
+        "**Book Delivery Driver** - Take books to residents who cannot leave home. Saturdays, 9 A.M.-noon. Driver's license required.",
+        "**Computer Coach** - Teach basic computer skills to adults. Wednesdays, 6-8 P.M.",
+        "**Event Assistant** - Set up rooms for author talks. Times vary.",
+        "",
+        "All volunteers must attend one of two orientation sessions (September 3 or 4) and work for at least ten weeks. To apply, write to Ellen Marsh by August 22."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Ellen Marsh",
+        "From: Victor Huang",
+        "Date: August 18",
+        "Subject: Volunteering",
+        "",
+        "Dear Ms. Marsh,",
+        "",
+        "I would like to volunteer this fall. I retired last month after 28 years as a network engineer, and I would enjoy helping people become comfortable with technology. I do not have a car, but I live within walking distance of the library and am free every weekday evening.",
+        "",
+        "I will be traveling from September 1 to 3, so I could attend only the later orientation session. I also expect to be away during the week of October 20. Would that be a problem?",
+        "",
+        "Sincerely,",
+        "",
+        "Victor Huang"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Victor Huang",
+        "From: Ellen Marsh",
+        "Date: August 20",
+        "Subject: Re: Volunteering",
+        "",
+        "Dear Mr. Huang,",
+        "",
+        "Thank you for your message. Your background is exactly what we need. The person who did this job last year has moved to another city, so we are delighted to hear from you. Missing one week is fine, since you would still be with us for much longer than the required period.",
+        "",
+        "I have put you down for the orientation session you asked for. It begins at 5 P.M. in Room 3. Please bring a photo ID so that we can make your volunteer badge.",
+        "",
+        "In the meantime, would you mind looking over the attached handbook, which we give to our learners? I would like to know which parts seem out of date to you.",
+        "",
+        "Best regards,",
+        "",
+        "Ellen Marsh"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Review a document",
+      "Design a badge",
+      "Prepare Room 3",
+      "Change his travel dates"
+     ],
+     "giai_thich": "“would you mind looking over the attached handbook” = xem lại một tài liệu.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-96",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is indicated about the talks at the forum?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "**Northern Retail Forum**",
+        "Friday, November 14, Bexley Center",
+        "",
+        "**9:00 A.M.** Opening Address - Lorna Fitch, forum president - Main Hall",
+        "**10:00 A.M.** Reducing Returns in Online Sales - Marcus Bell - Room A",
+        "**11:15 A.M.** Store Design on a Small Budget - Keiko Arai - Room B",
+        "**1:30 P.M.** Loyalty Programs That Work - Celia Romano - Main Hall",
+        "**2:45 P.M.** Keeping Seasonal Staff - Samuel Idris - Room A",
+        "**4:00 P.M.** Reception - Garden Lounge",
+        "",
+        "Every talk will be recorded. Registered participants can watch the videos on our Web site from November 21."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lorna Fitch",
+        "From: Celia Romano",
+        "Date: November 10",
+        "Subject: Friday's forum",
+        "",
+        "Dear Lorna,",
+        "",
+        "I was supposed to fly in from Porto on Thursday night, but the airline has moved my flight to Friday, and I will now land at noon. With the drive from the airport, I cannot be sure of reaching the Bexley Center before 2 P.M.",
+        "",
+        "Would the speaker after me be willing to trade times? I have never met him, so I thought it best to ask you first. I am sorry for the trouble.",
+        "",
+        "Celia"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: All registered participants",
+        "From: Lorna Fitch",
+        "Date: November 12",
+        "Subject: Changes to Friday's program",
+        "",
+        "Dear participants,",
+        "",
+        "Please note the following changes. Ms. Romano and Mr. Idris have exchanged time slots, but each will speak in the room originally assigned. The 11:15 speaker is ill and will not be able to join us. In place of her talk, we will show a video of the one she gave at last year's forum. Finally, the Garden Lounge is being repaired, so the reception will be held in the Main Hall instead.",
+        "",
+        "Lunch boxes can be picked up at the registration desk from 12:15 P.M.",
+        "",
+        "We look forward to seeing you on Friday.",
+        "",
+        "Lorna Fitch"
+       ]
+      }
+     ],
+     "dap_an": [
+      "They will be available online.",
+      "They will all take place in one room.",
+      "They will each last two hours.",
+      "They will be open to the public."
+     ],
+     "giai_thich": "“Every talk will be recorded” và người đăng ký xem được video trên trang web từ 21/11.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-97",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "Why did Ms. Romano write to Ms. Fitch?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "**Northern Retail Forum**",
+        "Friday, November 14, Bexley Center",
+        "",
+        "**9:00 A.M.** Opening Address - Lorna Fitch, forum president - Main Hall",
+        "**10:00 A.M.** Reducing Returns in Online Sales - Marcus Bell - Room A",
+        "**11:15 A.M.** Store Design on a Small Budget - Keiko Arai - Room B",
+        "**1:30 P.M.** Loyalty Programs That Work - Celia Romano - Main Hall",
+        "**2:45 P.M.** Keeping Seasonal Staff - Samuel Idris - Room A",
+        "**4:00 P.M.** Reception - Garden Lounge",
+        "",
+        "Every talk will be recorded. Registered participants can watch the videos on our Web site from November 21."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lorna Fitch",
+        "From: Celia Romano",
+        "Date: November 10",
+        "Subject: Friday's forum",
+        "",
+        "Dear Lorna,",
+        "",
+        "I was supposed to fly in from Porto on Thursday night, but the airline has moved my flight to Friday, and I will now land at noon. With the drive from the airport, I cannot be sure of reaching the Bexley Center before 2 P.M.",
+        "",
+        "Would the speaker after me be willing to trade times? I have never met him, so I thought it best to ask you first. I am sorry for the trouble.",
+        "",
+        "Celia"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: All registered participants",
+        "From: Lorna Fitch",
+        "Date: November 12",
+        "Subject: Changes to Friday's program",
+        "",
+        "Dear participants,",
+        "",
+        "Please note the following changes. Ms. Romano and Mr. Idris have exchanged time slots, but each will speak in the room originally assigned. The 11:15 speaker is ill and will not be able to join us. In place of her talk, we will show a video of the one she gave at last year's forum. Finally, the Garden Lounge is being repaired, so the reception will be held in the Main Hall instead.",
+        "",
+        "Lunch boxes can be picked up at the registration desk from 12:15 P.M.",
+        "",
+        "We look forward to seeing you on Friday.",
+        "",
+        "Lorna Fitch"
+       ]
+      }
+     ],
+     "dap_an": [
+      "To request a schedule change",
+      "To cancel her participation",
+      "To arrange a ride from the airport",
+      "To introduce another speaker"
+     ],
+     "giai_thich": "Chuyến bay bị dời nên cô hỏi “Would the speaker after me be willing to trade times?”",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-98",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "When will Ms. Romano most likely speak?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "**Northern Retail Forum**",
+        "Friday, November 14, Bexley Center",
+        "",
+        "**9:00 A.M.** Opening Address - Lorna Fitch, forum president - Main Hall",
+        "**10:00 A.M.** Reducing Returns in Online Sales - Marcus Bell - Room A",
+        "**11:15 A.M.** Store Design on a Small Budget - Keiko Arai - Room B",
+        "**1:30 P.M.** Loyalty Programs That Work - Celia Romano - Main Hall",
+        "**2:45 P.M.** Keeping Seasonal Staff - Samuel Idris - Room A",
+        "**4:00 P.M.** Reception - Garden Lounge",
+        "",
+        "Every talk will be recorded. Registered participants can watch the videos on our Web site from November 21."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lorna Fitch",
+        "From: Celia Romano",
+        "Date: November 10",
+        "Subject: Friday's forum",
+        "",
+        "Dear Lorna,",
+        "",
+        "I was supposed to fly in from Porto on Thursday night, but the airline has moved my flight to Friday, and I will now land at noon. With the drive from the airport, I cannot be sure of reaching the Bexley Center before 2 P.M.",
+        "",
+        "Would the speaker after me be willing to trade times? I have never met him, so I thought it best to ask you first. I am sorry for the trouble.",
+        "",
+        "Celia"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: All registered participants",
+        "From: Lorna Fitch",
+        "Date: November 12",
+        "Subject: Changes to Friday's program",
+        "",
+        "Dear participants,",
+        "",
+        "Please note the following changes. Ms. Romano and Mr. Idris have exchanged time slots, but each will speak in the room originally assigned. The 11:15 speaker is ill and will not be able to join us. In place of her talk, we will show a video of the one she gave at last year's forum. Finally, the Garden Lounge is being repaired, so the reception will be held in the Main Hall instead.",
+        "",
+        "Lunch boxes can be picked up at the registration desk from 12:15 P.M.",
+        "",
+        "We look forward to seeing you on Friday.",
+        "",
+        "Lorna Fitch"
+       ]
+      }
+     ],
+     "dap_an": [
+      "At 2:45 P.M.",
+      "At 11:15 A.M.",
+      "At 1:30 P.M.",
+      "At 4:00 P.M."
+     ],
+     "giai_thich": "Cô đổi giờ với Mr. Idris, theo lịch ông nói lúc 2:45.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-99",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is suggested about Ms. Arai?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "**Northern Retail Forum**",
+        "Friday, November 14, Bexley Center",
+        "",
+        "**9:00 A.M.** Opening Address - Lorna Fitch, forum president - Main Hall",
+        "**10:00 A.M.** Reducing Returns in Online Sales - Marcus Bell - Room A",
+        "**11:15 A.M.** Store Design on a Small Budget - Keiko Arai - Room B",
+        "**1:30 P.M.** Loyalty Programs That Work - Celia Romano - Main Hall",
+        "**2:45 P.M.** Keeping Seasonal Staff - Samuel Idris - Room A",
+        "**4:00 P.M.** Reception - Garden Lounge",
+        "",
+        "Every talk will be recorded. Registered participants can watch the videos on our Web site from November 21."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lorna Fitch",
+        "From: Celia Romano",
+        "Date: November 10",
+        "Subject: Friday's forum",
+        "",
+        "Dear Lorna,",
+        "",
+        "I was supposed to fly in from Porto on Thursday night, but the airline has moved my flight to Friday, and I will now land at noon. With the drive from the airport, I cannot be sure of reaching the Bexley Center before 2 P.M.",
+        "",
+        "Would the speaker after me be willing to trade times? I have never met him, so I thought it best to ask you first. I am sorry for the trouble.",
+        "",
+        "Celia"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: All registered participants",
+        "From: Lorna Fitch",
+        "Date: November 12",
+        "Subject: Changes to Friday's program",
+        "",
+        "Dear participants,",
+        "",
+        "Please note the following changes. Ms. Romano and Mr. Idris have exchanged time slots, but each will speak in the room originally assigned. The 11:15 speaker is ill and will not be able to join us. In place of her talk, we will show a video of the one she gave at last year's forum. Finally, the Garden Lounge is being repaired, so the reception will be held in the Main Hall instead.",
+        "",
+        "Lunch boxes can be picked up at the registration desk from 12:15 P.M.",
+        "",
+        "We look forward to seeing you on Friday.",
+        "",
+        "Lorna Fitch"
+       ]
+      }
+     ],
+     "dap_an": [
+      "She took part in last year's forum.",
+      "She will give her talk in Room A.",
+      "She is traveling from Porto.",
+      "She is the president of the forum."
+     ],
+     "giai_thich": "Lịch cho thấy người nói lúc 11:15 là Ms. Arai, và e-mail cuối nói sẽ chiếu bài nói của người này ở diễn đàn năm ngoái.",
+     "kho": true,
+     "nguon": "Đề 1, Part 7"
+    },
+    {
+     "id": "c1-100",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What will take place in the Main Hall?",
+     "doan": [
+      {
+       "tieu_de": "Schedule",
+       "dong": [
+        "**Northern Retail Forum**",
+        "Friday, November 14, Bexley Center",
+        "",
+        "**9:00 A.M.** Opening Address - Lorna Fitch, forum president - Main Hall",
+        "**10:00 A.M.** Reducing Returns in Online Sales - Marcus Bell - Room A",
+        "**11:15 A.M.** Store Design on a Small Budget - Keiko Arai - Room B",
+        "**1:30 P.M.** Loyalty Programs That Work - Celia Romano - Main Hall",
+        "**2:45 P.M.** Keeping Seasonal Staff - Samuel Idris - Room A",
+        "**4:00 P.M.** Reception - Garden Lounge",
+        "",
+        "Every talk will be recorded. Registered participants can watch the videos on our Web site from November 21."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lorna Fitch",
+        "From: Celia Romano",
+        "Date: November 10",
+        "Subject: Friday's forum",
+        "",
+        "Dear Lorna,",
+        "",
+        "I was supposed to fly in from Porto on Thursday night, but the airline has moved my flight to Friday, and I will now land at noon. With the drive from the airport, I cannot be sure of reaching the Bexley Center before 2 P.M.",
+        "",
+        "Would the speaker after me be willing to trade times? I have never met him, so I thought it best to ask you first. I am sorry for the trouble.",
+        "",
+        "Celia"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: All registered participants",
+        "From: Lorna Fitch",
+        "Date: November 12",
+        "Subject: Changes to Friday's program",
+        "",
+        "Dear participants,",
+        "",
+        "Please note the following changes. Ms. Romano and Mr. Idris have exchanged time slots, but each will speak in the room originally assigned. The 11:15 speaker is ill and will not be able to join us. In place of her talk, we will show a video of the one she gave at last year's forum. Finally, the Garden Lounge is being repaired, so the reception will be held in the Main Hall instead.",
+        "",
+        "Lunch boxes can be picked up at the registration desk from 12:15 P.M.",
+        "",
+        "We look forward to seeing you on Friday.",
+        "",
+        "Lorna Fitch"
+       ]
+      }
+     ],
+     "dap_an": [
+      "A reception",
+      "A lunch",
+      "A video screening",
+      "A registration"
+     ],
+     "giai_thich": "Garden Lounge đang sửa nên “the reception will be held in the Main Hall instead”. Video chiếu thay bài 11:15.",
+     "kho": false,
+     "nguon": "Đề 1, Part 7"
+    }
+   ]
+  }
+ ]
+}

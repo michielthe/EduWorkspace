@@ -654,6 +654,16 @@
       "tai_lieu": []
     },
     {
+      "ma_mon": "toeic-de-2-nghe",
+      "ten": "TOEIC - Đề 2, Nghe",
+      "khu": "toeic",
+      "de": 2,
+      "phan": "nghe",
+      "icon": "hinh/mon/toeic-nghe.svg",
+      "file_cau_hoi": "du-lieu/toeic-de-2-nghe.json",
+      "tai_lieu": []
+    },
+    {
       "ma_mon": "toeic-de-2-doc",
       "ten": "TOEIC - Đề 2, Đọc",
       "khu": "toeic",

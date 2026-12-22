@@ -634,6 +634,16 @@
       "tai_lieu": []
     },
     {
+      "ma_mon": "toeic-de-1-nghe",
+      "ten": "TOEIC - Đề 1, Nghe",
+      "khu": "toeic",
+      "de": 1,
+      "phan": "nghe",
+      "icon": "hinh/mon/toeic-nghe.svg",
+      "file_cau_hoi": "du-lieu/toeic-de-1-nghe.json",
+      "tai_lieu": []
+    },
+    {
       "ma_mon": "toeic-de-1-doc",
       "ten": "TOEIC - Đề 1, Đọc",
       "khu": "toeic",
@@ -641,6 +651,16 @@
       "phan": "doc",
       "icon": "hinh/mon/toeic-doc.svg",
       "file_cau_hoi": "du-lieu/toeic-de-1-doc.json",
+      "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-de-2-doc",
+      "ten": "TOEIC - Đề 2, Đọc",
+      "khu": "toeic",
+      "de": 2,
+      "phan": "doc",
+      "icon": "hinh/mon/toeic-doc.svg",
+      "file_cau_hoi": "du-lieu/toeic-de-2-doc.json",
       "tai_lieu": []
     }
   ]

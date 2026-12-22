@@ -759,7 +759,7 @@
     var ex = examProgress(d), nQ = d.chuong.reduce(function (s, c) { return s + c.cau.length; }, 0);
     var h = '<div class="crumbs"><button class="link-btn" id="ve-mon">Ôn TOEIC</button><span>/</span><span>' + esc(tName(d)) + "</span></div>"
       + '<div class="tw-head"><div class="stack"><h1>' + esc(tName(d)) + '</h1><p class="muted">' + esc(TOEIC[ma] ? TOEIC[ma].de + (TOEIC[ma].diem ? ", " + TOEIC[ma].diem : "") : "") + "</p></div>"
-      + (nQ ? '<button class="btn" id="thi-thu">' + (ex ? "Làm tiếp bài thi thử" : "Thi thử") + "</button>" : "") + "</div>"
+      + (nQ ? '<button class="btn" id="thi-thu">' + (ex ? "Làm tiếp bài thi thử" : /-(noi|viet)$/.test(ma) ? "Thi thử trắc nghiệm" : "Thi thử") + "</button>" : "") + "</div>"
       + '<div class="tw-grid" style="--c:' + tColor(ma) + '">' + railHTML("Các phần", parts.map(function (x, i) {
         var t = tPart(x.name), done = x.items.filter(function (ch) { return tState(d, ch).state === "xong"; }).length;
         return { on: i === cur, html: (t.ma ? "<b>" + esc(t.ma) + "</b>" : "") + "<span>" + esc(t.ten) + '</span><small>' + (done ? "Xong " + done + "/" + x.items.length : x.items.length) + " bài</small>" };
@@ -907,7 +907,10 @@
   var stopPractice = null;   /* render() gọi để tắt đồng hồ và micro khi rời trang */
   function countWords(t) { return (t.match(/[A-Za-z0-9\u00C0-\u024F]+(?:['\u2019.-][A-Za-z0-9]+)*/g) || []).length; }
   /* Từ bắt buộc của Viết Q1-5: chấp nhận dạng chia có đuôi (order, orders, ordered); động từ bất quy tắc thì không nhận ra nên chỉ nhắc, không chặn. */
-  function usesWord(t, w) { return new RegExp("\\b" + w.toLowerCase().replace(/[^a-z0-9 ]/g, ".").replace(/(e|y)$/, "").replace(/ +/g, "\\s+") + "[a-z]{0,4}\\b").test(t.toLowerCase()); }
+  function usesWord(t, w) {
+    var g = w.toLowerCase().replace(/[^a-z0-9 ]/g, ".").replace(/ +/g, "\\s+");
+    return new RegExp("\\b(?:" + g + "|" + g.replace(/(e|y)$/, "") + "[a-z]?(?:s|es|ed|ies|ied|ing))\\b").test(t.toLowerCase());
+  }
   function beep() {
     try {
       var C = window.AudioContext || window.webkitAudioContext, c = new C(), o = c.createOscillator(), g = c.createGain();
@@ -915,7 +918,7 @@
     } catch (e) {}
   }
   function practiceView(d, ch, i) {
-    var ma = d.ma_mon, bt = ch.bai_tap, b = bt[i], viet = b.kieu === "viet", saved = pracAll(ma)[b.id] || {}, diem = (saved.diem || []).slice();
+    var ma = d.ma_mon, bt = ch.bai_tap, b = bt[i], viet = b.kieu === "viet", saved = pracAll(ma)[b.id] || {}, diem = (saved.diem || []).slice(), so1 = +(/^Câu (\d+)-/.exec(b.ten || "") || [0, 1])[1];   /* "Câu 8-10 - ..." thì đánh số từ 8 */
     quiz = { view: "luyen", mon: ma, khu: khuOfCode(ma), ch: ch.id, bt: i };
     tRemember(d, ch);
     var h = '<div class="crumbs"><button class="link-btn" id="ve-bai">' + esc(chapShort(ch)) + "</button><span>/</span><span>Bài luyện " + (i + 1) + "/" + bt.length + "</span></div>"
@@ -943,7 +946,7 @@
     }
     function reviewHTML(answer) {
       return b.luot.map(function (t, k) {
-        return '<section class="panel tw-rv"><h2>' + (b.luot.length > 1 ? "Câu " + (k + 1) + ". " : "") + '<span lang="en">' + bold(t.hoi) + "</span></h2>" + answer(k)
+        return '<section class="panel tw-rv"><h2>' + (b.luot.length > 1 ? "Câu " + (so1 + k) + ". " : "") + '<span lang="en">' + bold(t.hoi) + "</span></h2>" + answer(k)
           + t.mau.map(function (m, j) {
             var gio = j === 0 && t.nghe ? '<audio controls preload="none" src="' + esc(t.nghe) + '"></audio>' : speakBtn(plain(m.bai));
             return '<div class="tw-mau"><b>' + esc(m.ten || "Bài mẫu") + "</b>" + gio + m.bai.split("\n").map(function (l) { return '<p lang="en">' + bold(l) + "</p>"; }).join("")
@@ -996,7 +999,7 @@
     function turn(k) {
       if (dead) return;
       if (k >= b.luot.length) return speakDone();
-      var t = b.luot[k], many = b.luot.length > 1, q = t.chi_nghe && CAN_SPEAK ? '<span class="muted">Nghe câu hỏi ' + (k + 1) + "</span>" : bold(t.hoi), pre = many ? "Câu " + (k + 1) + ": " : "";
+      var t = b.luot[k], many = b.luot.length > 1, q = t.chi_nghe && CAN_SPEAK ? '<span class="muted">Nghe câu hỏi ' + (so1 + k) + "</span>" : bold(t.hoi), pre = many ? "Câu " + (so1 + k) + ": " : "";
       var asked = false;
       function prep() {
         if (asked || dead) return; asked = true; clear();
@@ -1007,7 +1010,7 @@
       box.innerHTML = '<div class="panel tw-stage"><p class="tw-phase">' + pre + 'nghe câu hỏi</p><p class="tw-q" lang="en">' + (t.chi_nghe ? SPEAK_ICON : bold(t.hoi)) + '</p><button class="btn" id="noi-qua">Bỏ qua</button></div>';
       document.getElementById("noi-qua").onclick = function () { speechSynthesis.cancel(); prep(); };
       var wait = Date.now() + 2500 + plain(t.hoi).length * 90 * (t.lap || 1);
-      timer = setInterval(function () { if (Date.now() > wait) prep(); }, 250);
+      timer = setInterval(function () { if (Date.now() > wait) { q = bold(t.hoi); prep(); } }, 250);
       speak(Array.apply(null, Array(t.lap || 1)).map(function () { return plain(t.hoi); }).join(" ... "), prep);
     }
     function record(k, pre, q, t) {

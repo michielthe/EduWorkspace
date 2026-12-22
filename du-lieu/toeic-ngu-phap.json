@@ -1,7 +1,7 @@
 {
  "mon": "TOEIC - Ngữ pháp",
  "ma_mon": "toeic-ngu-phap",
- "phien_ban": 4,
+ "phien_ban": 5,
  "chuong": [
   {
    "id": "c1",
@@ -17847,7 +17847,7 @@
     {
      "id": "c27-39",
      "loai": "dien",
-     "hoi": "The notes were written clearly so as ------- (not / confuse) new staff.",
+     "hoi": "The notes were written clearly so as ------- (not, confuse) new staff.",
      "dap_an": [
       "not to confuse"
      ],
@@ -18283,14 +18283,14 @@
     },
     {
      "id": "c28-12",
-     "hoi": "The director insisted that every visitor ------- a badge.",
+     "hoi": "The director demanded that every visitor ------- a badge.",
      "dap_an": [
       "wear",
       "wears",
       "wearing",
       "to wear"
      ],
-     "giai_thich": "“insist that + S + V nguyên mẫu”, không thêm -s dù chủ ngữ số ít.",
+     "giai_thich": "“demand that + S + V nguyên mẫu”, không thêm -s dù chủ ngữ số ít.",
      "kho": false,
      "nguon": "Ngữ pháp TOEIC, Bài 26 Câu ước, giả định và câu hỏi đuôi, mục Câu giả định với that"
     },
@@ -18456,10 +18456,10 @@
      "dap_an": [
       "No, I'll do it after lunch.",
       "Yes, I haven't sent it.",
-      "No, I sent it this morning.",
+      "The invoice is fifty dollars.",
       "It was a clear voice."
      ],
-     "giai_thich": "Chưa gửi thì trả lời “No”, rồi nói sẽ làm sau bữa trưa. “Yes, I haven't” và “No, I sent it” tự mâu thuẫn; câu về voice chỉ bẫy âm giống invoice.",
+     "giai_thich": "Chưa gửi thì trả lời “No”, rồi nói sẽ làm sau bữa trưa. “Yes, I haven't” tự mâu thuẫn; câu về số tiền lạc đề, câu về voice chỉ bẫy âm giống invoice.",
      "kho": true,
      "nguon": "Ngữ pháp TOEIC, Bài 26 Câu ước, giả định và câu hỏi đuôi, mục Trả lời câu hỏi đuôi và câu hỏi phủ định"
     },
@@ -18614,7 +18614,8 @@
      "loai": "dien",
      "hoi": "The client asked that the logo ------- (be) larger.",
      "dap_an": [
-      "be"
+      "be",
+      "should be"
      ],
      "giai_thich": "“ask that + S + V nguyên mẫu” (câu giả định) nên giữ nguyên “be”.",
      "kho": true,
@@ -19434,7 +19435,8 @@
      "loai": "dien",
      "hoi": "The proposal had many mistakes, so we had to ------- (write, thêm tiền tố “lại”) it.",
      "dap_an": [
-      "rewrite"
+      "rewrite",
+      "re-write"
      ],
      "giai_thich": "“re-” nghĩa là lại: “rewrite” (viết lại).",
      "kho": false,
@@ -19443,7 +19445,7 @@
     {
      "id": "c29-39",
      "loai": "dien",
-     "hoi": "The two machines are ------- (compare) in price and quality.",
+     "hoi": "The two machines are ------- (compare, tính từ) in price and quality.",
      "dap_an": [
       "comparable"
      ],

@@ -263,7 +263,7 @@
     },
     {
      "tu": "purchase",
-     "loai": "v",
+     "loai": "v, n",
      "nghia": "mua; món hàng mua",
      "vi_du": "Thank you for your purchase.",
      "vi_du_nghia": "Cảm ơn quý khách đã mua hàng.",
@@ -2598,9 +2598,9 @@
       "wearing",
       "dressing",
       "putting",
-      "carrying"
+      "clothing"
      ],
-     "giai_thich": "Tả đồ đang mặc trên người dùng **wear**. dress không đi với món đồ làm tân ngữ; carry là mang, xách.",
+     "giai_thich": "Tả đồ đang mặc trên người dùng **wear**. dress không đi với món đồ làm tân ngữ; put phải có on và chỉ lúc đang mặc vào.",
      "kho": false,
      "nguon": "TOEIC Speaking, Bài 3 - Tả tranh theo khung 4 bước"
     },
@@ -3871,7 +3871,7 @@
     {
      "id": "c4-18",
      "loai": "dien",
-     "hoi": "Điền từ: It ------- me about half an hour to get to work. (take)",
+     "hoi": "Điền từ: It usually ------- me about half an hour to get to work. (take)",
      "dap_an": [
       "takes"
      ],
@@ -4130,9 +4130,9 @@
     {
      "tu": "register by",
      "loai": "phr",
-     "nghia": "đăng ký trước hạn",
+     "nghia": "đăng ký chậm nhất ngày",
      "vi_du": "Please register by May 5.",
-     "vi_du_nghia": "Vui lòng đăng ký trước ngày 5 tháng 5.",
+     "vi_du_nghia": "Vui lòng đăng ký chậm nhất ngày 5 tháng 5.",
      "dong_nghia": "sign up by"
     },
     {
@@ -4462,7 +4462,7 @@
         {
          "ten": "Bài mẫu",
          "bai": "The classes begin on September 14. You need to register by September 7, which is one week earlier.",
-         "dich": "Các lớp bắt đầu ngày 14 tháng 9. Bạn cần đăng ký trước ngày 7 tháng 9, tức sớm hơn một tuần."
+         "dich": "Các lớp bắt đầu ngày 14 tháng 9. Bạn cần đăng ký chậm nhất ngày 7 tháng 9, tức sớm hơn một tuần."
         }
        ],
        "goi_y": [
@@ -4666,7 +4666,7 @@
         }
        ],
        "goi_y": [
-        "Sửa thông tin sai: I'm sorry, but... / Actually..."
+        "Tìm giờ kết thúc trong bảng, so với giờ hẹn của người gọi"
        ],
        "chi_nghe": true,
        "nghe": "am-thanh/toeic-noi/c5-b06-2.mp3"

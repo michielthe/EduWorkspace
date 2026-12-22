@@ -1,7 +1,7 @@
 {
   "mon": "Sinh học phân tử đại cương",
   "ma_mon": "sinh-hoc-phan-tu",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -4729,6 +4729,749 @@
           "giai_thich": "Vạch lạ là sản phẩm ký sinh do mồi bắt cặp không đặc hiệu; tăng T$_a$ hoặc giảm Mg$^{2+}$ làm bắt cặp chặt hơn. Các cách còn lại làm ký sinh nhiều hơn.",
           "kho": true,
           "nguon": "TT Prelab Bài 4, Thảo luận 3; slide TT SHPTĐC Bài 4-5 (2026), slide 12"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "nhom": "Ôn đề thi",
+      "ten": "Ôn thi - Thực tập Sinh học phân tử",
+      "cau": [
+        {
+          "id": "c8-01",
+          "hoi": "Đặt ống vào máy ly tâm thế nào là đúng?",
+          "dap_an": [
+            "Đối xứng qua trục, cùng khối lượng",
+            "Dồn các ống về một phía rotor",
+            "Cách nhau một lỗ, không cần cân",
+            "Đặt tùy ý nếu chạy dưới 13.000 vòng/phút"
+          ],
+          "giai_thich": "Lệch khối lượng làm rotor rung, hỏng máy. Số ống lẻ thì thêm ống đối trọng chứa nước.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 1"
+        },
+        {
+          "id": "c8-02",
+          "hoi": "Vì sao nên đặt bản lề nắp ống hướng ra ngoài trục rotor?",
+          "dap_an": [
+            "Để biết cặn sẽ nằm phía bản lề",
+            "Để ống chịu được lực ly tâm lớn hơn",
+            "Để nắp ống không bị bung khi quay",
+            "Để dịch nổi tách thành hai pha"
+          ],
+          "giai_thich": "Lực ly tâm đẩy cặn ra phía ngoài. Biết trước vị trí cặn thì hút dịch nổi ở phía đối diện sẽ không chạm cặn.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 1"
+        },
+        {
+          "id": "c8-03",
+          "hoi": "Vì sao nên tráng tip trước khi hút phenol hoặc chloroform?",
+          "dap_an": [
+            "Chúng dễ nhỏ giọt khỏi tip",
+            "Chúng phản ứng với nhựa của tip",
+            "Chúng đông lại trong tip khô",
+            "Chúng bị DNase trên tip phân hủy"
+          ],
+          "giai_thich": "Hai dung môi này nặng, sức căng bề mặt thấp và dễ bay hơi nên hay chảy khỏi tip. Tráng tip làm bão hòa hơi, giữ dung dịch tốt hơn.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 1 và 2.1"
+        },
+        {
+          "id": "c8-04",
+          "hoi": "Cân chính xác đến 0,0001 g. Cách nào pha 10 mL NaCl 125 mM (M = 58,44) hợp lý?",
+          "dap_an": [
+            "Pha 100 mL dung dịch 250 mM rồi pha loãng 2 lần",
+            "Cân 0,07305 g rồi thêm đúng 10 mL nước",
+            "Cân 0,7305 g rồi định mức đến 10 mL",
+            "Cân 0,07305 g, hòa trong 125 mL nước"
+          ],
+          "giai_thich": "Lượng 0,07305 g lẻ hơn vạch cân, và 'thêm đúng 10 mL nước' không phải là định mức đủ 10 mL. Pha dung dịch mẹ đậm hơn, thể tích lớn hơn thì cân được chính xác (1,461 g).",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, câu 1; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-05",
+          "hoi": "Pha 200 mL gel agarose 1,5% (w/v) cần bao nhiêu gam agarose?",
+          "dap_an": [
+            "3 g",
+            "1,5 g",
+            "0,3 g",
+            "30 g"
+          ],
+          "giai_thich": "$1{,}5\\% = 1{,}5$ g trong 100 mL, nên $1{,}5 \\times 200/100 = 3$ g.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, câu 2; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-06",
+          "hoi": "Khi đổ gel, thêm ethidium bromide vào lúc nào?",
+          "dap_an": [
+            "Khi gel đã tan và nguội còn 50–60°C",
+            "Trước khi đun tan agarose",
+            "Ngay khi gel đang sôi",
+            "Sau khi gel đã đông trong khuôn"
+          ],
+          "giai_thich": "Gel quá nóng làm bay hơi, tăng nguy cơ hít phải chất gây đột biến; gel đã đông thì không trộn đều được nữa.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3.1; đề thi thực tập 2014–2015, câu 2"
+        },
+        {
+          "id": "c8-07",
+          "hoi": "Ba công đoạn chung của mọi quy trình tách chiết nucleic acid là gì?",
+          "dap_an": [
+            "Phá màng, loại tạp, thu nucleic acid",
+            "Phá màng, nhân bản, điện di",
+            "Kết tủa, cắt enzyme, đo OD",
+            "Ly tâm, nhuộm màu, soi UV"
+          ],
+          "giai_thich": "Phenol:chloroform, silica hay cột kit chỉ khác nhau ở cách làm từng công đoạn này.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2"
+        },
+        {
+          "id": "c8-08",
+          "hoi": "Vai trò của SDS trong dung dịch ly giải là gì?",
+          "dap_an": [
+            "Phá màng tế bào và biến tính protein",
+            "Bắt Mg$^{2+}$ để ức chế DNase",
+            "Trung hòa điện tích của DNA để kết tủa",
+            "Giữ pH ổn định ở 8"
+          ],
+          "giai_thich": "SDS là chất tẩy ion. Bắt Mg$^{2+}$ là EDTA, trung hòa phosphate là NaCl, giữ pH là Tris-HCl.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.1"
+        },
+        {
+          "id": "c8-09",
+          "hoi": "Vì sao thêm EDTA khi tách chiết DNA?",
+          "dap_an": [
+            "Ức chế DNase",
+            "Ức chế RNase A",
+            "Hòa tan lipid màng",
+            "Kết tủa protein"
+          ],
+          "giai_thich": "EDTA bắt Mg$^{2+}$, cofactor của DNase. RNase A không cần Mg$^{2+}$ nên EDTA không ngăn được.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.1 và mục 7, câu 2; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-10",
+          "hoi": "Tách DNA bộ gene mà dùng nhầm phenol pH 4 thay cho pH 8 thì sao?",
+          "dap_an": [
+            "Thu được rất ít hoặc không có DNA",
+            "Thu được DNA sạch protein hơn",
+            "DNA bị cắt thành từng đoạn 200 bp",
+            "Chỉ thu được DNA, không lẫn RNA"
+          ],
+          "giai_thich": "Ở pH acid, phosphate của DNA bị trung hòa nên DNA rời pha nước vào pha hữu cơ và lớp giữa; RNA mới ở lại pha nước.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.1 và mục 7, câu 3; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-11",
+          "hoi": "Sau bước phenol:chloroform, vì sao rửa thêm một lần chloroform?",
+          "dap_an": [
+            "Kéo phenol còn sót ra khỏi pha nước",
+            "Kết tủa DNA trong pha nước",
+            "Phân hủy RNA lẫn trong mẫu",
+            "Bổ sung Na$^+$ cho bước tủa cồn"
+          ],
+          "giai_thich": "Phenol sót lại làm hỏng enzyme ở bước sau và cũng hấp thu gần 270 nm nên làm sai kết quả đo OD.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.1"
+        },
+        {
+          "id": "c8-12",
+          "hoi": "Bộ hóa chất tách DNA có SDS, phenol pH 8, chloroform, ethanol, Tris, EDTA nhưng thiếu NaCl. Bước nào hỏng?",
+          "dap_an": [
+            "Kết tủa DNA bằng ethanol",
+            "Phá màng tế bào",
+            "Biến tính protein",
+            "Ức chế DNase"
+          ],
+          "giai_thich": "Cần cation như Na$^+$ trung hòa phosphate thì các phân tử DNA mới tụ lại khi có cồn. Không có muối thì ethanol không kết tủa được DNA.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, câu 5; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-13",
+          "hoi": "Rửa tủa DNA bằng ethanol 70% để làm gì?",
+          "dap_an": [
+            "Loại muối mà không làm tan DNA",
+            "Hòa tan DNA để bảo quản",
+            "Biến tính protein còn sót",
+            "Nhuộm tủa cho dễ thấy"
+          ],
+          "giai_thich": "30% nước đủ hòa tan muối, còn DNA vẫn không tan trong 70% cồn.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.1"
+        },
+        {
+          "id": "c8-14",
+          "hoi": "Trong phương pháp Boom, hạt silica có vai trò gì?",
+          "dap_an": [
+            "Bắt giữ nucleic acid từ dịch ly giải",
+            "Phá màng tế bào vi khuẩn",
+            "Biến tính RNase nội bào",
+            "Hòa tan RNA ở bước cuối"
+          ],
+          "giai_thich": "Guanidine nồng độ cao giúp nucleic acid bám vào silica; khi thay bằng nước, nucleic acid nhả ra.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.2"
+        },
+        {
+          "id": "c8-15",
+          "hoi": "Chất nào bất hoạt RNase nội bào ngay khi ly giải tế bào để tách RNA?",
+          "dap_an": [
+            "Guanidine thiocyanate",
+            "DEPC",
+            "EDTA",
+            "Ethanol 70%"
+          ],
+          "giai_thich": "DEPC xử lý RNase trong nước và dụng cụ từ trước. EDTA ức chế DNase. Guanidine thiocyanate trong L6 mới biến tính RNase nội bào.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.2; bài trắc nghiệm thực tập"
+        },
+        {
+          "id": "c8-16",
+          "hoi": "DEPC được dùng để làm gì?",
+          "dap_an": [
+            "Loại RNase trong nước và dụng cụ",
+            "Biến tính RNase khi phá màng tế bào",
+            "Kết tủa RNA trong ethanol",
+            "Rửa muối khỏi hạt silica"
+          ],
+          "giai_thich": "Nước được xử lý DEPC rồi hấp khử trùng để DEPC phân hủy hết trước khi dùng hòa tan RNA.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.2 và mục 7, câu 1; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-17",
+          "hoi": "Dung dịch L6 để lạnh bị kết tủa. Chất nào kết tinh?",
+          "dap_an": [
+            "Guanidine thiocyanate",
+            "Hạt silica",
+            "Triton X-100",
+            "EDTA"
+          ],
+          "giai_thich": "Guanidine thiocyanate nồng độ cao dễ kết tinh khi lạnh nên phải làm ở nhiệt độ phòng. Silica vốn là hạt không tan ở mọi nhiệt độ.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 2.2 và mục 8"
+        },
+        {
+          "id": "c8-18",
+          "hoi": "Quy trình tách RNA bằng Trizol ghi: ly tâm sau khi thêm cồn, rồi thu dịch nổi. Sai ở đâu?",
+          "dap_an": [
+            "RNA nằm ở tủa, phải bỏ dịch nổi",
+            "Phải thu lớp giữa chứa protein",
+            "Phải thu pha phenol phía dưới",
+            "Không được ly tâm RNA"
+          ],
+          "giai_thich": "Sau khi thêm cồn, RNA kết tủa và lắng xuống đáy ống. Thu dịch nổi là bỏ mất RNA.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, câu 4; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-19",
+          "hoi": "Giếng nào là DNA bộ gene bị đứt gãy?",
+          "dap_an": [
+            "Giếng 2",
+            "Giếng 1",
+            "Giếng 3",
+            "Giếng 4"
+          ],
+          "giai_thich": "DNA đứt thành nhiều đoạn dài ngắn khác nhau nên tạo vệt kéo dài xuống dưới. DNA nguyên vẹn chỉ có 1 vạch gọn ở khoảng 23 kb.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-chat-luong-mau.svg",
+            "chu_thich": "Gel agarose 1%: giếng M là thang λ/HindIII, giếng 1–3 là mẫu DNA bộ gene, giếng 4–6 là mẫu RNA E. coli"
+          }
+        },
+        {
+          "id": "c8-20",
+          "hoi": "Giếng 3 cho thấy điều gì về mẫu DNA?",
+          "dap_an": [
+            "DNA nguyên vẹn nhưng nhiễm RNA",
+            "DNA bị đứt gãy nặng",
+            "DNA nhiễm protein",
+            "Mẫu không có DNA"
+          ],
+          "giai_thich": "Vạch gọn ở cao là DNA bộ gene còn nguyên, đốm mờ ở thấp là RNA. Gel không cho biết nhiễm protein, muốn biết phải đo OD.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-chat-luong-mau.svg",
+            "chu_thich": "Gel agarose 1%: giếng M là thang λ/HindIII, giếng 1–3 là mẫu DNA bộ gene, giếng 4–6 là mẫu RNA E. coli"
+          }
+        },
+        {
+          "id": "c8-21",
+          "hoi": "Mẫu RNA nào tốt nhất?",
+          "dap_an": [
+            "Giếng 4",
+            "Giếng 5",
+            "Giếng 6",
+            "Giếng 2"
+          ],
+          "giai_thich": "RNA E. coli tốt có 2 vạch rõ 23S và 16S, không có vạch DNA ở vùng cao.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-chat-luong-mau.svg",
+            "chu_thich": "Gel agarose 1%: giếng M là thang λ/HindIII, giếng 1–3 là mẫu DNA bộ gene, giếng 4–6 là mẫu RNA E. coli"
+          }
+        },
+        {
+          "id": "c8-22",
+          "hoi": "Mẫu ở giếng 6 có OD$_{260}$/OD$_{280}$ = 1,81. Nhận xét nào đúng?",
+          "dap_an": [
+            "Nồng độ RNA tính ra cao hơn thực tế",
+            "Nồng độ RNA tính từ OD$_{260}$ đáng tin cậy",
+            "Mẫu nhiễm protein nên tỉ lệ thấp",
+            "RNA đã bị RNase phân hủy hết"
+          ],
+          "giai_thich": "Tỉ lệ 1,81 chỉ cho biết không nhiễm protein. Gel còn vạch DNA, mà DNA cũng hấp thu ở 260 nm nên con số tính ra lớn hơn lượng RNA thật; cần xử lý DNase.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3 và mục 8",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-chat-luong-mau.svg",
+            "chu_thich": "Gel agarose 1%: giếng M là thang λ/HindIII, giếng 1–3 là mẫu DNA bộ gene, giếng 4–6 là mẫu RNA E. coli"
+          }
+        },
+        {
+          "id": "c8-23",
+          "hoi": "Yếu tố nào không ảnh hưởng đến tốc độ di chuyển của DNA khi điện di?",
+          "dap_an": [
+            "Trình tự A, T, G, C",
+            "Kích thước DNA",
+            "Cấu hình DNA",
+            "Nồng độ gel"
+          ],
+          "giai_thich": "Mỗi nucleotide đều mang một nhóm phosphate nên điện tích trên đơn vị chiều dài gần như nhau, không tùy trình tự.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3.1 và mục 7, câu 4; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-24",
+          "hoi": "Bromophenol blue trong dung dịch nạp mẫu dùng để làm gì?",
+          "dap_an": [
+            "Theo dõi quá trình điện di",
+            "Nhuộm DNA để soi dưới UV",
+            "Làm mẫu chìm xuống giếng",
+            "Xác định kích thước DNA"
+          ],
+          "giai_thich": "Phẩm màu chạy cùng chiều với DNA nên cho biết điện di đến đâu. Glycerol làm mẫu chìm; ethidium bromide hoặc GelRed mới nhuộm DNA.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3.1"
+        },
+        {
+          "id": "c8-25",
+          "hoi": "Vai trò của ethidium bromide là gì?",
+          "dap_an": [
+            "Nhuộm DNA để thấy dưới đèn UV",
+            "Kéo DNA về cực dương",
+            "Giữ pH của đệm điện di",
+            "Làm nặng mẫu khi nạp giếng"
+          ],
+          "giai_thich": "Ethidium bromide xen giữa các cặp base và phát huỳnh quang dưới UV. DNA tự chạy về cực dương vì mang điện âm.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3.1; bài trắc nghiệm thực tập; đề thi thực tập 2018–2019, câu 5"
+        },
+        {
+          "id": "c8-26",
+          "hoi": "Cần bao nhiêu µL loading dye 5X cho 16 µL mẫu?",
+          "dap_an": [
+            "4 µL",
+            "3,2 µL",
+            "5 µL",
+            "80 µL"
+          ],
+          "giai_thich": "$x = V/(n-1) = 16/4 = 4$ µL. Lấy $16/5 = 3{,}2$ là sai vì quên rằng loading dye cũng góp vào thể tích cuối.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3.1 và mục 7, câu 7; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-27",
+          "hoi": "Mẫu DNA nhiễm protein thể hiện ở chỉ số nào?",
+          "dap_an": [
+            "OD$_{260}$/OD$_{280}$ < 1,8",
+            "OD$_{260}$/OD$_{280}$ > 2,0",
+            "OD$_{260}$/OD$_{280}$ = 1,9",
+            "OD$_{260}$ rất cao"
+          ],
+          "giai_thich": "Protein hấp thu mạnh ở 280 nm nên làm tỉ lệ giảm. Tỉ lệ trên 2,0 ở mẫu DNA thường gợi ý nhiễm RNA.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 3.2; bài trắc nghiệm thực tập"
+        },
+        {
+          "id": "c8-28",
+          "hoi": "Lấy 15 µL RNA pha với 45 µL nước, đo được OD$_{260}$ = 0,196. Nồng độ RNA gốc là bao nhiêu?",
+          "dap_an": [
+            "31,36 µg/mL",
+            "23,52 µg/mL",
+            "7,84 µg/mL",
+            "39,2 µg/mL"
+          ],
+          "giai_thich": "$k = (15+45)/15 = 4$, nên $0{,}196 \\times 40 \\times 4 = 31{,}36$. Lấy $k = 3$ ra 23,52; quên pha loãng ra 7,84; dùng hệ số 50 của DNA ra 39,2.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, câu 7; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-29",
+          "hoi": "Mẫu A có OD$_{260}$ = 0,302, OD$_{280}$ = 0,167. Mẫu B có OD$_{260}$ = 0,203, OD$_{280}$ = 0,127. Kết luận nào đúng?",
+          "dap_an": [
+            "Chỉ mẫu B nhiễm protein",
+            "Chỉ mẫu A nhiễm protein",
+            "Cả hai mẫu đều nhiễm protein",
+            "Cả hai mẫu đều sạch protein"
+          ],
+          "giai_thich": "A: $0{,}302/0{,}167 = 1{,}81$, đạt. B: $0{,}203/0{,}127 = 1{,}60 < 1{,}8$, nhiễm protein nên nồng độ tính ra không đáng tin.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 7, tự luận; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-30",
+          "hoi": "Mẫu DNA nhiễm protein (OD$_{260}$/OD$_{280}$ = 1,60) nên xử lý thế nào?",
+          "dap_an": [
+            "Tách lại bằng phenol:chloroform pH 8",
+            "Ủ với RNase A",
+            "Pha loãng rồi đo lại",
+            "Cắt bằng enzyme giới hạn"
+          ],
+          "giai_thich": "Phenol:chloroform biến tính và loại protein, DNA vẫn ở pha nước. RNase A chỉ loại RNA; pha loãng không làm đổi tỉ lệ.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 7, tự luận; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-31",
+          "hoi": "Mẫu DNA có OD$_{260}$/OD$_{280}$ = 2,69 với OD$_{280}$ chỉ 0,085. Cách hiểu hợp lý nhất là gì?",
+          "dap_an": [
+            "Có thể nhiễm RNA, nhưng cần đo lại",
+            "Chắc chắn chỉ do nhiễm RNA",
+            "Mẫu nhiễm protein rất nặng",
+            "DNA rất sạch vì tỉ lệ càng cao càng tốt"
+          ],
+          "giai_thich": "RNA sạch cũng chỉ có tỉ lệ khoảng 2,0 nên RNA không giải thích hết 2,69. OD quá thấp hoặc mẫu trắng chưa chuẩn làm tỉ lệ sai lệch; cần đo lại và xem gel.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 8"
+        },
+        {
+          "id": "c8-32",
+          "hoi": "Điện di sản phẩm PCR ở các nhiệt độ bắt cặp cho kết quả như hình. Nên chọn nhiệt độ nào?",
+          "dap_an": [
+            "56°C hoặc 58°C",
+            "50°C hoặc 52°C",
+            "54°C hoặc 60°C",
+            "Chỉ 60°C"
+          ],
+          "giai_thich": "Ở 56–58°C chỉ có vạch đích 300 bp. Thấp hơn có thêm vạch phụ khoảng 750 bp; ở 60°C mồi không bám nên không có sản phẩm.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, câu 10; đề thi thực tập 2014–2015",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-nhiet-do-bat-cap.svg",
+            "chu_thich": "PCR trình tự đích 300 bp ở các nhiệt độ bắt cặp khác nhau"
+          }
+        },
+        {
+          "id": "c8-33",
+          "hoi": "Vì sao ở 50–54°C lại xuất hiện thêm vạch khoảng 750 bp?",
+          "dap_an": [
+            "Mồi bắt cặp cả chỗ không khớp hẳn",
+            "Taq polymerase bị bất hoạt một phần",
+            "DNA khuôn chưa được biến tính",
+            "Thang chuẩn tràn sang giếng bên"
+          ],
+          "giai_thich": "Nhiệt độ thấp cho phép mồi bám cả chỗ chỉ khớp một phần, sinh sản phẩm không đặc hiệu. Tăng nhiệt độ thì vạch này mất trước.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4; đề thi thực tập 2014–2015, câu 10",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-nhiet-do-bat-cap.svg",
+            "chu_thich": "PCR trình tự đích 300 bp ở các nhiệt độ bắt cặp khác nhau"
+          }
+        },
+        {
+          "id": "c8-34",
+          "hoi": "PCR 50 µL cần MgCl$_2$ 1 mM từ dung dịch 0,1 M. Hút bao nhiêu µL?",
+          "dap_an": [
+            "0,5 µL",
+            "5 µL",
+            "0,05 µL",
+            "2 µL"
+          ],
+          "giai_thich": "Đổi 0,1 M = 100 mM: $1 \\times 50/100 = 0{,}5$ µL.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 7, câu c; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-35",
+          "hoi": "PCR 50 µL cần 100 ng DNA từ dung dịch 500 µg/mL. Hút bao nhiêu µL?",
+          "dap_an": [
+            "0,2 µL",
+            "5 µL",
+            "2 µL",
+            "0,5 µL"
+          ],
+          "giai_thich": "500 µg/mL = 500 ng/µL, nên $100/500 = 0{,}2$ µL.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 7, câu c; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-36",
+          "hoi": "PCR 25 µL cần mồi 50 nM từ hỗn hợp mồi 25 µM. Tính thể tích mồi và cách làm thực tế?",
+          "dap_an": [
+            "0,05 µL, nên pha loãng mồi trước khi hút",
+            "0,5 µL, hút trực tiếp được",
+            "5 µL, hút trực tiếp được",
+            "0,005 µL, nên tăng số chu kỳ để bù"
+          ],
+          "giai_thich": "50 nM = 0,05 µM, nên $0{,}05 \\times 25/25 = 0{,}05$ µL, quá nhỏ để hút chính xác. Pha loãng mồi 10 lần còn 2,5 µM rồi hút 0,5 µL.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, tự luận 2b; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-37",
+          "hoi": "Dung dịch pUC không pha loãng có OD$_{260}$ = 0,2. Cần 10 ng plasmid thì hút bao nhiêu µL?",
+          "dap_an": [
+            "1 µL",
+            "0,1 µL",
+            "10 µL",
+            "2,5 µL"
+          ],
+          "giai_thich": "$0{,}2 \\times 50 = 10$ µg/mL $= 10$ ng/µL, nên hút 1 µL. Đề không nói pha loãng thì không được tự nhân thêm 10.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, tự luận 2b; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-38",
+          "hoi": "Phát biểu nào đúng về enzyme cắt giới hạn?",
+          "dap_an": [
+            "Cắt DNA mọi loài nếu đúng trình tự",
+            "Chỉ cắt DNA của loài sinh ra nó",
+            "Cắt ngẫu nhiên trên phân tử DNA",
+            "Dùng để loại RNA lẫn trong mẫu"
+          ],
+          "giai_thich": "Enzyme nhận biết trình tự chứ không nhận biết loài. Loại RNA là việc của RNase.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 5 và mục 7, câu 8; đề thi thực tập 2018–2019"
+        },
+        {
+          "id": "c8-39",
+          "hoi": "Nếu thể tích enzyme cắt vượt quá 1/10 thể tích phản ứng thì sao?",
+          "dap_an": [
+            "Phản ứng có thể bị glycerol ức chế",
+            "Enzyme cắt nhanh gấp nhiều lần",
+            "DNA bị kết tủa khỏi dung dịch",
+            "Enzyme bị pha loãng nên mất tính đặc hiệu"
+          ],
+          "giai_thich": "Enzyme được bảo quản trong dung dịch có nhiều glycerol. Nồng độ glycerol cao mới là nguyên nhân ức chế, không phải do 'quá nhiều enzyme'.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 5; bài trắc nghiệm thực tập"
+        },
+        {
+          "id": "c8-40",
+          "hoi": "EcoRI nồng độ 2 unit/µL, 1 unit cắt được 1 µg DNA. Phản ứng 40 µL cắt được tối đa bao nhiêu DNA?",
+          "dap_an": [
+            "8 µg",
+            "80 µg",
+            "4 µg",
+            "20 µg"
+          ],
+          "giai_thich": "Enzyme tối đa 1/10 thể tích: 4 µL, tức 8 unit, cắt được 8 µg.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, câu 8; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-41",
+          "hoi": "Vì sao giếng 1 có nhiều vạch dù chỉ có một loại plasmid?",
+          "dap_an": [
+            "Plasmid tồn tại ở nhiều cấu hình",
+            "Plasmid bị DNase cắt vụn",
+            "Mẫu lẫn nhiều loại plasmid",
+            "NdeI đã cắt ở nhiều vị trí"
+          ],
+          "giai_thich": "Dạng siêu xoắn, dạng thẳng và dạng vòng hở cùng kích thước nhưng chạy nhanh chậm khác nhau. Giếng 1 không có enzyme.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 5; bài trắc nghiệm thực tập",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-plasmid-ndei.svg",
+            "chu_thich": "Plasmid 3.948 bp: giếng 1 không có enzyme, giếng 2 có NdeI"
+          }
+        },
+        {
+          "id": "c8-42",
+          "hoi": "Kết quả ở giếng 2 cho biết điều gì?",
+          "dap_an": [
+            "NdeI cắt plasmid tại đúng 1 vị trí",
+            "NdeI cắt plasmid tại 2 vị trí",
+            "NdeI không cắt được plasmid",
+            "Plasmid bị phân hủy bởi DNase"
+          ],
+          "giai_thich": "DNA vòng có $n$ vị trí cắt cho $n$ đoạn. Chỉ có 1 vạch bằng kích thước plasmid và các vạch của plasmid chưa cắt đã mất, tức cắt hoàn toàn tại 1 vị trí.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 5",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-plasmid-ndei.svg",
+            "chu_thich": "Plasmid 3.948 bp: giếng 1 không có enzyme, giếng 2 có NdeI"
+          }
+        },
+        {
+          "id": "c8-43",
+          "hoi": "Plasmid vòng 3.948 bp có vị trí cắt HindIII ở 690 và 1.116. Cắt hoàn toàn cho các đoạn nào?",
+          "dap_an": [
+            "426 bp và 3.522 bp",
+            "690 bp và 3.258 bp",
+            "426, 690 và 2.832 bp",
+            "1.116 bp và 2.832 bp"
+          ],
+          "giai_thich": "Đoạn giữa hai vị trí là $1116 - 690 = 426$ bp, phần còn lại của vòng là $3948 - 426 = 3522$ bp. Ra 3 đoạn là nhầm với DNA thẳng.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 5"
+        },
+        {
+          "id": "c8-44",
+          "hoi": "Dựa vào hình, vị trí cắt của BamHI và HindIII trên đoạn DNA này là gì?",
+          "dap_an": [
+            "Cách cùng một đầu 451 bp và 713 bp",
+            "Cách hai đầu khác nhau 451 bp và 713 bp",
+            "Cách cùng một đầu 451 bp và 262 bp",
+            "Cách cùng một đầu 1.715 bp và 713 bp"
+          ],
+          "giai_thich": "Cắt đôi cho 1.453, 451 và 262: đoạn 713 của HindIII bị BamHI tách thành 451 + 262. Vậy hai vị trí nằm cùng phía. Nếu ở hai đầu khác nhau thì cắt đôi phải ra 451, 713 và 1.002.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, câu 9; đề thi thực tập 2014–2015",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-ban-do-cat.svg",
+            "chu_thich": "Đoạn DNA thẳng 2.166 bp. Giếng 1: thang; 2: chưa cắt; 3: BamHI; 4: HindIII; 5: BamHI + HindIII"
+          }
+        },
+        {
+          "id": "c8-45",
+          "hoi": "Ở một gene, alen bình thường có 1 vị trí DdeI trong đoạn PCR 300 bp, alen bệnh mất vị trí này. Người ở giếng 2 có kiểu gene nào?",
+          "dap_an": [
+            "Dị hợp, khỏe mạnh mang gene bệnh lặn",
+            "Đồng hợp bình thường",
+            "Đồng hợp bệnh",
+            "Chưa thể biết vì enzyme cắt chưa hết"
+          ],
+          "giai_thich": "Có cả vạch 300 bp (alen bệnh) và 200 + 100 bp (alen bình thường). Bệnh do alen lặn nên người này khỏe.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, tự luận 1; đề thi thực tập 2014–2015",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-ddei.svg",
+            "chu_thich": "Sản phẩm PCR 300 bp của ba người sau khi cắt bằng DdeI"
+          }
+        },
+        {
+          "id": "c8-46",
+          "hoi": "Vì sao phải cắt DdeI thay vì chỉ nhìn sản phẩm PCR 300 bp?",
+          "dap_an": [
+            "Mọi kiểu gene đều cho vạch PCR 300 bp",
+            "Sản phẩm PCR quá ngắn để điện di",
+            "Alen bệnh không khuếch đại được",
+            "DdeI giúp tăng số bản sao DNA"
+          ],
+          "giai_thich": "Đột biến chỉ thay 1 nucleotide nên không đổi chiều dài sản phẩm. Phải dựa vào việc còn hay mất vị trí DdeI mới phân biệt được hai alen.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, tự luận 1; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-47",
+          "hoi": "Gene A dài 300 bp được chèn vào pUC. Khuẩn lạc nào mang plasmid tái tổ hợp?",
+          "dap_an": [
+            "Khuẩn lạc 1 (giếng 4)",
+            "Khuẩn lạc 2 (giếng 5)",
+            "Cả hai khuẩn lạc",
+            "Không khuẩn lạc nào"
+          ],
+          "giai_thich": "pUC rỗng (giếng 3) cho 300 bp nên có chèn gene A phải là $300 + 300 = 600$ bp. Khuẩn lạc 2 giống pUC rỗng, tức vector tự đóng vòng.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, tự luận 2; đề thi thực tập 2014–2015",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-pcr-khuan-lac.svg",
+            "chu_thich": "PCR với cặp mồi nằm hai bên vùng chèn của pUC. Giếng 1: thang; 2: không có DNA; 3: pUC rỗng; 4: khuẩn lạc 1; 5: khuẩn lạc 2"
+          }
+        },
+        {
+          "id": "c8-48",
+          "hoi": "Giếng 2 trong hình có ý nghĩa gì?",
+          "dap_an": [
+            "Cho biết phản ứng không bị ngoại nhiễm",
+            "Cho biết mồi và Taq hoạt động tốt",
+            "Cho biết vector chưa có gene chèn",
+            "Cho biết kích thước các vạch"
+          ],
+          "giai_thich": "Đây là chứng âm không có DNA. Không có vạch thì các vạch ở giếng khác đáng tin. Mồi và Taq hoạt động tốt được chứng minh bởi giếng 3.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, tự luận 2; đề thi thực tập 2014–2015",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-pcr-khuan-lac.svg",
+            "chu_thich": "PCR với cặp mồi nằm hai bên vùng chèn của pUC. Giếng 1: thang; 2: không có DNA; 3: pUC rỗng; 4: khuẩn lạc 1; 5: khuẩn lạc 2"
+          }
+        },
+        {
+          "id": "c8-49",
+          "hoi": "pUC 4.500 bp mang gene A 300 bp chèn tại vị trí EcoRI. Cắt hoàn toàn bằng EcoRI thấy những vạch nào?",
+          "dap_an": [
+            "4.500 bp và 300 bp",
+            "Chỉ 4.800 bp",
+            "Chỉ 4.500 bp",
+            "4.200 bp và 600 bp"
+          ],
+          "giai_thich": "Hai đầu gene A đều có vị trí EcoRI nên plasmid vòng bị cắt 2 lần. Chỉ thấy 4.500 bp là pUC rỗng.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 6, tự luận 2c; đề thi thực tập 2014–2015"
+        },
+        {
+          "id": "c8-50",
+          "hoi": "Alen có Alu cho sản phẩm 941 bp, không có Alu cho 641 bp. Kiểu gene của bố và mẹ là gì?",
+          "dap_an": [
+            "Bố +/+, mẹ +/−",
+            "Bố −/−, mẹ +/−",
+            "Bố +/−, mẹ +/+",
+            "Bố +/+, mẹ −/−"
+          ],
+          "giai_thich": "Bố chỉ có vạch 941 bp nên đồng hợp có Alu; mẹ có cả hai vạch nên dị hợp.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 7, câu d; đề thi thực tập 2018–2019",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-alu.svg",
+            "chu_thich": "PCR trình tự Alu ở locus PV92 của bố, mẹ và ba người A, B, C; (−) là chứng âm"
+          }
+        },
+        {
+          "id": "c8-51",
+          "hoi": "Trong ba người A, B, C, ai không thể là con của cặp bố mẹ này?",
+          "dap_an": [
+            "A",
+            "B",
+            "C",
+            "B và C"
+          ],
+          "giai_thich": "Bố đồng hợp nên mọi người con đều nhận alen 941 bp. A chỉ có 641 bp nên bị loại. C vẫn có vạch 941 bp mờ nên không loại được.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 7, câu d; đề thi thực tập 2018–2019",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-alu.svg",
+            "chu_thich": "PCR trình tự Alu ở locus PV92 của bố, mẹ và ba người A, B, C; (−) là chứng âm"
+          }
+        },
+        {
+          "id": "c8-52",
+          "hoi": "B có kết quả phù hợp với cặp bố mẹ này. Kết luận nào đúng mực nhất?",
+          "dap_an": [
+            "B có khả năng là con, chưa chắc chắn",
+            "B chắc chắn là con của họ",
+            "B chắc chắn không phải là con",
+            "Kết quả này không loại trừ được ai"
+          ],
+          "giai_thich": "Một locus chỉ có 2 alen, rất nhiều người không cùng huyết thống cũng có kiểu gene này. PCR một locus loại trừ được, nhưng không khẳng định được.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 7, câu d; đề thi thực tập 2018–2019",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-alu.svg",
+            "chu_thich": "PCR trình tự Alu ở locus PV92 của bố, mẹ và ba người A, B, C; (−) là chứng âm"
+          }
         }
       ]
     }

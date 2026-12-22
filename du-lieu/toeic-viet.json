@@ -1,7 +1,7 @@
 {
  "mon": "TOEIC - Viết",
  "ma_mon": "toeic-viet",
- "phien_ban": 1,
+ "phien_ban": 2,
  "chuong": [
   {
    "id": "c1",
@@ -914,7 +914,7 @@
      "hoi": "A row of bicycles ------- next to the canal.",
      "dap_an": [
       "has been parked",
-      "have been parked",
+      "is parking",
       "are parking",
       "have parked"
      ],
@@ -5698,7 +5698,7 @@
     },
     {
      "id": "c6-12",
-     "hoi": "At my previous company, the manager ------- us new ideas every Friday in 2023.",
+     "hoi": "At my previous company, the manager ------- us for new ideas every Friday in 2023.",
      "dap_an": [
       "asked",
       "asks",
@@ -6793,8 +6793,8 @@
        "mau": [
         {
          "ten": "Mẫu cơ bản",
-         "bai": "A man is standing on a ladder and painting a wall.",
-         "dich": "Một người đàn ông đứng trên thang và sơn tường."
+         "bai": "A man is using a ladder to paint a wall.",
+         "dich": "Một người đàn ông đang dùng thang để sơn tường."
         },
         {
          "ten": "Mẫu điểm cao",
@@ -7275,9 +7275,10 @@
      "loai": "dien",
      "hoi": "The woman is talking ------- the phone.",
      "dap_an": [
-      "on"
+      "on",
+      "over"
      ],
-     "giai_thich": "on the phone = qua điện thoại.",
+     "giai_thich": "on the phone / over the phone = qua điện thoại.",
      "kho": false,
      "nguon": "Viết TOEIC, Bài 8 Đề Viết số 2 (đủ 8 câu), mục Lỗi cần soát ở từng phần"
     },

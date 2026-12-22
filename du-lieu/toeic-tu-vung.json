@@ -4754,7 +4754,7 @@
      "nghia": "thay thế",
      "vi_du": "We will replace the broken charger at no cost.",
      "vi_du_nghia": "Chúng tôi sẽ thay bộ sạc hỏng miễn phí.",
-     "dong_nghia": "substitute"
+     "dong_nghia": "change, swap out"
     },
     {
      "tu": "satisfaction",
@@ -17754,7 +17754,7 @@
       "issue",
       "edition",
       "branch",
-      "charge"
+      "interest"
      ],
      "doan": {
       "tieu_de": "E-mail",
@@ -17763,7 +17763,7 @@
        "I ordered two lamps from your store on May 2. One lamp arrived broken, and I have written to you twice about this -------. Please tell me how you plan to address it. I would accept a credit to my account."
       ]
      },
-     "giai_thich": "This issue là vấn đề này (đèn bị vỡ). Edition là ấn bản, branch là chi nhánh, charge là khoản phí.",
+     "giai_thich": "This issue là vấn đề này (đèn bị vỡ). Edition là ấn bản, branch là chi nhánh, interest là sự quan tâm hoặc tiền lãi.",
      "kho": false,
      "nguon": "Từ vựng TOEIC, Bài 22 Từ đa nghĩa hay gặp"
     },
@@ -18419,11 +18419,11 @@
      "hoi": "After thirty years in banking, Mr. Haas ended his ------- as a branch director.",
      "dap_an": [
       "career",
-      "work",
+      "income",
       "duty",
       "task"
      ],
-     "giai_thich": "Quãng đời làm nghề ba mươi năm là career (sự nghiệp). Duty và task là từng nhiệm vụ cụ thể.",
+     "giai_thich": "Quãng đời làm nghề ba mươi năm là career (sự nghiệp). Duty và task là từng nhiệm vụ cụ thể. Income là thu nhập, không đi với as a branch director.",
      "kho": true,
      "nguon": "Từ vựng TOEIC, Bài 23 Từ cùng trường nghĩa"
     },
@@ -18603,9 +18603,9 @@
       "lend",
       "borrow",
       "owe",
-      "save"
+      "spend"
      ],
-     "giai_thich": "Ngân hàng là bên cho vay: lend sb sth. Borrow là đi vay và dùng với from.",
+     "giai_thich": "Ngân hàng là bên cho vay: lend sb sth. Borrow là đi vay và dùng với from. Spend là chi tiêu, không có người nhận đứng ngay sau.",
      "kho": true,
      "nguon": "Từ vựng TOEIC, Bài 23 Từ cùng trường nghĩa"
     },

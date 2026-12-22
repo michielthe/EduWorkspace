@@ -606,33 +606,134 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .speak{display:inline-grid;place-items:center;width:32px;height:32px;margin:-4px 0 -4px 4px;vertical-align:middle;border:0;border-radius:8px;background:none;color:var(--accent);cursor:pointer;flex:none}
 .speak:hover{background:var(--accent-soft)}
 .speak svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
-.doc-chip{cursor:pointer;background:none;border-top:0;border-right:0;border-bottom:0;font:inherit}
-.doc-chip[data-lt]:hover{background:color-mix(in srgb,var(--accent) 8%,var(--surface));color:var(--accent)}
-.lt-head .eyebrow{color:var(--muted);font-size:.85rem;font-weight:600}
 .lt-lead{font-size:1.05rem;max-width:68ch}
-.lt-sec{padding:16px 18px;display:flex;flex-direction:column;gap:8px;border-left:4px solid var(--c,var(--accent))}
-.lt-sec ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:5px}
+.lt-sec ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px}
 .lt-sec li{overflow-wrap:anywhere}
-.lt-tip{border-left-color:var(--save);background:color-mix(in srgb,var(--save) 7%,var(--surface))}
-.lt-vd{list-style:none;padding-left:0!important}
-.lt-vd li{display:flex;flex-direction:column;gap:1px}
-.lt-en b{color:var(--accent)}
-.lt-vocab-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.lt-vocab-head .chip{display:inline-flex;align-items:center;gap:6px;position:relative}
-.lt-vocab-head .chip input{position:absolute;opacity:0;pointer-events:none}
-.lt-vocab-head .chip:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.lt-vd{list-style:none;margin:0;padding:0!important;display:flex;flex-direction:column;gap:12px}
+.lt-vd li{display:flex;flex-direction:column;gap:1px;padding-left:14px;border-left:3px solid color-mix(in srgb,var(--c,var(--accent)) 45%,var(--surface))}
+.lt-en b{color:var(--c,var(--accent))}
+.lt-bang{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.lt-bang table{border-collapse:collapse;width:100%;font-size:.97rem}
+.lt-bang th,.lt-bang td{padding:11px 14px;text-align:left;vertical-align:top;min-width:110px}
+.lt-bang th{background:var(--sunk);font-weight:600}
+.lt-bang td{border-top:1px solid var(--line)}
+.lt-bang td:first-child{font-weight:500}
+.lt-loi{list-style:none;padding:0!important;gap:18px!important}
+.lt-loi li{display:flex;flex-direction:column;gap:4px}
+.lt-loi li > .ans-bad,.lt-loi li > .ans-ok{display:flex;gap:8px;align-items:flex-start}
+.lt-loi .mark{position:static;flex:none;width:18px;height:18px;margin-top:4px;opacity:1;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.lt-loi .mark path{stroke-dashoffset:0;animation:none}
 .vocab{display:flex;flex-direction:column}
-.vc-row{padding:12px 16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+.vc-row{border-top:1px solid var(--line);padding:0 16px}
 .vc-row:first-child{border-top:0}
+.vc-row summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:4px 16px;padding:12px 0}
+.vc-row summary::-webkit-details-marker{display:none}
+.vc-row[open]{padding-bottom:14px}
 .vc-word{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}
 .vc-word b{font-size:1.05rem}
 .vc-pos{font-size:.75rem;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
 .vc-ipa{color:var(--muted);font-size:.9rem}
-.vc-ex{display:flex;flex-wrap:wrap;align-items:center;gap:0 4px;font-size:.92rem}
+.vc-ex{display:flex;flex-wrap:wrap;align-items:center;gap:0 4px;font-size:.95rem}
 .vc-ex .muted{flex-basis:100%}
-.vocab.che .vc-row{cursor:pointer}
-.vocab.che .vc-hide{filter:blur(6px);user-select:none;transition:filter .2s}
-.vocab.che .vc-row.mo .vc-hide{filter:none;user-select:auto}
+
+/* ---------- TOEIC 4 kỹ năng: trang kỹ năng, bài học, luyện nói và viết ---------- */
+.page.wide{max-width:1040px;gap:28px}
+.tw-skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tw-skill{display:flex;gap:18px;align-items:flex-start;text-align:left;padding:22px;cursor:pointer;transition:border-color .2s}
+.tw-skill:hover:not(:disabled){border-color:var(--c)}
+.tw-skill:disabled{cursor:default;box-shadow:none;background:none;color:var(--muted)}
+.tw-skill .badge{min-width:52px;height:52px;border-radius:14px}
+.tw-skill .badge.icon i{width:30px;height:30px}
+.tw-skill-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:.93rem}
+.tw-skill-name{font-family:var(--display);font-weight:700;font-size:1.35rem;line-height:1.2}
+.tw-skill-prog{display:flex;flex-direction:column;gap:6px;margin-top:8px;font-size:.88rem;color:var(--muted)}
+/* mỗi bài là một đoạn dây: đậm = xong, nhạt = đang học */
+.tw-trail{display:flex;gap:3px}
+.tw-trail i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.tw-trail i.do{background:color-mix(in srgb,var(--c) 45%,var(--line))}
+.tw-trail i.xong{background:var(--c)}
+.tw-resume{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 20px;cursor:pointer}
+.tw-resume:hover{border-color:var(--c)}
+.tw-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
+.tw-head .stack{flex:1 1 320px}
+.tw-grid{display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px;align-items:start}
+.tw-main{min-width:0;display:flex;flex-direction:column;gap:16px}
+.tw-rail{display:flex;flex-direction:column;gap:4px;position:sticky;top:84px}
+.tw-tab{display:flex;flex-direction:column;gap:1px;text-align:left;padding:10px 14px;border:0;border-radius:10px;background:none;cursor:pointer;color:var(--muted);line-height:1.4;transition:background .2s,color .2s}
+.tw-tab b{font-weight:600;color:var(--ink)}
+.tw-tab small{font-size:.8rem}
+.tw-tab:hover{background:color-mix(in srgb,var(--c) 7%,transparent);color:var(--ink)}
+.tw-tab.on{background:color-mix(in srgb,var(--c) 14%,var(--surface));color:var(--ink)}
+.tw-tab.on span{font-weight:500}
+.tw-row{align-items:center;padding-right:16px;transition:background .2s}
+.tw-row:hover{background:color-mix(in srgb,var(--c) 5%,transparent)}
+.tw-row .item.item:hover:not(:disabled):not([aria-disabled]){background:none}
+#tw-tiep:empty{display:none}
+.page.wide>.crumbs{margin-bottom:-8px}
+.tw-row .item{padding:18px 20px}
+.tw-row .item-name{font-size:1.05rem}
+.tw-go{flex:none}
+.badge.xong{background:var(--c,var(--accent));color:var(--on-accent)}
+.tw-mix{display:inline-flex;align-items:center;gap:10px;font-size:.92rem;color:var(--muted);cursor:pointer;min-height:44px}
+.tw-mix input{width:18px;height:18px;accent-color:var(--accent)}
+.tw-tabs{display:flex;gap:24px;border-bottom:1px solid var(--line)}
+.tw-tabs button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:10px 2px;cursor:pointer;color:var(--muted);font-weight:500}
+.tw-tabs button.on{color:var(--ink);border-bottom-color:var(--accent)}
+.lt-sec{padding:28px 30px;gap:18px;line-height:1.7}
+.lt-sec .nav{margin-top:10px}
+.tw-vbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.tw-card{max-width:620px;min-height:290px;margin:0 auto;padding:32px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.tw-card .vc-word{justify-content:center}
+.tw-card .vc-word b{font-family:var(--display);font-size:2rem;flex-basis:100%;line-height:1.2}
+.tw-card .vc-ex{justify-content:center}
+.tw-card .nav{align-self:stretch;justify-content:center}
+.tw-mean{font-size:1.2rem;font-weight:500}
+.tw-prac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.tw-prac:not(:has(.doan,.qfig,.tw-de > p)){grid-template-columns:minmax(0,1fr)}
+.tw-de{display:flex;flex-direction:column;gap:14px;min-width:0}
+.tw-de .doan,.tw-de .qfig{margin:0}
+.tw-cum summary,.tw-mau summary{cursor:pointer;font-weight:500;color:var(--accent);width:max-content;padding:6px 0}
+.tw-lam{display:flex;flex-direction:column;gap:18px;min-width:0;scroll-margin-top:84px}
+.tw-stage{padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.tw-stage.live{border-color:var(--bad)}
+.tw-stage.live .tw-phase{color:var(--bad)}
+.tw-stage .meter{width:100%;max-width:320px}
+.tw-phase{font-weight:600}
+.tw-phase::first-letter{text-transform:uppercase}
+.tw-clock{font-family:var(--display);font-size:3.4rem;line-height:1;font-variant-numeric:tabular-nums}
+.tw-q{font-size:1.1rem;font-weight:500}
+.tw-q svg{width:34px;height:34px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.tw-rv{padding:22px;display:flex;flex-direction:column;gap:14px}
+.tw-rv h2{font-size:1.1rem}
+.tw-rv ul,.tw-tc ul{margin:0;padding-left:20px}
+.tw-rv audio{width:100%;height:40px}
+.tw-ban{display:flex;flex-direction:column;gap:6px;overflow-wrap:anywhere}
+.tw-mau{padding:14px 16px;border-radius:10px;background:color-mix(in srgb,var(--c) 9%,var(--surface))}
+.tw-mau p{margin-top:6px}
+.tw-cham{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tw-tc{display:flex;flex-direction:column;gap:6px}
+.tw-w{display:flex;flex-direction:column;gap:8px}
+.tw-w textarea{width:100%;padding:12px 14px;font:inherit;line-height:1.6;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;resize:vertical}
+.tw-w textarea:focus{outline:3px solid var(--accent-soft);border-color:var(--accent)}
+.tw-tu{display:flex;gap:8px;flex-wrap:wrap}
+.tw-tu span{padding:3px 12px;border-radius:8px;border:1.5px dashed var(--line);font-weight:600}
+.tw-tu span.on{border-style:solid;border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.tw-wbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:760px){
+  .page.wide{gap:22px}
+  .tw-skills,.tw-prac{grid-template-columns:minmax(0,1fr)}
+  .tw-skill{padding:18px;gap:14px}
+  .tw-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+  .tw-rail{position:static;flex-direction:row;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;gap:8px}
+  .tw-rail::-webkit-scrollbar{display:none}
+  .tw-tab{flex:none;max-width:230px;justify-content:center;border:1.5px solid var(--line);background:var(--surface);padding:8px 14px}
+  .tw-tab.on{border-color:var(--c)}
+  .tw-row{padding-right:12px}
+  .tw-row .item{padding:16px 10px 16px 14px;gap:12px}
+  .lt-sec{padding:20px 18px}
+  .tw-card{padding:24px 18px;min-height:260px}
+  .vc-row summary{grid-template-columns:minmax(0,1fr)}
+}
 
 /* ---------- TOEIC đợt 2: câu điền chữ, đoạn văn Reading ---------- */
 .fill{display:flex;gap:10px;flex-wrap:wrap}

@@ -606,6 +606,7 @@
       "ten": "TOEIC - Nói",
       "khu": "toeic",
       "icon": "hinh/mon/toeic-noi.svg",
+      "file_cau_hoi": "du-lieu/toeic-noi.json",
       "tai_lieu": []
     },
     {

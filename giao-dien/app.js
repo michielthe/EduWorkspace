@@ -996,7 +996,7 @@
     function turn(k) {
       if (dead) return;
       if (k >= b.luot.length) return speakDone();
-      var t = b.luot[k], many = b.luot.length > 1, q = t.chi_nghe ? '<span class="muted">Nghe câu hỏi ' + (k + 1) + "</span>" : bold(t.hoi), pre = many ? "Câu " + (k + 1) + ": " : "";
+      var t = b.luot[k], many = b.luot.length > 1, q = t.chi_nghe && CAN_SPEAK ? '<span class="muted">Nghe câu hỏi ' + (k + 1) + "</span>" : bold(t.hoi), pre = many ? "Câu " + (k + 1) + ": " : "";
       var asked = false;
       function prep() {
         if (asked || dead) return; asked = true; clear();

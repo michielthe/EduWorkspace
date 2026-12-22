@@ -502,6 +502,7 @@
         var ch = findChapter(d, quiz.ch);
         if (quiz.view === "luyen") practiceView(d, ch, quiz.bt); else lessonView(d, ch, quiz.tab, quiz.step);
       });
+      if (quiz.view === "de") return deView(quiz.de);
       subjectsView(khu);
     }).catch(function (e) { render(errorBox(e), "err"); });
   }
@@ -712,7 +713,7 @@
 
   function toeicHome() {
     quiz = { view: "mon", khu: "toeic" };
-    var list = registry.mon.filter(function (m) { return khuOf(m) === "toeic"; });
+    var list = registry.mon.filter(function (m) { return khuOf(m) === "toeic" && !m.de; });
     var base = ["toeic-ngu-phap", "toeic-tu-vung"], skills = Object.keys(TOEIC).filter(function (k) { return base.indexOf(k) < 0; });
     function card(ma) {
       var m = list.filter(function (x) { return x.ma_mon === ma; })[0]; if (!m) return "";
@@ -723,9 +724,11 @@
         + '<span class="tw-skill-prog" data-prog="' + esc(ma) + '">' + (ok ? "Đang tải..." : "Đang soạn, sắp có") + "</span></span></button>";
     }
     render('<div class="stack"><h1>Ôn TOEIC 4 kỹ năng</h1><p class="muted">Chọn một kỹ năng để học theo từng phần của đề thi.</p></div><div id="tw-tiep"></div>'
-      + '<section class="stack"><h2>Bốn kỹ năng</h2><div class="tw-skills">' + skills.map(card).join("") + "</div></section>"
+      + '<section class="stack"><h2>Bốn kỹ năng</h2><div class="tw-skills">' + skills.map(card).join("") + "</div></section>" + deCards()
       + '<section class="stack"><h2>Nền tảng</h2><div class="tw-skills">' + base.map(card).join("") + "</div></section>", "toeic");
     main.querySelectorAll("[data-mon]").forEach(function (b) { b.addEventListener("click", function () { chapters(b.getAttribute("data-mon")); top(); }); });
+    main.querySelectorAll("[data-de]").forEach(function (b) { b.onclick = function () { deView(+b.getAttribute("data-de")); top(); }; });
+    wireOn(main);
     var recent = load("toeic:gan-day");
     list.filter(function (m) { return m.file_cau_hoi; }).forEach(function (m) {
       getSubject(m).then(function (d) {
@@ -740,6 +743,247 @@
         var el = main.querySelector('[data-prog="' + m.ma_mon + '"]'); if (el) el.textContent = "Lỗi tải dữ liệu: " + (e.message || e);
       });
     });
+  }
+
+  /* ================= ĐỀ THI THỬ TOEIC =================
+     Môn có trường "de" (số đề) và "phan" ("nghe" | "doc") trong danh-sach-mon.json là nửa đề 100 câu, không hiện thành môn riêng.
+     Đang làm: "toeic:de-lam". Lần thi gần nhất của mỗi nửa: "toeic:de-kq" = { "1-nghe": { t, giay, picks, orders, dung, yeu: [[on, sai, tong]] } }. */
+  var PHAN = { nghe: { ten: "Nghe", phut: 45, tu: 0, part: "1, 2, 3, 4" }, doc: { ten: "Đọc", phut: 75, tu: 100, part: "5, 6, 7" } };
+  var PART = { 1: "Mô tả tranh", 2: "Hỏi đáp", 3: "Hội thoại ngắn", 4: "Bài nói ngắn", 5: "Hoàn thành câu", 6: "Hoàn thành đoạn văn", 7: "Đọc hiểu" };
+  /* Số câu đúng trên 100 -> khoảng điểm. ETS không công bố bảng quy đổi, đây là bảng ước lượng (lumetest.com, 2026). */
+  var DIEM = [[95, 465, 495], [90, 430, 465], [85, 400, 430], [80, 370, 400], [75, 340, 370], [70, 310, 345], [60, 255, 310], [50, 205, 255], [40, 155, 205], [30, 110, 155], [20, 65, 110], [0, 5, 65]];
+  function deDiem(n) { return DIEM.filter(function (r) { return n >= r[0]; })[0].slice(1); }
+  function deMon(n, p) { return registry.mon.filter(function (m) { return m.de === n && m.phan === p && m.file_cau_hoi; })[0]; }
+  function deSo() { return [1, 2, 3, 4, 5].filter(function (n) { return deMon(n, "nghe") || deMon(n, "doc"); }); }
+  function deCau(d) { return d.chuong[0].cau; }
+  function deLam() { var p = load("toeic:de-lam"); return p && p.phan && deMon(p.de, p.phan[p.i]) ? p : null; }
+  /* Các câu chung audio hoặc đoạn văn hiện cùng lúc; Part 5 hiện 5 câu một lần. Trả về mảng các mảng số thứ tự câu. */
+  function deNhom(cau) {
+    var out = [], last = null;
+    cau.forEach(function (q, i) {
+      var k = q.nghe ? q.nghe.file : q.doan ? JSON.stringify(q.doan) : "p" + q.part + "-" + Math.floor(i / 5);
+      if (k === last) out[out.length - 1].push(i); else out.push([i]);
+      last = k;
+    });
+    return out;
+  }
+  function deTen(n, phan) { return "Đề " + n + (phan.length === 1 ? ", phần " + PHAN[phan[0]].ten : ""); }
+  /* Bài cần ôn của các nửa đề đã thi, nhiều câu sai nhất lên trước. */
+  function deYeu(keys) {
+    var kq = load("toeic:de-kq") || {}, by = {};
+    keys.forEach(function (k) { (kq[k] ? kq[k].yeu : []).forEach(function (y) { var b = by[y[0]] || (by[y[0]] = [y[0], 0, 0]); b[1] += y[1]; b[2] += y[2]; }); });
+    return Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) { return b[1] - a[1] || b[1] / b[2] - a[1] / a[2]; });
+  }
+  function onHTML(list) {
+    return '<div class="panel list">' + list.map(function (y) {
+      return '<button class="item" data-on="' + esc(y[0]) + '"><span class="item-body"><span class="item-name" data-on-ten>Đang tải...</span><span class="item-meta">Sai ' + y[1] + "/" + y[2] + ' câu trong đề thi</span></span><span class="item-go">Ôn bài này</span></button>';
+    }).join("") + "</div>";
+  }
+  function wireOn(root) {
+    root.querySelectorAll("[data-on]").forEach(function (b) {
+      var a = b.getAttribute("data-on").split(":"), m = findSubject(a[0]); if (!m) { b.remove(); return; }
+      getSubject(m).then(function (d) {
+        var ch = findChapter(d, a[1]); if (!ch) { b.remove(); return; }
+        b.querySelector("[data-on-ten]").textContent = tName(m) + ", " + ch.ten.replace(" - ", ": ");
+        b.onclick = function () { lessonView(d, ch); top(); };
+      }).catch(function () { b.remove(); });
+    });
+  }
+  function deDiemText(ks) {
+    var kq = load("toeic:de-kq") || {}, r = ks.map(function (k) { return kq[k] && deDiem(kq[k].dung); });
+    if (r.some(function (x) { return !x; })) return "";
+    return r.reduce(function (s, x) { return s + x[0]; }, 0) + " đến " + r.reduce(function (s, x) { return s + x[1]; }, 0);
+  }
+  function deCards() {
+    var lam = deLam(), so = deSo(); if (!so.length) return "";
+    var yeu = deYeu([].concat.apply([], so.map(function (n) { return [n + "-nghe", n + "-doc"]; }))).slice(0, 3);
+    return '<section class="stack"><h2>Thi thử</h2><div class="tw-skills">' + so.map(function (n) {
+      var diem = deDiemText([n + "-nghe", n + "-doc"].filter(function (k) { return deMon(n, k.split("-")[1]); }));
+      return '<button class="panel tw-skill dt-card" data-de="' + n + '"><span class="tw-skill-body"><span class="tw-skill-name">Đề ' + n + '</span><span class="muted">' + (deMon(n, "nghe") ? "Nghe, " : "") + (deMon(n, "doc") ? "Đọc, " : "") + 'Nói, Viết theo cấu trúc đề thật</span><span class="tw-skill-prog">'
+        + (lam && lam.de === n ? '<span class="resume">Đang làm dở</span>' : diem ? "<span>Nghe và Đọc ước tính " + diem + " điểm</span>" : "<span>Chưa thi</span>") + "</span></span></button>";
+    }).join("") + "</div></section>" + (yeu.length ? '<section class="stack"><h2>Nên ôn tiếp</h2>' + onHTML(yeu) + "</section>" : "");
+  }
+
+  function deView(n) {
+    quiz = { view: "de", khu: "toeic", de: n };
+    var lam = deLam(), kq = load("toeic:de-kq") || {}, co = ["nghe", "doc"].filter(function (p) { return deMon(n, p); });
+    function row(act, ten, meta, go) { return '<div class="item-row tw-row"><button class="item" data-act="' + act + '"><span class="item-body"><span class="item-name">' + ten + '</span><span class="item-meta">' + meta + '</span></span><span class="item-go">' + go + "</span></button></div>"; }
+    var h = '<div class="crumbs"><button class="link-btn" id="ve-mon">Ôn TOEIC</button><span>/</span><span>Đề ' + n + '</span></div><div class="stack"><h1>Đề thi thử ' + n + '</h1><p class="muted">Nên ngồi một chỗ yên tĩnh, đeo tai nghe và làm liền một mạch.</p></div>';
+    if (lam && lam.de === n) h += '<section class="panel resume-box"><h2>Đang làm dở ' + deTen(n, lam.phan) + "</h2><p>Đang ở phần " + PHAN[lam.phan[lam.i]].ten + (lam.phan[lam.i] === "doc" ? ", còn " + clock(lam.left) : "") + '. Đồng hồ đang dừng.</p><div class="row-actions"><button class="btn primary" id="de-tiep">Làm tiếp</button><button class="btn" id="de-bo">Bỏ bài này</button></div></section>';
+    h += '<section class="stack"><h2>Nghe và Đọc</h2><div class="panel list">'
+      + (co.length === 2 ? row("nghe,doc", "Thi cả Nghe và Đọc", "200 câu, 2 giờ" + (deDiemText([n + "-nghe", n + "-doc"]) ? ". Ước tính " + deDiemText([n + "-nghe", n + "-doc"]) + " điểm" : ""), "Thi") : "")
+      + co.map(function (p) { var k = kq[n + "-" + p]; return row(p, "Chỉ phần " + PHAN[p].ten, "Part " + PHAN[p].part + ". 100 câu, " + PHAN[p].phut + " phút" + (k ? ". Lần trước đúng " + k.dung + "/100" : ""), "Thi"); }).join("")
+      + '</div></section><section class="stack" id="de-sw"></section>'
+      + (co.some(function (p) { return kq[n + "-" + p]; }) ? '<div class="row-actions"><button class="btn" id="de-kq">Xem kết quả lần trước</button></div>' : "");
+    render(h, "toeic:de:" + n);
+    document.getElementById("ve-mon").onclick = function () { toeicHome(); top(); };
+    main.querySelectorAll("[data-act]").forEach(function (b) {
+      b.onclick = function () {
+        var phan = b.getAttribute("data-act").split(",");
+        function go() { deRun({ de: n, phan: phan, i: 0, g: 0, picks: {}, orders: {}, giay: {}, left: PHAN.doc.phut * 60 }); }
+        if (deLam()) modal({ title: "Bỏ đề đang làm dở?", body: "<p>Bắt đầu bài mới sẽ bỏ đề đang làm dở.</p>", okText: "Bắt đầu bài mới", onOk: go }); else go();
+      };
+    });
+    var b = document.getElementById("de-tiep"); if (b) b.onclick = function () { deRun(deLam()); };
+    b = document.getElementById("de-bo"); if (b) b.onclick = function () { modal({ title: "Bỏ đề này?", body: "<p>Phần đã làm sẽ bị xóa.</p>", okText: "Bỏ đề", danger: true, onOk: function () { store("toeic:de-lam", null); deView(n); } }); };
+    b = document.getElementById("de-kq"); if (b) b.onclick = function () { deKetQua(n, co.filter(function (p) { return kq[n + "-" + p]; })); };
+    /* Đề Nói, Viết là bài "Ôn đề thi" thứ n của môn Nói, Viết. */
+    Promise.all(["toeic-noi", "toeic-viet"].map(function (ma) { var m = findSubject(ma); return m && m.file_cau_hoi ? getSubject(m) : null; })).then(function (ds) {
+      var box = document.getElementById("de-sw"); if (!box) return;
+      var rows = ds.map(function (d) { return d && { d: d, ch: d.chuong.filter(function (c) { return c.nhom === "Ôn đề thi"; })[n - 1] }; }).filter(function (x) { return x && x.ch; });
+      if (!rows.length) return;
+      box.innerHTML = "<h2>Nói và Viết</h2>" + '<div class="panel list">' + rows.map(function (x, i) {
+        var s = tState(x.d, x.ch); return row("sw" + i, "Phần " + tName(x.d), TOEIC[x.d.ma_mon].de + (s.btDone ? ". Đã làm " + s.btDone + "/" + s.bt + " bài" : ""), "Thi");
+      }).join("") + "</div>";
+      rows.forEach(function (x, i) { box.querySelector('[data-act="sw' + i + '"]').onclick = function () { lessonView(x.d, x.ch, "bt"); top(); }; });
+    }).catch(function () {});
+  }
+
+  function deRun(P) {
+    quiz = { view: "de", khu: "toeic", de: P.de };
+    var phan = P.phan[P.i], nghe = phan === "nghe", m = deMon(P.de, phan);
+    render('<p class="loading">Đang tải đề...</p>', "loading");
+    getSubject(m).then(function (d) {
+      var cau = deCau(d), nhom = deNhom(cau), picks = P.picks[phan] || (P.picks[phan] = {}), orders = P.orders[phan] || (P.orders[phan] = cau.map(orderOf));
+      var tu = PHAN[phan].tu, dead = false, last = Date.now(), cho = null, au = nghe ? new Audio() : null;
+      function luu() { store("toeic:de-lam", P); }
+      function daChon() { return Object.keys(picks).length; }
+      render('<div class="quiz-top"><button class="link-btn" id="de-thoat">Tạm dừng</button><button class="link-btn" id="de-nop">' + (nghe && P.i < P.phan.length - 1 ? "Sang phần Đọc" : "Nộp bài") + "</button></div>"
+        + '<div class="quiz-head"><div class="stack"><h2>' + deTen(P.de, [phan]) + '</h2><div class="counter" id="de-dem"></div></div>' + (nghe ? "" : '<span class="timer" id="de-gio" role="timer"><b>' + clock(P.left) + "</b></span>") + "</div>"
+        + (nghe ? '<div class="panel dt-au"><button class="btn" id="de-phat" hidden>Phát</button><span id="de-tt" aria-live="polite"></span><span class="meter prog"><i id="de-bar" style="width:0;animation:none"></i></span></div>' : '<details class="dt-luoi"><summary>Danh sách câu</summary><div id="de-o"></div></details>')
+        + '<div id="de-nhom"></div><div class="nav">' + (nghe ? "<span></span>" : '<button class="btn" id="de-truoc">Trước</button>') + '<button class="btn primary" id="de-sau">Tiếp</button></div>', "toeic:de-lam");
+      stopPractice = function () { dead = true; clearInterval(tick); clearInterval(cho); if (au) { au.onended = au.ontimeupdate = au.onerror = null; au.pause(); } if (!P.xong) luu(); };
+      /* Đồng hồ chỉ chạy khi đang mở trang này; phần Nghe đi theo audio nên không đếm ngược. */
+      var tick = setInterval(function () {
+        var now = Date.now(), dt = document.visibilityState === "hidden" ? 0 : Math.min(now - last, 5000) / 1000; last = now;
+        P.giay[phan] = (P.giay[phan] || 0) + dt;
+        if (nghe) return;
+        P.left = Math.max(0, P.left - dt);
+        var el = document.getElementById("de-gio"); el.querySelector("b").textContent = clock(P.left); el.classList.toggle("low", P.left <= 300);
+        if (Math.floor(now / 5000) !== Math.floor((now - 1000) / 5000)) luu();
+        if (!P.left) xong();
+      }, 1000);
+      function dem() {
+        document.getElementById("de-dem").textContent = "Part " + cau[nhom[P.g][0]].part + ": " + PART[cau[nhom[P.g][0]].part] + ". Đã chọn " + daChon() + "/" + cau.length + " câu";
+        var o = document.getElementById("de-o"); if (!o) return;
+        o.innerHTML = nhom.map(function (g, gi) { return g.map(function (i) { return '<button class="chip' + (gi === P.g ? " on" : "") + (picks[i] != null ? " xong" : "") + '" data-g="' + gi + '" aria-label="Câu ' + (tu + i + 1) + (picks[i] != null ? ", đã chọn" : "") + '">' + (tu + i + 1) + "</button>"; }).join(""); }).join("");
+        o.querySelectorAll("[data-g]").forEach(function (b) { b.onclick = function () { P.g = +b.getAttribute("data-g"); ve(); top(); }; });
+      }
+      function ve() {
+        var g = nhom[P.g], q0 = cau[g[0]], fig = g.map(function (i) { return cau[i]; }).filter(function (q) { return q.hinh; })[0];
+        var de = doanHTML(q0) + (fig ? qfig(fig) : "");
+        document.getElementById("de-nhom").innerHTML = '<div class="' + (de ? "tw-prac" : "") + '">' + (de ? '<div class="tw-de">' + de + "</div>" : "") + '<div class="dt-cau">' + g.map(function (i) {
+          var q = cau[i];
+          return '<section class="panel dt-q' + (q.an_lua_chon ? " gon" : "") + '" data-i="' + i + '"><p class="dt-hoi" lang="en"><b>' + (tu + i + 1) + ".</b> " + bold(q.hoi.replace(/^\d+\.\s*/, "")) + '</p><div class="opts" lang="en">' + orders[i].map(function (x, pos) {
+            return '<button class="opt' + (picks[i] === pos ? " chosen" : "") + '" data-p="' + pos + '" aria-pressed="' + (picks[i] === pos) + '"><span class="key">' + KEYS[pos] + "</span>" + (q.an_lua_chon ? "" : '<span class="txt">' + rich(q.dap_an[x]) + "</span>") + "</button>";
+          }).join("") + "</div></section>";
+        }).join("") + "</div></div>";
+        main.querySelectorAll(".dt-q .opt").forEach(function (b) {
+          b.onclick = function () {
+            var s = b.closest(".dt-q"); picks[s.getAttribute("data-i")] = +b.getAttribute("data-p"); luu(); dem();
+            s.querySelectorAll(".opt").forEach(function (o) { var on = o === b; o.classList.toggle("chosen", on); o.setAttribute("aria-pressed", on); });
+          };
+        });
+        var cuoi = P.g === nhom.length - 1, t = document.getElementById("de-truoc"); if (t) t.disabled = !P.g;
+        document.getElementById("de-sau").textContent = !cuoi ? "Tiếp" : nghe && P.i < P.phan.length - 1 ? "Sang phần Đọc" : "Nộp bài";
+        dem(); luu(); if (nghe) phat(q0.nghe.file, g.length);
+      }
+      /* Nghe: tự phát một lần, hết audio thì chờ 5 giây (hoặc 8 giây mỗi câu của nhóm Part 3, 4) rồi sang câu sau, không quay lại. */
+      function phat(file, n) {
+        var tt = document.getElementById("de-tt"), bar = document.getElementById("de-bar"), nut = document.getElementById("de-phat");
+        clearInterval(cho); nut.hidden = true; bar.style.width = 0; au.onended = null; au.pause();
+        function cho1(sec, chu, roi) {
+          var end = Date.now() + sec * 1000; clearInterval(cho);
+          cho = setInterval(function () {
+            var l = Math.max(0, Math.ceil((end - Date.now()) / 1000)); tt.textContent = chu + l + " giây";
+            if (!l) { clearInterval(cho); roi(); }
+          }, 250);
+        }
+        au.ontimeupdate = function () { if (au.duration) bar.style.width = au.currentTime * 100 / au.duration + "%"; };
+        function loi() { tt.textContent = "Chưa phát được audio."; nut.hidden = false; nut.onclick = bat; }
+        function bat() {
+          nut.hidden = true; tt.textContent = "Đang phát, chỉ nghe một lần";
+          au.onended = function () { bar.style.width = "100%"; cho1(n === 1 ? 5 : 8 * n, "Câu tiếp theo sau ", function () { if (P.g < nhom.length - 1) { P.g++; ve(); } else xong(); }); };
+          au.onerror = loi; au.src = file;
+          var p = au.play(); if (p && p.catch) p.catch(function (e) { if (!dead && e.name !== "AbortError") loi(); });
+        }
+        /* Part 3, 4: cho đọc trước câu hỏi 5 giây rồi mới phát. */
+        if (n > 1) cho1(5, "Đọc trước câu hỏi, audio phát sau ", bat); else bat();
+      }
+      function hoiNop() {
+        var con = cau.length - daChon(), sang = nghe && P.i < P.phan.length - 1;
+        modal({ title: sang ? "Sang phần Đọc?" : "Nộp bài?", body: con ? "<p>Còn <b>" + con + "</b> câu chưa chọn. Câu bỏ trống tính là sai." + (sang ? " Bạn không quay lại phần Nghe được." : "") + "</p>" : "<p>Bạn đã chọn đủ " + cau.length + " câu.</p>", okText: sang ? "Sang phần Đọc" : "Nộp bài", cancelText: "Làm tiếp", onOk: function () { if (!dead) xong(); } });
+      }
+      function xong() {
+        if (P.i < P.phan.length - 1) { P.i++; P.g = 0; luu(); deNghi(P); return; }
+        P.xong = true; store("toeic:de-lam", null); deCham(P);
+      }
+      document.getElementById("de-thoat").onclick = function () { deView(P.de); top(); };
+      document.getElementById("de-nop").onclick = hoiNop;
+      document.getElementById("de-sau").onclick = function () { if (P.g === nhom.length - 1) return hoiNop(); P.g++; ve(); top(); };
+      var t = document.getElementById("de-truoc"); if (t) t.onclick = function () { P.g--; ve(); top(); };
+      ve(); top();
+    }).catch(function (e) { render(errorBox(e), "err"); });
+  }
+  function deNghi(P) {
+    render('<div class="panel tw-stage"><h2>Xong phần Nghe</h2><p>Phần Đọc có 100 câu trong ' + PHAN.doc.phut + ' phút. Bạn được quay lại câu trước trong phần này.</p><button class="btn primary" id="de-doc">Bắt đầu phần Đọc</button></div>', "toeic:de-nghi");
+    document.getElementById("de-doc").onclick = function () { deRun(P); }; top();
+  }
+
+  /* Chấm: lưu kết quả từng nửa đề, ghi lịch sử và Sổ ôn tập (câu bỏ trống không đưa vào sổ). */
+  function deCham(P) {
+    Promise.all(P.phan.map(function (p) { return getSubject(deMon(P.de, p)); })).then(function (ds) {
+      var kq = load("toeic:de-kq") || {}, dung = 0;
+      ds.forEach(function (d, j) {
+        var p = P.phan[j], picks = P.picks[p] || {}, by = {}, n = 0;
+        deCau(d).forEach(function (q, i) {
+          var chon = picks[i], ok = chon != null && P.orders[p][i][chon] === 0, b = by[q.on] || (by[q.on] = [q.on, 0, 0]);
+          b[2]++; if (ok) n++; else b[1]++;
+          if (chon != null) recordAnswer(d.ma_mon, q.id, ok);
+        });
+        dung += n;
+        kq[P.de + "-" + p] = { t: Date.now(), giay: P.giay[p] || 0, picks: picks, orders: P.orders[p], dung: n, yeu: Object.keys(by).map(function (k) { return by[k]; }).filter(function (b) { return b[1]; }) };
+      });
+      store("toeic:de-kq", kq);
+      logHistory({ d: { ma_mon: ds[0].ma_mon, mon: "TOEIC - Thi thử" }, title: deTen(P.de, P.phan), kind: "thi", mode: "that", ms: P.phan.reduce(function (s, p) { return s + (P.giay[p] || 0); }, 0) * 1000 }, dung, ds.length * 100);
+      deKetQua(P.de, P.phan);
+    }).catch(function (e) { render(errorBox(e), "err"); });
+  }
+  function deKetQua(n, phan) {
+    quiz = { view: "de", khu: "toeic", de: n };
+    var kq = load("toeic:de-kq") || {}, ks = phan.map(function (p) { return n + "-" + p; });
+    Promise.all(phan.map(function (p) { return getSubject(deMon(n, p)); })).then(function (ds) {
+      var parts = [];
+      ds.forEach(function (d, j) {
+        var k = kq[ks[j]];
+        deCau(d).forEach(function (q, i) {
+          var P = parts[parts.length - 1]; if (!P || P.part !== q.part) { P = { part: q.part, d: d, sai: [], dung: 0, tong: 0 }; parts.push(P); }
+          var chon = k.picks[i], ok = chon != null && k.orders[i] && k.orders[i][chon] === 0;
+          P.tong++; if (ok) P.dung++; else P.sai.push({ q: q, so: PHAN[phan[j]].tu + i + 1, chon: chon != null && k.orders[i] ? k.orders[i][chon] : null });
+        });
+      });
+      var yeu = deYeu(ks).slice(0, 5);
+      render('<div class="crumbs"><button class="link-btn" id="ve-de">Đề ' + n + '</button><span>/</span><span>Kết quả</span></div>'
+        + '<section class="panel score"><h2>' + deTen(n, phan) + '</h2><div class="dt-diem"><b>' + deDiemText(ks) + '</b><span>điểm ước tính, trên ' + 495 * phan.length + '</span></div>'
+        + '<p>' + phan.map(function (p, j) { return PHAN[p].ten + ": đúng " + kq[ks[j]].dung + "/100, khoảng " + deDiem(kq[ks[j]].dung).join(" đến ") + " điểm, làm trong " + duration(kq[ks[j]].giay); }).join("<br>") + "</p>"
+        + '<p class="small muted">ETS không công bố bảng quy đổi điểm, nên con số này chỉ để tham khảo.</p>'
+        + '<ul class="by-chap">' + parts.map(function (x) { return '<li><span class="badge sm">P' + x.part + '</span><span class="by-name">' + PART[x.part] + '</span><span class="by-score">' + x.dung + "/" + x.tong + '</span><span class="meter"><i style="width:' + x.dung * 100 / x.tong + '%"></i></span></li>'; }).join("") + "</ul></section>"
+        + (yeu.length ? '<section class="stack"><h2>Nên ôn trước</h2>' + onHTML(yeu) + "</section>" : "")
+        + (parts.some(function (x) { return x.sai.length; }) ? '<section class="stack"><h2>Xem lại câu sai</h2>' + parts.map(function (x, i) { return x.sai.length ? '<details class="panel dt-xem" data-x="' + i + '"><summary>Part ' + x.part + ", " + x.sai.length + ' câu</summary><div class="review"></div></details>' : ""; }).join("") + "</section>" : ""), "toeic:de-kq:" + n);
+      document.getElementById("ve-de").onclick = function () { deView(n); top(); };
+      wireOn(main); top();
+      main.querySelectorAll(".dt-xem").forEach(function (el) {
+        el.addEventListener("toggle", function () {
+          var box = el.querySelector(".review"), x = parts[+el.getAttribute("data-x")]; if (!el.open || box.innerHTML) return;
+          box.innerHTML = x.sai.map(function (s) {
+            var q = s.q;
+            return '<div class="panel review-item"><div class="review-top"><div class="review-q"><b>' + s.so + ".</b> " + bold(q.hoi.replace(/^\d+\.\s*/, "")) + "</div>" + heartBtn(x.d.ma_mon, q.id) + "</div>" + qbody(q, true, "")
+              + '<div class="small ans-bad">' + (s.chon === null ? "Bỏ trống" : "Bạn chọn: " + fixedKey(q, s.chon) + rich(q.dap_an[s.chon])) + '</div><div class="small ans-ok">Đáp án đúng: ' + fixedKey(q, 0) + rich(q.dap_an[0]) + '</div><div class="small">' + bold(q.giai_thich) + "</div>" + loiHTML(q) + "</div>";
+          }).join("");
+          wireHearts(box);
+        });
+      });
+    }).catch(function (e) { render(errorBox(e), "err"); });
   }
 
   /* Thanh mục bên trái (điện thoại: hàng ngang vuốt được). items: [{ html, on, done }] */

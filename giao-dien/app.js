@@ -828,7 +828,8 @@
     tRemember(d, ch);
     var h = '<div class="crumbs"><button class="link-btn" id="ve-ds">' + esc(tName(d)) + "</button><span>/</span><span>" + esc(ch.nhom || "") + "</span></div>"
       + '<div class="tw-head"><div class="stack"><h1>' + esc(chapShort(ch)) + "</h1>" + (lt.y_chinh ? '<p class="lt-lead">' + bold(lt.y_chinh) + "</p>" : "") + "</div>"
-      + (n ? '<button class="btn' + (bt.length ? "" : " primary") + '" id="lam-bai">' + (prog ? "Làm tiếp câu " + (prog.cur + 1) + "/" + prog.ids.length : "Làm " + n + " câu hỏi") + "</button>" : "") + "</div>"
+      + (n ? '<button class="btn' + (bt.length ? "" : " primary") + '" id="lam-bai">' + (prog ? "Làm tiếp câu " + (prog.cur + 1) + "/" + prog.ids.length : "Làm " + n + " câu hỏi") + "</button>" : "")
+      + (n && ch.thoi_gian ? '<button class="btn" id="thi-de">Thi thử ' + ch.thoi_gian + " phút</button>" : "") + "</div>"
       + (tabs.length > 1 ? '<div class="tw-tabs">' + tabs.map(function (t) { return '<button class="' + (t[0] === tab ? "on" : "") + '" data-tab="' + t[0] + '"' + (t[0] === tab ? ' aria-current="true"' : "") + ">" + t[1] + "</button>"; }).join("") + "</div>" : "")
       + '<div style="--c:' + tColor(ma) + '" id="tw-body">';
     if (tab === "lt") {
@@ -849,6 +850,7 @@
     render(h + "</div>", "toeic:" + ma + ":" + ch.id);
     document.getElementById("ve-ds").onclick = function () { chapters(ma); top(); };
     var b = document.getElementById("lam-bai"); if (b) b.onclick = function () { openChapter(d, ch); top(); };
+    b = document.getElementById("thi-de"); if (b) b.onclick = function () { startPaper(d, ch); };
     main.querySelectorAll("[data-tab]").forEach(function (x) { x.addEventListener("click", function () { lessonView(d, ch, x.getAttribute("data-tab")); }); });
     main.querySelectorAll("[data-bt]").forEach(function (x) { x.addEventListener("click", function () { practiceView(d, ch, +x.getAttribute("data-bt")); top(); }); });
     function toStep(i) {
@@ -1060,9 +1062,20 @@
     if (viet) write(); else speakIdle();
   }
 
+  /* Xáo trộn nhưng giữ các câu chung một đoạn văn (hoặc một file nghe) đi liền nhau, đúng thứ tự. */
+  function mix(list) {
+    var by = {}, groups = [];
+    list.forEach(function (x) {
+      var q = x.q || x, k = q.doan ? JSON.stringify(q.doan) : q.nghe ? q.nghe.file : "";
+      if (k && by[k]) by[k].push(x);
+      else { var g = [x]; if (k) by[k] = g; groups.push(g); }
+    });
+    return [].concat.apply([], shuffle(groups));
+  }
+
   function start(d, ch, onlyIds) {
     var qs = onlyIds ? ch.cau.filter(function (q) { return onlyIds.indexOf(q.id) >= 0; }) : ch.cau.slice();
-    if (load("xao-tron") === true) qs = shuffle(qs);
+    if (load("xao-tron") === true) qs = mix(qs);
     quiz = { view: "quiz", mon: d.ma_mon, khu: khuOfCode(d.ma_mon), s: { d: d, kind: "chuong", ch: ch, title: ch.ten + (onlyIds ? " (làm lại câu sai)" : ""), mode: "luyen",
       cur: 0, retry: !!onlyIds, streak: 0, ms: 0, key: progKey(d, ch),
       items: qs.map(function (q) { return { q: q, chId: ch.id, order: orderOf(q), pick: null }; }) } };
@@ -1096,9 +1109,9 @@
     plan.forEach(function (p) {
       var hard = shuffle(p.ch.cau.filter(function (q) { return q.kho; })).slice(0, p.hard);
       var norm = shuffle(p.ch.cau.filter(function (q) { return !q.kho; })).slice(0, p.norm);
-      hard.concat(norm).forEach(function (q) { items.push({ q: q, chId: p.ch.id, order: orderOf(q), pick: null }); });
+      p.ch.cau.filter(function (q) { return hard.indexOf(q) >= 0 || norm.indexOf(q) >= 0; }).forEach(function (q) { items.push({ q: q, chId: p.ch.id, order: orderOf(q), pick: null }); });
     });
-    items = shuffle(items);
+    items = mix(items);
     var title = "Thi thử: " + items.length + " câu, " + plan.length + " " + unitOf(d.ma_mon) + (cfg.mode === "that" ? ", " + cfg.minutes + " phút" : "");
     return { d: d, kind: "thi", title: title, mode: cfg.mode, retry: false, cur: 0, streak: 0, ms: 0, key: examKey(d),
       exam: { chs: cfg.chs, n: cfg.n, minutes: cfg.minutes, left: cfg.minutes * 60 }, items: items };
@@ -1108,9 +1121,20 @@
     quiz = { view: "quiz", mon: d.ma_mon, khu: khuOfCode(d.ma_mon), s: buildExam(d, cfg) };
     save(); renderQuiz(0); top();
   }
+  /* Đề trọn vẹn (chương có thoi_gian): đủ câu, đúng thứ tự đề, đếm ngược, nộp mới biết điểm. */
+  function startPaper(d, ch) {
+    function go() {
+      quiz = { view: "quiz", mon: d.ma_mon, khu: khuOfCode(d.ma_mon), s: { d: d, kind: "thi", title: "Thi thử: " + chapShort(ch) + ", " + ch.thoi_gian + " phút", mode: "that", retry: false,
+        cur: 0, streak: 0, ms: 0, key: examKey(d), exam: { de: ch.id, chs: [ch.id], n: ch.cau.length, minutes: ch.thoi_gian, left: ch.thoi_gian * 60 },
+        items: ch.cau.map(function (q) { return { q: q, chId: ch.id, order: orderOf(q), pick: null }; }) } };
+      save(); renderQuiz(0); top();
+    }
+    if (examProgress(d)) modal({ title: "Bỏ bài thi đang làm dở?", body: "<p>Bắt đầu bài mới sẽ bỏ bài thi đang làm dở. Bài bỏ dở không ghi vào lịch sử.</p>", okText: "Bắt đầu bài mới", onOk: go });
+    else go();
+  }
   function startRetryList(d, items, from) {
     var list = items.map(function (it) { return { q: it.q, chId: it.chId, order: orderOf(it.q), pick: null }; });
-    if (load("xao-tron") === true) list = shuffle(list);
+    if (load("xao-tron") === true) list = mix(list);
     quiz = { view: "quiz", mon: d.ma_mon, khu: khuOfCode(d.ma_mon), s: { d: d, kind: "thi", title: "Thi thử: làm lại " + list.length + " câu sai", mode: "luyen", retry: true,
       cur: 0, streak: 0, ms: 0, key: examKey(d), exam: from.exam, items: list } };
     save(); renderQuiz(0); top();
@@ -1478,7 +1502,7 @@
     h += '<div class="row-actions">'
       + (redo.length ? '<button class="btn primary" id="lai-sai">Làm lại ' + redo.length + " câu sai</button>" : "")
       + (!ex && skip.length ? '<button class="btn' + (redo.length ? "" : " primary") + '" id="lam-tiep">Làm tiếp ' + skip.length + " câu chưa làm</button>" : "")
-      + (s.kind === "thi" ? '<button class="btn" id="thi-lai">Thi lại đề mới</button>' : '<button class="btn" id="lai-het">Làm lại cả ' + unitOf(s.d.ma_mon) + "</button>") + "</div></section>";
+      + (s.kind === "thi" ? '<button class="btn" id="thi-lai">' + (s.exam && s.exam.de ? "Thi lại đề này" : "Thi lại đề mới") + '</button>' : '<button class="btn" id="lai-het">Làm lại cả ' + unitOf(s.d.ma_mon) + "</button>") + "</div></section>";
     if (review.length) {
       h += '<section class="stack"><h2>Cần xem lại</h2><div class="review">';
       review.forEach(function (it) {
@@ -1499,7 +1523,7 @@
     document.getElementById("ve-chuong").onclick = function () { chapters(s.d.ma_mon); top(); };
     var b = document.getElementById("lai-het"); if (b) b.onclick = function () { start(s.d, s.ch); top(); };
     b = document.getElementById("thi-lai");
-    if (b) b.onclick = function () { var c = load("thi-cai-dat:" + s.d.ma_mon); if (c) startExam(s.d, c); else examSetup(s.d.ma_mon); };
+    if (b) b.onclick = function () { var c = load("thi-cai-dat:" + s.d.ma_mon); if (s.exam && s.exam.de && findChapter(s.d, s.exam.de)) startPaper(s.d, findChapter(s.d, s.exam.de)); else if (c) startExam(s.d, c); else examSetup(s.d.ma_mon); };
     b = document.getElementById("lai-sai");
     if (b) b.onclick = function () {
       if (s.kind === "thi") startRetryList(s.d, redo, s);

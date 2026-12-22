@@ -1,0 +1,2614 @@
+{
+ "mon": "TOEIC - Đề 1 - Nghe",
+ "ma_mon": "toeic-de-1-nghe",
+ "phien_ban": 1,
+ "chuong": [
+  {
+   "id": "c1",
+   "nhom": "Đề 1",
+   "ten": "Bài 1 - Đề 1, phần Nghe",
+   "thoi_gian": 45,
+   "cau": [
+    {
+     "id": "c1-01",
+     "part": 1,
+     "on": "toeic-nghe:c1",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p1-1.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p1-01.mp3",
+      "loi": [
+       "(A) Some customers are looking at menus.",
+       "(B) A waiter is standing next to a table.",
+       "(C) Some umbrellas are being folded up.",
+       "(D) A man is pouring coffee into a cup."
+      ]
+     },
+     "dap_an": [
+      "A waiter is standing next to a table.",
+      "A man is pouring coffee into a cup.",
+      "Some customers are looking at menus.",
+      "Some umbrellas are being folded up."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người phục vụ đứng cạnh bàn của hai vị khách. Khách đang cầm cốc chứ không xem thực đơn, các ô đều đang mở.",
+     "kho": false,
+     "nguon": "Đề 1, Part 1"
+    },
+    {
+     "id": "c1-02",
+     "part": 1,
+     "on": "toeic-nghe:c1",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p1-2.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p1-02.mp3",
+      "loi": [
+       "(A) A woman is pulling a suitcase.",
+       "(B) A man is getting up from a bench.",
+       "(C) A woman is stepping onto a train.",
+       "(D) Some bags are being loaded onto a train."
+      ]
+     },
+     "dap_an": [
+      "A woman is pulling a suitcase.",
+      "A woman is stepping onto a train.",
+      "A man is getting up from a bench.",
+      "Some bags are being loaded onto a train."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người phụ nữ áo đỏ đi trên sân ga, tay kéo va li. Cô chưa lên tàu, còn người đàn ông vẫn ngồi đọc báo.",
+     "kho": false,
+     "nguon": "Đề 1, Part 1"
+    },
+    {
+     "id": "c1-03",
+     "part": 1,
+     "on": "toeic-nghe:c1",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p1-3.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p1-03.mp3",
+      "loi": [
+       "(A) She's handing a key to a guest.",
+       "(B) She's switching off a lamp.",
+       "(C) She's talking on the phone.",
+       "(D) She's reaching for a bell on the counter."
+      ]
+     },
+     "dap_an": [
+      "She's talking on the phone.",
+      "She's reaching for a bell on the counter.",
+      "She's switching off a lamp.",
+      "She's handing a key to a guest."
+     ],
+     "thu_tu": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Cô lễ tân đang nghe điện thoại, tay ghi chép. Chuông và đèn có trong ảnh nhưng cô không chạm vào.",
+     "kho": false,
+     "nguon": "Đề 1, Part 1"
+    },
+    {
+     "id": "c1-04",
+     "part": 1,
+     "on": "toeic-nghe:c1",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p1-4.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p1-04.mp3",
+      "loi": [
+       "(A) They're carrying boxes up some stairs.",
+       "(B) A suitcase is being unpacked.",
+       "(C) They're washing the windows of a car.",
+       "(D) The back of a vehicle has been left open."
+      ]
+     },
+     "dap_an": [
+      "The back of a vehicle has been left open.",
+      "A suitcase is being unpacked.",
+      "They're carrying boxes up some stairs.",
+      "They're washing the windows of a car."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Cửa sau của xe đang mở lên (has been left open: trạng thái). Hai người đang nhấc va li, không mở đồ ra và không lau kính.",
+     "kho": true,
+     "nguon": "Đề 1, Part 1"
+    },
+    {
+     "id": "c1-05",
+     "part": 1,
+     "on": "toeic-nghe:c1",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p1-5.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p1-05.mp3",
+      "loi": [
+       "(A) Bicycles are lined up beside a waterway.",
+       "(B) A path is being repaved.",
+       "(C) Cyclists are crossing a bridge.",
+       "(D) Some people are fishing from a boat."
+      ]
+     },
+     "dap_an": [
+      "Bicycles are lined up beside a waterway.",
+      "Cyclists are crossing a bridge.",
+      "Some people are fishing from a boat.",
+      "A path is being repaved."
+     ],
+     "thu_tu": [
+      0,
+      3,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Xe đạp dựng thành hàng dọc con kênh (waterway = đường nước). Không có ai đang đạp xe, câu cá hay làm đường.",
+     "kho": false,
+     "nguon": "Đề 1, Part 1"
+    },
+    {
+     "id": "c1-06",
+     "part": 1,
+     "on": "toeic-nghe:c1",
+     "hoi": "Nghe 4 câu mô tả rồi chọn câu mô tả đúng nhất bức ảnh.",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p1-6.jpg",
+      "chu_thich": "Ảnh Part 1 (ảnh minh họa tạo bằng AI)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p1-06.mp3",
+      "loi": [
+       "(A) Diners are sitting in the shade.",
+       "(B) Some chairs are being unfolded.",
+       "(C) Some umbrellas have been closed.",
+       "(D) Tables are being set for a meal."
+      ]
+     },
+     "dap_an": [
+      "Some umbrellas have been closed.",
+      "Some chairs are being unfolded.",
+      "Diners are sitting in the shade.",
+      "Tables are being set for a meal."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0,
+      3
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Các ô che nắng đang cụp lại, tức đã được đóng. Ảnh không có người nên các câu với “are being” đều sai.",
+     "kho": true,
+     "nguon": "Đề 1, Part 1"
+    },
+    {
+     "id": "c1-07",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-01.mp3",
+      "loi": [
+       "M: When is the new photocopier being delivered?",
+       "W: (A) Sometime next week.",
+       "W: (B) Yes, ten copies, please.",
+       "W: (C) To the second floor."
+      ]
+     },
+     "dap_an": [
+      "Sometime next week.",
+      "To the second floor.",
+      "Yes, ten copies, please."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi When, trả lời bằng thời gian “next week”. “Second floor” trả lời Where, còn “copies” chỉ lặp âm của photocopier.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-08",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-02.mp3",
+      "loi": [
+       "W: Who approved the travel request?",
+       "M: (A) A trip to Chicago.",
+       "M: (B) The form is on the Web site.",
+       "M: (C) Ms. Alvarez did, this morning."
+      ]
+     },
+     "dap_an": [
+      "Ms. Alvarez did, this morning.",
+      "A trip to Chicago.",
+      "The form is on the Web site."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi Who, trả lời bằng tên người: cô Alvarez đã duyệt. Hai câu kia chỉ liên quan chủ đề đi công tác.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-09",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-03.mp3",
+      "loi": [
+       "M: Where can I find the visitor parking passes?",
+       "W: (A) For about two hours.",
+       "W: (B) Check with the front desk.",
+       "W: (C) The park opens at nine."
+      ]
+     },
+     "dap_an": [
+      "Check with the front desk.",
+      "The park opens at nine.",
+      "For about two hours."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Bảo người hỏi ra quầy lễ tân là cách trả lời Where gián tiếp. “Park” là bẫy âm với parking.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-10",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-04.mp3",
+      "loi": [
+       "W: Why is the cafeteria closed today?",
+       "M: (A) The kitchen is being renovated.",
+       "M: (B) It's close to the elevator.",
+       "M: (C) A sandwich and a salad."
+      ]
+     },
+     "dap_an": [
+      "The kitchen is being renovated.",
+      "It's close to the elevator.",
+      "A sandwich and a salad."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Lý do là nhà bếp đang được sửa, không cần có because. “Close to” (gần) là bẫy âm với closed.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-11",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-05.mp3",
+      "loi": [
+       "M: How long have you been working at this branch?",
+       "W: (A) About ten kilometers.",
+       "W: (B) Since last spring.",
+       "W: (C) At the bank downtown."
+      ]
+     },
+     "dap_an": [
+      "Since last spring.",
+      "About ten kilometers.",
+      "At the bank downtown."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How long hỏi khoảng thời gian, trả lời “từ mùa xuân năm ngoái”. Mười ki-lô-mét là khoảng cách.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-12",
+     "part": 2,
+     "on": "toeic-nghe:c3",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-06.mp3",
+      "loi": [
+       "W: Didn't you order more printer paper?",
+       "M: (A) The daily newspaper.",
+       "M: (B) In alphabetical order.",
+       "M: (C) It should arrive this afternoon."
+      ]
+     },
+     "dap_an": [
+      "It should arrive this afternoon.",
+      "The daily newspaper.",
+      "In alphabetical order."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "“Chiều nay giấy sẽ tới” ngầm nói đã đặt rồi. Hai câu kia lặp âm paper và order.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-13",
+     "part": 2,
+     "on": "toeic-nghe:c4",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-07.mp3",
+      "loi": [
+       "M: Would you like me to book the conference room?",
+       "W: (A) There were four speakers.",
+       "W: (B) I've already reserved it.",
+       "W: (C) A book about finance."
+      ]
+     },
+     "dap_an": [
+      "I've already reserved it.",
+      "A book about finance.",
+      "There were four speakers."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người đáp từ chối khéo vì đã đặt phòng rồi. Book ở câu hỏi là động từ “đặt”, không phải quyển sách.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-14",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-08.mp3",
+      "loi": [
+       "W: What did you think of the job candidate?",
+       "M: (A) She seemed very well prepared.",
+       "M: (B) An online application.",
+       "M: (C) I think it's on Tuesday."
+      ]
+     },
+     "dap_an": [
+      "She seemed very well prepared.",
+      "An online application.",
+      "I think it's on Tuesday."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi nhận xét về ứng viên, trả lời là cô ấy chuẩn bị rất kỹ. “I think” chỉ lặp từ trong câu hỏi.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-15",
+     "part": 2,
+     "on": "toeic-nghe:c3",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-09.mp3",
+      "loi": [
+       "M: The train to the airport leaves at noon, doesn't it?",
+       "W: (A) An airport security officer.",
+       "W: (B) No, I left them at home.",
+       "W: (C) Let me look at the schedule."
+      ]
+     },
+     "dap_an": [
+      "Let me look at the schedule.",
+      "No, I left them at home.",
+      "An airport security officer."
+     ],
+     "thu_tu": [
+      2,
+      1,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người đáp không chắc nên nói để xem lịch tàu, kiểu trả lời gián tiếp hay gặp. “Left” là bẫy với leaves.",
+     "kho": true,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-16",
+     "part": 2,
+     "on": "toeic-nghe:c3",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-10.mp3",
+      "loi": [
+       "W: Should we take a taxi or walk to the restaurant?",
+       "M: (A) Yes, I took one.",
+       "M: (B) The fish was excellent.",
+       "M: (C) It's only two blocks away."
+      ]
+     },
+     "dap_an": [
+      "It's only two blocks away.",
+      "Yes, I took one.",
+      "The fish was excellent."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "“Chỉ cách hai dãy phố” ngầm chọn đi bộ. Câu hỏi lựa chọn hiếm khi trả lời bằng Yes hay No.",
+     "kho": true,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-17",
+     "part": 2,
+     "on": "toeic-nghe:c4",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-11.mp3",
+      "loi": [
+       "M: I can't open the attachment you sent me.",
+       "W: (A) Yes, it's a nice apartment.",
+       "W: (B) I'll send it in a different format.",
+       "W: (C) The store opens at ten."
+      ]
+     },
+     "dap_an": [
+      "I'll send it in a different format.",
+      "The store opens at ten.",
+      "Yes, it's a nice apartment."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người nghe đưa ra cách xử lý: gửi lại ở định dạng khác. “Opens” và “apartment” là bẫy âm.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-18",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-12.mp3",
+      "loi": [
+       "W: Which supplier did we use for last year's banquet?",
+       "M: (A) I wasn't working here then.",
+       "M: (B) About two hundred guests.",
+       "M: (C) Yes, some office supplies."
+      ]
+     },
+     "dap_an": [
+      "I wasn't working here then.",
+      "About two hundred guests.",
+      "Yes, some office supplies."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "“Lúc đó tôi chưa làm ở đây” nghĩa là không biết. Câu hỏi Which không trả lời bằng Yes.",
+     "kho": true,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-19",
+     "part": 2,
+     "on": "toeic-nghe:c4",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-13.mp3",
+      "loi": [
+       "M: Could you help me move these chairs?",
+       "W: (A) She's the chairperson.",
+       "W: (B) No, a moving company.",
+       "W: (C) Sure, where do you want them?"
+      ]
+     },
+     "dap_an": [
+      "Sure, where do you want them?",
+      "She's the chairperson.",
+      "No, a moving company."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Nhận lời giúp rồi hỏi lại muốn để ghế ở đâu. “Chairperson” và “moving” chỉ lặp âm.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-20",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-14.mp3",
+      "loi": [
+       "W: How often do you back up your files?",
+       "M: (A) At the end of every day.",
+       "M: (B) My back feels much better.",
+       "M: (C) In the filing cabinet."
+      ]
+     },
+     "dap_an": [
+      "At the end of every day.",
+      "In the filing cabinet.",
+      "My back feels much better."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "How often hỏi tần suất, trả lời là cuối mỗi ngày. “Back” ở câu kia là cái lưng.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-21",
+     "part": 2,
+     "on": "toeic-nghe:c3",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-15.mp3",
+      "loi": [
+       "M: Has the budget report been finalized?",
+       "W: (A) The final game of the season.",
+       "W: (B) Not without the sales figures.",
+       "W: (C) A reporter from the local paper."
+      ]
+     },
+     "dap_an": [
+      "Not without the sales figures.",
+      "A reporter from the local paper.",
+      "The final game of the season."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Chưa có số liệu doanh thu thì chưa xong được, tức là chưa. “Reporter” và “final” là bẫy âm.",
+     "kho": true,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-22",
+     "part": 2,
+     "on": "toeic-nghe:c4",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-16.mp3",
+      "loi": [
+       "W: Why don't we hold the picnic indoors this year?",
+       "M: (A) That might be safer with this weather.",
+       "M: (B) He's holding it now.",
+       "M: (C) Because the door was locked."
+      ]
+     },
+     "dap_an": [
+      "That might be safer with this weather.",
+      "Because the door was locked.",
+      "He's holding it now."
+     ],
+     "thu_tu": [
+      0,
+      2,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "“Why don't we” là lời đề nghị chứ không hỏi lý do, nên câu bắt đầu bằng because là bẫy.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-23",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-17.mp3",
+      "loi": [
+       "M: Where did you get that jacket?",
+       "W: (A) A size medium, please.",
+       "W: (B) I'll get there by bus.",
+       "W: (C) It was a gift from my sister."
+      ]
+     },
+     "dap_an": [
+      "It was a gift from my sister.",
+      "A size medium, please.",
+      "I'll get there by bus."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi áo có ở đâu ra, trả lời là quà của em gái, không cần nêu địa điểm.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-24",
+     "part": 2,
+     "on": "toeic-nghe:c4",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-18.mp3",
+      "loi": [
+       "W: The elevator is out of order again.",
+       "M: (A) I'd like to order the soup.",
+       "M: (B) Someone's on the way to fix it.",
+       "M: (C) It's on the top shelf."
+      ]
+     },
+     "dap_an": [
+      "Someone's on the way to fix it.",
+      "I'd like to order the soup.",
+      "It's on the top shelf."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Nghe báo thang máy hỏng, người đáp cho biết thợ đang tới. “Order” ở câu kia là gọi món.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-25",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-19.mp3",
+      "loi": [
+       "M: Who's leading the workshop this afternoon?",
+       "W: (A) The shop closes at six.",
+       "W: (B) It's been postponed until Friday.",
+       "W: (C) In the training room."
+      ]
+     },
+     "dap_an": [
+      "It's been postponed until Friday.",
+      "In the training room.",
+      "The shop closes at six."
+     ],
+     "thu_tu": [
+      2,
+      0,
+      1
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Buổi học đã dời sang thứ Sáu nên chiều nay không ai dạy cả. Đây là câu trả lời gián tiếp cho Who.",
+     "kho": true,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-26",
+     "part": 2,
+     "on": "toeic-nghe:c3",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-20.mp3",
+      "loi": [
+       "W: Are you going to the product launch tonight?",
+       "M: (A) I have a deadline to meet.",
+       "M: (B) I had lunch already.",
+       "M: (C) A new line of headphones."
+      ]
+     },
+     "dap_an": [
+      "I have a deadline to meet.",
+      "I had lunch already.",
+      "A new line of headphones."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Phải làm cho kịp hạn, tức là không đi được. “Lunch” nghe gần giống launch.",
+     "kho": true,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-27",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-21.mp3",
+      "loi": [
+       "M: What's the fastest way to get to the convention center?",
+       "W: (A) About a thousand people.",
+       "W: (B) In the center of the table.",
+       "W: (C) The subway, at this time of day."
+      ]
+     },
+     "dap_an": [
+      "The subway, at this time of day.",
+      "About a thousand people.",
+      "In the center of the table."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Hỏi cách đi nhanh nhất, trả lời là tàu điện ngầm. “Center” chỉ lặp từ.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-28",
+     "part": 2,
+     "on": "toeic-nghe:c3",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-22.mp3",
+      "loi": [
+       "W: Do you want to present first, or should I?",
+       "M: (A) A present for my colleague.",
+       "M: (B) On the first of the month.",
+       "M: (C) I'd rather go second."
+      ]
+     },
+     "dap_an": [
+      "I'd rather go second.",
+      "A present for my colleague.",
+      "On the first of the month."
+     ],
+     "thu_tu": [
+      1,
+      2,
+      0
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "“Tôi muốn trình bày thứ hai” nghĩa là mời người kia làm trước. “Present” ở câu kia là món quà.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-29",
+     "part": 2,
+     "on": "toeic-nghe:c3",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-23.mp3",
+      "loi": [
+       "M: You've met our new regional manager, haven't you?",
+       "W: (A) The meeting room is upstairs.",
+       "W: (B) Yes, at last month's conference.",
+       "W: (C) It's a very large region."
+      ]
+     },
+     "dap_an": [
+      "Yes, at last month's conference.",
+      "The meeting room is upstairs.",
+      "It's a very large region."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Xác nhận đã gặp, ở hội nghị tháng trước. Hai câu kia lặp âm met và regional.",
+     "kho": false,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-30",
+     "part": 2,
+     "on": "toeic-nghe:c2",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-24.mp3",
+      "loi": [
+       "W: When will we find out who got the promotion?",
+       "M: (A) The director is still deciding.",
+       "M: (B) A twenty percent discount.",
+       "M: (C) They found it under the desk."
+      ]
+     },
+     "dap_an": [
+      "The director is still deciding.",
+      "A twenty percent discount.",
+      "They found it under the desk."
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Giám đốc còn đang cân nhắc, tức chưa biết khi nào có kết quả. “Discount” là bẫy vì promotion còn có nghĩa khuyến mãi.",
+     "kho": true,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-31",
+     "part": 2,
+     "on": "toeic-nghe:c4",
+     "hoi": "Nghe câu hỏi hoặc câu nói, rồi chọn câu đáp lại phù hợp nhất.",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p2-25.mp3",
+      "loi": [
+       "M: These boxes need to be shipped today.",
+       "W: (A) I took a ship to the island.",
+       "W: (B) The courier comes at four.",
+       "W: (C) No, I don't need a receipt."
+      ]
+     },
+     "dap_an": [
+      "The courier comes at four.",
+      "I took a ship to the island.",
+      "No, I don't need a receipt."
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2
+     ],
+     "an_lua_chon": true,
+     "giai_thich": "Người giao hàng tới lúc bốn giờ, tức hôm nay vẫn kịp gửi. “Ship” ở câu kia là con tàu.",
+     "kho": true,
+     "nguon": "Đề 1, Part 2"
+    },
+    {
+     "id": "c1-32",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "Why is the man calling?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-01.mp3",
+      "loi": [
+       "W: Thank you for calling Northfield Furniture. How can I help you?",
+       "M: Hi. The bookcase I ordered was delivered yesterday, but when I started putting it together, I noticed that one of the shelves isn't there.",
+       "W: I'm sorry about that. Do you have your order number? It should be at the top of your receipt.",
+       "M: Yes, it's 4728.",
+       "W: Thank you, I see it here. We have that part in our warehouse, so I'll mail it to you this afternoon. And to apologize for the trouble, I'll also e-mail you a coupon for your next purchase."
+      ]
+     },
+     "dap_an": [
+      "To report a missing part",
+      "To change a delivery address",
+      "To ask about store hours",
+      "To cancel an order"
+     ],
+     "giai_thich": "Anh nói “one of the shelves isn't there”: thiếu một tấm kệ.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-33",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "What information does the woman ask for?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-01.mp3",
+      "loi": [
+       "W: Thank you for calling Northfield Furniture. How can I help you?",
+       "M: Hi. The bookcase I ordered was delivered yesterday, but when I started putting it together, I noticed that one of the shelves isn't there.",
+       "W: I'm sorry about that. Do you have your order number? It should be at the top of your receipt.",
+       "M: Yes, it's 4728.",
+       "W: Thank you, I see it here. We have that part in our warehouse, so I'll mail it to you this afternoon. And to apologize for the trouble, I'll also e-mail you a coupon for your next purchase."
+      ]
+     },
+     "dap_an": [
+      "An order number",
+      "A home address",
+      "A credit card number",
+      "A product color"
+     ],
+     "giai_thich": "Cô hỏi “Do you have your order number?”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-34",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "What will the woman send by e-mail?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-01.mp3",
+      "loi": [
+       "W: Thank you for calling Northfield Furniture. How can I help you?",
+       "M: Hi. The bookcase I ordered was delivered yesterday, but when I started putting it together, I noticed that one of the shelves isn't there.",
+       "W: I'm sorry about that. Do you have your order number? It should be at the top of your receipt.",
+       "M: Yes, it's 4728.",
+       "W: Thank you, I see it here. We have that part in our warehouse, so I'll mail it to you this afternoon. And to apologize for the trouble, I'll also e-mail you a coupon for your next purchase."
+      ]
+     },
+     "dap_an": [
+      "A discount coupon",
+      "Assembly instructions",
+      "A copy of a receipt",
+      "A product catalog"
+     ],
+     "giai_thich": "“I'll also e-mail you a coupon”. Tấm kệ thì gửi qua bưu điện (mail), không phải e-mail.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-35",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What is the woman preparing for?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-02.mp3",
+      "loi": [
+       "M: Priya, are you ready for tomorrow's training session on the new accounting software?",
+       "W: Almost. The slides are finished, but I just found out that twenty-five people have signed up. The room I reserved only seats twenty.",
+       "M: The seminar room on the fifth floor is bigger. I used it last week, and it has enough computers for everyone.",
+       "W: Perfect. I'll check whether it's free. If it is, I'll need to let everyone know about the change.",
+       "M: I can take care of that. Just send me the list of names, and I'll write to them before I leave today."
+      ]
+     },
+     "dap_an": [
+      "A training session",
+      "A job interview",
+      "A client visit",
+      "A budget meeting"
+     ],
+     "giai_thich": "Người nam hỏi cô đã sẵn sàng cho “tomorrow's training session” chưa.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-36",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What problem does the woman mention?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-02.mp3",
+      "loi": [
+       "M: Priya, are you ready for tomorrow's training session on the new accounting software?",
+       "W: Almost. The slides are finished, but I just found out that twenty-five people have signed up. The room I reserved only seats twenty.",
+       "M: The seminar room on the fifth floor is bigger. I used it last week, and it has enough computers for everyone.",
+       "W: Perfect. I'll check whether it's free. If it is, I'll need to let everyone know about the change.",
+       "M: I can take care of that. Just send me the list of names, and I'll write to them before I leave today."
+      ]
+     },
+     "dap_an": [
+      "A room is too small.",
+      "Some slides are missing.",
+      "Some computers are broken.",
+      "A program has not been installed."
+     ],
+     "giai_thich": "Có 25 người đăng ký mà phòng chỉ đủ chỗ cho 20.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-37",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What does the man offer to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-02.mp3",
+      "loi": [
+       "M: Priya, are you ready for tomorrow's training session on the new accounting software?",
+       "W: Almost. The slides are finished, but I just found out that twenty-five people have signed up. The room I reserved only seats twenty.",
+       "M: The seminar room on the fifth floor is bigger. I used it last week, and it has enough computers for everyone.",
+       "W: Perfect. I'll check whether it's free. If it is, I'll need to let everyone know about the change.",
+       "M: I can take care of that. Just send me the list of names, and I'll write to them before I leave today."
+      ]
+     },
+     "dap_an": [
+      "Contact the participants",
+      "Reserve a room",
+      "Revise a presentation",
+      "Prepare a list of names"
+     ],
+     "giai_thich": "“I'll write to them” là báo cho người tham dự. Việc kiểm tra phòng và gửi danh sách do người nữ làm.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-38",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "Where does the man most likely work?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-03.mp3",
+      "loi": [
+       "W: Good morning. I have a reservation under the name Keller. I know check-in isn't until three, but my flight got in early.",
+       "M: Welcome, Ms. Keller. I'm afraid your room is still being cleaned. It should be ready in about an hour.",
+       "W: That's fine. Is there somewhere I can leave my suitcase? I'd like to walk around the old town while I wait.",
+       "M: Of course. We can keep it behind the desk. And please take one of these maps. I've marked some good cafés on it.",
+       "W: Thanks. Oh, and my company is paying for the room, so could you send the bill to them directly?",
+       "M: Certainly."
+      ]
+     },
+     "dap_an": [
+      "At a hotel",
+      "At an airport",
+      "At a travel agency",
+      "At a café"
+     ],
+     "giai_thich": "Reservation, check-in và phòng đang được dọn cho thấy đây là khách sạn.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-39",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "Why does the woman have to wait?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-03.mp3",
+      "loi": [
+       "W: Good morning. I have a reservation under the name Keller. I know check-in isn't until three, but my flight got in early.",
+       "M: Welcome, Ms. Keller. I'm afraid your room is still being cleaned. It should be ready in about an hour.",
+       "W: That's fine. Is there somewhere I can leave my suitcase? I'd like to walk around the old town while I wait.",
+       "M: Of course. We can keep it behind the desk. And please take one of these maps. I've marked some good cafés on it.",
+       "W: Thanks. Oh, and my company is paying for the room, so could you send the bill to them directly?",
+       "M: Certainly."
+      ]
+     },
+     "dap_an": [
+      "A room is not ready.",
+      "A flight has been delayed.",
+      "A payment was not accepted.",
+      "A reservation cannot be found."
+     ],
+     "giai_thich": "“Your room is still being cleaned”. Chuyến bay thì tới sớm chứ không trễ.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-40",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "What does the man give the woman?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-03.mp3",
+      "loi": [
+       "W: Good morning. I have a reservation under the name Keller. I know check-in isn't until three, but my flight got in early.",
+       "M: Welcome, Ms. Keller. I'm afraid your room is still being cleaned. It should be ready in about an hour.",
+       "W: That's fine. Is there somewhere I can leave my suitcase? I'd like to walk around the old town while I wait.",
+       "M: Of course. We can keep it behind the desk. And please take one of these maps. I've marked some good cafés on it.",
+       "W: Thanks. Oh, and my company is paying for the room, so could you send the bill to them directly?",
+       "M: Certainly."
+      ]
+     },
+     "dap_an": [
+      "A map",
+      "A room key",
+      "A meal voucher",
+      "A copy of a bill"
+     ],
+     "giai_thich": "“Please take one of these maps”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-41",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What is the woman doing?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-04.mp3",
+      "loi": [
+       "W: Hi, Daniel. This is Omar, who's joining our design team today. Omar, Daniel runs the print shop.",
+       "M1: Nice to meet you, Omar. What were you doing before this?",
+       "M2: I worked for a cosmetics company. I designed their boxes and labels.",
+       "M1: Well, that's great timing. We've just signed a contract with a tea company, and they want a completely new look for their products by April.",
+       "W: In fact, I'd like Omar to work on that project. Could you show him the paper samples, Daniel?",
+       "M1: Sure, they're in my office. Come with me, Omar, and you can see which ones the client liked."
+      ]
+     },
+     "dap_an": [
+      "Introducing a new employee",
+      "Interviewing a job applicant",
+      "Placing an order",
+      "Giving a client a tour"
+     ],
+     "giai_thich": "Cô giới thiệu Omar, người “joining our design team today”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-42",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What did Omar design at his previous job?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-04.mp3",
+      "loi": [
+       "W: Hi, Daniel. This is Omar, who's joining our design team today. Omar, Daniel runs the print shop.",
+       "M1: Nice to meet you, Omar. What were you doing before this?",
+       "M2: I worked for a cosmetics company. I designed their boxes and labels.",
+       "M1: Well, that's great timing. We've just signed a contract with a tea company, and they want a completely new look for their products by April.",
+       "W: In fact, I'd like Omar to work on that project. Could you show him the paper samples, Daniel?",
+       "M1: Sure, they're in my office. Come with me, Omar, and you can see which ones the client liked."
+      ]
+     },
+     "dap_an": [
+      "Product packaging",
+      "Store displays",
+      "Company Web sites",
+      "Magazine advertisements"
+     ],
+     "giai_thich": "“Boxes and labels” (hộp và nhãn) chính là bao bì sản phẩm.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-43",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What will the men most likely do next?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-04.mp3",
+      "loi": [
+       "W: Hi, Daniel. This is Omar, who's joining our design team today. Omar, Daniel runs the print shop.",
+       "M1: Nice to meet you, Omar. What were you doing before this?",
+       "M2: I worked for a cosmetics company. I designed their boxes and labels.",
+       "M1: Well, that's great timing. We've just signed a contract with a tea company, and they want a completely new look for their products by April.",
+       "W: In fact, I'd like Omar to work on that project. Could you show him the paper samples, Daniel?",
+       "M1: Sure, they're in my office. Come with me, Omar, and you can see which ones the client liked."
+      ]
+     },
+     "dap_an": [
+      "Look at some samples",
+      "Meet with a client",
+      "Sign a contract",
+      "Repair a printer"
+     ],
+     "giai_thich": "Daniel mời Omar về văn phòng xem các mẫu giấy. Hợp đồng thì đã ký rồi.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-44",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "What kind of business do the speakers most likely work for?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-05.mp3",
+      "loi": [
+       "M: Rosa, I just got off the phone with the Lindgren law firm. They want us to provide lunch for a hundred people this Friday.",
+       "W: This Friday? We're already serving dinner at the museum that evening, and two of our cooks are on vacation.",
+       "M: I know, but they're also talking about ordering lunches from us every month. This could mean a lot of business.",
+       "W: Hmm. Well, my cousin used to cook for a hotel. She helped us out last summer.",
+       "M: Oh, that's right, she was excellent. Could you find out if she's free?",
+       "W: I'll call her right now. But let's keep the menu simple, just sandwiches and salads. Then we can prepare most of it on Thursday."
+      ]
+     },
+     "dap_an": [
+      "A catering company",
+      "A law firm",
+      "A museum",
+      "A hotel"
+     ],
+     "giai_thich": "Họ nấu bữa trưa cho công ty luật và bữa tối ở bảo tàng, tức là dịch vụ tiệc.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-45",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "Why does the woman say, \"She helped us out last summer\"?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-05.mp3",
+      "loi": [
+       "M: Rosa, I just got off the phone with the Lindgren law firm. They want us to provide lunch for a hundred people this Friday.",
+       "W: This Friday? We're already serving dinner at the museum that evening, and two of our cooks are on vacation.",
+       "M: I know, but they're also talking about ordering lunches from us every month. This could mean a lot of business.",
+       "W: Hmm. Well, my cousin used to cook for a hotel. She helped us out last summer.",
+       "M: Oh, that's right, she was excellent. Could you find out if she's free?",
+       "W: I'll call her right now. But let's keep the menu simple, just sandwiches and salads. Then we can prepare most of it on Thursday."
+      ]
+     },
+     "dap_an": [
+      "To suggest a solution",
+      "To request a vacation",
+      "To explain a mistake",
+      "To turn down an offer"
+     ],
+     "giai_thich": "Đang thiếu đầu bếp, cô nhắc người em họ từng phụ giúp để gợi ý nhờ lần nữa.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-46",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "What does the woman recommend?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-05.mp3",
+      "loi": [
+       "M: Rosa, I just got off the phone with the Lindgren law firm. They want us to provide lunch for a hundred people this Friday.",
+       "W: This Friday? We're already serving dinner at the museum that evening, and two of our cooks are on vacation.",
+       "M: I know, but they're also talking about ordering lunches from us every month. This could mean a lot of business.",
+       "W: Hmm. Well, my cousin used to cook for a hotel. She helped us out last summer.",
+       "M: Oh, that's right, she was excellent. Could you find out if she's free?",
+       "W: I'll call her right now. But let's keep the menu simple, just sandwiches and salads. Then we can prepare most of it on Thursday."
+      ]
+     },
+     "dap_an": [
+      "Offering a simple menu",
+      "Raising a price",
+      "Changing the date of an event",
+      "Renting a larger kitchen"
+     ],
+     "giai_thich": "“Let's keep the menu simple, just sandwiches and salads”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-47",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "Why is the man traveling to Bristol?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-06.mp3",
+      "loi": [
+       "M: Excuse me. My train to Bristol has been canceled, and I have to give a speech at a dinner there this evening.",
+       "W: I'm sorry about that. There's a problem with the tracks. The next direct train isn't until seven.",
+       "M: That's too late. Is there any other way to get there?",
+       "W: Let me see. You could take the 2:40 to Gloucester and change there. You'd be in Bristol by five.",
+       "M: That would work. Will I have to pay extra?",
+       "W: No, your ticket is still valid. But that train is usually full, so I'd recommend reserving a seat. I can do it for you here."
+      ]
+     },
+     "dap_an": [
+      "To speak at an event",
+      "To visit a relative",
+      "To start a new job",
+      "To attend a wedding"
+     ],
+     "giai_thich": "“I have to give a speech at a dinner” nghĩa là phát biểu tại một sự kiện.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-48",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "What has caused the problem?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-06.mp3",
+      "loi": [
+       "M: Excuse me. My train to Bristol has been canceled, and I have to give a speech at a dinner there this evening.",
+       "W: I'm sorry about that. There's a problem with the tracks. The next direct train isn't until seven.",
+       "M: That's too late. Is there any other way to get there?",
+       "W: Let me see. You could take the 2:40 to Gloucester and change there. You'd be in Bristol by five.",
+       "M: That would work. Will I have to pay extra?",
+       "W: No, your ticket is still valid. But that train is usually full, so I'd recommend reserving a seat. I can do it for you here."
+      ]
+     },
+     "dap_an": [
+      "The condition of the tracks",
+      "Bad weather",
+      "A shortage of staff",
+      "A computer error"
+     ],
+     "giai_thich": "“There's a problem with the tracks”: đường ray có sự cố.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-49",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "What does the woman recommend?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-06.mp3",
+      "loi": [
+       "M: Excuse me. My train to Bristol has been canceled, and I have to give a speech at a dinner there this evening.",
+       "W: I'm sorry about that. There's a problem with the tracks. The next direct train isn't until seven.",
+       "M: That's too late. Is there any other way to get there?",
+       "W: Let me see. You could take the 2:40 to Gloucester and change there. You'd be in Bristol by five.",
+       "M: That would work. Will I have to pay extra?",
+       "W: No, your ticket is still valid. But that train is usually full, so I'd recommend reserving a seat. I can do it for you here."
+      ]
+     },
+     "dap_an": [
+      "Reserving a seat",
+      "Taking a bus",
+      "Asking for a refund",
+      "Waiting for a direct train"
+     ],
+     "giai_thich": "“I'd recommend reserving a seat” vì chuyến đó thường kín chỗ. Tàu chạy thẳng thì quá trễ.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-50",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What are the speakers discussing?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-07.mp3",
+      "loi": [
+       "M: Thanks for stopping by, both of you. I'd like your opinion about the reception area. We've had the same furniture for twelve years.",
+       "W1: I'm glad you brought it up. Visitors are always telling me how hard those chairs are.",
+       "W2: And it's so dark in there. I think new lights would make an even bigger difference.",
+       "M: We can probably afford both. We have four thousand dollars to spend.",
+       "W1: In that case, let's ask that designer on Mill Street. She did my dentist's waiting room, and it looks wonderful.",
+       "W2: I think I have her card at my desk. I'll call her and ask for an estimate."
+      ]
+     },
+     "dap_an": [
+      "Improving a reception area",
+      "Moving to a new office",
+      "Hiring a receptionist",
+      "Planning a party for visitors"
+     ],
+     "giai_thich": "Họ bàn thay ghế và đèn ở khu lễ tân. Reception ở đây không phải tiệc chiêu đãi.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-51",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What do visitors complain about?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-07.mp3",
+      "loi": [
+       "M: Thanks for stopping by, both of you. I'd like your opinion about the reception area. We've had the same furniture for twelve years.",
+       "W1: I'm glad you brought it up. Visitors are always telling me how hard those chairs are.",
+       "W2: And it's so dark in there. I think new lights would make an even bigger difference.",
+       "M: We can probably afford both. We have four thousand dollars to spend.",
+       "W1: In that case, let's ask that designer on Mill Street. She did my dentist's waiting room, and it looks wonderful.",
+       "W2: I think I have her card at my desk. I'll call her and ask for an estimate."
+      ]
+     },
+     "dap_an": [
+      "Uncomfortable chairs",
+      "Long waiting times",
+      "A lack of parking",
+      "Poor lighting"
+     ],
+     "giai_thich": "Khách luôn nói ghế rất cứng. Chuyện thiếu sáng là ý kiến của nhân viên, không phải của khách.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-52",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What will one of the women do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-07.mp3",
+      "loi": [
+       "M: Thanks for stopping by, both of you. I'd like your opinion about the reception area. We've had the same furniture for twelve years.",
+       "W1: I'm glad you brought it up. Visitors are always telling me how hard those chairs are.",
+       "W2: And it's so dark in there. I think new lights would make an even bigger difference.",
+       "M: We can probably afford both. We have four thousand dollars to spend.",
+       "W1: In that case, let's ask that designer on Mill Street. She did my dentist's waiting room, and it looks wonderful.",
+       "W2: I think I have her card at my desk. I'll call her and ask for an estimate."
+      ]
+     },
+     "dap_an": [
+      "Contact a designer",
+      "Buy some lamps",
+      "Visit a dentist",
+      "Review a budget"
+     ],
+     "giai_thich": "“I'll call her and ask for an estimate”: gọi nhà thiết kế để xin báo giá.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-53",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "What is the woman's problem?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-08.mp3",
+      "loi": [
+       "W: Hi. I dropped my phone this morning, and now the screen is completely black. Can you fix it?",
+       "M: Let me have a look. Yes, the screen has to be replaced. I have the part, but there are four phones ahead of yours. It'll be ready tomorrow at noon.",
+       "W: Tomorrow? I'm flying to Denver tonight.",
+       "M: I see. Let me talk to my coworker. If she takes one of my other repairs, I could have yours done by five.",
+       "W: That would be wonderful. How much will it be?",
+       "M: Ninety dollars, with a one-year warranty. And if you need to make any calls while you're waiting, I can lend you a phone."
+      ]
+     },
+     "dap_an": [
+      "A screen is damaged.",
+      "A battery will not charge.",
+      "A phone has been lost.",
+      "A password does not work."
+     ],
+     "giai_thich": "Điện thoại bị rơi, màn hình đen và phải thay.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-54",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "What does the woman imply when she says, \"I'm flying to Denver tonight\"?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-08.mp3",
+      "loi": [
+       "W: Hi. I dropped my phone this morning, and now the screen is completely black. Can you fix it?",
+       "M: Let me have a look. Yes, the screen has to be replaced. I have the part, but there are four phones ahead of yours. It'll be ready tomorrow at noon.",
+       "W: Tomorrow? I'm flying to Denver tonight.",
+       "M: I see. Let me talk to my coworker. If she takes one of my other repairs, I could have yours done by five.",
+       "W: That would be wonderful. How much will it be?",
+       "M: Ninety dollars, with a one-year warranty. And if you need to make any calls while you're waiting, I can lend you a phone."
+      ]
+     },
+     "dap_an": [
+      "She needs the work done sooner.",
+      "She cannot pay today.",
+      "She will buy a new phone.",
+      "She has to cancel a trip."
+     ],
+     "giai_thich": "Thợ hẹn trưa mai, cô nói tối nay bay, tức là không chờ được tới mai.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-55",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "What does the man offer the woman?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-08.mp3",
+      "loi": [
+       "W: Hi. I dropped my phone this morning, and now the screen is completely black. Can you fix it?",
+       "M: Let me have a look. Yes, the screen has to be replaced. I have the part, but there are four phones ahead of yours. It'll be ready tomorrow at noon.",
+       "W: Tomorrow? I'm flying to Denver tonight.",
+       "M: I see. Let me talk to my coworker. If she takes one of my other repairs, I could have yours done by five.",
+       "W: That would be wonderful. How much will it be?",
+       "M: Ninety dollars, with a one-year warranty. And if you need to make any calls while you're waiting, I can lend you a phone."
+      ]
+     },
+     "dap_an": [
+      "The use of another phone",
+      "A free phone case",
+      "A lower price",
+      "Home delivery"
+     ],
+     "giai_thich": "“I can lend you a phone”: cho mượn máy khác trong lúc chờ.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-56",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "Where do the speakers most likely work?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-09.mp3",
+      "loi": [
+       "W: Hi, Victor. How's the story on city gardens coming along?",
+       "M: The writing's done, but I still need pictures. The photographer I usually work with is overseas until the end of the month.",
+       "W: And the issue goes to print next Wednesday. What about Lena Fischer? She did our story on farmers' markets.",
+       "M: I thought about her, but I've lost her number.",
+       "W: I have it. I'll text it to you. By the way, could you make the story a little shorter? We've sold more advertisements than expected, so you'll have three pages instead of four.",
+       "M: No problem. I'll take out the part about history."
+      ]
+     },
+     "dap_an": [
+      "At a magazine",
+      "At a garden center",
+      "At a farmers' market",
+      "At an art museum"
+     ],
+     "giai_thich": "Issue goes to print, story, pages, advertisements: họ làm ở tạp chí.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-57",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What problem does the man have?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-09.mp3",
+      "loi": [
+       "W: Hi, Victor. How's the story on city gardens coming along?",
+       "M: The writing's done, but I still need pictures. The photographer I usually work with is overseas until the end of the month.",
+       "W: And the issue goes to print next Wednesday. What about Lena Fischer? She did our story on farmers' markets.",
+       "M: I thought about her, but I've lost her number.",
+       "W: I have it. I'll text it to you. By the way, could you make the story a little shorter? We've sold more advertisements than expected, so you'll have three pages instead of four.",
+       "M: No problem. I'll take out the part about history."
+      ]
+     },
+     "dap_an": [
+      "A photographer is unavailable.",
+      "A camera is broken.",
+      "Some facts are incorrect.",
+      "A writer missed a deadline."
+     ],
+     "giai_thich": "Người chụp ảnh quen đang ở nước ngoài tới cuối tháng.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-58",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "Why does the woman ask for a change?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-09.mp3",
+      "loi": [
+       "W: Hi, Victor. How's the story on city gardens coming along?",
+       "M: The writing's done, but I still need pictures. The photographer I usually work with is overseas until the end of the month.",
+       "W: And the issue goes to print next Wednesday. What about Lena Fischer? She did our story on farmers' markets.",
+       "M: I thought about her, but I've lost her number.",
+       "W: I have it. I'll text it to you. By the way, could you make the story a little shorter? We've sold more advertisements than expected, so you'll have three pages instead of four.",
+       "M: No problem. I'll take out the part about history."
+      ]
+     },
+     "dap_an": [
+      "There is less space than planned.",
+      "Readers prefer short stories.",
+      "Printing costs have gone up.",
+      "An advertiser has complained."
+     ],
+     "giai_thich": "Bán được nhiều quảng cáo hơn dự kiến nên bài chỉ còn ba trang thay vì bốn.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-59",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What is the man reporting?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-10.mp3",
+      "loi": [
+       "M: Ms. Tanaka, this is Luis from the packing floor. Line two has stopped again.",
+       "W: That's the third time this week. Is it the same belt?",
+       "M: Yes. We've cleaned it and restarted it, but it keeps slipping. I think the motor's worn out.",
+       "W: All right. I'll order a new motor today, but it'll take two days to get here. Can line one handle the extra work?",
+       "M: Only if we keep it running in the evening. I'd need about six people to stay late.",
+       "W: Then go ahead and see who's willing. They'll be paid overtime, of course."
+      ]
+     },
+     "dap_an": [
+      "An equipment failure",
+      "A late shipment",
+      "An injury at work",
+      "A shortage of boxes"
+     ],
+     "giai_thich": "“Line two has stopped again”: dây chuyền số hai lại ngừng.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-60",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What does the woman say she will do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-10.mp3",
+      "loi": [
+       "M: Ms. Tanaka, this is Luis from the packing floor. Line two has stopped again.",
+       "W: That's the third time this week. Is it the same belt?",
+       "M: Yes. We've cleaned it and restarted it, but it keeps slipping. I think the motor's worn out.",
+       "W: All right. I'll order a new motor today, but it'll take two days to get here. Can line one handle the extra work?",
+       "M: Only if we keep it running in the evening. I'd need about six people to stay late.",
+       "W: Then go ahead and see who's willing. They'll be paid overtime, of course."
+      ]
+     },
+     "dap_an": [
+      "Purchase a new part",
+      "Hire temporary workers",
+      "Call a cleaning company",
+      "Visit the packing floor"
+     ],
+     "giai_thich": "“I'll order a new motor today”: mua động cơ mới.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-61",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What will the man probably do next?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-10.mp3",
+      "loi": [
+       "M: Ms. Tanaka, this is Luis from the packing floor. Line two has stopped again.",
+       "W: That's the third time this week. Is it the same belt?",
+       "M: Yes. We've cleaned it and restarted it, but it keeps slipping. I think the motor's worn out.",
+       "W: All right. I'll order a new motor today, but it'll take two days to get here. Can line one handle the extra work?",
+       "M: Only if we keep it running in the evening. I'd need about six people to stay late.",
+       "W: Then go ahead and see who's willing. They'll be paid overtime, of course."
+      ]
+     },
+     "dap_an": [
+      "Ask employees to work late",
+      "Restart a machine",
+      "Install a new motor",
+      "Write a safety report"
+     ],
+     "giai_thich": "“See who's willing” là hỏi xem ai chịu ở lại buổi tối. Động cơ hai ngày nữa mới tới.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-62",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "Why is the woman in the city?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-11.mp3",
+      "loi": [
+       "W: Hello. My colleagues and I are here for a trade fair, and we'd like to take a tour this afternoon.",
+       "M: Great. Here are our four tours. How much time do you have?",
+       "W: We have a dinner at six, so nothing longer than three hours.",
+       "M: Then I'd suggest Museum Mile. It's our most popular one.",
+       "W: Actually, we'd rather be outdoors on such a lovely day. And we already saw the harbor yesterday.",
+       "M: Then there's only one left. It starts at 2:30, right in front of this office.",
+       "W: Perfect. Four tickets, please.",
+       "M: Here you are. Oh, and make sure you have comfortable shoes. The streets there are quite steep."
+      ]
+     },
+     "dap_an": [
+      "To attend a trade fair",
+      "To open an office",
+      "To visit relatives",
+      "To take a training course"
+     ],
+     "giai_thich": "“My colleagues and I are here for a trade fair”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-63",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "Look at the graphic. How much will the woman pay for each ticket?",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p3-11.svg",
+      "chu_thich": "Bảng in trong đề (Look at the graphic)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-11.mp3",
+      "loi": [
+       "W: Hello. My colleagues and I are here for a trade fair, and we'd like to take a tour this afternoon.",
+       "M: Great. Here are our four tours. How much time do you have?",
+       "W: We have a dinner at six, so nothing longer than three hours.",
+       "M: Then I'd suggest Museum Mile. It's our most popular one.",
+       "W: Actually, we'd rather be outdoors on such a lovely day. And we already saw the harbor yesterday.",
+       "M: Then there's only one left. It starts at 2:30, right in front of this office.",
+       "W: Perfect. Four tickets, please.",
+       "M: Here you are. Oh, and make sure you have comfortable shoes. The streets there are quite steep."
+      ]
+     },
+     "dap_an": [
+      "$18",
+      "$12",
+      "$25",
+      "$40"
+     ],
+     "giai_thich": "Loại tour 5 tiếng (quá dài), bảo tàng (muốn ở ngoài trời) và bến cảng (đã xem), còn Old Town giá $18.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-64",
+     "part": 3,
+     "on": "toeic-nghe:c7",
+     "hoi": "What does the man advise the woman to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-11.mp3",
+      "loi": [
+       "W: Hello. My colleagues and I are here for a trade fair, and we'd like to take a tour this afternoon.",
+       "M: Great. Here are our four tours. How much time do you have?",
+       "W: We have a dinner at six, so nothing longer than three hours.",
+       "M: Then I'd suggest Museum Mile. It's our most popular one.",
+       "W: Actually, we'd rather be outdoors on such a lovely day. And we already saw the harbor yesterday.",
+       "M: Then there's only one left. It starts at 2:30, right in front of this office.",
+       "W: Perfect. Four tickets, please.",
+       "M: Here you are. Oh, and make sure you have comfortable shoes. The streets there are quite steep."
+      ]
+     },
+     "dap_an": [
+      "Wear suitable shoes",
+      "Arrive early",
+      "Bring an umbrella",
+      "Take a taxi"
+     ],
+     "giai_thich": "“Make sure you have comfortable shoes” vì đường ở đó dốc.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-65",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What position are the speakers trying to fill?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-12.mp3",
+      "loi": [
+       "M: Karen, do you have a minute? It's about Thursday's interviews for the lab technician job.",
+       "W: Sure. Is there a problem?",
+       "M: The ten o'clock candidate has to see his doctor that morning. He asked if we could meet him in the afternoon instead.",
+       "W: I'm busy from two o'clock on. But maybe the person coming at one would be willing to trade times with him.",
+       "M: Good idea. I'll call and ask.",
+       "W: Thanks. And could you print out all the résumés for me? I'd like to read them again tonight."
+      ]
+     },
+     "dap_an": [
+      "Laboratory technician",
+      "Medical secretary",
+      "Computer programmer",
+      "Sales manager"
+     ],
+     "giai_thich": "“Interviews for the lab technician job”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-66",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "Look at the graphic. Who will the man call?",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p3-12.svg",
+      "chu_thich": "Bảng in trong đề (Look at the graphic)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-12.mp3",
+      "loi": [
+       "M: Karen, do you have a minute? It's about Thursday's interviews for the lab technician job.",
+       "W: Sure. Is there a problem?",
+       "M: The ten o'clock candidate has to see his doctor that morning. He asked if we could meet him in the afternoon instead.",
+       "W: I'm busy from two o'clock on. But maybe the person coming at one would be willing to trade times with him.",
+       "M: Good idea. I'll call and ask.",
+       "W: Thanks. And could you print out all the résumés for me? I'd like to read them again tonight."
+      ]
+     },
+     "dap_an": [
+      "James Whitfield",
+      "Amy Brandt",
+      "Paul Okafor",
+      "Nina Russo"
+     ],
+     "giai_thich": "Anh sẽ gọi người hẹn lúc một giờ để xin đổi giờ, tức James Whitfield. Paul Okafor là người xin dời lịch.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-67",
+     "part": 3,
+     "on": "toeic-nghe:c5",
+     "hoi": "What does the woman ask the man to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-12.mp3",
+      "loi": [
+       "M: Karen, do you have a minute? It's about Thursday's interviews for the lab technician job.",
+       "W: Sure. Is there a problem?",
+       "M: The ten o'clock candidate has to see his doctor that morning. He asked if we could meet him in the afternoon instead.",
+       "W: I'm busy from two o'clock on. But maybe the person coming at one would be willing to trade times with him.",
+       "M: Good idea. I'll call and ask.",
+       "W: Thanks. And could you print out all the résumés for me? I'd like to read them again tonight."
+      ]
+     },
+     "dap_an": [
+      "Print some documents",
+      "Reserve a room",
+      "Postpone a meeting",
+      "Write a job description"
+     ],
+     "giai_thich": "“Could you print out all the résumés for me?”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-68",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "Why is the woman shopping?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-13.mp3",
+      "loi": [
+       "W: Excuse me. I'm looking for a wedding present for a friend. Do you carry Bellwood coffee makers?",
+       "M: We do. You'll find them next to the pots and pans. But the elevator is being serviced this morning, so please use the escalator.",
+       "W: That's all right. Do you know if they come in red?",
+       "M: We have black and silver here. The red one is sold only on our Web site.",
+       "W: Hmm, the wedding's on Saturday, so I'd better take a silver one today.",
+       "M: Good choice. And if you spend more than fifty dollars, we'll gift wrap it at no charge. Just take your receipt to the service desk by the main entrance."
+      ]
+     },
+     "dap_an": [
+      "To find a gift",
+      "To replace a broken appliance",
+      "To return an item",
+      "To buy clothes for a wedding"
+     ],
+     "giai_thich": "“I'm looking for a wedding present for a friend”: mua quà cưới, không phải mua đồ mặc.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-69",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "Look at the graphic. Which floor will the woman most likely go to?",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p3-13.svg",
+      "chu_thich": "Bảng in trong đề (Look at the graphic)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-13.mp3",
+      "loi": [
+       "W: Excuse me. I'm looking for a wedding present for a friend. Do you carry Bellwood coffee makers?",
+       "M: We do. You'll find them next to the pots and pans. But the elevator is being serviced this morning, so please use the escalator.",
+       "W: That's all right. Do you know if they come in red?",
+       "M: We have black and silver here. The red one is sold only on our Web site.",
+       "W: Hmm, the wedding's on Saturday, so I'd better take a silver one today.",
+       "M: Good choice. And if you spend more than fifty dollars, we'll gift wrap it at no charge. Just take your receipt to the service desk by the main entrance."
+      ]
+     },
+     "dap_an": [
+      "The fourth floor",
+      "The first floor",
+      "The second floor",
+      "The third floor"
+     ],
+     "giai_thich": "Máy pha cà phê ở cạnh nồi chảo (pots and pans), tức khu Kitchen and Dining ở tầng 4.",
+     "kho": true,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-70",
+     "part": 3,
+     "on": "toeic-nghe:c6",
+     "hoi": "What does the man say about gift wrapping?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p3-13.mp3",
+      "loi": [
+       "W: Excuse me. I'm looking for a wedding present for a friend. Do you carry Bellwood coffee makers?",
+       "M: We do. You'll find them next to the pots and pans. But the elevator is being serviced this morning, so please use the escalator.",
+       "W: That's all right. Do you know if they come in red?",
+       "M: We have black and silver here. The red one is sold only on our Web site.",
+       "W: Hmm, the wedding's on Saturday, so I'd better take a silver one today.",
+       "M: Good choice. And if you spend more than fifty dollars, we'll gift wrap it at no charge. Just take your receipt to the service desk by the main entrance."
+      ]
+     },
+     "dap_an": [
+      "It may be free.",
+      "It is offered only online.",
+      "It takes about an hour.",
+      "It is done on the third floor."
+     ],
+     "giai_thich": "“At no charge” là miễn phí, nếu mua trên 50 đô la. Nơi gói là quầy dịch vụ gần cửa chính.",
+     "kho": false,
+     "nguon": "Đề 1, Part 3"
+    },
+    {
+     "id": "c1-71",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "Why is the speaker calling?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-01.mp3",
+      "loi": [
+       "M: Hello, this is a message for Helen Park. This is Stuart from Clearview Eye Clinic. I'm calling about your appointment with Dr. Novak on Monday at 10:00 A.M. Unfortunately, Dr. Novak has to attend a conference that day, so we need to find you another time. She has openings on Wednesday and Thursday afternoon. If you'd rather keep your Monday time, you can see Dr. Reyes instead. Please call us back before five today to let us know what you'd prefer. And when you come in, don't forget to bring your current glasses. Thank you."
+      ]
+     },
+     "dap_an": [
+      "To reschedule an appointment",
+      "To confirm a payment",
+      "To share some test results",
+      "To recommend a product"
+     ],
+     "giai_thich": "Bác sĩ Novak bận nên “we need to find you another time”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-72",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "What does the speaker say is possible on Monday?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-01.mp3",
+      "loi": [
+       "M: Hello, this is a message for Helen Park. This is Stuart from Clearview Eye Clinic. I'm calling about your appointment with Dr. Novak on Monday at 10:00 A.M. Unfortunately, Dr. Novak has to attend a conference that day, so we need to find you another time. She has openings on Wednesday and Thursday afternoon. If you'd rather keep your Monday time, you can see Dr. Reyes instead. Please call us back before five today to let us know what you'd prefer. And when you come in, don't forget to bring your current glasses. Thank you."
+      ]
+     },
+     "dap_an": [
+      "Seeing a different doctor",
+      "Picking up new glasses",
+      "Attending a conference",
+      "Visiting another clinic"
+     ],
+     "giai_thich": "Muốn giữ lịch thứ Hai thì “you can see Dr. Reyes instead”.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-73",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "What is the listener told to bring?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-01.mp3",
+      "loi": [
+       "M: Hello, this is a message for Helen Park. This is Stuart from Clearview Eye Clinic. I'm calling about your appointment with Dr. Novak on Monday at 10:00 A.M. Unfortunately, Dr. Novak has to attend a conference that day, so we need to find you another time. She has openings on Wednesday and Thursday afternoon. If you'd rather keep your Monday time, you can see Dr. Reyes instead. Please call us back before five today to let us know what you'd prefer. And when you come in, don't forget to bring your current glasses. Thank you."
+      ]
+     },
+     "dap_an": [
+      "Her glasses",
+      "An insurance card",
+      "A medical form",
+      "A method of payment"
+     ],
+     "giai_thich": "“Don't forget to bring your current glasses”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-74",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "What is the main purpose of the announcement?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-02.mp3",
+      "loi": [
+       "W: Attention, passengers on Skyline Air flight 208 to Toronto. Because of a mechanical problem with the door at gate 12, your flight will now leave from gate 27. The walk takes about ten minutes, so please make your way there now. Boarding will begin at 4:30, as planned. This is a full flight, and space for carry-on bags is limited. If you would like to check your bag at no cost, please speak to an agent at the new gate. We apologize for the inconvenience, and thank you for flying with Skyline Air."
+      ]
+     },
+     "dap_an": [
+      "To announce a gate change",
+      "To cancel a flight",
+      "To describe a lost item",
+      "To explain a security check"
+     ],
+     "giai_thich": "Chuyến bay “will now leave from gate 27” thay vì cửa 12.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-75",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "What caused the problem?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-02.mp3",
+      "loi": [
+       "W: Attention, passengers on Skyline Air flight 208 to Toronto. Because of a mechanical problem with the door at gate 12, your flight will now leave from gate 27. The walk takes about ten minutes, so please make your way there now. Boarding will begin at 4:30, as planned. This is a full flight, and space for carry-on bags is limited. If you would like to check your bag at no cost, please speak to an agent at the new gate. We apologize for the inconvenience, and thank you for flying with Skyline Air."
+      ]
+     },
+     "dap_an": [
+      "Faulty equipment",
+      "Bad weather",
+      "A late crew member",
+      "A scheduling error"
+     ],
+     "giai_thich": "“A mechanical problem with the door”: thiết bị ở cửa 12 bị hỏng.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-76",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "What can passengers do for free?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-02.mp3",
+      "loi": [
+       "W: Attention, passengers on Skyline Air flight 208 to Toronto. Because of a mechanical problem with the door at gate 12, your flight will now leave from gate 27. The walk takes about ten minutes, so please make your way there now. Boarding will begin at 4:30, as planned. This is a full flight, and space for carry-on bags is limited. If you would like to check your bag at no cost, please speak to an agent at the new gate. We apologize for the inconvenience, and thank you for flying with Skyline Air."
+      ]
+     },
+     "dap_an": [
+      "Check a bag",
+      "Change seats",
+      "Use a lounge",
+      "Order a meal"
+     ],
+     "giai_thich": "“Check your bag at no cost”: ký gửi hành lý miễn phí.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-77",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "Where do the listeners most likely work?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-03.mp3",
+      "loi": [
+       "M: Good morning, everyone. Before we open, I want to share some numbers with you. Since we added hot sandwiches to go with our coffee in June, our morning sales have gone up by forty percent. That's the best result of all our shops. But there's a downside. Customers are now waiting about eight minutes for their orders. Remember, people are on their way to work. So from Monday, we'll have a separate counter for customers who order through our app. Jenna, you used this system at our downtown shop, so I'd like you to show the others how it works this week. Please see me after the meeting, and we'll set up a time."
+      ]
+     },
+     "dap_an": [
+      "At a café",
+      "At a supermarket",
+      "At a bank",
+      "At a software company"
+     ],
+     "giai_thich": "Quán bán cà phê và bánh mì kẹp nóng.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-78",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "What does the speaker imply when he says, \"people are on their way to work\"?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-03.mp3",
+      "loi": [
+       "M: Good morning, everyone. Before we open, I want to share some numbers with you. Since we added hot sandwiches to go with our coffee in June, our morning sales have gone up by forty percent. That's the best result of all our shops. But there's a downside. Customers are now waiting about eight minutes for their orders. Remember, people are on their way to work. So from Monday, we'll have a separate counter for customers who order through our app. Jenna, you used this system at our downtown shop, so I'd like you to show the others how it works this week. Please see me after the meeting, and we'll set up a time."
+      ]
+     },
+     "dap_an": [
+      "Customers do not have much time.",
+      "The shop should open earlier.",
+      "Traffic is heavy in the morning.",
+      "Some employees will be late."
+     ],
+     "giai_thich": "Câu này theo sau việc khách phải chờ tám phút, ý là khách đang vội.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-79",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "What is Jenna asked to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-03.mp3",
+      "loi": [
+       "M: Good morning, everyone. Before we open, I want to share some numbers with you. Since we added hot sandwiches to go with our coffee in June, our morning sales have gone up by forty percent. That's the best result of all our shops. But there's a downside. Customers are now waiting about eight minutes for their orders. Remember, people are on their way to work. So from Monday, we'll have a separate counter for customers who order through our app. Jenna, you used this system at our downtown shop, so I'd like you to show the others how it works this week. Please see me after the meeting, and we'll set up a time."
+      ]
+     },
+     "dap_an": [
+      "Train her coworkers",
+      "Design an app",
+      "Move to another shop",
+      "Order more sandwiches"
+     ],
+     "giai_thich": "“Show the others how it works” là hướng dẫn đồng nghiệp dùng hệ thống.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-80",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "What does the speaker suggest that listeners do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-04.mp3",
+      "loi": [
+       "M: Welcome to the Halden Glass Factory. My name's Peter, and I'll be showing you how we've been making glass here for more than a hundred years. We'll start in the oven room, where you can watch our artists at work. It gets very warm in there, so you may want to leave your jackets on the hooks behind you. You can take pictures everywhere except in the design studio, because the pieces there haven't been shown to the public yet. At the end, you'll come to our shop, where your ticket gets you ten percent off anything you buy. Right, before we go in, please put on the safety glasses I'm handing out."
+      ]
+     },
+     "dap_an": [
+      "Leave their jackets behind",
+      "Buy tickets in advance",
+      "Stand close to the ovens",
+      "Ask the artists questions"
+     ],
+     "giai_thich": "Phòng lò rất nóng nên “you may want to leave your jackets on the hooks”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-81",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "Why are photographs not allowed in the design studio?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-04.mp3",
+      "loi": [
+       "M: Welcome to the Halden Glass Factory. My name's Peter, and I'll be showing you how we've been making glass here for more than a hundred years. We'll start in the oven room, where you can watch our artists at work. It gets very warm in there, so you may want to leave your jackets on the hooks behind you. You can take pictures everywhere except in the design studio, because the pieces there haven't been shown to the public yet. At the end, you'll come to our shop, where your ticket gets you ten percent off anything you buy. Right, before we go in, please put on the safety glasses I'm handing out."
+      ]
+     },
+     "dap_an": [
+      "The items there are still secret.",
+      "The light may cause damage.",
+      "The artists find it distracting.",
+      "The room is too crowded."
+     ],
+     "giai_thich": "Các mẫu ở đó “haven't been shown to the public yet”, tức còn giữ kín.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-82",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "What will the listeners do next?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-04.mp3",
+      "loi": [
+       "M: Welcome to the Halden Glass Factory. My name's Peter, and I'll be showing you how we've been making glass here for more than a hundred years. We'll start in the oven room, where you can watch our artists at work. It gets very warm in there, so you may want to leave your jackets on the hooks behind you. You can take pictures everywhere except in the design studio, because the pieces there haven't been shown to the public yet. At the end, you'll come to our shop, where your ticket gets you ten percent off anything you buy. Right, before we go in, please put on the safety glasses I'm handing out."
+      ]
+     },
+     "dap_an": [
+      "Put on safety glasses",
+      "Visit a shop",
+      "Watch a video",
+      "Show their tickets"
+     ],
+     "giai_thich": "“Before we go in, please put on the safety glasses”. Cửa hàng là điểm cuối.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-83",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "What is being advertised?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-05.mp3",
+      "loi": [
+       "W: Are you running out of room at home? Let StoreSafe look after the things you don't use every day. Unlike other storage companies, we come to you. Our drivers bring an empty container to your door, you fill it up, and we take it away. You don't need to rent a truck, and you don't need to carry heavy boxes across town. And here's something new. With our mobile app, you can see photos of everything you've stored. So don't wait. Sign up on our Web site by the end of October, and you won't pay a thing for the first month."
+      ]
+     },
+     "dap_an": [
+      "A storage service",
+      "A furniture store",
+      "A truck rental company",
+      "A house cleaning service"
+     ],
+     "giai_thich": "StoreSafe giữ hộ đồ ít dùng (storage). Không cần thuê xe tải là ưu điểm, không phải dịch vụ của họ.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-84",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "According to the speaker, how is the company different from others?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-05.mp3",
+      "loi": [
+       "W: Are you running out of room at home? Let StoreSafe look after the things you don't use every day. Unlike other storage companies, we come to you. Our drivers bring an empty container to your door, you fill it up, and we take it away. You don't need to rent a truck, and you don't need to carry heavy boxes across town. And here's something new. With our mobile app, you can see photos of everything you've stored. So don't wait. Sign up on our Web site by the end of October, and you won't pay a thing for the first month."
+      ]
+     },
+     "dap_an": [
+      "It goes to customers' homes.",
+      "It is open day and night.",
+      "It has the lowest prices.",
+      "It sells its own boxes."
+     ],
+     "giai_thich": "“Unlike other storage companies, we come to you”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-85",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "What will customers receive if they sign up by the end of October?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-05.mp3",
+      "loi": [
+       "W: Are you running out of room at home? Let StoreSafe look after the things you don't use every day. Unlike other storage companies, we come to you. Our drivers bring an empty container to your door, you fill it up, and we take it away. You don't need to rent a truck, and you don't need to carry heavy boxes across town. And here's something new. With our mobile app, you can see photos of everything you've stored. So don't wait. Sign up on our Web site by the end of October, and you won't pay a thing for the first month."
+      ]
+     },
+     "dap_an": [
+      "A free month of service",
+      "A free container",
+      "A mobile phone",
+      "A set of photographs"
+     ],
+     "giai_thich": "“You won't pay a thing for the first month”: miễn phí tháng đầu.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-86",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "What did the city council decide to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-06.mp3",
+      "loi": [
+       "W: In local news, the city council voted last night to turn the old Fairmont train station into a public market. The building has been empty since the new station opened nine years ago. Work is expected to begin in March, at a cost of about six million dollars. Supporters say the market will create two hundred jobs. Some people who live nearby, however, are worried about the number of cars it will bring, since the streets around the station are narrow. The council will hold a public meeting at the library next Tuesday. After the break, we'll talk to Maria Delgado, the architect in charge of the project."
+      ]
+     },
+     "dap_an": [
+      "Find a new use for a building",
+      "Build a new train station",
+      "Close a public library",
+      "Widen some streets"
+     ],
+     "giai_thich": "Nhà ga cũ bỏ trống sẽ được chuyển thành khu chợ.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-87",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "What are some residents concerned about?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-06.mp3",
+      "loi": [
+       "W: In local news, the city council voted last night to turn the old Fairmont train station into a public market. The building has been empty since the new station opened nine years ago. Work is expected to begin in March, at a cost of about six million dollars. Supporters say the market will create two hundred jobs. Some people who live nearby, however, are worried about the number of cars it will bring, since the streets around the station are narrow. The council will hold a public meeting at the library next Tuesday. After the break, we'll talk to Maria Delgado, the architect in charge of the project."
+      ]
+     },
+     "dap_an": [
+      "Traffic",
+      "Higher taxes",
+      "A loss of jobs",
+      "Noise at night"
+     ],
+     "giai_thich": "Họ lo “the number of cars it will bring” vì đường quanh đó hẹp.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-88",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "Who will the speaker talk to next?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-06.mp3",
+      "loi": [
+       "W: In local news, the city council voted last night to turn the old Fairmont train station into a public market. The building has been empty since the new station opened nine years ago. Work is expected to begin in March, at a cost of about six million dollars. Supporters say the market will create two hundred jobs. Some people who live nearby, however, are worried about the number of cars it will bring, since the streets around the station are narrow. The council will hold a public meeting at the library next Tuesday. After the break, we'll talk to Maria Delgado, the architect in charge of the project."
+      ]
+     },
+     "dap_an": [
+      "An architect",
+      "A council member",
+      "A market owner",
+      "A librarian"
+     ],
+     "giai_thich": "“After the break, we'll talk to Maria Delgado, the architect”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-89",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "What is the purpose of the speech?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-07.mp3",
+      "loi": [
+       "M: Good evening, and welcome to the annual dinner of the Riverside Business Association. Tonight, it's my pleasure to present the prize for Business Owner of the Year. When Sofia Marchetti opened her first bakery, she had one oven and no employees. Today, she has eleven shops and a staff of two hundred. But that's not why we chose her. Last year, Sofia started a program that gives free baking classes to young people who are out of work. More than eighty of them now have full-time jobs. Before she comes up to the stage, let's watch a short film about the program."
+      ]
+     },
+     "dap_an": [
+      "To present an award",
+      "To announce a retirement",
+      "To celebrate a shop opening",
+      "To ask for donations"
+     ],
+     "giai_thich": "“Present the prize for Business Owner of the Year”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-90",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "Why does the speaker say, \"But that's not why we chose her\"?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-07.mp3",
+      "loi": [
+       "M: Good evening, and welcome to the annual dinner of the Riverside Business Association. Tonight, it's my pleasure to present the prize for Business Owner of the Year. When Sofia Marchetti opened her first bakery, she had one oven and no employees. Today, she has eleven shops and a staff of two hundred. But that's not why we chose her. Last year, Sofia started a program that gives free baking classes to young people who are out of work. More than eighty of them now have full-time jobs. Before she comes up to the stage, let's watch a short film about the program."
+      ]
+     },
+     "dap_an": [
+      "To stress another achievement",
+      "To correct a mistake",
+      "To show disappointment",
+      "To describe a competition"
+     ],
+     "giai_thich": "Ông muốn nhấn mạnh lý do chính: chương trình dạy làm bánh miễn phí cho người trẻ thất nghiệp.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-91",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "What will the listeners do next?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-07.mp3",
+      "loi": [
+       "M: Good evening, and welcome to the annual dinner of the Riverside Business Association. Tonight, it's my pleasure to present the prize for Business Owner of the Year. When Sofia Marchetti opened her first bakery, she had one oven and no employees. Today, she has eleven shops and a staff of two hundred. But that's not why we chose her. Last year, Sofia started a program that gives free baking classes to young people who are out of work. More than eighty of them now have full-time jobs. Before she comes up to the stage, let's watch a short film about the program."
+      ]
+     },
+     "dap_an": [
+      "Watch a film",
+      "Hear a speech by Ms. Marchetti",
+      "Eat dinner",
+      "Take a baking class"
+     ],
+     "giai_thich": "“Before she comes up to the stage, let's watch a short film”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-92",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "Who most likely is the listener?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-08.mp3",
+      "loi": [
+       "W: Hi, Tom. It's Grace from the Palmer Hotel. I'm calling about the guest rooms on the third floor. You and I agreed on light gray for the walls. Well, I'm standing in one of the rooms right now, and the walls are blue. I know your team is busy in the lobby this week, but our first guests arrive on Friday. Could you come up and take a look this afternoon? I'll be in meetings until two, but you can ask for my assistant, Kevin, at the front desk. He has the keys and the color sample that we chose together."
+      ]
+     },
+     "dap_an": [
+      "A painter",
+      "A hotel guest",
+      "A photographer",
+      "A front desk clerk"
+     ],
+     "giai_thich": "Tom và đội của anh lo màu tường các phòng, nên là thợ sơn.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-93",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "What does the speaker imply when she says, \"the walls are blue\"?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-08.mp3",
+      "loi": [
+       "W: Hi, Tom. It's Grace from the Palmer Hotel. I'm calling about the guest rooms on the third floor. You and I agreed on light gray for the walls. Well, I'm standing in one of the rooms right now, and the walls are blue. I know your team is busy in the lobby this week, but our first guests arrive on Friday. Could you come up and take a look this afternoon? I'll be in meetings until two, but you can ask for my assistant, Kevin, at the front desk. He has the keys and the color sample that we chose together."
+      ]
+     },
+     "dap_an": [
+      "A mistake was made.",
+      "The work was done early.",
+      "She likes the new color.",
+      "She wants a different room."
+     ],
+     "giai_thich": "Hai bên đã thống nhất màu xám nhạt, nên tường xanh nghĩa là sơn sai màu.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-94",
+     "part": 4,
+     "on": "toeic-nghe:c8",
+     "hoi": "What does Kevin have?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-08.mp3",
+      "loi": [
+       "W: Hi, Tom. It's Grace from the Palmer Hotel. I'm calling about the guest rooms on the third floor. You and I agreed on light gray for the walls. Well, I'm standing in one of the rooms right now, and the walls are blue. I know your team is busy in the lobby this week, but our first guests arrive on Friday. Could you come up and take a look this afternoon? I'll be in meetings until two, but you can ask for my assistant, Kevin, at the front desk. He has the keys and the color sample that we chose together."
+      ]
+     },
+     "dap_an": [
+      "A color sample",
+      "A signed contract",
+      "A list of guests",
+      "A meeting schedule"
+     ],
+     "giai_thich": "“He has the keys and the color sample”.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-95",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "Look at the graphic. What does the speaker want to improve?",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p4-09.svg",
+      "chu_thich": "Bảng in trong đề (Look at the graphic)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-09.mp3",
+      "loi": [
+       "W: Thanks for coming, everyone. You all have a copy of the results of our member survey. Most of the news is good. People love our exercise classes, and they think the staff is friendly. But please look at the lowest score. I'm not surprised. It's the only part of the club that we haven't updated since we opened. So I've asked a builder how much the work would cost, and he'll get back to me by Thursday. In the meantime, I need your help. Only a third of our members answered the survey. If you have any ideas about how to get more people to take part next time, please write them on the board in the staff room."
+      ]
+     },
+     "dap_an": [
+      "The locker rooms",
+      "The classes",
+      "The staff",
+      "The equipment"
+     ],
+     "giai_thich": "Điểm thấp nhất trong bảng là Locker rooms, 5.4.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-96",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "What does the speaker expect to receive by Thursday?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-09.mp3",
+      "loi": [
+       "W: Thanks for coming, everyone. You all have a copy of the results of our member survey. Most of the news is good. People love our exercise classes, and they think the staff is friendly. But please look at the lowest score. I'm not surprised. It's the only part of the club that we haven't updated since we opened. So I've asked a builder how much the work would cost, and he'll get back to me by Thursday. In the meantime, I need your help. Only a third of our members answered the survey. If you have any ideas about how to get more people to take part next time, please write them on the board in the staff room."
+      ]
+     },
+     "dap_an": [
+      "A cost estimate",
+      "More survey results",
+      "New equipment",
+      "A list of members"
+     ],
+     "giai_thich": "Cô hỏi thợ xây “how much the work would cost” và thợ sẽ trả lời trước thứ Năm.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-97",
+     "part": 4,
+     "on": "toeic-nghe:c10",
+     "hoi": "What are the listeners asked to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-09.mp3",
+      "loi": [
+       "W: Thanks for coming, everyone. You all have a copy of the results of our member survey. Most of the news is good. People love our exercise classes, and they think the staff is friendly. But please look at the lowest score. I'm not surprised. It's the only part of the club that we haven't updated since we opened. So I've asked a builder how much the work would cost, and he'll get back to me by Thursday. In the meantime, I need your help. Only a third of our members answered the survey. If you have any ideas about how to get more people to take part next time, please write them on the board in the staff room."
+      ]
+     },
+     "dap_an": [
+      "Share their ideas",
+      "Complete a survey",
+      "Clean the staff room",
+      "Teach extra classes"
+     ],
+     "giai_thich": "Ai có ý tưởng để nhiều người tham gia hơn thì viết lên bảng ở phòng nhân viên.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-98",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "Look at the graphic. Which event has been postponed?",
+     "hinh": {
+      "file": "hinh/cau-hoi/toeic-de-1/p4-10.svg",
+      "chu_thich": "Bảng in trong đề (Look at the graphic)"
+     },
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-10.mp3",
+      "loi": [
+       "M: Good morning, this is Neil Cole on Radio Lakeside. The Harvest Festival opens today at Lakeside Park, and the organizers have just told us about one change to the program. Strong winds are expected this evening, so the last event of the day has been moved to Sunday. Everything else will go ahead as planned. If you're coming by car, the parking area on Elm Street is closed because of roadwork. Use the free shuttle bus from the football stadium instead. And don't forget to stop by the Radio Lakeside tent. Guess the weight of our giant pumpkin, and you could win a weekend for two at the Bayview Hotel."
+      ]
+     },
+     "dap_an": [
+      "Fireworks",
+      "Children's theater",
+      "Cooking contest",
+      "Jazz concert"
+     ],
+     "giai_thich": "“The last event of the day has been moved to Sunday”, trong bảng là Fireworks lúc 7 giờ tối.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-99",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "What are drivers advised to do?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-10.mp3",
+      "loi": [
+       "M: Good morning, this is Neil Cole on Radio Lakeside. The Harvest Festival opens today at Lakeside Park, and the organizers have just told us about one change to the program. Strong winds are expected this evening, so the last event of the day has been moved to Sunday. Everything else will go ahead as planned. If you're coming by car, the parking area on Elm Street is closed because of roadwork. Use the free shuttle bus from the football stadium instead. And don't forget to stop by the Radio Lakeside tent. Guess the weight of our giant pumpkin, and you could win a weekend for two at the Bayview Hotel."
+      ]
+     },
+     "dap_an": [
+      "Take a shuttle bus",
+      "Park on Elm Street",
+      "Leave home early",
+      "Avoid the stadium area"
+     ],
+     "giai_thich": "Bãi xe Elm Street đóng, nên đi xe buýt miễn phí từ sân vận động.",
+     "kho": false,
+     "nguon": "Đề 1, Part 4"
+    },
+    {
+     "id": "c1-100",
+     "part": 4,
+     "on": "toeic-nghe:c9",
+     "hoi": "How can listeners win a prize?",
+     "nghe": {
+      "file": "am-thanh/toeic-de-1/p4-10.mp3",
+      "loi": [
+       "M: Good morning, this is Neil Cole on Radio Lakeside. The Harvest Festival opens today at Lakeside Park, and the organizers have just told us about one change to the program. Strong winds are expected this evening, so the last event of the day has been moved to Sunday. Everything else will go ahead as planned. If you're coming by car, the parking area on Elm Street is closed because of roadwork. Use the free shuttle bus from the football stadium instead. And don't forget to stop by the Radio Lakeside tent. Guess the weight of our giant pumpkin, and you could win a weekend for two at the Bayview Hotel."
+      ]
+     },
+     "dap_an": [
+      "By making a guess",
+      "By calling the radio station",
+      "By entering a cooking contest",
+      "By attending a concert"
+     ],
+     "giai_thich": "“Guess the weight of our giant pumpkin”: đoán cân nặng quả bí ngô.",
+     "kho": true,
+     "nguon": "Đề 1, Part 4"
+    }
+   ]
+  }
+ ]
+}

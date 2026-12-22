@@ -1,0 +1,3439 @@
+{
+ "mon": "TOEIC - Đề 2 - Đọc",
+ "ma_mon": "toeic-de-2-doc",
+ "phien_ban": 1,
+ "chuong": [
+  {
+   "id": "c1",
+   "nhom": "Đề 2",
+   "ten": "Bài 1 - Đề 2, phần Đọc",
+   "thoi_gian": 75,
+   "cau": [
+    {
+     "id": "c1-01",
+     "part": 5,
+     "on": "toeic-ngu-phap:c9",
+     "hoi": "If you have any questions about the budget, please contact Mr. Ferrer or ------- directly.",
+     "dap_an": [
+      "me",
+      "my",
+      "mine",
+      "I"
+     ],
+     "giai_thich": "Sau động từ “contact” cần đại từ tân ngữ “me”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-02",
+     "part": 5,
+     "on": "toeic-ngu-phap:c4",
+     "hoi": "Ms. Kowalski ------- the quarterly report to the directors last Thursday.",
+     "dap_an": [
+      "presented",
+      "presents",
+      "has presented",
+      "will present"
+     ],
+     "giai_thich": "“last Thursday” là mốc quá khứ rõ ràng nên dùng quá khứ đơn.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-03",
+     "part": 5,
+     "on": "toeic-ngu-phap:c8",
+     "hoi": "The ------- of the new sports center will begin early next spring.",
+     "dap_an": [
+      "construction",
+      "construct",
+      "constructive",
+      "constructed"
+     ],
+     "giai_thich": "Sau “The” và trước “of” cần danh từ “construction”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-04",
+     "part": 5,
+     "on": "toeic-tu-vung:c8",
+     "hoi": "Customers can track the ------- of their packages on our Web site.",
+     "dap_an": [
+      "status",
+      "charity",
+      "talent",
+      "climate"
+     ],
+     "giai_thich": "“track the status of a package” = theo dõi tình trạng gói hàng.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-05",
+     "part": 5,
+     "on": "toeic-ngu-phap:c21",
+     "hoi": "The staff cafeteria is closed ------- 3 P.M. and 5 P.M.",
+     "dap_an": [
+      "between",
+      "from",
+      "until",
+      "among"
+     ],
+     "giai_thich": "“between A and B”. “from” phải đi với “to”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-06",
+     "part": 5,
+     "on": "toeic-ngu-phap:c11",
+     "hoi": "Please read the instructions ------- before assembling the bookshelf.",
+     "dap_an": [
+      "carefully",
+      "careful",
+      "care",
+      "caring"
+     ],
+     "giai_thich": "Bổ nghĩa cho động từ “read” cần trạng từ “carefully”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-07",
+     "part": 5,
+     "on": "toeic-tu-vung:c12",
+     "hoi": "The IT department will ------- the new software on all computers this weekend.",
+     "dap_an": [
+      "install",
+      "persuade",
+      "attend",
+      "owe"
+     ],
+     "giai_thich": "“install software” = cài đặt phần mềm.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-08",
+     "part": 5,
+     "on": "toeic-ngu-phap:c18",
+     "hoi": "The outdoor concert will be moved to the town hall ------- it rains.",
+     "dap_an": [
+      "if",
+      "that",
+      "but",
+      "so"
+     ],
+     "giai_thich": "Điều kiện loại 1: vế chính “will be moved”, vế “if” dùng hiện tại đơn “rains”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-09",
+     "part": 5,
+     "on": "toeic-ngu-phap:c12",
+     "hoi": "The Lumo vacuum cleaner is the ------- of the three machines we tested.",
+     "dap_an": [
+      "quietest",
+      "quieter",
+      "quiet",
+      "quietly"
+     ],
+     "giai_thich": "So sánh trong ba máy, có “the ... of the three” nên dùng so sánh nhất.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-10",
+     "part": 5,
+     "on": "toeic-ngu-phap:c25",
+     "hoi": "The supervisor had the technicians ------- the alarm system twice.",
+     "dap_an": [
+      "test",
+      "tests",
+      "to test",
+      "tested"
+     ],
+     "giai_thich": "“have + người + động từ nguyên mẫu” = nhờ, bảo ai làm gì.",
+     "kho": true,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-11",
+     "part": 5,
+     "on": "toeic-tu-vung:c3",
+     "hoi": "New employees must complete a two-week training ------- before working alone.",
+     "dap_an": [
+      "program",
+      "candidate",
+      "salary",
+      "vacancy"
+     ],
+     "giai_thich": "“training program” = chương trình đào tạo.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-12",
+     "part": 5,
+     "on": "toeic-ngu-phap:c5",
+     "hoi": "By the time the guests arrived, the caterers ------- setting up the tables.",
+     "dap_an": [
+      "had finished",
+      "have finished",
+      "finish",
+      "will finish"
+     ],
+     "giai_thich": "Việc xong trước một mốc quá khứ (“arrived”) nên dùng quá khứ hoàn thành.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-13",
+     "part": 5,
+     "on": "toeic-ngu-phap:c24",
+     "hoi": "------- of the items in your order are currently out of stock.",
+     "dap_an": [
+      "Several",
+      "Every",
+      "Much",
+      "Each"
+     ],
+     "giai_thich": "Động từ “are” số nhiều và “items” đếm được nên dùng “Several”. “Each of” đi với động từ số ít.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-14",
+     "part": 5,
+     "on": "toeic-ngu-phap:c10",
+     "hoi": "Mr. Dube made a ------- argument for opening a branch in Cape Town.",
+     "dap_an": [
+      "convincing",
+      "convinced",
+      "convincingly",
+      "convince"
+     ],
+     "giai_thich": "Lập luận có sức thuyết phục người khác nên dùng tính từ đuôi -ing “convincing”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-15",
+     "part": 5,
+     "on": "toeic-tu-vung:c9",
+     "hoi": "Customers can ------- money between their accounts using the bank's mobile app.",
+     "dap_an": [
+      "transfer",
+      "reply",
+      "commute",
+      "import"
+     ],
+     "giai_thich": "“transfer money” = chuyển tiền.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-16",
+     "part": 5,
+     "on": "toeic-ngu-phap:c14",
+     "hoi": "The marketing director plans ------- the campaign in early May.",
+     "dap_an": [
+      "to launch",
+      "launching",
+      "launch",
+      "launched"
+     ],
+     "giai_thich": "“plan + to V”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-17",
+     "part": 5,
+     "on": "toeic-ngu-phap:c17",
+     "hoi": "Guests ------- wish to use the pool must show their room key.",
+     "dap_an": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "giai_thich": "“who” thay cho “Guests” và làm chủ ngữ của “wish”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-18",
+     "part": 5,
+     "on": "toeic-ngu-phap:c27",
+     "hoi": "------- the heavy snow, all flights departed on time.",
+     "dap_an": [
+      "Despite",
+      "Although",
+      "Because",
+      "Even"
+     ],
+     "giai_thich": "Sau chỗ trống là cụm danh từ và nghĩa trái ngược nên dùng “Despite”. “Although” đi với mệnh đề.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-19",
+     "part": 5,
+     "on": "toeic-tu-vung:c18",
+     "hoi": "Because few people had registered, the organizers decided to call ------- the final workshop.",
+     "dap_an": [
+      "off",
+      "in",
+      "for",
+      "out"
+     ],
+     "giai_thich": "“call off” = hủy. Ít người đăng ký nên buổi học bị hủy.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-20",
+     "part": 5,
+     "on": "toeic-ngu-phap:c15",
+     "hoi": "Each of the applicants ------- required to submit two letters of reference.",
+     "dap_an": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "giai_thich": "“Each of + danh từ số nhiều” đi với động từ số ít.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-21",
+     "part": 5,
+     "on": "toeic-ngu-phap:c16",
+     "hoi": "The safety inspector recommended that every worker ------- protective gloves.",
+     "dap_an": [
+      "wear",
+      "wears",
+      "wearing",
+      "to wear"
+     ],
+     "giai_thich": "Sau “recommend that” động từ ở dạng nguyên mẫu, kể cả khi chủ ngữ số ít.",
+     "kho": true,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-22",
+     "part": 5,
+     "on": "toeic-ngu-phap:c26",
+     "hoi": "Not until the final meeting ------- to sign the agreement.",
+     "dap_an": [
+      "did the client agree",
+      "the client agreed",
+      "the client has agreed",
+      "agreed the client"
+     ],
+     "giai_thich": "“Not until + thời gian” đứng đầu câu thì vế chính đảo ngữ với trợ động từ “did”.",
+     "kho": true,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-23",
+     "part": 5,
+     "on": "toeic-tu-vung:c22",
+     "hoi": "The monthly rent ------- water and electricity, so tenants receive no separate bills.",
+     "dap_an": [
+      "covers",
+      "holds",
+      "reaches",
+      "takes"
+     ],
+     "giai_thich": "“cover” ở đây nghĩa là bao gồm chi phí.",
+     "kho": true,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-24",
+     "part": 5,
+     "on": "toeic-ngu-phap:c29",
+     "hoi": "Ms. Tran's ------- with international tax rules made her the best choice for the position.",
+     "dap_an": [
+      "familiarity",
+      "familiar",
+      "familiarize",
+      "familiarly"
+     ],
+     "giai_thich": "Sau sở hữu cách “Ms. Tran's” cần danh từ, hậu tố -ity: “familiarity”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-25",
+     "part": 5,
+     "on": "toeic-ngu-phap:c29",
+     "hoi": "All ------- to the photo contest must be submitted by June 1.",
+     "dap_an": [
+      "entries",
+      "entrants",
+      "entrances",
+      "enters"
+     ],
+     "giai_thich": "“entries” = bài dự thi. “entrants” là người dự thi nên không thể được nộp, “entrances” là lối vào.",
+     "kho": true,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-26",
+     "part": 5,
+     "on": "toeic-tu-vung:c8",
+     "hoi": "Shipping times may ------- depending on the destination.",
+     "dap_an": [
+      "vary",
+      "divide",
+      "replace",
+      "exchange"
+     ],
+     "giai_thich": "“vary” = thay đổi, khác nhau tùy từng trường hợp.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-27",
+     "part": 5,
+     "on": "toeic-ngu-phap:c7",
+     "hoi": "Please do not turn off the machine until the green light -------.",
+     "dap_an": [
+      "appears",
+      "will appear",
+      "appeared",
+      "appearing"
+     ],
+     "giai_thich": "Mệnh đề thời gian với “until” chỉ tương lai dùng hiện tại đơn, không dùng “will”.",
+     "kho": true,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-28",
+     "part": 5,
+     "on": "toeic-tu-vung:c19",
+     "hoi": "Over the years, the hotel chain has ------- a reputation for outstanding service.",
+     "dap_an": [
+      "earned",
+      "paid",
+      "spent",
+      "told"
+     ],
+     "giai_thich": "Cụm “earn a reputation for” = tạo được tiếng tăm về.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-29",
+     "part": 5,
+     "on": "toeic-ngu-phap:c19",
+     "hoi": "Visitors ------- the laboratory must wear protective glasses at all times.",
+     "dap_an": [
+      "entering",
+      "entered",
+      "enter",
+      "are entering"
+     ],
+     "giai_thich": "Câu đã có động từ chính “must wear”, nên rút gọn “who enter” thành “entering”.",
+     "kho": true,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-30",
+     "part": 5,
+     "on": "toeic-ngu-phap:c20",
+     "hoi": "The printer is still under warranty; -------, the repair will be free of charge.",
+     "dap_an": [
+      "therefore",
+      "however",
+      "otherwise",
+      "meanwhile"
+     ],
+     "giai_thich": "Còn bảo hành nên sửa miễn phí: quan hệ nguyên nhân, kết quả dùng “therefore”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 5"
+    },
+    {
+     "id": "c1-31",
+     "part": 6,
+     "on": "toeic-tu-vung:c23",
+     "hoi": "131.",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Dear Mr. Okoro,",
+       "",
+       "Your subscription to Modern Builder magazine will [131] ------- on May 31. We hope you have enjoyed [132] ------- it over the past year.",
+       "",
+       "To thank you for your loyalty, we would like to offer you a special price. [133] -------. You will also receive a free copy of our annual design guide.",
+       "",
+       "Simply complete the enclosed card and return it in the envelope [134] -------. No stamp is needed.",
+       "",
+       "Sincerely,",
+       "Eva Lund",
+       "Subscriber Services"
+      ]
+     },
+     "dap_an": [
+      "expire",
+      "collapse",
+      "dismiss",
+      "escape"
+     ],
+     "giai_thich": "“a subscription expires” = gói đăng ký hết hạn.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-32",
+     "part": 6,
+     "on": "toeic-ngu-phap:c14",
+     "hoi": "132.",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Dear Mr. Okoro,",
+       "",
+       "Your subscription to Modern Builder magazine will [131] ------- on May 31. We hope you have enjoyed [132] ------- it over the past year.",
+       "",
+       "To thank you for your loyalty, we would like to offer you a special price. [133] -------. You will also receive a free copy of our annual design guide.",
+       "",
+       "Simply complete the enclosed card and return it in the envelope [134] -------. No stamp is needed.",
+       "",
+       "Sincerely,",
+       "Eva Lund",
+       "Subscriber Services"
+      ]
+     },
+     "dap_an": [
+      "reading",
+      "to read",
+      "read",
+      "reads"
+     ],
+     "giai_thich": "“enjoy + V-ing”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-33",
+     "part": 6,
+     "on": "toeic-doc:c3",
+     "hoi": "133.",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Dear Mr. Okoro,",
+       "",
+       "Your subscription to Modern Builder magazine will [131] ------- on May 31. We hope you have enjoyed [132] ------- it over the past year.",
+       "",
+       "To thank you for your loyalty, we would like to offer you a special price. [133] -------. You will also receive a free copy of our annual design guide.",
+       "",
+       "Simply complete the enclosed card and return it in the envelope [134] -------. No stamp is needed.",
+       "",
+       "Sincerely,",
+       "Eva Lund",
+       "Subscriber Services"
+      ]
+     },
+     "dap_an": [
+      "If you renew by May 15, you will save 25 percent.",
+      "The magazine is no longer available in print.",
+      "We did not receive your payment last month.",
+      "We regret that we cannot publish your article."
+     ],
+     "giai_thich": "Câu trước nhắc “a special price”, nên câu tiếp nêu mức giảm cụ thể.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-34",
+     "part": 6,
+     "on": "toeic-ngu-phap:c19",
+     "hoi": "134.",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "Dear Mr. Okoro,",
+       "",
+       "Your subscription to Modern Builder magazine will [131] ------- on May 31. We hope you have enjoyed [132] ------- it over the past year.",
+       "",
+       "To thank you for your loyalty, we would like to offer you a special price. [133] -------. You will also receive a free copy of our annual design guide.",
+       "",
+       "Simply complete the enclosed card and return it in the envelope [134] -------. No stamp is needed.",
+       "",
+       "Sincerely,",
+       "Eva Lund",
+       "Subscriber Services"
+      ]
+     },
+     "dap_an": [
+      "provided",
+      "provides",
+      "providing",
+      "provider"
+     ],
+     "giai_thich": "“the envelope provided” = phong bì được gửi kèm, V3 rút gọn đứng sau danh từ.",
+     "kho": true,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-35",
+     "part": 6,
+     "on": "toeic-ngu-phap:c21",
+     "hoi": "135.",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**BrightNest Office Cleaning**",
+       "",
+       "BrightNest has been providing cleaning services to local businesses [135] ------- more than fifteen years. Our teams work in the evenings and on weekends, so your employees will not be [136] -------.",
+       "",
+       "We use only products that are safe for people and for the environment. [137] -------. After every visit, a supervisor checks the work to make sure that it meets our high standards.",
+       "",
+       "Call 555-0186 today [138] ------- a free estimate."
+      ]
+     },
+     "dap_an": [
+      "for",
+      "since",
+      "during",
+      "by"
+     ],
+     "giai_thich": "“for + khoảng thời gian” đi với hiện tại hoàn thành tiếp diễn.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-36",
+     "part": 6,
+     "on": "toeic-tu-vung:c1",
+     "hoi": "136.",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**BrightNest Office Cleaning**",
+       "",
+       "BrightNest has been providing cleaning services to local businesses [135] ------- more than fifteen years. Our teams work in the evenings and on weekends, so your employees will not be [136] -------.",
+       "",
+       "We use only products that are safe for people and for the environment. [137] -------. After every visit, a supervisor checks the work to make sure that it meets our high standards.",
+       "",
+       "Call 555-0186 today [138] ------- a free estimate."
+      ]
+     },
+     "dap_an": [
+      "disturbed",
+      "elected",
+      "exported",
+      "refunded"
+     ],
+     "giai_thich": "Dọn vào buổi tối và cuối tuần nên nhân viên không bị làm phiền (“disturbed”).",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-37",
+     "part": 6,
+     "on": "toeic-doc:c3",
+     "hoi": "137.",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**BrightNest Office Cleaning**",
+       "",
+       "BrightNest has been providing cleaning services to local businesses [135] ------- more than fifteen years. Our teams work in the evenings and on weekends, so your employees will not be [136] -------.",
+       "",
+       "We use only products that are safe for people and for the environment. [137] -------. After every visit, a supervisor checks the work to make sure that it meets our high standards.",
+       "",
+       "Call 555-0186 today [138] ------- a free estimate."
+      ]
+     },
+     "dap_an": [
+      "They contain no harsh chemicals.",
+      "They usually arrive before nine o'clock.",
+      "They have been working here since March.",
+      "They can be ordered in several sizes."
+     ],
+     "giai_thich": "“They” thay cho “products” an toàn ở câu trước, nên nói tiếp về thành phần.",
+     "kho": true,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-38",
+     "part": 6,
+     "on": "toeic-ngu-phap:c14",
+     "hoi": "138.",
+     "doan": {
+      "tieu_de": "Advertisement",
+      "dong": [
+       "**BrightNest Office Cleaning**",
+       "",
+       "BrightNest has been providing cleaning services to local businesses [135] ------- more than fifteen years. Our teams work in the evenings and on weekends, so your employees will not be [136] -------.",
+       "",
+       "We use only products that are safe for people and for the environment. [137] -------. After every visit, a supervisor checks the work to make sure that it meets our high standards.",
+       "",
+       "Call 555-0186 today [138] ------- a free estimate."
+      ]
+     },
+     "dap_an": [
+      "to request",
+      "requests",
+      "requested",
+      "have requested"
+     ],
+     "giai_thich": "“to request” chỉ mục đích của việc gọi điện.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-39",
+     "part": 6,
+     "on": "toeic-ngu-phap:c6",
+     "hoi": "139.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All employees",
+       "From: Martin Hale, Human Resources",
+       "Date: July 21",
+       "Subject: New director of research",
+       "",
+       "I am pleased to announce that Naomi Brandt [139] ------- our company as director of research on August 4.",
+       "",
+       "Ms. Brandt comes to us from Pell Laboratories, [140] ------- she led a team of thirty scientists. [141] -------. Under her direction, the team developed a battery that is now used in cars around the world.",
+       "",
+       "A welcome lunch will be held on her first day. Please let me know by July 30 [142] ------- you plan to attend."
+      ]
+     },
+     "dap_an": [
+      "will join",
+      "joined",
+      "has joined",
+      "joining"
+     ],
+     "giai_thich": "E-mail viết ngày 21/7, còn cô vào làm ngày 4/8, nên dùng tương lai.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-40",
+     "part": 6,
+     "on": "toeic-ngu-phap:c17",
+     "hoi": "140.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All employees",
+       "From: Martin Hale, Human Resources",
+       "Date: July 21",
+       "Subject: New director of research",
+       "",
+       "I am pleased to announce that Naomi Brandt [139] ------- our company as director of research on August 4.",
+       "",
+       "Ms. Brandt comes to us from Pell Laboratories, [140] ------- she led a team of thirty scientists. [141] -------. Under her direction, the team developed a battery that is now used in cars around the world.",
+       "",
+       "A welcome lunch will be held on her first day. Please let me know by July 30 [142] ------- you plan to attend."
+      ]
+     },
+     "dap_an": [
+      "where",
+      "which",
+      "when",
+      "whom"
+     ],
+     "giai_thich": "“where” thay cho nơi chốn “Pell Laboratories”; mệnh đề sau đã đủ chủ ngữ và tân ngữ.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-41",
+     "part": 6,
+     "on": "toeic-doc:c3",
+     "hoi": "141.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All employees",
+       "From: Martin Hale, Human Resources",
+       "Date: July 21",
+       "Subject: New director of research",
+       "",
+       "I am pleased to announce that Naomi Brandt [139] ------- our company as director of research on August 4.",
+       "",
+       "Ms. Brandt comes to us from Pell Laboratories, [140] ------- she led a team of thirty scientists. [141] -------. Under her direction, the team developed a battery that is now used in cars around the world.",
+       "",
+       "A welcome lunch will be held on her first day. Please let me know by July 30 [142] ------- you plan to attend."
+      ]
+     },
+     "dap_an": [
+      "Her work there was highly successful.",
+      "She has not yet accepted our offer.",
+      "The company is looking for new staff.",
+      "The research department has moved upstairs."
+     ],
+     "giai_thich": "Câu sau kể thành tựu của nhóm dưới sự chỉ đạo của cô, minh họa cho “highly successful”.",
+     "kho": true,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-42",
+     "part": 6,
+     "on": "toeic-ngu-phap:c20",
+     "hoi": "142.",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: All employees",
+       "From: Martin Hale, Human Resources",
+       "Date: July 21",
+       "Subject: New director of research",
+       "",
+       "I am pleased to announce that Naomi Brandt [139] ------- our company as director of research on August 4.",
+       "",
+       "Ms. Brandt comes to us from Pell Laboratories, [140] ------- she led a team of thirty scientists. [141] -------. Under her direction, the team developed a battery that is now used in cars around the world.",
+       "",
+       "A welcome lunch will be held on her first day. Please let me know by July 30 [142] ------- you plan to attend."
+      ]
+     },
+     "dap_an": [
+      "whether",
+      "while",
+      "despite",
+      "about"
+     ],
+     "giai_thich": "“let me know whether + mệnh đề” = cho tôi biết có hay không.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-43",
+     "part": 6,
+     "on": "toeic-ngu-phap:c8",
+     "hoi": "143.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Record Year for Tilden Airport**",
+       "",
+       "TILDEN (January 17) - Nearly four million passengers passed through Tilden Airport last year, a 12 percent [143] ------- over the previous year. Airport officials believe that the growth is [144] ------- the result of new flights to Dublin and Lisbon.",
+       "",
+       "However, the crowds have also caused difficulties. [145] -------. To solve this problem, the airport will add 600 parking spaces by the summer. In the [146] -------, officials advise passengers to travel to the airport by train."
+      ]
+     },
+     "dap_an": [
+      "increase",
+      "increasing",
+      "increasingly",
+      "increased"
+     ],
+     "giai_thich": "Sau “a 12 percent” cần danh từ “increase”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-44",
+     "part": 6,
+     "on": "toeic-ngu-phap:c11",
+     "hoi": "144.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Record Year for Tilden Airport**",
+       "",
+       "TILDEN (January 17) - Nearly four million passengers passed through Tilden Airport last year, a 12 percent [143] ------- over the previous year. Airport officials believe that the growth is [144] ------- the result of new flights to Dublin and Lisbon.",
+       "",
+       "However, the crowds have also caused difficulties. [145] -------. To solve this problem, the airport will add 600 parking spaces by the summer. In the [146] -------, officials advise passengers to travel to the airport by train."
+      ]
+     },
+     "dap_an": [
+      "largely",
+      "large",
+      "larger",
+      "largest"
+     ],
+     "giai_thich": "“largely the result of” = phần lớn là do; cần trạng từ.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-45",
+     "part": 6,
+     "on": "toeic-doc:c3",
+     "hoi": "145.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Record Year for Tilden Airport**",
+       "",
+       "TILDEN (January 17) - Nearly four million passengers passed through Tilden Airport last year, a 12 percent [143] ------- over the previous year. Airport officials believe that the growth is [144] ------- the result of new flights to Dublin and Lisbon.",
+       "",
+       "However, the crowds have also caused difficulties. [145] -------. To solve this problem, the airport will add 600 parking spaces by the summer. In the [146] -------, officials advise passengers to travel to the airport by train."
+      ]
+     },
+     "dap_an": [
+      "Many travelers say that they cannot find a place to park.",
+      "Several new restaurants have opened near the gates.",
+      "The number of flights is expected to fall this year.",
+      "The train station is a short walk from the terminal."
+     ],
+     "giai_thich": "Câu sau nói “this problem” được giải quyết bằng thêm 600 chỗ đậu xe, nên vấn đề là thiếu chỗ đậu.",
+     "kho": false,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-46",
+     "part": 6,
+     "on": "toeic-tu-vung:c23",
+     "hoi": "146.",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Record Year for Tilden Airport**",
+       "",
+       "TILDEN (January 17) - Nearly four million passengers passed through Tilden Airport last year, a 12 percent [143] ------- over the previous year. Airport officials believe that the growth is [144] ------- the result of new flights to Dublin and Lisbon.",
+       "",
+       "However, the crowds have also caused difficulties. [145] -------. To solve this problem, the airport will add 600 parking spaces by the summer. In the [146] -------, officials advise passengers to travel to the airport by train."
+      ]
+     },
+     "dap_an": [
+      "meantime",
+      "distance",
+      "event",
+      "process"
+     ],
+     "giai_thich": "“In the meantime” = trong lúc chờ bãi xe mới xong.",
+     "kho": true,
+     "nguon": "Đề 2, Part 6"
+    },
+    {
+     "id": "c1-47",
+     "part": 7,
+     "on": "toeic-doc:c7",
+     "hoi": "What problem is described in the notice?",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Kelvin Street Parking Garage**",
+       "",
+       "Dear customers,",
+       "",
+       "The payment machine on Level 1 is out of order. Until it is repaired, please pay at the machine on Level 3 or use the ParkQuick app. Both accept cards only. Cash is accepted at the attendant's booth beside the exit, which is staffed from 7 A.M. to 7 P.M.",
+       "",
+       "We expect the repair to be completed by Friday. To apologize for the inconvenience, we will take $1 off all parking fees until then."
+      ]
+     },
+     "dap_an": [
+      "Some equipment is not working.",
+      "The garage is often full.",
+      "An exit has been blocked.",
+      "A mobile app is unavailable."
+     ],
+     "giai_thich": "“The payment machine on Level 1 is out of order.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-48",
+     "part": 7,
+     "on": "toeic-doc:c7",
+     "hoi": "What is indicated about cash payments?",
+     "doan": {
+      "tieu_de": "Notice",
+      "dong": [
+       "**Kelvin Street Parking Garage**",
+       "",
+       "Dear customers,",
+       "",
+       "The payment machine on Level 1 is out of order. Until it is repaired, please pay at the machine on Level 3 or use the ParkQuick app. Both accept cards only. Cash is accepted at the attendant's booth beside the exit, which is staffed from 7 A.M. to 7 P.M.",
+       "",
+       "We expect the repair to be completed by Friday. To apologize for the inconvenience, we will take $1 off all parking fees until then."
+      ]
+     },
+     "dap_an": [
+      "They cannot be made at night.",
+      "They can be made on Level 3.",
+      "They will no longer be accepted.",
+      "They cost customers $1 more."
+     ],
+     "giai_thich": "Tiền mặt chỉ nhận ở quầy có nhân viên trực từ 7 giờ sáng đến 7 giờ tối.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-49",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "At 3:46 P.M., what does Ms. Silva most likely mean when she writes, \"Never mind, then\"?",
+     "doan": {
+      "tieu_de": "Text message chain",
+      "dong": [
+       "**Renata Silva (3:41 P.M.)** Hi, Ben. Are you still at the print shop?",
+       "**Ben Archer (3:42 P.M.)** Just about to leave. I have the banners and the brochures.",
+       "**Renata Silva (3:43 P.M.)** Could you ask them for 50 more name tags? We've had a lot of late registrations for tomorrow's seminar.",
+       "**Ben Archer (3:45 P.M.)** The machine they use for those is busy until six.",
+       "**Renata Silva (3:46 P.M.)** Never mind, then. I can print some here at the office. They won't look as nice, but they'll do.",
+       "**Ben Archer (3:47 P.M.)** OK. I should be back by 4:30. Where do you want the boxes?",
+       "**Renata Silva (3:48 P.M.)** In the seminar room, please. I'll be in there setting up chairs."
+      ]
+     },
+     "dap_an": [
+      "Mr. Archer does not need to place an order.",
+      "Mr. Archer should wait at the print shop.",
+      "She is not worried about the seminar.",
+      "The brochures are no longer needed."
+     ],
+     "giai_thich": "Cô nhờ đặt thêm bảng tên, nhưng máy bận đến 6 giờ nên cô rút lại lời nhờ và tự in.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-50",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What will Ms. Silva most likely be doing when Mr. Archer returns?",
+     "doan": {
+      "tieu_de": "Text message chain",
+      "dong": [
+       "**Renata Silva (3:41 P.M.)** Hi, Ben. Are you still at the print shop?",
+       "**Ben Archer (3:42 P.M.)** Just about to leave. I have the banners and the brochures.",
+       "**Renata Silva (3:43 P.M.)** Could you ask them for 50 more name tags? We've had a lot of late registrations for tomorrow's seminar.",
+       "**Ben Archer (3:45 P.M.)** The machine they use for those is busy until six.",
+       "**Renata Silva (3:46 P.M.)** Never mind, then. I can print some here at the office. They won't look as nice, but they'll do.",
+       "**Ben Archer (3:47 P.M.)** OK. I should be back by 4:30. Where do you want the boxes?",
+       "**Renata Silva (3:48 P.M.)** In the seminar room, please. I'll be in there setting up chairs."
+      ]
+     },
+     "dap_an": [
+      "Arranging seats",
+      "Printing banners",
+      "Registering guests",
+      "Packing boxes"
+     ],
+     "giai_thich": "“I'll be in there setting up chairs.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-51",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What is suggested about Ms. Obi?",
+     "doan": {
+      "tieu_de": "Comment card",
+      "dong": [
+       "**Juniper Inn - Guest Comment Card**",
+       "",
+       "**Name:** Adaeze Obi",
+       "**Room:** 214",
+       "**Dates of stay:** May 3-6",
+       "**Reason for visit:** Business",
+       "",
+       "**Ratings (5 = excellent, 1 = poor)**",
+       "Cleanliness: 5",
+       "Staff: 5",
+       "Comfort: 4",
+       "Breakfast: 2",
+       "",
+       "**Comments:** This was my third stay at your inn, and as always, the front desk staff were wonderful. They even mailed a package for me. The breakfast room, however, does not open until 8:30, which is no help to those of us with early meetings. I ended up buying a sandwich at the train station every morning."
+      ]
+     },
+     "dap_an": [
+      "She has stayed at the inn before.",
+      "She was traveling on vacation.",
+      "She lost a package at the inn.",
+      "She changed rooms during her stay."
+     ],
+     "giai_thich": "“This was my third stay at your inn”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-52",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "Why did Ms. Obi give breakfast a low rating?",
+     "doan": {
+      "tieu_de": "Comment card",
+      "dong": [
+       "**Juniper Inn - Guest Comment Card**",
+       "",
+       "**Name:** Adaeze Obi",
+       "**Room:** 214",
+       "**Dates of stay:** May 3-6",
+       "**Reason for visit:** Business",
+       "",
+       "**Ratings (5 = excellent, 1 = poor)**",
+       "Cleanliness: 5",
+       "Staff: 5",
+       "Comfort: 4",
+       "Breakfast: 2",
+       "",
+       "**Comments:** This was my third stay at your inn, and as always, the front desk staff were wonderful. They even mailed a package for me. The breakfast room, however, does not open until 8:30, which is no help to those of us with early meetings. I ended up buying a sandwich at the train station every morning."
+      ]
+     },
+     "dap_an": [
+      "It was served too late.",
+      "It was too expensive.",
+      "The food was cold.",
+      "The room was crowded."
+     ],
+     "giai_thich": "Phòng ăn sáng “does not open until 8:30”, quá muộn với người có họp sớm.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-53",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What is true about the gift card?",
+     "doan": {
+      "tieu_de": "Information",
+      "dong": [
+       "**Lakeland Outfitters Gift Card**",
+       "",
+       "This card can be used at any Lakeland Outfitters store or on our Web site. It cannot be exchanged for cash or used to buy another gift card. The card has no expiration date.",
+       "",
+       "To check your balance, scan the code on the back or ask any cashier.",
+       "",
+       "Lost or stolen cards can be replaced only if you have registered the card online and can show the original receipt."
+      ]
+     },
+     "dap_an": [
+      "It can be used at any time.",
+      "It can be returned for cash.",
+      "It is accepted only in stores.",
+      "It can be used to buy gift cards."
+     ],
+     "giai_thich": "“The card has no expiration date.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-54",
+     "part": 7,
+     "on": "toeic-doc:c5",
+     "hoi": "What must customers have in order to replace a lost card?",
+     "doan": {
+      "tieu_de": "Information",
+      "dong": [
+       "**Lakeland Outfitters Gift Card**",
+       "",
+       "This card can be used at any Lakeland Outfitters store or on our Web site. It cannot be exchanged for cash or used to buy another gift card. The card has no expiration date.",
+       "",
+       "To check your balance, scan the code on the back or ask any cashier.",
+       "",
+       "Lost or stolen cards can be replaced only if you have registered the card online and can show the original receipt."
+      ]
+     },
+     "dap_an": [
+      "Proof of purchase",
+      "Photo identification",
+      "A code from a cashier",
+      "A small amount of cash"
+     ],
+     "giai_thich": "Phải “show the original receipt”; hóa đơn gốc chính là bằng chứng mua hàng.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-55",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "Why did Mr. Haddad write the e-mail?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Ingrid Vale",
+       "From: Samir Haddad",
+       "Date: March 4",
+       "Subject: Photographs for our Web site",
+       "",
+       "Dear Ms. Vale,",
+       "",
+       "I am the marketing manager of Olive & Thyme, a group of four restaurants. My colleague Renee Chu saw your photographs of the Brookside Food Festival in last month's issue of City Table magazine and recommended you highly.",
+       "",
+       "We are redesigning our Web site and need about thirty new pictures of our dishes and dining rooms. We would like to have them all taken in one week, preferably March 24 to 28, because our spring menu goes online on April 7. You could work at each restaurant in the morning before it opens.",
+       "",
+       "If you are interested, please send me your daily rate and tell me whether you are free that week. I would also be happy to meet you at our downtown restaurant beforehand to discuss what we have in mind. Lunch would be on us, of course.",
+       "",
+       "Best regards,",
+       "",
+       "Samir Haddad"
+      ]
+     },
+     "dap_an": [
+      "To offer someone work",
+      "To advertise a food festival",
+      "To announce a new menu",
+      "To ask to use a photograph"
+     ],
+     "giai_thich": "Anh cần khoảng 30 ảnh mới và hỏi giá theo ngày của Ms. Vale, tức là muốn thuê cô chụp.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-56",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "How did Mr. Haddad learn about Ms. Vale?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Ingrid Vale",
+       "From: Samir Haddad",
+       "Date: March 4",
+       "Subject: Photographs for our Web site",
+       "",
+       "Dear Ms. Vale,",
+       "",
+       "I am the marketing manager of Olive & Thyme, a group of four restaurants. My colleague Renee Chu saw your photographs of the Brookside Food Festival in last month's issue of City Table magazine and recommended you highly.",
+       "",
+       "We are redesigning our Web site and need about thirty new pictures of our dishes and dining rooms. We would like to have them all taken in one week, preferably March 24 to 28, because our spring menu goes online on April 7. You could work at each restaurant in the morning before it opens.",
+       "",
+       "If you are interested, please send me your daily rate and tell me whether you are free that week. I would also be happy to meet you at our downtown restaurant beforehand to discuss what we have in mind. Lunch would be on us, of course.",
+       "",
+       "Best regards,",
+       "",
+       "Samir Haddad"
+      ]
+     },
+     "dap_an": [
+      "From a coworker",
+      "From her Web site",
+      "From a restaurant guest",
+      "From an advertisement"
+     ],
+     "giai_thich": "“My colleague Renee Chu ... recommended you highly.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-57",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What does Mr. Haddad offer Ms. Vale?",
+     "doan": {
+      "tieu_de": "E-mail",
+      "dong": [
+       "To: Ingrid Vale",
+       "From: Samir Haddad",
+       "Date: March 4",
+       "Subject: Photographs for our Web site",
+       "",
+       "Dear Ms. Vale,",
+       "",
+       "I am the marketing manager of Olive & Thyme, a group of four restaurants. My colleague Renee Chu saw your photographs of the Brookside Food Festival in last month's issue of City Table magazine and recommended you highly.",
+       "",
+       "We are redesigning our Web site and need about thirty new pictures of our dishes and dining rooms. We would like to have them all taken in one week, preferably March 24 to 28, because our spring menu goes online on April 7. You could work at each restaurant in the morning before it opens.",
+       "",
+       "If you are interested, please send me your daily rate and tell me whether you are free that week. I would also be happy to meet you at our downtown restaurant beforehand to discuss what we have in mind. Lunch would be on us, of course.",
+       "",
+       "Best regards,",
+       "",
+       "Samir Haddad"
+      ]
+     },
+     "dap_an": [
+      "A free meal",
+      "A magazine subscription",
+      "An increase in her daily rate",
+      "A tour of four restaurants"
+     ],
+     "giai_thich": "“Lunch would be on us” = chúng tôi mời bữa trưa.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-58",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "What is indicated about the monthly pass?",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Harbor City Bike Share - How It Works**",
+       "",
+       "**How do I start?** Download our app, create an account, and scan the code on any of our 900 blue bikes.",
+       "",
+       "**How much does it cost?** A single ride is $2 for the first 30 minutes and 10 cents for each additional minute. A monthly pass costs $18 and covers any number of rides of up to 45 minutes each.",
+       "",
+       "**Where do I leave the bike?** At any of our 75 stations. If a station is full, the app will direct you to the nearest one with space and give you ten extra minutes at no charge.",
+       "",
+       "**Can children ride?** Riders must be at least 16. Those under 18 need a parent's permission, which can be given in the app.",
+       "",
+       "**What if something is wrong with my bike?** Press the red button on the lock and choose another bike. Our repair team will be informed automatically."
+      ]
+     },
+     "dap_an": [
+      "It limits the length of each ride.",
+      "It is available only to adults.",
+      "It must be bought at a station.",
+      "It allows one ride per day."
+     ],
+     "giai_thich": "Vé tháng dùng cho các chuyến “of up to 45 minutes each”, số chuyến không giới hạn.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-59",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "What should users do if a station is full?",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Harbor City Bike Share - How It Works**",
+       "",
+       "**How do I start?** Download our app, create an account, and scan the code on any of our 900 blue bikes.",
+       "",
+       "**How much does it cost?** A single ride is $2 for the first 30 minutes and 10 cents for each additional minute. A monthly pass costs $18 and covers any number of rides of up to 45 minutes each.",
+       "",
+       "**Where do I leave the bike?** At any of our 75 stations. If a station is full, the app will direct you to the nearest one with space and give you ten extra minutes at no charge.",
+       "",
+       "**Can children ride?** Riders must be at least 16. Those under 18 need a parent's permission, which can be given in the app.",
+       "",
+       "**What if something is wrong with my bike?** Press the red button on the lock and choose another bike. Our repair team will be informed automatically."
+      ]
+     },
+     "dap_an": [
+      "Take the bike to a different station",
+      "Leave the bike beside the station",
+      "Wait there for ten minutes",
+      "Press a button on the lock"
+     ],
+     "giai_thich": "Ứng dụng “will direct you to the nearest one with space”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-60",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "What happens when the red button is pressed?",
+     "doan": {
+      "tieu_de": "Web page",
+      "dong": [
+       "**Harbor City Bike Share - How It Works**",
+       "",
+       "**How do I start?** Download our app, create an account, and scan the code on any of our 900 blue bikes.",
+       "",
+       "**How much does it cost?** A single ride is $2 for the first 30 minutes and 10 cents for each additional minute. A monthly pass costs $18 and covers any number of rides of up to 45 minutes each.",
+       "",
+       "**Where do I leave the bike?** At any of our 75 stations. If a station is full, the app will direct you to the nearest one with space and give you ten extra minutes at no charge.",
+       "",
+       "**Can children ride?** Riders must be at least 16. Those under 18 need a parent's permission, which can be given in the app.",
+       "",
+       "**What if something is wrong with my bike?** Press the red button on the lock and choose another bike. Our repair team will be informed automatically."
+      ]
+     },
+     "dap_an": [
+      "A report is sent to a repair team.",
+      "A bike is unlocked for the next user.",
+      "A payment is returned to the rider.",
+      "A ride is extended free of charge."
+     ],
+     "giai_thich": "“Our repair team will be informed automatically.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-61",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "What is the article mainly about?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Hale Toys Rethinks the Box**",
+       "",
+       "(October 21) Toy maker Hale Toys said on Monday that it will stop using plastic in its packaging by the end of next year. The company, which sells its products in 22 countries, has already replaced the plastic windows on its boxes with printed pictures.",
+       "",
+       "The change has not been easy. In early tests, nearly one in five customers returned their toys because parts had come loose and broken during shipping. \"We had to redesign the inside of the box completely,\" said chief designer Maren Holt. Folded cardboard now holds each part in place, and returns have fallen to their usual level.",
+       "",
+       "The new boxes cost slightly more to make, but they are smaller, so more of them fit in each truck. As a result, Hale expects its overall costs to stay the same, and it says that toy prices will not go up. Shoppers seem to approve. In a company survey, 78 percent preferred the new boxes."
+      ]
+     },
+     "dap_an": [
+      "A change in packaging",
+      "A new line of toys",
+      "A company's move overseas",
+      "A survey of toy prices"
+     ],
+     "giai_thich": "Bài nói về việc Hale Toys bỏ nhựa trong bao bì.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-62",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "What problem did Hale Toys have at first?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Hale Toys Rethinks the Box**",
+       "",
+       "(October 21) Toy maker Hale Toys said on Monday that it will stop using plastic in its packaging by the end of next year. The company, which sells its products in 22 countries, has already replaced the plastic windows on its boxes with printed pictures.",
+       "",
+       "The change has not been easy. In early tests, nearly one in five customers returned their toys because parts had come loose and broken during shipping. \"We had to redesign the inside of the box completely,\" said chief designer Maren Holt. Folded cardboard now holds each part in place, and returns have fallen to their usual level.",
+       "",
+       "The new boxes cost slightly more to make, but they are smaller, so more of them fit in each truck. As a result, Hale expects its overall costs to stay the same, and it says that toy prices will not go up. Shoppers seem to approve. In a company survey, 78 percent preferred the new boxes."
+      ]
+     },
+     "dap_an": [
+      "Items were not held securely.",
+      "Boxes were too large for its trucks.",
+      "Printed pictures were not clear.",
+      "Shoppers disliked the new design."
+     ],
+     "giai_thich": "“parts had come loose and broken during shipping”: các bộ phận không được giữ chặt.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-63",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "What is suggested about the new boxes?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**Hale Toys Rethinks the Box**",
+       "",
+       "(October 21) Toy maker Hale Toys said on Monday that it will stop using plastic in its packaging by the end of next year. The company, which sells its products in 22 countries, has already replaced the plastic windows on its boxes with printed pictures.",
+       "",
+       "The change has not been easy. In early tests, nearly one in five customers returned their toys because parts had come loose and broken during shipping. \"We had to redesign the inside of the box completely,\" said chief designer Maren Holt. Folded cardboard now holds each part in place, and returns have fallen to their usual level.",
+       "",
+       "The new boxes cost slightly more to make, but they are smaller, so more of them fit in each truck. As a result, Hale expects its overall costs to stay the same, and it says that toy prices will not go up. Shoppers seem to approve. In a company survey, 78 percent preferred the new boxes."
+      ]
+     },
+     "dap_an": [
+      "They make shipping more efficient.",
+      "They are cheaper to produce.",
+      "They have led to higher toy prices.",
+      "They are sold in 22 countries."
+     ],
+     "giai_thich": "Hộp nhỏ hơn nên “more of them fit in each truck”. Chi phí sản xuất hộp thì cao hơn một chút.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-64",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "Where do the writers most likely work?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Nadia Rahman (10:02 A.M.)** Good morning. How is the brochure for Velder Travel coming along? They want to see it by noon tomorrow.",
+       "**Pete Lawson (10:04 A.M.)** The layout is finished, but I'm still missing the photos of the Lisbon tour.",
+       "**Aiko Mori (10:05 A.M.)** The client sent them on Friday, but the files wouldn't open. I wrote to them right away and haven't heard anything.",
+       "**Nadia Rahman (10:07 A.M.)** Their office was closed yesterday. Aiko, why don't you phone Mr. Velder's assistant? She's usually quick to respond.",
+       "**Aiko Mori (10:08 A.M.)** OK, calling now.",
+       "**Pete Lawson (10:10 A.M.)** While we're waiting, could someone check the text? I've read it so many times that I don't see the mistakes anymore.",
+       "**Nadia Rahman (10:11 A.M.)** I know the feeling. Send it over. I have a free hour before lunch.",
+       "**Aiko Mori (10:19 A.M.)** Good news. The assistant is sending the photos again in a different format. We should have them in half an hour.",
+       "**Pete Lawson (10:20 A.M.)** Great. Then I can have the whole thing ready by the end of the day.",
+       "**Nadia Rahman (10:21 A.M.)** Excellent. Let's all look at it together at 9 tomorrow before it goes to the client."
+      ]
+     },
+     "dap_an": [
+      "At a design company",
+      "At a travel agency",
+      "At a camera store",
+      "At a language school"
+     ],
+     "giai_thich": "Họ dàn trang tờ giới thiệu cho khách hàng Velder Travel, nên là công ty thiết kế. Công ty du lịch là khách.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-65",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "Why has the brochure not been finished?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Nadia Rahman (10:02 A.M.)** Good morning. How is the brochure for Velder Travel coming along? They want to see it by noon tomorrow.",
+       "**Pete Lawson (10:04 A.M.)** The layout is finished, but I'm still missing the photos of the Lisbon tour.",
+       "**Aiko Mori (10:05 A.M.)** The client sent them on Friday, but the files wouldn't open. I wrote to them right away and haven't heard anything.",
+       "**Nadia Rahman (10:07 A.M.)** Their office was closed yesterday. Aiko, why don't you phone Mr. Velder's assistant? She's usually quick to respond.",
+       "**Aiko Mori (10:08 A.M.)** OK, calling now.",
+       "**Pete Lawson (10:10 A.M.)** While we're waiting, could someone check the text? I've read it so many times that I don't see the mistakes anymore.",
+       "**Nadia Rahman (10:11 A.M.)** I know the feeling. Send it over. I have a free hour before lunch.",
+       "**Aiko Mori (10:19 A.M.)** Good news. The assistant is sending the photos again in a different format. We should have them in half an hour.",
+       "**Pete Lawson (10:20 A.M.)** Great. Then I can have the whole thing ready by the end of the day.",
+       "**Nadia Rahman (10:21 A.M.)** Excellent. Let's all look at it together at 9 tomorrow before it goes to the client."
+      ]
+     },
+     "dap_an": [
+      "Some images could not be opened.",
+      "The client did not like the layout.",
+      "The text has not been written.",
+      "A tour has been canceled."
+     ],
+     "giai_thich": "Còn thiếu ảnh chuyến Lisbon vì “the files wouldn't open”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-66",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "At 10:11 A.M., what does Ms. Rahman most likely mean when she writes, \"I know the feeling\"?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Nadia Rahman (10:02 A.M.)** Good morning. How is the brochure for Velder Travel coming along? They want to see it by noon tomorrow.",
+       "**Pete Lawson (10:04 A.M.)** The layout is finished, but I'm still missing the photos of the Lisbon tour.",
+       "**Aiko Mori (10:05 A.M.)** The client sent them on Friday, but the files wouldn't open. I wrote to them right away and haven't heard anything.",
+       "**Nadia Rahman (10:07 A.M.)** Their office was closed yesterday. Aiko, why don't you phone Mr. Velder's assistant? She's usually quick to respond.",
+       "**Aiko Mori (10:08 A.M.)** OK, calling now.",
+       "**Pete Lawson (10:10 A.M.)** While we're waiting, could someone check the text? I've read it so many times that I don't see the mistakes anymore.",
+       "**Nadia Rahman (10:11 A.M.)** I know the feeling. Send it over. I have a free hour before lunch.",
+       "**Aiko Mori (10:19 A.M.)** Good news. The assistant is sending the photos again in a different format. We should have them in half an hour.",
+       "**Pete Lawson (10:20 A.M.)** Great. Then I can have the whole thing ready by the end of the day.",
+       "**Nadia Rahman (10:21 A.M.)** Excellent. Let's all look at it together at 9 tomorrow before it goes to the client."
+      ]
+     },
+     "dap_an": [
+      "She understands why Mr. Lawson needs help.",
+      "She has also read the text many times.",
+      "She is worried about missing the deadline.",
+      "She is tired of waiting for the photos."
+     ],
+     "giai_thich": "Pete nói đọc quá nhiều lần nên không thấy lỗi nữa; cô thông cảm và nhận đọc giúp.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-67",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What will happen tomorrow at 9:00 A.M.?",
+     "doan": {
+      "tieu_de": "Online chat discussion",
+      "dong": [
+       "**Nadia Rahman (10:02 A.M.)** Good morning. How is the brochure for Velder Travel coming along? They want to see it by noon tomorrow.",
+       "**Pete Lawson (10:04 A.M.)** The layout is finished, but I'm still missing the photos of the Lisbon tour.",
+       "**Aiko Mori (10:05 A.M.)** The client sent them on Friday, but the files wouldn't open. I wrote to them right away and haven't heard anything.",
+       "**Nadia Rahman (10:07 A.M.)** Their office was closed yesterday. Aiko, why don't you phone Mr. Velder's assistant? She's usually quick to respond.",
+       "**Aiko Mori (10:08 A.M.)** OK, calling now.",
+       "**Pete Lawson (10:10 A.M.)** While we're waiting, could someone check the text? I've read it so many times that I don't see the mistakes anymore.",
+       "**Nadia Rahman (10:11 A.M.)** I know the feeling. Send it over. I have a free hour before lunch.",
+       "**Aiko Mori (10:19 A.M.)** Good news. The assistant is sending the photos again in a different format. We should have them in half an hour.",
+       "**Pete Lawson (10:20 A.M.)** Great. Then I can have the whole thing ready by the end of the day.",
+       "**Nadia Rahman (10:21 A.M.)** Excellent. Let's all look at it together at 9 tomorrow before it goes to the client."
+      ]
+     },
+     "dap_an": [
+      "The writers will review the brochure.",
+      "The client will visit the office.",
+      "The photos will be sent again.",
+      "The brochure will be printed."
+     ],
+     "giai_thich": "“Let's all look at it together at 9 tomorrow before it goes to the client.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-68",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What is the purpose of the letter?",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "**Westmere Community Theater**",
+       "15 Abbey Lane",
+       "September 10",
+       "",
+       "Dear Ms. Castellano,",
+       "",
+       "Thank you for being a member of the Westmere Community Theater for the past eight years. With the help of people like you, we were able to replace our seats last winter and to offer free tickets to more than 600 schoolchildren. - [1] -.",
+       "",
+       "Our building, however, is now ninety years old, and its roof needs urgent repairs. An engineer has estimated the cost at $85,000. The city has promised to pay half of this amount, provided that we raise the rest by December 31. - [2] -.",
+       "",
+       "There are several ways to help. You can make a donation by using the enclosed form or by visiting our Web site. - [3] -. You can also come to our benefit concert on October 25, where members of the Westmere Symphony will perform without charge. Everyone who gives $100 or more will have their name displayed on a wall in the lobby. - [4] -.",
+       "",
+       "We hope that we can count on you once again.",
+       "",
+       "Sincerely,",
+       "",
+       "Howard Lindgren",
+       "Managing Director"
+      ]
+     },
+     "dap_an": [
+      "To ask for financial support",
+      "To announce a new season of plays",
+      "To thank a group of musicians",
+      "To offer a free membership"
+     ],
+     "giai_thich": "Thư kêu gọi quyên góp để sửa mái nhà hát (“You can make a donation”).",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-69",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What is indicated about the city?",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "**Westmere Community Theater**",
+       "15 Abbey Lane",
+       "September 10",
+       "",
+       "Dear Ms. Castellano,",
+       "",
+       "Thank you for being a member of the Westmere Community Theater for the past eight years. With the help of people like you, we were able to replace our seats last winter and to offer free tickets to more than 600 schoolchildren. - [1] -.",
+       "",
+       "Our building, however, is now ninety years old, and its roof needs urgent repairs. An engineer has estimated the cost at $85,000. The city has promised to pay half of this amount, provided that we raise the rest by December 31. - [2] -.",
+       "",
+       "There are several ways to help. You can make a donation by using the enclosed form or by visiting our Web site. - [3] -. You can also come to our benefit concert on October 25, where members of the Westmere Symphony will perform without charge. Everyone who gives $100 or more will have their name displayed on a wall in the lobby. - [4] -.",
+       "",
+       "We hope that we can count on you once again.",
+       "",
+       "Sincerely,",
+       "",
+       "Howard Lindgren",
+       "Managing Director"
+      ]
+     },
+     "dap_an": [
+      "It will share the cost of a project.",
+      "It owns the theater building.",
+      "It paid for the theater's new seats.",
+      "It is organizing a concert."
+     ],
+     "giai_thich": "Thành phố “promised to pay half of this amount” cho việc sửa mái.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-70",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "What will people who donate at least $100 receive?",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "**Westmere Community Theater**",
+       "15 Abbey Lane",
+       "September 10",
+       "",
+       "Dear Ms. Castellano,",
+       "",
+       "Thank you for being a member of the Westmere Community Theater for the past eight years. With the help of people like you, we were able to replace our seats last winter and to offer free tickets to more than 600 schoolchildren. - [1] -.",
+       "",
+       "Our building, however, is now ninety years old, and its roof needs urgent repairs. An engineer has estimated the cost at $85,000. The city has promised to pay half of this amount, provided that we raise the rest by December 31. - [2] -.",
+       "",
+       "There are several ways to help. You can make a donation by using the enclosed form or by visiting our Web site. - [3] -. You can also come to our benefit concert on October 25, where members of the Westmere Symphony will perform without charge. Everyone who gives $100 or more will have their name displayed on a wall in the lobby. - [4] -.",
+       "",
+       "We hope that we can count on you once again.",
+       "",
+       "Sincerely,",
+       "",
+       "Howard Lindgren",
+       "Managing Director"
+      ]
+     },
+     "dap_an": [
+      "Public recognition",
+      "Free concert tickets",
+      "A reserved seat",
+      "A tour of the building"
+     ],
+     "giai_thich": "Tên họ được “displayed on a wall in the lobby”, tức là được ghi nhận công khai.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-71",
+     "part": 7,
+     "on": "toeic-doc:c4",
+     "hoi": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"So far, we have collected about $20,000 toward this goal.\"",
+     "doan": {
+      "tieu_de": "Letter",
+      "dong": [
+       "**Westmere Community Theater**",
+       "15 Abbey Lane",
+       "September 10",
+       "",
+       "Dear Ms. Castellano,",
+       "",
+       "Thank you for being a member of the Westmere Community Theater for the past eight years. With the help of people like you, we were able to replace our seats last winter and to offer free tickets to more than 600 schoolchildren. - [1] -.",
+       "",
+       "Our building, however, is now ninety years old, and its roof needs urgent repairs. An engineer has estimated the cost at $85,000. The city has promised to pay half of this amount, provided that we raise the rest by December 31. - [2] -.",
+       "",
+       "There are several ways to help. You can make a donation by using the enclosed form or by visiting our Web site. - [3] -. You can also come to our benefit concert on October 25, where members of the Westmere Symphony will perform without charge. Everyone who gives $100 or more will have their name displayed on a wall in the lobby. - [4] -.",
+       "",
+       "We hope that we can count on you once again.",
+       "",
+       "Sincerely,",
+       "",
+       "Howard Lindgren",
+       "Managing Director"
+      ]
+     },
+     "dap_an": [
+      "[2]",
+      "[1]",
+      "[3]",
+      "[4]"
+     ],
+     "thu_tu": [
+      1,
+      0,
+      2,
+      3
+     ],
+     "giai_thich": "“this goal” là số tiền còn lại phải gây quỹ trước 31/12, nêu ngay trước vị trí [2].",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-72",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "What is indicated about Corliss Partners?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**A Second Life for Brannock Mill**",
+       "",
+       "BRANNOCK (April 16) - For almost a century, the Brannock Mill on the Tarn River produced wool blankets that were sold around the world. Since it closed in 1998, however, it has stood empty. - [1] -. That will soon change. Last week, the town council approved a plan to turn the four-story building into apartments, offices, and a public market.",
+       "",
+       "The developer, Corliss Partners, has carried out similar projects in three other towns. \"We never tear down what we can save,\" said project manager Adele Fournier. The mill's brick walls and its famous clock tower will be kept. - [2] -. The wooden floors, though, are in poor condition and must be replaced.",
+       "",
+       "Not everyone was in favor at first. At a meeting in January, several residents worried that the apartments would be too expensive for local families. - [3] -. Corliss Partners has since agreed to set aside 20 of the 70 apartments for people with modest incomes.",
+       "",
+       "Work is due to start in June and will take about two years. - [4] -. The market on the ground floor will be the first part to open, possibly as early as next spring. Farmers and craftspeople who are interested in renting a stall may already write to the town hall."
+      ]
+     },
+     "dap_an": [
+      "It has experience with old buildings.",
+      "It has its main office in Brannock.",
+      "It used to produce wool blankets.",
+      "It plans to rebuild the clock tower."
+     ],
+     "giai_thich": "Công ty “has carried out similar projects in three other towns”. Tháp đồng hồ được giữ lại, không xây lại.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-73",
+     "part": 7,
+     "on": "toeic-tu-vung:c22",
+     "hoi": "The word \"modest\" in paragraph 3 is closest in meaning to",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**A Second Life for Brannock Mill**",
+       "",
+       "BRANNOCK (April 16) - For almost a century, the Brannock Mill on the Tarn River produced wool blankets that were sold around the world. Since it closed in 1998, however, it has stood empty. - [1] -. That will soon change. Last week, the town council approved a plan to turn the four-story building into apartments, offices, and a public market.",
+       "",
+       "The developer, Corliss Partners, has carried out similar projects in three other towns. \"We never tear down what we can save,\" said project manager Adele Fournier. The mill's brick walls and its famous clock tower will be kept. - [2] -. The wooden floors, though, are in poor condition and must be replaced.",
+       "",
+       "Not everyone was in favor at first. At a meeting in January, several residents worried that the apartments would be too expensive for local families. - [3] -. Corliss Partners has since agreed to set aside 20 of the 70 apartments for people with modest incomes.",
+       "",
+       "Work is due to start in June and will take about two years. - [4] -. The market on the ground floor will be the first part to open, possibly as early as next spring. Farmers and craftspeople who are interested in renting a stall may already write to the town hall."
+      ]
+     },
+     "dap_an": [
+      "limited",
+      "shy",
+      "additional",
+      "regular"
+     ],
+     "giai_thich": "“modest incomes” = thu nhập không cao, hạn chế. Nghĩa “khiêm tốn, rụt rè” không hợp với thu nhập.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-74",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "Which part of the project will be finished first?",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**A Second Life for Brannock Mill**",
+       "",
+       "BRANNOCK (April 16) - For almost a century, the Brannock Mill on the Tarn River produced wool blankets that were sold around the world. Since it closed in 1998, however, it has stood empty. - [1] -. That will soon change. Last week, the town council approved a plan to turn the four-story building into apartments, offices, and a public market.",
+       "",
+       "The developer, Corliss Partners, has carried out similar projects in three other towns. \"We never tear down what we can save,\" said project manager Adele Fournier. The mill's brick walls and its famous clock tower will be kept. - [2] -. The wooden floors, though, are in poor condition and must be replaced.",
+       "",
+       "Not everyone was in favor at first. At a meeting in January, several residents worried that the apartments would be too expensive for local families. - [3] -. Corliss Partners has since agreed to set aside 20 of the 70 apartments for people with modest incomes.",
+       "",
+       "Work is due to start in June and will take about two years. - [4] -. The market on the ground floor will be the first part to open, possibly as early as next spring. Farmers and craftspeople who are interested in renting a stall may already write to the town hall."
+      ]
+     },
+     "dap_an": [
+      "The market",
+      "The offices",
+      "The apartments",
+      "The clock tower"
+     ],
+     "giai_thich": "“The market on the ground floor will be the first part to open”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-75",
+     "part": 7,
+     "on": "toeic-doc:c8",
+     "hoi": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Its windows are broken, and its parking lot is full of weeds.\"",
+     "doan": {
+      "tieu_de": "Article",
+      "dong": [
+       "**A Second Life for Brannock Mill**",
+       "",
+       "BRANNOCK (April 16) - For almost a century, the Brannock Mill on the Tarn River produced wool blankets that were sold around the world. Since it closed in 1998, however, it has stood empty. - [1] -. That will soon change. Last week, the town council approved a plan to turn the four-story building into apartments, offices, and a public market.",
+       "",
+       "The developer, Corliss Partners, has carried out similar projects in three other towns. \"We never tear down what we can save,\" said project manager Adele Fournier. The mill's brick walls and its famous clock tower will be kept. - [2] -. The wooden floors, though, are in poor condition and must be replaced.",
+       "",
+       "Not everyone was in favor at first. At a meeting in January, several residents worried that the apartments would be too expensive for local families. - [3] -. Corliss Partners has since agreed to set aside 20 of the 70 apartments for people with modest incomes.",
+       "",
+       "Work is due to start in June and will take about two years. - [4] -. The market on the ground floor will be the first part to open, possibly as early as next spring. Farmers and craftspeople who are interested in renting a stall may already write to the town hall."
+      ]
+     },
+     "dap_an": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "thu_tu": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "giai_thich": "Câu này tả cảnh nhà máy bị bỏ trống, nối tiếp “it has stood empty” và đứng trước “That will soon change”.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-76",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is the main purpose of the e-mail?",
+     "doan": [
+      {
+       "tieu_de": "Itinerary",
+       "dong": [
+        "**Kestrel Travel - Itinerary for Olivia Brandt**",
+        "",
+        "**Monday, May 12**",
+        "7:50 A.M. - Train 318 from Central Station to Milford",
+        "11:30 A.M. - Meeting at Arden Textiles",
+        "Overnight: Hotel Rosewood, Milford",
+        "",
+        "**Tuesday, May 13**",
+        "9:00 A.M. - Tour of the Arden Textiles factory",
+        "3:20 P.M. - Train 442 from Milford to Seaton",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Wednesday, May 14**",
+        "10:00 A.M. - Opening of the Seaton Fabric Fair",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Thursday, May 15**",
+        "1:45 P.M. - Flight 276 from Seaton, arriving home at 3:00 P.M.",
+        "",
+        "Train tickets may be changed free of charge up to 24 hours before departure. Hotel reservations may be canceled without a fee until 6 P.M. on the day before arrival."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Jonas Pike, Kestrel Travel",
+        "From: Olivia Brandt",
+        "Date: May 9",
+        "Subject: Change to my trip",
+        "",
+        "Hi, Jonas,",
+        "",
+        "Thank you for the itinerary. Arden Textiles has just invited me to a dinner with its new president on Tuesday evening. I would therefore like to spend a second night in Milford and go to Seaton early on Wednesday, as long as I can be there in time for the opening of the fair. Please make the necessary changes to the train and the hotels.",
+        "",
+        "I was pleased to see that you put me in the Rosewood again. It was so convenient last time, just around the corner from Arden's offices.",
+        "",
+        "One more thing: my colleague Rafael Ortiz will join me at the fair and fly home with me. Could you book him a seat on my flight, next to mine if possible?",
+        "",
+        "Thank you,",
+        "",
+        "Olivia"
+       ]
+      }
+     ],
+     "dap_an": [
+      "To request changes to travel plans",
+      "To accept an invitation to dinner",
+      "To cancel a visit to a factory",
+      "To complain about a hotel"
+     ],
+     "giai_thich": "“Please make the necessary changes to the train and the hotels.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-77",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is suggested about Ms. Brandt's ticket for Train 442?",
+     "doan": [
+      {
+       "tieu_de": "Itinerary",
+       "dong": [
+        "**Kestrel Travel - Itinerary for Olivia Brandt**",
+        "",
+        "**Monday, May 12**",
+        "7:50 A.M. - Train 318 from Central Station to Milford",
+        "11:30 A.M. - Meeting at Arden Textiles",
+        "Overnight: Hotel Rosewood, Milford",
+        "",
+        "**Tuesday, May 13**",
+        "9:00 A.M. - Tour of the Arden Textiles factory",
+        "3:20 P.M. - Train 442 from Milford to Seaton",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Wednesday, May 14**",
+        "10:00 A.M. - Opening of the Seaton Fabric Fair",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Thursday, May 15**",
+        "1:45 P.M. - Flight 276 from Seaton, arriving home at 3:00 P.M.",
+        "",
+        "Train tickets may be changed free of charge up to 24 hours before departure. Hotel reservations may be canceled without a fee until 6 P.M. on the day before arrival."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Jonas Pike, Kestrel Travel",
+        "From: Olivia Brandt",
+        "Date: May 9",
+        "Subject: Change to my trip",
+        "",
+        "Hi, Jonas,",
+        "",
+        "Thank you for the itinerary. Arden Textiles has just invited me to a dinner with its new president on Tuesday evening. I would therefore like to spend a second night in Milford and go to Seaton early on Wednesday, as long as I can be there in time for the opening of the fair. Please make the necessary changes to the train and the hotels.",
+        "",
+        "I was pleased to see that you put me in the Rosewood again. It was so convenient last time, just around the corner from Arden's offices.",
+        "",
+        "One more thing: my colleague Rafael Ortiz will join me at the fair and fly home with me. Could you book him a seat on my flight, next to mine if possible?",
+        "",
+        "Thank you,",
+        "",
+        "Olivia"
+       ]
+      }
+     ],
+     "dap_an": [
+      "It can be changed at no cost.",
+      "It can no longer be changed.",
+      "It was bought by Arden Textiles.",
+      "It is for a train that leaves in the morning."
+     ],
+     "giai_thich": "E-mail gửi ngày 9/5, tàu chạy ngày 13/5, còn hơn 24 giờ nên đổi vé miễn phí.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-78",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "By what time does Ms. Brandt want to be in Seaton on Wednesday?",
+     "doan": [
+      {
+       "tieu_de": "Itinerary",
+       "dong": [
+        "**Kestrel Travel - Itinerary for Olivia Brandt**",
+        "",
+        "**Monday, May 12**",
+        "7:50 A.M. - Train 318 from Central Station to Milford",
+        "11:30 A.M. - Meeting at Arden Textiles",
+        "Overnight: Hotel Rosewood, Milford",
+        "",
+        "**Tuesday, May 13**",
+        "9:00 A.M. - Tour of the Arden Textiles factory",
+        "3:20 P.M. - Train 442 from Milford to Seaton",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Wednesday, May 14**",
+        "10:00 A.M. - Opening of the Seaton Fabric Fair",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Thursday, May 15**",
+        "1:45 P.M. - Flight 276 from Seaton, arriving home at 3:00 P.M.",
+        "",
+        "Train tickets may be changed free of charge up to 24 hours before departure. Hotel reservations may be canceled without a fee until 6 P.M. on the day before arrival."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Jonas Pike, Kestrel Travel",
+        "From: Olivia Brandt",
+        "Date: May 9",
+        "Subject: Change to my trip",
+        "",
+        "Hi, Jonas,",
+        "",
+        "Thank you for the itinerary. Arden Textiles has just invited me to a dinner with its new president on Tuesday evening. I would therefore like to spend a second night in Milford and go to Seaton early on Wednesday, as long as I can be there in time for the opening of the fair. Please make the necessary changes to the train and the hotels.",
+        "",
+        "I was pleased to see that you put me in the Rosewood again. It was so convenient last time, just around the corner from Arden's offices.",
+        "",
+        "One more thing: my colleague Rafael Ortiz will join me at the fair and fly home with me. Could you book him a seat on my flight, next to mine if possible?",
+        "",
+        "Thank you,",
+        "",
+        "Olivia"
+       ]
+      }
+     ],
+     "dap_an": [
+      "10:00 A.M.",
+      "7:50 A.M.",
+      "1:45 P.M.",
+      "6:00 P.M."
+     ],
+     "giai_thich": "Cô muốn đến kịp giờ khai mạc hội chợ; lịch trình ghi khai mạc lúc 10:00 sáng.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-79",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is indicated about Hotel Rosewood?",
+     "doan": [
+      {
+       "tieu_de": "Itinerary",
+       "dong": [
+        "**Kestrel Travel - Itinerary for Olivia Brandt**",
+        "",
+        "**Monday, May 12**",
+        "7:50 A.M. - Train 318 from Central Station to Milford",
+        "11:30 A.M. - Meeting at Arden Textiles",
+        "Overnight: Hotel Rosewood, Milford",
+        "",
+        "**Tuesday, May 13**",
+        "9:00 A.M. - Tour of the Arden Textiles factory",
+        "3:20 P.M. - Train 442 from Milford to Seaton",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Wednesday, May 14**",
+        "10:00 A.M. - Opening of the Seaton Fabric Fair",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Thursday, May 15**",
+        "1:45 P.M. - Flight 276 from Seaton, arriving home at 3:00 P.M.",
+        "",
+        "Train tickets may be changed free of charge up to 24 hours before departure. Hotel reservations may be canceled without a fee until 6 P.M. on the day before arrival."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Jonas Pike, Kestrel Travel",
+        "From: Olivia Brandt",
+        "Date: May 9",
+        "Subject: Change to my trip",
+        "",
+        "Hi, Jonas,",
+        "",
+        "Thank you for the itinerary. Arden Textiles has just invited me to a dinner with its new president on Tuesday evening. I would therefore like to spend a second night in Milford and go to Seaton early on Wednesday, as long as I can be there in time for the opening of the fair. Please make the necessary changes to the train and the hotels.",
+        "",
+        "I was pleased to see that you put me in the Rosewood again. It was so convenient last time, just around the corner from Arden's offices.",
+        "",
+        "One more thing: my colleague Rafael Ortiz will join me at the fair and fly home with me. Could you book him a seat on my flight, next to mine if possible?",
+        "",
+        "Thank you,",
+        "",
+        "Olivia"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Ms. Brandt has stayed there before.",
+      "It is next to a train station.",
+      "It is where the fair will be held.",
+      "Mr. Ortiz has a reservation there."
+     ],
+     "giai_thich": "“you put me in the Rosewood again. It was so convenient last time”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-80",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "When will Mr. Ortiz most likely travel by plane?",
+     "doan": [
+      {
+       "tieu_de": "Itinerary",
+       "dong": [
+        "**Kestrel Travel - Itinerary for Olivia Brandt**",
+        "",
+        "**Monday, May 12**",
+        "7:50 A.M. - Train 318 from Central Station to Milford",
+        "11:30 A.M. - Meeting at Arden Textiles",
+        "Overnight: Hotel Rosewood, Milford",
+        "",
+        "**Tuesday, May 13**",
+        "9:00 A.M. - Tour of the Arden Textiles factory",
+        "3:20 P.M. - Train 442 from Milford to Seaton",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Wednesday, May 14**",
+        "10:00 A.M. - Opening of the Seaton Fabric Fair",
+        "Overnight: Bayview Hotel, Seaton",
+        "",
+        "**Thursday, May 15**",
+        "1:45 P.M. - Flight 276 from Seaton, arriving home at 3:00 P.M.",
+        "",
+        "Train tickets may be changed free of charge up to 24 hours before departure. Hotel reservations may be canceled without a fee until 6 P.M. on the day before arrival."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Jonas Pike, Kestrel Travel",
+        "From: Olivia Brandt",
+        "Date: May 9",
+        "Subject: Change to my trip",
+        "",
+        "Hi, Jonas,",
+        "",
+        "Thank you for the itinerary. Arden Textiles has just invited me to a dinner with its new president on Tuesday evening. I would therefore like to spend a second night in Milford and go to Seaton early on Wednesday, as long as I can be there in time for the opening of the fair. Please make the necessary changes to the train and the hotels.",
+        "",
+        "I was pleased to see that you put me in the Rosewood again. It was so convenient last time, just around the corner from Arden's offices.",
+        "",
+        "One more thing: my colleague Rafael Ortiz will join me at the fair and fly home with me. Could you book him a seat on my flight, next to mine if possible?",
+        "",
+        "Thank you,",
+        "",
+        "Olivia"
+       ]
+      }
+     ],
+     "dap_an": [
+      "On Thursday",
+      "On Monday",
+      "On Tuesday",
+      "On Wednesday"
+     ],
+     "giai_thich": "Anh ấy bay về cùng Ms. Brandt; chuyến bay 276 trong lịch trình là thứ Năm.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-81",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is stated about payments under the program?",
+     "doan": [
+      {
+       "tieu_de": "Memo",
+       "dong": [
+        "**Fielding Electronics - Professional Development Program**",
+        "",
+        "Full-time employees who have been with us for at least one year may apply for support to take outside courses.",
+        "",
+        "**Category A:** Short courses (up to 5 days) - up to $500",
+        "**Category B:** Certificate programs (up to 6 months) - up to $1,500",
+        "**Category C:** University degree courses - up to $4,000 per year",
+        "",
+        "To apply, complete form PD-2, have your manager sign it, and send it to Human Resources at least 30 days before the course begins. Payment is made once the course is over, when you submit a receipt and proof of completion."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Amina Osman, Human Resources",
+        "From: Hugo Lindahl",
+        "Date: April 2",
+        "Subject: Course application",
+        "",
+        "Dear Ms. Osman,",
+        "",
+        "Attached is my form PD-2, signed by my manager, Teresa Quan. I would like to take a four-month certificate program in project management at Dorset College. Classes begin on May 20 and are held on Tuesday evenings, so they will not affect my work.",
+        "",
+        "The fee is $1,800, and I understand that I will have to cover the difference myself. The college offers a discount to anyone who registers by April 15, so I would be grateful if you could let me know your decision before then.",
+        "",
+        "I joined the company as a part-time assistant three years ago and have been a full-time technician for the past two years. Ms. Quan has asked me to lead the team that will set up our new testing laboratory this fall, so the course would be of immediate use.",
+        "",
+        "Sincerely,",
+        "",
+        "Hugo Lindahl"
+       ]
+      }
+     ],
+     "dap_an": [
+      "They are made after a course ends.",
+      "They are sent directly to schools.",
+      "They are the same for all courses.",
+      "They must be approved by a college."
+     ],
+     "giai_thich": "“Payment is made once the course is over”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-82",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is the most that Mr. Lindahl can receive from the company?",
+     "doan": [
+      {
+       "tieu_de": "Memo",
+       "dong": [
+        "**Fielding Electronics - Professional Development Program**",
+        "",
+        "Full-time employees who have been with us for at least one year may apply for support to take outside courses.",
+        "",
+        "**Category A:** Short courses (up to 5 days) - up to $500",
+        "**Category B:** Certificate programs (up to 6 months) - up to $1,500",
+        "**Category C:** University degree courses - up to $4,000 per year",
+        "",
+        "To apply, complete form PD-2, have your manager sign it, and send it to Human Resources at least 30 days before the course begins. Payment is made once the course is over, when you submit a receipt and proof of completion."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Amina Osman, Human Resources",
+        "From: Hugo Lindahl",
+        "Date: April 2",
+        "Subject: Course application",
+        "",
+        "Dear Ms. Osman,",
+        "",
+        "Attached is my form PD-2, signed by my manager, Teresa Quan. I would like to take a four-month certificate program in project management at Dorset College. Classes begin on May 20 and are held on Tuesday evenings, so they will not affect my work.",
+        "",
+        "The fee is $1,800, and I understand that I will have to cover the difference myself. The college offers a discount to anyone who registers by April 15, so I would be grateful if you could let me know your decision before then.",
+        "",
+        "I joined the company as a part-time assistant three years ago and have been a full-time technician for the past two years. Ms. Quan has asked me to lead the team that will set up our new testing laboratory this fall, so the course would be of immediate use.",
+        "",
+        "Sincerely,",
+        "",
+        "Hugo Lindahl"
+       ]
+      }
+     ],
+     "dap_an": [
+      "$1,500",
+      "$500",
+      "$1,800",
+      "$4,000"
+     ],
+     "giai_thich": "Khóa chứng chỉ bốn tháng thuộc Category B, tối đa $1,500. $1,800 là học phí.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-83",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is true about Mr. Lindahl's application?",
+     "doan": [
+      {
+       "tieu_de": "Memo",
+       "dong": [
+        "**Fielding Electronics - Professional Development Program**",
+        "",
+        "Full-time employees who have been with us for at least one year may apply for support to take outside courses.",
+        "",
+        "**Category A:** Short courses (up to 5 days) - up to $500",
+        "**Category B:** Certificate programs (up to 6 months) - up to $1,500",
+        "**Category C:** University degree courses - up to $4,000 per year",
+        "",
+        "To apply, complete form PD-2, have your manager sign it, and send it to Human Resources at least 30 days before the course begins. Payment is made once the course is over, when you submit a receipt and proof of completion."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Amina Osman, Human Resources",
+        "From: Hugo Lindahl",
+        "Date: April 2",
+        "Subject: Course application",
+        "",
+        "Dear Ms. Osman,",
+        "",
+        "Attached is my form PD-2, signed by my manager, Teresa Quan. I would like to take a four-month certificate program in project management at Dorset College. Classes begin on May 20 and are held on Tuesday evenings, so they will not affect my work.",
+        "",
+        "The fee is $1,800, and I understand that I will have to cover the difference myself. The college offers a discount to anyone who registers by April 15, so I would be grateful if you could let me know your decision before then.",
+        "",
+        "I joined the company as a part-time assistant three years ago and have been a full-time technician for the past two years. Ms. Quan has asked me to lead the team that will set up our new testing laboratory this fall, so the course would be of immediate use.",
+        "",
+        "Sincerely,",
+        "",
+        "Hugo Lindahl"
+       ]
+      }
+     ],
+     "dap_an": [
+      "It was sent early enough.",
+      "It is missing a signature.",
+      "It was sent to the wrong department.",
+      "It is for a university degree course."
+     ],
+     "giai_thich": "Đơn gửi ngày 2/4, khóa học bắt đầu 20/5, đúng quy định nộp trước ít nhất 30 ngày.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-84",
+     "part": 7,
+     "on": "toeic-tu-vung:c22",
+     "hoi": "In the e-mail, the word \"cover\" in paragraph 2 is closest in meaning to",
+     "doan": [
+      {
+       "tieu_de": "Memo",
+       "dong": [
+        "**Fielding Electronics - Professional Development Program**",
+        "",
+        "Full-time employees who have been with us for at least one year may apply for support to take outside courses.",
+        "",
+        "**Category A:** Short courses (up to 5 days) - up to $500",
+        "**Category B:** Certificate programs (up to 6 months) - up to $1,500",
+        "**Category C:** University degree courses - up to $4,000 per year",
+        "",
+        "To apply, complete form PD-2, have your manager sign it, and send it to Human Resources at least 30 days before the course begins. Payment is made once the course is over, when you submit a receipt and proof of completion."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Amina Osman, Human Resources",
+        "From: Hugo Lindahl",
+        "Date: April 2",
+        "Subject: Course application",
+        "",
+        "Dear Ms. Osman,",
+        "",
+        "Attached is my form PD-2, signed by my manager, Teresa Quan. I would like to take a four-month certificate program in project management at Dorset College. Classes begin on May 20 and are held on Tuesday evenings, so they will not affect my work.",
+        "",
+        "The fee is $1,800, and I understand that I will have to cover the difference myself. The college offers a discount to anyone who registers by April 15, so I would be grateful if you could let me know your decision before then.",
+        "",
+        "I joined the company as a part-time assistant three years ago and have been a full-time technician for the past two years. Ms. Quan has asked me to lead the team that will set up our new testing laboratory this fall, so the course would be of immediate use.",
+        "",
+        "Sincerely,",
+        "",
+        "Hugo Lindahl"
+       ]
+      }
+     ],
+     "dap_an": [
+      "pay",
+      "hide",
+      "report",
+      "protect"
+     ],
+     "giai_thich": "“cover the difference” = tự trả phần tiền chênh lệch.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-85",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "Why does Mr. Lindahl want a quick decision?",
+     "doan": [
+      {
+       "tieu_de": "Memo",
+       "dong": [
+        "**Fielding Electronics - Professional Development Program**",
+        "",
+        "Full-time employees who have been with us for at least one year may apply for support to take outside courses.",
+        "",
+        "**Category A:** Short courses (up to 5 days) - up to $500",
+        "**Category B:** Certificate programs (up to 6 months) - up to $1,500",
+        "**Category C:** University degree courses - up to $4,000 per year",
+        "",
+        "To apply, complete form PD-2, have your manager sign it, and send it to Human Resources at least 30 days before the course begins. Payment is made once the course is over, when you submit a receipt and proof of completion."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Amina Osman, Human Resources",
+        "From: Hugo Lindahl",
+        "Date: April 2",
+        "Subject: Course application",
+        "",
+        "Dear Ms. Osman,",
+        "",
+        "Attached is my form PD-2, signed by my manager, Teresa Quan. I would like to take a four-month certificate program in project management at Dorset College. Classes begin on May 20 and are held on Tuesday evenings, so they will not affect my work.",
+        "",
+        "The fee is $1,800, and I understand that I will have to cover the difference myself. The college offers a discount to anyone who registers by April 15, so I would be grateful if you could let me know your decision before then.",
+        "",
+        "I joined the company as a part-time assistant three years ago and have been a full-time technician for the past two years. Ms. Quan has asked me to lead the team that will set up our new testing laboratory this fall, so the course would be of immediate use.",
+        "",
+        "Sincerely,",
+        "",
+        "Hugo Lindahl"
+       ]
+      }
+     ],
+     "dap_an": [
+      "He hopes to pay a lower price.",
+      "He has to change his work schedule.",
+      "The course is almost full.",
+      "His manager is leaving soon."
+     ],
+     "giai_thich": "Trường giảm giá cho người đăng ký trước 15/4.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-86",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is the regular price of the package that Ms. Moreno most likely chose?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Swift & Safe Movers**",
+        "",
+        "**Basic** - $300 - Two movers and a truck for up to 4 hours",
+        "**Plus** - $480 - Three movers and a truck for up to 6 hours. We take your furniture apart and put it back together.",
+        "**Complete** - $750 - Four movers and a truck for up to 8 hours. Everything in the Plus package, and we pack all your belongings for you.",
+        "",
+        "Extra hours: $60 per hour",
+        "Save 15% on any package when you move between Monday and Thursday!",
+        "Boxes and tape are sold at our office on Cole Street."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Swift & Safe Movers",
+        "From: Beatriz Moreno",
+        "Date: July 7",
+        "Subject: Moving on July 23",
+        "",
+        "Hello,",
+        "",
+        "I am moving from a two-bedroom apartment to a house across town on Wednesday, July 23. I will pack everything myself, but I have a large bed and a desk that will have to be taken apart.",
+        "",
+        "The elevator in my building can be reserved only from 8 A.M. to noon, so your crew would need to be here by 8. Please confirm that the date is available and tell me how I should pay.",
+        "",
+        "Thank you,",
+        "",
+        "Beatriz Moreno"
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Swift & Safe Movers - 4 out of 5 stars**",
+        "Posted by Beatriz Moreno on July 28",
+        "",
+        "The crew of three arrived at 7:45 and worked quickly, and nothing was scratched or broken. The crew leader, Dennis, even helped me decide where to put my desk. Because of heavy traffic, the job took seven hours in the end, but Dennis had told me about the extra charge in advance, so there were no surprises.",
+        "",
+        "My only complaint is that nobody answered my first e-mail. I had to call twice before I got a reply. Even so, I would recommend this company."
+       ]
+      }
+     ],
+     "dap_an": [
+      "$480",
+      "$60",
+      "$300",
+      "$750"
+     ],
+     "giai_thich": "Cô tự đóng gói nhưng cần tháo lắp đồ, và có ba người đến, khớp với gói Plus $480.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-87",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "Why did Ms. Moreno most likely receive a discount?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Swift & Safe Movers**",
+        "",
+        "**Basic** - $300 - Two movers and a truck for up to 4 hours",
+        "**Plus** - $480 - Three movers and a truck for up to 6 hours. We take your furniture apart and put it back together.",
+        "**Complete** - $750 - Four movers and a truck for up to 8 hours. Everything in the Plus package, and we pack all your belongings for you.",
+        "",
+        "Extra hours: $60 per hour",
+        "Save 15% on any package when you move between Monday and Thursday!",
+        "Boxes and tape are sold at our office on Cole Street."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Swift & Safe Movers",
+        "From: Beatriz Moreno",
+        "Date: July 7",
+        "Subject: Moving on July 23",
+        "",
+        "Hello,",
+        "",
+        "I am moving from a two-bedroom apartment to a house across town on Wednesday, July 23. I will pack everything myself, but I have a large bed and a desk that will have to be taken apart.",
+        "",
+        "The elevator in my building can be reserved only from 8 A.M. to noon, so your crew would need to be here by 8. Please confirm that the date is available and tell me how I should pay.",
+        "",
+        "Thank you,",
+        "",
+        "Beatriz Moreno"
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Swift & Safe Movers - 4 out of 5 stars**",
+        "Posted by Beatriz Moreno on July 28",
+        "",
+        "The crew of three arrived at 7:45 and worked quickly, and nothing was scratched or broken. The crew leader, Dennis, even helped me decide where to put my desk. Because of heavy traffic, the job took seven hours in the end, but Dennis had told me about the extra charge in advance, so there were no surprises.",
+        "",
+        "My only complaint is that nobody answered my first e-mail. I had to call twice before I got a reply. Even so, I would recommend this company."
+       ]
+      }
+     ],
+     "dap_an": [
+      "She moved in the middle of the week.",
+      "She was a first-time customer.",
+      "She bought boxes from the company.",
+      "She made her reservation online."
+     ],
+     "giai_thich": "Cô chuyển nhà thứ Tư, quảng cáo giảm 15% cho các ngày từ thứ Hai đến thứ Năm.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-88",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What does Ms. Moreno mention about her apartment building?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Swift & Safe Movers**",
+        "",
+        "**Basic** - $300 - Two movers and a truck for up to 4 hours",
+        "**Plus** - $480 - Three movers and a truck for up to 6 hours. We take your furniture apart and put it back together.",
+        "**Complete** - $750 - Four movers and a truck for up to 8 hours. Everything in the Plus package, and we pack all your belongings for you.",
+        "",
+        "Extra hours: $60 per hour",
+        "Save 15% on any package when you move between Monday and Thursday!",
+        "Boxes and tape are sold at our office on Cole Street."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Swift & Safe Movers",
+        "From: Beatriz Moreno",
+        "Date: July 7",
+        "Subject: Moving on July 23",
+        "",
+        "Hello,",
+        "",
+        "I am moving from a two-bedroom apartment to a house across town on Wednesday, July 23. I will pack everything myself, but I have a large bed and a desk that will have to be taken apart.",
+        "",
+        "The elevator in my building can be reserved only from 8 A.M. to noon, so your crew would need to be here by 8. Please confirm that the date is available and tell me how I should pay.",
+        "",
+        "Thank you,",
+        "",
+        "Beatriz Moreno"
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Swift & Safe Movers - 4 out of 5 stars**",
+        "Posted by Beatriz Moreno on July 28",
+        "",
+        "The crew of three arrived at 7:45 and worked quickly, and nothing was scratched or broken. The crew leader, Dennis, even helped me decide where to put my desk. Because of heavy traffic, the job took seven hours in the end, but Dennis had told me about the extra charge in advance, so there were no surprises.",
+        "",
+        "My only complaint is that nobody answered my first e-mail. I had to call twice before I got a reply. Even so, I would recommend this company."
+       ]
+      }
+     ],
+     "dap_an": [
+      "Its elevator has limited availability.",
+      "It is located near Cole Street.",
+      "Its parking area is very small.",
+      "It does not allow moves on weekends."
+     ],
+     "giai_thich": "Thang máy “can be reserved only from 8 A.M. to noon”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-89",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is suggested about Ms. Moreno's move?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Swift & Safe Movers**",
+        "",
+        "**Basic** - $300 - Two movers and a truck for up to 4 hours",
+        "**Plus** - $480 - Three movers and a truck for up to 6 hours. We take your furniture apart and put it back together.",
+        "**Complete** - $750 - Four movers and a truck for up to 8 hours. Everything in the Plus package, and we pack all your belongings for you.",
+        "",
+        "Extra hours: $60 per hour",
+        "Save 15% on any package when you move between Monday and Thursday!",
+        "Boxes and tape are sold at our office on Cole Street."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Swift & Safe Movers",
+        "From: Beatriz Moreno",
+        "Date: July 7",
+        "Subject: Moving on July 23",
+        "",
+        "Hello,",
+        "",
+        "I am moving from a two-bedroom apartment to a house across town on Wednesday, July 23. I will pack everything myself, but I have a large bed and a desk that will have to be taken apart.",
+        "",
+        "The elevator in my building can be reserved only from 8 A.M. to noon, so your crew would need to be here by 8. Please confirm that the date is available and tell me how I should pay.",
+        "",
+        "Thank you,",
+        "",
+        "Beatriz Moreno"
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Swift & Safe Movers - 4 out of 5 stars**",
+        "Posted by Beatriz Moreno on July 28",
+        "",
+        "The crew of three arrived at 7:45 and worked quickly, and nothing was scratched or broken. The crew leader, Dennis, even helped me decide where to put my desk. Because of heavy traffic, the job took seven hours in the end, but Dennis had told me about the extra charge in advance, so there were no surprises.",
+        "",
+        "My only complaint is that nobody answered my first e-mail. I had to call twice before I got a reply. Even so, I would recommend this company."
+       ]
+      }
+     ],
+     "dap_an": [
+      "It cost her an additional $60.",
+      "It was completed before noon.",
+      "It caused damage to some furniture.",
+      "It took place later than planned."
+     ],
+     "giai_thich": "Gói Plus tối đa 6 giờ mà việc kéo dài 7 giờ, nên trả thêm một giờ $60.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-90",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What was Ms. Moreno unhappy about?",
+     "doan": [
+      {
+       "tieu_de": "Advertisement",
+       "dong": [
+        "**Swift & Safe Movers**",
+        "",
+        "**Basic** - $300 - Two movers and a truck for up to 4 hours",
+        "**Plus** - $480 - Three movers and a truck for up to 6 hours. We take your furniture apart and put it back together.",
+        "**Complete** - $750 - Four movers and a truck for up to 8 hours. Everything in the Plus package, and we pack all your belongings for you.",
+        "",
+        "Extra hours: $60 per hour",
+        "Save 15% on any package when you move between Monday and Thursday!",
+        "Boxes and tape are sold at our office on Cole Street."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Swift & Safe Movers",
+        "From: Beatriz Moreno",
+        "Date: July 7",
+        "Subject: Moving on July 23",
+        "",
+        "Hello,",
+        "",
+        "I am moving from a two-bedroom apartment to a house across town on Wednesday, July 23. I will pack everything myself, but I have a large bed and a desk that will have to be taken apart.",
+        "",
+        "The elevator in my building can be reserved only from 8 A.M. to noon, so your crew would need to be here by 8. Please confirm that the date is available and tell me how I should pay.",
+        "",
+        "Thank you,",
+        "",
+        "Beatriz Moreno"
+       ]
+      },
+      {
+       "tieu_de": "Online review",
+       "dong": [
+        "**Swift & Safe Movers - 4 out of 5 stars**",
+        "Posted by Beatriz Moreno on July 28",
+        "",
+        "The crew of three arrived at 7:45 and worked quickly, and nothing was scratched or broken. The crew leader, Dennis, even helped me decide where to put my desk. Because of heavy traffic, the job took seven hours in the end, but Dennis had told me about the extra charge in advance, so there were no surprises.",
+        "",
+        "My only complaint is that nobody answered my first e-mail. I had to call twice before I got a reply. Even so, I would recommend this company."
+       ]
+      }
+     ],
+     "dap_an": [
+      "A slow response",
+      "A late arrival",
+      "An unexpected charge",
+      "A rude crew leader"
+     ],
+     "giai_thich": "“nobody answered my first e-mail. I had to call twice before I got a reply.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-91",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is suggested about Mr. Mensah?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Linden Square Night Market - Information for Vendors**",
+        "Every Friday from June 6 to August 29, 5 P.M. to 10 P.M.",
+        "",
+        "**Fees per night**",
+        "Small stall (2 x 2 meters): $40",
+        "Medium stall (3 x 3 meters): $60",
+        "Large stall (4 x 4 meters): $85",
+        "Food truck space: $110",
+        "Electricity: $10 extra",
+        "",
+        "Vendors who book eight or more nights get one night free. Food vendors must send us a copy of their health certificate.",
+        "",
+        "You may begin setting up at 3:30 P.M. All vehicles must leave the square by 4:45 P.M."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linden Square Night Market",
+        "From: Kofi Mensah",
+        "Date: May 12",
+        "Subject: Stall request",
+        "",
+        "Hello,",
+        "",
+        "I would like to sell my handmade candles at the night market this summer. I would need a medium stall with electricity for every market night in July and August. For the first two weeks, my sister would like to sell her ceramic cups at the same stall. Would we have to pay more?",
+        "",
+        "I live an hour away and finish my regular job at 3 P.M., so I could not arrive before 4:15. I hope this is acceptable.",
+        "",
+        "Kofi Mensah"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Kofi Mensah",
+        "From: Paula Stein",
+        "Date: May 14",
+        "Subject: Re: Stall request",
+        "",
+        "Dear Mr. Mensah,",
+        "",
+        "We would be delighted to have you at the night market. Two vendors may share a stall at no extra cost, and your arrival time is fine as long as you follow the rule about vehicles on our Web page.",
+        "",
+        "I should mention that there will be a holiday concert in the square on Friday, July 4, so that week the market will be held on Saturday, July 5, instead.",
+        "",
+        "We still have a few stalls near the fountain, which is the busiest part of the square. If you would like one of these, let me know by the end of this week. To hold your place, we ask for a $100 deposit.",
+        "",
+        "Best wishes,",
+        "",
+        "Paula Stein"
+       ]
+      }
+     ],
+     "dap_an": [
+      "He will not have to pay for one night.",
+      "He must send a health certificate.",
+      "He has sold goods at the market before.",
+      "He plans to share a stall all summer."
+     ],
+     "giai_thich": "Anh đặt mọi buổi chợ trong tháng 7 và 8, tức chín buổi, nên được miễn phí một buổi (từ tám buổi).",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-92",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "How much is the regular nightly fee for what Mr. Mensah needs?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Linden Square Night Market - Information for Vendors**",
+        "Every Friday from June 6 to August 29, 5 P.M. to 10 P.M.",
+        "",
+        "**Fees per night**",
+        "Small stall (2 x 2 meters): $40",
+        "Medium stall (3 x 3 meters): $60",
+        "Large stall (4 x 4 meters): $85",
+        "Food truck space: $110",
+        "Electricity: $10 extra",
+        "",
+        "Vendors who book eight or more nights get one night free. Food vendors must send us a copy of their health certificate.",
+        "",
+        "You may begin setting up at 3:30 P.M. All vehicles must leave the square by 4:45 P.M."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linden Square Night Market",
+        "From: Kofi Mensah",
+        "Date: May 12",
+        "Subject: Stall request",
+        "",
+        "Hello,",
+        "",
+        "I would like to sell my handmade candles at the night market this summer. I would need a medium stall with electricity for every market night in July and August. For the first two weeks, my sister would like to sell her ceramic cups at the same stall. Would we have to pay more?",
+        "",
+        "I live an hour away and finish my regular job at 3 P.M., so I could not arrive before 4:15. I hope this is acceptable.",
+        "",
+        "Kofi Mensah"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Kofi Mensah",
+        "From: Paula Stein",
+        "Date: May 14",
+        "Subject: Re: Stall request",
+        "",
+        "Dear Mr. Mensah,",
+        "",
+        "We would be delighted to have you at the night market. Two vendors may share a stall at no extra cost, and your arrival time is fine as long as you follow the rule about vehicles on our Web page.",
+        "",
+        "I should mention that there will be a holiday concert in the square on Friday, July 4, so that week the market will be held on Saturday, July 5, instead.",
+        "",
+        "We still have a few stalls near the fountain, which is the busiest part of the square. If you would like one of these, let me know by the end of this week. To hold your place, we ask for a $100 deposit.",
+        "",
+        "Best wishes,",
+        "",
+        "Paula Stein"
+       ]
+      }
+     ],
+     "dap_an": [
+      "$70",
+      "$40",
+      "$60",
+      "$110"
+     ],
+     "giai_thich": "Quầy cỡ vừa $60 cộng tiền điện $10.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-93",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What does Ms. Stein say about the first week of July?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Linden Square Night Market - Information for Vendors**",
+        "Every Friday from June 6 to August 29, 5 P.M. to 10 P.M.",
+        "",
+        "**Fees per night**",
+        "Small stall (2 x 2 meters): $40",
+        "Medium stall (3 x 3 meters): $60",
+        "Large stall (4 x 4 meters): $85",
+        "Food truck space: $110",
+        "Electricity: $10 extra",
+        "",
+        "Vendors who book eight or more nights get one night free. Food vendors must send us a copy of their health certificate.",
+        "",
+        "You may begin setting up at 3:30 P.M. All vehicles must leave the square by 4:45 P.M."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linden Square Night Market",
+        "From: Kofi Mensah",
+        "Date: May 12",
+        "Subject: Stall request",
+        "",
+        "Hello,",
+        "",
+        "I would like to sell my handmade candles at the night market this summer. I would need a medium stall with electricity for every market night in July and August. For the first two weeks, my sister would like to sell her ceramic cups at the same stall. Would we have to pay more?",
+        "",
+        "I live an hour away and finish my regular job at 3 P.M., so I could not arrive before 4:15. I hope this is acceptable.",
+        "",
+        "Kofi Mensah"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Kofi Mensah",
+        "From: Paula Stein",
+        "Date: May 14",
+        "Subject: Re: Stall request",
+        "",
+        "Dear Mr. Mensah,",
+        "",
+        "We would be delighted to have you at the night market. Two vendors may share a stall at no extra cost, and your arrival time is fine as long as you follow the rule about vehicles on our Web page.",
+        "",
+        "I should mention that there will be a holiday concert in the square on Friday, July 4, so that week the market will be held on Saturday, July 5, instead.",
+        "",
+        "We still have a few stalls near the fountain, which is the busiest part of the square. If you would like one of these, let me know by the end of this week. To hold your place, we ask for a $100 deposit.",
+        "",
+        "Best wishes,",
+        "",
+        "Paula Stein"
+       ]
+      }
+     ],
+     "dap_an": [
+      "The market will take place on a different day.",
+      "The market will close earlier than usual.",
+      "The fees will be higher than usual.",
+      "The stalls will be moved to another square."
+     ],
+     "giai_thich": "Vì buổi hòa nhạc ngày 4/7, chợ tuần đó họp vào thứ Bảy 5/7.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-94",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "By what time must Mr. Mensah move his vehicle?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Linden Square Night Market - Information for Vendors**",
+        "Every Friday from June 6 to August 29, 5 P.M. to 10 P.M.",
+        "",
+        "**Fees per night**",
+        "Small stall (2 x 2 meters): $40",
+        "Medium stall (3 x 3 meters): $60",
+        "Large stall (4 x 4 meters): $85",
+        "Food truck space: $110",
+        "Electricity: $10 extra",
+        "",
+        "Vendors who book eight or more nights get one night free. Food vendors must send us a copy of their health certificate.",
+        "",
+        "You may begin setting up at 3:30 P.M. All vehicles must leave the square by 4:45 P.M."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linden Square Night Market",
+        "From: Kofi Mensah",
+        "Date: May 12",
+        "Subject: Stall request",
+        "",
+        "Hello,",
+        "",
+        "I would like to sell my handmade candles at the night market this summer. I would need a medium stall with electricity for every market night in July and August. For the first two weeks, my sister would like to sell her ceramic cups at the same stall. Would we have to pay more?",
+        "",
+        "I live an hour away and finish my regular job at 3 P.M., so I could not arrive before 4:15. I hope this is acceptable.",
+        "",
+        "Kofi Mensah"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Kofi Mensah",
+        "From: Paula Stein",
+        "Date: May 14",
+        "Subject: Re: Stall request",
+        "",
+        "Dear Mr. Mensah,",
+        "",
+        "We would be delighted to have you at the night market. Two vendors may share a stall at no extra cost, and your arrival time is fine as long as you follow the rule about vehicles on our Web page.",
+        "",
+        "I should mention that there will be a holiday concert in the square on Friday, July 4, so that week the market will be held on Saturday, July 5, instead.",
+        "",
+        "We still have a few stalls near the fountain, which is the busiest part of the square. If you would like one of these, let me know by the end of this week. To hold your place, we ask for a $100 deposit.",
+        "",
+        "Best wishes,",
+        "",
+        "Paula Stein"
+       ]
+      }
+     ],
+     "dap_an": [
+      "4:45 P.M.",
+      "3:30 P.M.",
+      "4:15 P.M.",
+      "5:00 P.M."
+     ],
+     "giai_thich": "Ms. Stein nhắc quy định về xe trên trang web: “All vehicles must leave the square by 4:45 P.M.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-95",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What does Ms. Stein offer Mr. Mensah?",
+     "doan": [
+      {
+       "tieu_de": "Web page",
+       "dong": [
+        "**Linden Square Night Market - Information for Vendors**",
+        "Every Friday from June 6 to August 29, 5 P.M. to 10 P.M.",
+        "",
+        "**Fees per night**",
+        "Small stall (2 x 2 meters): $40",
+        "Medium stall (3 x 3 meters): $60",
+        "Large stall (4 x 4 meters): $85",
+        "Food truck space: $110",
+        "Electricity: $10 extra",
+        "",
+        "Vendors who book eight or more nights get one night free. Food vendors must send us a copy of their health certificate.",
+        "",
+        "You may begin setting up at 3:30 P.M. All vehicles must leave the square by 4:45 P.M."
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Linden Square Night Market",
+        "From: Kofi Mensah",
+        "Date: May 12",
+        "Subject: Stall request",
+        "",
+        "Hello,",
+        "",
+        "I would like to sell my handmade candles at the night market this summer. I would need a medium stall with electricity for every market night in July and August. For the first two weeks, my sister would like to sell her ceramic cups at the same stall. Would we have to pay more?",
+        "",
+        "I live an hour away and finish my regular job at 3 P.M., so I could not arrive before 4:15. I hope this is acceptable.",
+        "",
+        "Kofi Mensah"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Kofi Mensah",
+        "From: Paula Stein",
+        "Date: May 14",
+        "Subject: Re: Stall request",
+        "",
+        "Dear Mr. Mensah,",
+        "",
+        "We would be delighted to have you at the night market. Two vendors may share a stall at no extra cost, and your arrival time is fine as long as you follow the rule about vehicles on our Web page.",
+        "",
+        "I should mention that there will be a holiday concert in the square on Friday, July 4, so that week the market will be held on Saturday, July 5, instead.",
+        "",
+        "We still have a few stalls near the fountain, which is the busiest part of the square. If you would like one of these, let me know by the end of this week. To hold your place, we ask for a $100 deposit.",
+        "",
+        "Best wishes,",
+        "",
+        "Paula Stein"
+       ]
+      }
+     ],
+     "dap_an": [
+      "A stall in a popular area",
+      "A discount on his deposit",
+      "Help with setting up his stall",
+      "A ticket to a holiday concert"
+     ],
+     "giai_thich": "Cô mời anh chọn quầy gần đài phun nước, “the busiest part of the square”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-96",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is a requirement of the job?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Assistant Editor, Fernwood Travel Guides**",
+        "",
+        "We are looking for an assistant editor to join our team in Halston.",
+        "",
+        "**You must have:** a university degree in any subject, at least three years of editorial experience, and the ability to speak at least one language besides English.",
+        "",
+        "**It would be helpful to have:** experience with travel publications.",
+        "",
+        "You will check facts, work closely with our writers, and travel abroad twice a year to meet them. Please send your resume to Oscar Wynn by February 10."
+       ]
+      },
+      {
+       "tieu_de": "Resume",
+       "dong": [
+        "**Lena Fischer**",
+        "",
+        "**Experience**",
+        "Editor, Harlow Weekly newspaper, 2022-present",
+        "- Edit articles on food and local events",
+        "Editorial assistant, Cobalt Books, 2020-2022",
+        "- Checked facts in cookbooks and answered letters from readers",
+        "",
+        "**Education**",
+        "Bachelor's degree in history, Calder University, 2020",
+        "",
+        "**Languages**",
+        "English, German (fluent)",
+        "",
+        "**Other**",
+        "Author of a blog about hiking trails with 12,000 readers"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lena Fischer",
+        "From: Oscar Wynn",
+        "Date: February 17",
+        "Subject: Assistant editor position",
+        "",
+        "Dear Ms. Fischer,",
+        "",
+        "Thank you for coming to our office last Thursday. My colleague Tamsin Grey, who worked with you at Cobalt Books, had already told us how careful you are. Although you have never worked on a travel publication, we were very impressed by your blog. We would therefore like to offer you the position.",
+        "",
+        "You would start on March 17. The first of your two trips this year would be to Vienna in May, where your language skills will be very useful.",
+        "",
+        "Please let me know by February 24 whether you accept. If you do, I will send you a contract.",
+        "",
+        "Sincerely,",
+        "",
+        "Oscar Wynn"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Knowledge of a foreign language",
+      "A degree in journalism",
+      "Experience with travel guides",
+      "Willingness to live abroad"
+     ],
+     "giai_thich": "“the ability to speak at least one language besides English”. Kinh nghiệm về du lịch chỉ là “helpful”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-97",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What does the resume indicate about Ms. Fischer?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Assistant Editor, Fernwood Travel Guides**",
+        "",
+        "We are looking for an assistant editor to join our team in Halston.",
+        "",
+        "**You must have:** a university degree in any subject, at least three years of editorial experience, and the ability to speak at least one language besides English.",
+        "",
+        "**It would be helpful to have:** experience with travel publications.",
+        "",
+        "You will check facts, work closely with our writers, and travel abroad twice a year to meet them. Please send your resume to Oscar Wynn by February 10."
+       ]
+      },
+      {
+       "tieu_de": "Resume",
+       "dong": [
+        "**Lena Fischer**",
+        "",
+        "**Experience**",
+        "Editor, Harlow Weekly newspaper, 2022-present",
+        "- Edit articles on food and local events",
+        "Editorial assistant, Cobalt Books, 2020-2022",
+        "- Checked facts in cookbooks and answered letters from readers",
+        "",
+        "**Education**",
+        "Bachelor's degree in history, Calder University, 2020",
+        "",
+        "**Languages**",
+        "English, German (fluent)",
+        "",
+        "**Other**",
+        "Author of a blog about hiking trails with 12,000 readers"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lena Fischer",
+        "From: Oscar Wynn",
+        "Date: February 17",
+        "Subject: Assistant editor position",
+        "",
+        "Dear Ms. Fischer,",
+        "",
+        "Thank you for coming to our office last Thursday. My colleague Tamsin Grey, who worked with you at Cobalt Books, had already told us how careful you are. Although you have never worked on a travel publication, we were very impressed by your blog. We would therefore like to offer you the position.",
+        "",
+        "You would start on March 17. The first of your two trips this year would be to Vienna in May, where your language skills will be very useful.",
+        "",
+        "Please let me know by February 24 whether you accept. If you do, I will send you a contract.",
+        "",
+        "Sincerely,",
+        "",
+        "Oscar Wynn"
+       ]
+      }
+     ],
+     "dap_an": [
+      "She works for a newspaper.",
+      "She has written a cookbook.",
+      "She studied German at university.",
+      "She has worked as a tour guide."
+     ],
+     "giai_thich": "Công việc hiện tại: “Editor, Harlow Weekly newspaper, 2022-present”.",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-98",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "When did Ms. Grey most likely work with Ms. Fischer?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Assistant Editor, Fernwood Travel Guides**",
+        "",
+        "We are looking for an assistant editor to join our team in Halston.",
+        "",
+        "**You must have:** a university degree in any subject, at least three years of editorial experience, and the ability to speak at least one language besides English.",
+        "",
+        "**It would be helpful to have:** experience with travel publications.",
+        "",
+        "You will check facts, work closely with our writers, and travel abroad twice a year to meet them. Please send your resume to Oscar Wynn by February 10."
+       ]
+      },
+      {
+       "tieu_de": "Resume",
+       "dong": [
+        "**Lena Fischer**",
+        "",
+        "**Experience**",
+        "Editor, Harlow Weekly newspaper, 2022-present",
+        "- Edit articles on food and local events",
+        "Editorial assistant, Cobalt Books, 2020-2022",
+        "- Checked facts in cookbooks and answered letters from readers",
+        "",
+        "**Education**",
+        "Bachelor's degree in history, Calder University, 2020",
+        "",
+        "**Languages**",
+        "English, German (fluent)",
+        "",
+        "**Other**",
+        "Author of a blog about hiking trails with 12,000 readers"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lena Fischer",
+        "From: Oscar Wynn",
+        "Date: February 17",
+        "Subject: Assistant editor position",
+        "",
+        "Dear Ms. Fischer,",
+        "",
+        "Thank you for coming to our office last Thursday. My colleague Tamsin Grey, who worked with you at Cobalt Books, had already told us how careful you are. Although you have never worked on a travel publication, we were very impressed by your blog. We would therefore like to offer you the position.",
+        "",
+        "You would start on March 17. The first of your two trips this year would be to Vienna in May, where your language skills will be very useful.",
+        "",
+        "Please let me know by February 24 whether you accept. If you do, I will send you a contract.",
+        "",
+        "Sincerely,",
+        "",
+        "Oscar Wynn"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Between 2020 and 2022",
+      "Before 2020",
+      "After 2022",
+      "Within the past year"
+     ],
+     "giai_thich": "Hai người làm cùng ở Cobalt Books; lý lịch ghi Ms. Fischer làm ở đó từ 2020 đến 2022.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-99",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is suggested about the trip to Vienna?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Assistant Editor, Fernwood Travel Guides**",
+        "",
+        "We are looking for an assistant editor to join our team in Halston.",
+        "",
+        "**You must have:** a university degree in any subject, at least three years of editorial experience, and the ability to speak at least one language besides English.",
+        "",
+        "**It would be helpful to have:** experience with travel publications.",
+        "",
+        "You will check facts, work closely with our writers, and travel abroad twice a year to meet them. Please send your resume to Oscar Wynn by February 10."
+       ]
+      },
+      {
+       "tieu_de": "Resume",
+       "dong": [
+        "**Lena Fischer**",
+        "",
+        "**Experience**",
+        "Editor, Harlow Weekly newspaper, 2022-present",
+        "- Edit articles on food and local events",
+        "Editorial assistant, Cobalt Books, 2020-2022",
+        "- Checked facts in cookbooks and answered letters from readers",
+        "",
+        "**Education**",
+        "Bachelor's degree in history, Calder University, 2020",
+        "",
+        "**Languages**",
+        "English, German (fluent)",
+        "",
+        "**Other**",
+        "Author of a blog about hiking trails with 12,000 readers"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lena Fischer",
+        "From: Oscar Wynn",
+        "Date: February 17",
+        "Subject: Assistant editor position",
+        "",
+        "Dear Ms. Fischer,",
+        "",
+        "Thank you for coming to our office last Thursday. My colleague Tamsin Grey, who worked with you at Cobalt Books, had already told us how careful you are. Although you have never worked on a travel publication, we were very impressed by your blog. We would therefore like to offer you the position.",
+        "",
+        "You would start on March 17. The first of your two trips this year would be to Vienna in May, where your language skills will be very useful.",
+        "",
+        "Please let me know by February 24 whether you accept. If you do, I will send you a contract.",
+        "",
+        "Sincerely,",
+        "",
+        "Oscar Wynn"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Ms. Fischer will speak German there.",
+      "Ms. Fischer will travel with Mr. Wynn.",
+      "It will take place before March 17.",
+      "It will be Ms. Fischer's first trip abroad."
+     ],
+     "giai_thich": "“your language skills will be very useful”, và ngoại ngữ ghi trong lý lịch là tiếng Đức.",
+     "kho": true,
+     "nguon": "Đề 2, Part 7"
+    },
+    {
+     "id": "c1-100",
+     "part": 7,
+     "on": "toeic-doc:c6",
+     "hoi": "What is Ms. Fischer asked to do by February 24?",
+     "doan": [
+      {
+       "tieu_de": "Job posting",
+       "dong": [
+        "**Assistant Editor, Fernwood Travel Guides**",
+        "",
+        "We are looking for an assistant editor to join our team in Halston.",
+        "",
+        "**You must have:** a university degree in any subject, at least three years of editorial experience, and the ability to speak at least one language besides English.",
+        "",
+        "**It would be helpful to have:** experience with travel publications.",
+        "",
+        "You will check facts, work closely with our writers, and travel abroad twice a year to meet them. Please send your resume to Oscar Wynn by February 10."
+       ]
+      },
+      {
+       "tieu_de": "Resume",
+       "dong": [
+        "**Lena Fischer**",
+        "",
+        "**Experience**",
+        "Editor, Harlow Weekly newspaper, 2022-present",
+        "- Edit articles on food and local events",
+        "Editorial assistant, Cobalt Books, 2020-2022",
+        "- Checked facts in cookbooks and answered letters from readers",
+        "",
+        "**Education**",
+        "Bachelor's degree in history, Calder University, 2020",
+        "",
+        "**Languages**",
+        "English, German (fluent)",
+        "",
+        "**Other**",
+        "Author of a blog about hiking trails with 12,000 readers"
+       ]
+      },
+      {
+       "tieu_de": "E-mail",
+       "dong": [
+        "To: Lena Fischer",
+        "From: Oscar Wynn",
+        "Date: February 17",
+        "Subject: Assistant editor position",
+        "",
+        "Dear Ms. Fischer,",
+        "",
+        "Thank you for coming to our office last Thursday. My colleague Tamsin Grey, who worked with you at Cobalt Books, had already told us how careful you are. Although you have never worked on a travel publication, we were very impressed by your blog. We would therefore like to offer you the position.",
+        "",
+        "You would start on March 17. The first of your two trips this year would be to Vienna in May, where your language skills will be very useful.",
+        "",
+        "Please let me know by February 24 whether you accept. If you do, I will send you a contract.",
+        "",
+        "Sincerely,",
+        "",
+        "Oscar Wynn"
+       ]
+      }
+     ],
+     "dap_an": [
+      "Respond to an offer",
+      "Return a contract",
+      "Send her resume",
+      "Visit an office"
+     ],
+     "giai_thich": "“Please let me know by February 24 whether you accept.”",
+     "kho": false,
+     "nguon": "Đề 2, Part 7"
+    }
+   ]
+  }
+ ]
+}

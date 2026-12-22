@@ -586,22 +586,6 @@
       ]
     },
     {
-      "ma_mon": "toeic-ngu-phap",
-      "ten": "TOEIC - Ngữ pháp",
-      "khu": "toeic",
-      "icon": "hinh/mon/toeic-ngu-phap.svg",
-      "file_cau_hoi": "du-lieu/toeic-ngu-phap.json",
-      "tai_lieu": []
-    },
-    {
-      "ma_mon": "toeic-tu-vung",
-      "ten": "TOEIC - Từ vựng",
-      "khu": "toeic",
-      "icon": "hinh/mon/toeic-tu-vung.svg",
-      "file_cau_hoi": "du-lieu/toeic-tu-vung.json",
-      "tai_lieu": []
-    },
-    {
       "ma_mon": "toeic-nghe",
       "ten": "TOEIC - Nghe",
       "khu": "toeic",
@@ -615,6 +599,36 @@
       "khu": "toeic",
       "icon": "hinh/mon/toeic-doc.svg",
       "file_cau_hoi": "du-lieu/toeic-doc.json",
+      "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-noi",
+      "ten": "TOEIC - Nói",
+      "khu": "toeic",
+      "icon": "hinh/mon/toeic-noi.svg",
+      "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-viet",
+      "ten": "TOEIC - Viết",
+      "khu": "toeic",
+      "icon": "hinh/mon/toeic-viet.svg",
+      "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-ngu-phap",
+      "ten": "TOEIC - Ngữ pháp",
+      "khu": "toeic",
+      "icon": "hinh/mon/toeic-ngu-phap.svg",
+      "file_cau_hoi": "du-lieu/toeic-ngu-phap.json",
+      "tai_lieu": []
+    },
+    {
+      "ma_mon": "toeic-tu-vung",
+      "ten": "TOEIC - Từ vựng",
+      "khu": "toeic",
+      "icon": "hinh/mon/toeic-tu-vung.svg",
+      "file_cau_hoi": "du-lieu/toeic-tu-vung.json",
       "tai_lieu": []
     }
   ]

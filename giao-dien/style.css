@@ -719,6 +719,26 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .tw-tu span{padding:3px 12px;border-radius:8px;border:1.5px dashed var(--line);font-weight:600}
 .tw-tu span.on{border-style:solid;border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
 .tw-wbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* Đề thi thử */
+.dt-card .tw-skill-prog{min-height:0}
+.dt-au{padding:14px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dt-au .meter{flex:1 1 140px;max-width:none;margin:0}
+.dt-luoi summary{cursor:pointer;color:var(--accent);font-weight:500}
+#de-o{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+#de-o .chip{min-width:46px;justify-content:center}
+#de-o .chip.xong:not(.on){background:var(--accent-soft)}
+.dt-cau{display:flex;flex-direction:column;gap:16px;min-width:0}
+.dt-q{padding:18px;display:flex;flex-direction:column;gap:12px}
+.dt-hoi{font-size:1.05rem;line-height:1.5}
+.dt-q .opt{padding:9px 14px 9px 11px}
+.dt-q.gon .opts{flex-direction:row}
+.dt-q.gon .opt{flex:1;justify-content:center;padding:14px}
+.dt-diem{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.dt-diem b{font-family:var(--display);font-size:2.4rem;line-height:1.1}
+.dt-xem{padding:14px 18px}
+.dt-xem summary{cursor:pointer;font-weight:600}
+.dt-xem .review{margin-top:14px}
+@media (min-width:761px){.tw-prac:has(.dt-cau) .tw-de{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}}
 @media (max-width:760px){
   .page.wide{gap:22px}
   .tw-skills,.tw-prac{grid-template-columns:minmax(0,1fr)}

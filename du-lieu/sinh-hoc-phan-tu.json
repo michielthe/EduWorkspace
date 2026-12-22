@@ -1,7 +1,7 @@
 {
   "mon": "Sinh học phân tử đại cương",
   "ma_mon": "sinh-hoc-phan-tu",
-  "phien_ban": 5,
+  "phien_ban": 6,
   "chuong": [
     {
       "id": "c1",
@@ -5471,6 +5471,122 @@
           "hinh": {
             "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-alu.svg",
             "chu_thich": "PCR trình tự Alu ở locus PV92 của bố, mẹ và ba người A, B, C; (−) là chứng âm"
+          }
+        },
+        {
+          "id": "c8-53",
+          "hoi": "Theo Bảng 4.1, phản ứng 25 µL có đệm 2,5; dNTP 2; MgCl$_2$ 5; mồi 1; Taq 1 và DNA 1 µL. Ống chứng âm cần bao nhiêu nước?",
+          "dap_an": [
+            "13,5 µL",
+            "12,5 µL",
+            "11,5 µL",
+            "25 µL"
+          ],
+          "giai_thich": "Ống mẫu cần $25 - 12{,}5 = 12{,}5$ µL nước. Chứng âm không có DNA nên phải bù thêm 1 µL nước, thành 13,5 µL, để các chất khác giữ đúng nồng độ.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4.2; giáo trình thực tập, Bảng 4.1"
+        },
+        {
+          "id": "c8-54",
+          "hoi": "Giáo trình yêu cầu hút 1 µL chứa 50–100 ng DNA. DNA của bạn đo được 200 ng/µL. Nên làm gì?",
+          "dap_an": [
+            "Pha loãng 2–4 lần rồi hút 1 µL",
+            "Hút thẳng 0,25 µL cho phản ứng",
+            "Hút 1 µL rồi giảm lượng Taq",
+            "Hút 4 µL rồi bớt nước"
+          ],
+          "giai_thich": "Pha loãng 2–4 lần còn 50–100 ng/µL, hút 1 µL là đúng. Hút 0,25 µL thì quá nhỏ, sai số lớn; 4 µL là 800 ng, thừa DNA dễ gây vệt và ức chế Taq.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4.2; giáo trình thực tập, Bảng 4.1"
+        },
+        {
+          "id": "c8-55",
+          "hoi": "Bạn hút nhầm 1 µL MgCl$_2$ 7,5 mM thay vì 5 µL cho phản ứng 25 µL. Hậu quả dễ thấy nhất là gì?",
+          "dap_an": [
+            "Rất ít hoặc không có sản phẩm",
+            "Nhiều vạch ký sinh hơn",
+            "Primer dimer đậm hơn",
+            "Sản phẩm dài hơn dự kiến"
+          ],
+          "giai_thich": "Nồng độ chỉ còn $7{,}5 \\times 1/25 = 0{,}3$ mM thay vì 1,5 mM. Mg$^{2+}$ là cofactor nên thiếu thì Taq gần như không hoạt động. Vạch ký sinh là dấu hiệu của thừa Mg$^{2+}$.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4.1 và 4.2; giáo trình thực tập, Bảng 4.1"
+        },
+        {
+          "id": "c8-56",
+          "hoi": "Cho dNTP nhiều gấp 5 lần nhưng giữ nguyên MgCl$_2$ thì phản ứng PCR thường kém đi. Vì sao?",
+          "dap_an": [
+            "dNTP giữ bớt Mg$^{2+}$ của Taq",
+            "dNTP làm DNA khuôn khó tách mạch",
+            "dNTP cạnh tranh vị trí gắn của mồi",
+            "dNTP làm mất KCl trong đệm"
+          ],
+          "giai_thich": "Mỗi dNTP gắn một ion Mg$^{2+}$. Thừa dNTP làm giảm Mg$^{2+}$ tự do, trong khi Taq cần Mg$^{2+}$ làm cofactor.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4.1"
+        },
+        {
+          "id": "c8-57",
+          "hoi": "Nhóm nào có khả năng đồng hợp ở locus D1S80?",
+          "dap_an": [
+            "Nhóm 1",
+            "Nhóm 2",
+            "Nhóm 4",
+            "Nhóm 5"
+          ],
+          "giai_thich": "Nhóm 1 chỉ có 1 vạch trong vùng 356–852 bp. Các nhóm còn lại có 2 vạch nên là dị hợp.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4.3; slide TT SHPTĐC 2026, Bài 4, slide 18",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-d1s80-5-nhom.svg",
+            "chu_thich": "PCR locus D1S80 của 5 nhóm; M là thang, C− là chứng âm"
+          }
+        },
+        {
+          "id": "c8-58",
+          "hoi": "Giếng C− có đốm sáng ở đáy gel. Kết luận nào đúng?",
+          "dap_an": [
+            "Là mồi dư, không phải ngoại nhiễm",
+            "Phản ứng bị nhiễm DNA người",
+            "Chứng âm bị nhầm với mẫu",
+            "Alen D1S80 ngắn nhất đã được nhân"
+          ],
+          "giai_thich": "Alen D1S80 ngắn nhất cũng dài khoảng 356 bp, còn đốm này dưới 100 bp. Chứng âm vẫn có mồi, và mồi không được dùng nên đốm đậm nhất.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4.3; slide TT SHPTĐC 2026, Bài 4, slide 18",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-d1s80-5-nhom.svg",
+            "chu_thich": "PCR locus D1S80 của 5 nhóm; M là thang, C− là chứng âm"
+          }
+        },
+        {
+          "id": "c8-59",
+          "hoi": "Sản phẩm D1S80 gồm vùng biên 116 bp và 32 bp cùng $n$ đơn vị lặp 16 bp. Vạch 708 bp ứng với bao nhiêu lần lặp?",
+          "dap_an": [
+            "35",
+            "44",
+            "37",
+            "42"
+          ],
+          "giai_thich": "$n = (708 - 148)/16 = 35$. Quên trừ vùng biên ra khoảng 44; chỉ trừ 116 bp ra 37.",
+          "kho": false,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4.3; slide TT SHPTĐC 2026, Bài 4, slide 17"
+        },
+        {
+          "id": "c8-60",
+          "hoi": "Vệt mồi dưới 100 bp có ở mọi giếng trừ giếng NC. Điều này gợi ý gì?",
+          "dap_an": [
+            "NC có thể thiếu mồi hoặc chưa nạp mẫu",
+            "NC bị nhiễm DNA của các nhóm",
+            "Cả 7 nhóm đều bị ngoại nhiễm",
+            "Thang chuẩn chạy sai kích thước"
+          ],
+          "giai_thich": "Chứng âm chỉ thiếu DNA khuôn, vẫn phải có mồi. Không thấy vệt mồi thì chưa chắc NC đã được pha và nạp đúng, nên cần kiểm tra lại trước khi tin vào kết quả 'sạch'.",
+          "kho": true,
+          "nguon": "TT Ôn thi thực tập SHPT, mục 4.3; slide TT SHPTĐC 2026, Bài 4, slide 13",
+          "hinh": {
+            "file": "hinh/cau-hoi/sinh-hoc-phan-tu/tt-gene-x.svg",
+            "chu_thich": "7 nhóm nhân bản gene X (200 bp); M là thang 100 bp, NC là chứng âm, PC là chứng dương"
           }
         }
       ]

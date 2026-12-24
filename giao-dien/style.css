@@ -1523,3 +1523,33 @@ main:has(.h-hero) .page{gap:88px}
   .nb-mon{display:flex;flex-direction:column;align-items:stretch;gap:16px}
   .nb-mon>.nb-head-mon{position:static;flex-direction:row;align-items:center}
 }
+
+/* ----- Đường kẻ mảnh: chia các phần đặt trên nền trống, không đóng khung ----- */
+.h-stats{border-block:1px solid var(--line)}
+.h-stat+.h-stat{border-left:1px solid var(--line)}
+.h-value{border-radius:0}
+.p-home>#ve-minh+.h-sec .h-value+.h-value{border-top:1px solid var(--line)}
+.p-home>.h-sec~.h-sec,.p-home>.h-foot{border-top:1px solid var(--line);padding-top:40px}
+.p-home>.h-foot{padding-top:24px}
+.review:not(.stack .stack)>.review-item+.review-item,.p-lich-su>section.stack+section.stack,.nb-mon+.nb-mon{border-top:1px solid var(--line);padding-top:26px}
+.review{gap:26px}
+@media (max-width:759px){
+  .h-stat:nth-child(odd){border-left:0}
+  .h-stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .p-home>.h-sec~.h-sec{padding-top:28px}
+  .p-home .h-value{padding-block:14px}
+  .h-values{gap:0}
+}
+@media (min-width:760px){
+  .p-home{row-gap:48px!important}
+  .p-home .h-stats{margin-top:0}
+  .features{gap:0 48px}
+  .feature{padding:20px 0;border-radius:0}
+  .feature:nth-child(n+4){border-top:1px solid var(--line)}
+  .p-ketqua>.stack{border-left:1px solid var(--line);padding-left:clamp(24px,2.6vw,48px)}
+  .p-ketqua>.chua-lam{margin-left:clamp(24px,2.6vw,48px)}
+}
+/* Đủ rộng: phần giới thiệu và phần bên cạnh nằm chung hàng, chia bằng đường dọc */
+@media (min-width:1000px){
+  .p-home>#ve-minh+.h-sec{border-top:0;border-left:1px solid var(--line);padding:0 0 0 clamp(28px,3vw,56px)}
+}

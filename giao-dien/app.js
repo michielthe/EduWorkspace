@@ -183,7 +183,24 @@
     lastView = v;
     document.body.classList.toggle("focus", v === "quiz");   /* điện thoại: đang làm bài thì thu thanh điều hướng vào cạnh trái */
     closeDrawer();
-    main.innerHTML = '<div class="page' + (anim ? " enter" : "") + (/^toeic/.test(v) ? " wide" : "") + '">' + html + "</div>";
+    main.innerHTML = '<div class="page' + (anim ? " enter" : "") + (/^toeic/.test(v) ? " wide" : "") + " p-" + v.split(":")[0] + '">' + html + "</div>";
+    paintSide();
+  }
+  /* Máy tính: thanh bên mở sẵn các môn của mục đang xem, đổi môn bằng một lần bấm (điện thoại ẩn bằng CSS). */
+  function paintSide() {
+    var old = document.querySelector(".side-sub"); if (old) old.remove();
+    var tab = document.querySelector('.tab[aria-current="page"]'); if (!tab || !registry) return;
+    var r = tab.getAttribute("href").slice(1), tl = r === "tai-lieu", khu = Object.keys(KHU).filter(function (k) { return KHU[k].hash === "#" + r; })[0];
+    if (!tl && !khu) return;
+    var list = registry.mon.filter(function (m) { return tl ? (m.tai_lieu || []).length : khuOf(m) === khu && m.file_cau_hoi && !m.de; }), cur = tl ? docsMon : quiz.khu === khu ? quiz.mon : null;
+    var box = document.createElement("div"); box.className = "side-sub";
+    box.innerHTML = list.map(function (m) { return '<button data-ma="' + esc(m.ma_mon) + '"' + (m.ma_mon === cur ? ' aria-current="true"' : "") + ">" + subjectBadge(m) + "<span>" + esc(khu === "toeic" ? tName(m) : m.ten) + "</span></button>"; }).join("");
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-ma]"); if (!b) return;
+      if (tl) docsSubject(b.getAttribute("data-ma")); else chapters(b.getAttribute("data-ma"));
+      top();
+    });
+    tab.insertAdjacentElement("afterend", box);
   }
   function top() { window.scrollTo(0, 0); }
 
@@ -338,6 +355,12 @@
     ROUTES[r]();
   }
   window.addEventListener("hashchange", function () { route(); top(); });
+  /* Máy tính: bấm lại mục đang mở trên thanh bên thì về trang đầu của mục đó. */
+  document.querySelector(".tabs").addEventListener("click", function (e) {
+    var t = e.target.closest('.tab[aria-current="page"]');
+    if (!t || t.getAttribute("href") !== location.hash || !window.matchMedia("(min-width:1100px)").matches) return;
+    e.preventDefault(); quiz = { view: "mon" }; docsMon = null; route(); top();
+  });
 
   /* ================= TRANG CHỦ =================
      Trang giới thiệu MichielEdu: web là gì, người làm là ai, vì sao làm. Số liệu và danh sách môn lấy trực tiếp từ dữ liệu. */
@@ -512,15 +535,15 @@
     if (khu === "toeic") return toeicHome();
     quiz = { view: "mon", khu: khu };
     var list = registry.mon.filter(function (m) { return khuOf(m) === khu; });
-    var h = '<div class="stack"><h1>' + KHU[khu].ten + '</h1><p class="muted">' + KHU[khu].mo_ta + '</p></div><div class="panel list">';
+    var h = '<div class="stack"><h1>' + KHU[khu].ten + '</h1><p class="muted">' + KHU[khu].mo_ta + '</p></div><div class="panel list board">';
     if (!list.length) h += '<div class="item" aria-disabled="true"><span class="item-body"><span class="item-meta">Chưa có môn nào</span></span></div>';
     list.forEach(function (m, i) {
       var ok = !!m.file_cau_hoi;
-      h += '<button class="item" style="--c:' + wire(i) + '" data-mon="' + esc(m.ma_mon) + '"' + (ok ? "" : " disabled") + ">"
+      h += '<div class="item-row" style="--c:' + wire(i) + '"><button class="item" data-mon="' + esc(m.ma_mon) + '"' + (ok ? "" : " disabled") + ">"
         + subjectBadge(m)
         + '<span class="item-body"><span class="item-name">' + esc(m.ten) + "</span>"
         + '<span class="item-meta" data-meta="' + esc(m.ma_mon) + '">' + (ok ? "Đang tải số câu..." : "Chưa có câu hỏi") + "</span></span>"
-        + (ok ? '<span class="item-go">Chọn</span>' : '<span class="item-go soon">Sắp có</span>') + "</button>";
+        + (ok ? '<span class="item-go">Chọn</span>' : '<span class="item-go soon">Sắp có</span>') + '</button><div class="ports" data-ports="' + esc(m.ma_mon) + '"></div></div>';
     });
     h += "</div>";
     render(h, "mon");
@@ -531,10 +554,23 @@
       getSubject(m).then(function (d) {
         var n = 0, c = 0; d.chuong.forEach(function (ch) { if (ch.cau.length) { c++; n += ch.cau.length; } });
         var el = main.querySelector('[data-meta="' + m.ma_mon + '"]'); if (el) el.textContent = c + " " + unitOf(m.ma_mon) + ", " + n + " câu";
+        portsHTML(d, main.querySelector('[data-ports="' + m.ma_mon + '"]'));
       }).catch(function (e) {
         var el = main.querySelector('[data-meta="' + m.ma_mon + '"]'); if (el) el.textContent = "Lỗi tải câu hỏi: " + (e.message || e);
       });
     });
+  }
+
+  /* Máy tính: mỗi chương là một cổng trên bảng đấu dây, bấm là làm bài. Cổng sáng màu = đã xong, sáng một nửa = đang dở. */
+  function portsHTML(d, box) {
+    if (!box) return;
+    box.innerHTML = d.chuong.map(function (ch) {
+      if (!ch.cau.length) return "";
+      var s = tState(d, ch);
+      return '<button class="port ' + s.state + '" data-port="' + esc(ch.id) + '" title="' + esc(ch.ten) + '"><b>' + esc(chapLabel(ch, chapPos(d, ch))) + "</b><span><span>" + esc(chapShort(ch)) + "</span><small>"
+        + (s.prog ? "Đang dở, câu " + (s.prog.cur + 1) + "/" + s.prog.ids.length : s.last ? "Đúng " + s.last.dung + "/" + s.last.tong : ch.cau.length + " câu") + "</small></span></button>";
+    }).join("");
+    box.onclick = function (e) { var b = e.target.closest("[data-port]"); if (b) { openChapter(d, findChapter(d, b.getAttribute("data-port"))); top(); } };
   }
 
   function chapters(ma) {
@@ -553,13 +589,13 @@
       var ex = examProgress(d), u = unitOf(ma);
       var h = '<div class="crumbs"><button class="link-btn" id="ve-mon">' + "Tất cả môn" + '</button><span>/</span><span>' + esc(d.mon) + "</span></div>"
         + '<div class="stack"><h1>' + esc(d.mon) + '</h1><p class="muted">Chọn một ' + u + " để làm bài, hoặc thi thử nhiều " + u + ".</p></div>"
-        + '<button class="panel exam-entry" id="thi-thu"><span class="exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span>'
+        + '<div class="ch-side"><button class="panel exam-entry" id="thi-thu"><span class="exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span>'
         + '<span class="item-body"><span class="item-name">Thi thử</span><span class="item-meta">'
         + (ex ? '<span class="resume">Đang làm dở: ' + esc(ex.title) + (ex.mode === "that" ? ", còn " + clock(ex.exam.left) : "") + "</span>" : "Chọn " + u + ", số câu và thời gian. Nửa câu thường, nửa câu khó.")
         + '</span></span><span class="item-go">' + (ex ? "Làm tiếp" : "Thiết lập") + "</span></button>"
         + '<label class="panel toggle" for="xao-tron"><input type="checkbox" id="xao-tron"' + (shuffleOn ? " checked" : "") + ">"
         + '<span class="switch" aria-hidden="true"></span><span class="toggle-text"><b>Xáo trộn thứ tự câu hỏi</b>'
-        + '<span class="small muted">Áp dụng khi bắt đầu một lượt mới. Thứ tự đáp án luôn được đảo.</span></span></label>';
+        + '<span class="small muted">Áp dụng khi bắt đầu một lượt mới. Thứ tự đáp án luôn được đảo.</span></span></label></div>';
       groups.forEach(function (g, gi) {
         h += '<section class="stack"><div class="section-title" style="--c:' + wire(gi * 2) + '">' + esc(g.name) + '</div><div class="panel list">';
         g.items.forEach(function (ch) {
@@ -1551,20 +1587,22 @@
   /* dir: 1 = sang câu sau, -1 = về câu trước, 0 = mở lần đầu */
   function renderQuiz(dir) {
     var s = quiz.s, it = s.items[s.cur], q = it.q, total = s.items.length, ex = isExam(s), picked = it.pick !== null, locked = picked && !ex;
+    var hide = q.an_lua_chon && !locked, fill = isFill(q), txt = '<div class="qtext">' + qrich(q.hoi) + "</div>";
     quiz.view = "quiz";
     var h = '<div class="quiz-top"><button class="link-btn" id="ve-chuong">' + esc(s.d.mon) + ": các " + unitOf(s.d.ma_mon) + "</button>"
       + '<button class="link-btn" id="nop-bai">Nộp bài</button></div>'
-      + '<div class="quiz-head"><div class="stack"><h2>' + esc(s.title) + "</h2>"
+      + '<div class="quiz-side"><div class="quiz-head"><div class="stack"><h2>' + esc(s.title) + "</h2>"
       + '<div class="counter" id="counter">' + counterText() + "</div></div>" + (ex ? timerHTML() : streakHTML()) + "</div>"
       + '<div class="route" id="route"><div class="route-inner">';
     s.items.forEach(function (x, i) {
       h += '<button class="' + hopClass(x, i) + '" data-i="' + i + '" aria-label="Câu ' + (i + 1) + (x.q.kho ? ", câu khó" : "") + '"></button>';
     });
-    h += '</div></div><article class="panel qcard' + (dir > 0 ? " from-next" : dir < 0 ? " from-prev" : "") + '" id="qcard">'
+    h += '</div></div><p class="q-note small muted">Ô có góc cam là câu khó.</p></div><article class="panel qcard' + (dir > 0 ? " from-next" : dir < 0 ? " from-prev" : "") + '" id="qcard">'
       + '<div class="qtags"><span class="qnum">Câu <b>' + (s.cur + 1) + "</b></span>" + (q.kho ? '<span class="tag">Khó</span>' : "") + chapTag(s, it)
       + heartBtn(s.d.ma_mon, q.id) + "</div>"
-      + qbody(q, false, '<div class="qtext">' + qrich(q.hoi) + "</div>") + '<div class="opts">';
-    var hide = q.an_lua_chon && !locked, fill = isFill(q);
+      + (q.doan ? '<div class="q-de">' + doanHTML(q) + qfig(q) + '</div><div class="q-lam">' + txt + qaudio(q)
+        : q.hinh || q.hoi.indexOf("\n") >= 0 ? '<div class="q-de">' + txt + qaudio(q) + qfig(q) + '</div><div class="q-lam">' : '<div class="q-lam">' + txt + qaudio(q))
+      + '<div class="opts' + (!fill && !hide && q.dap_an.every(function (a) { return a.length <= 45; }) ? " ngan" : "") + '">';
     if (fill) h += '<div class="fill' + (locked ? (it.pick === 0 ? " right" : " wrong") : "") + '"><input id="dien" type="text" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Đáp án điền" placeholder="Gõ đáp án"'
       + ' value="' + esc(it.text || "") + '"' + (locked ? " disabled" : "") + ">" + (ex || locked ? "" : '<button class="btn primary" id="dien-ok">Kiểm tra</button>') + "</div>";
     if (!fill) it.order.forEach(function (dIdx, pos) {
@@ -1575,7 +1613,7 @@
         + (ex ? "" : (dIdx === 0 ? MARK_OK : MARK_BAD)) + "</button>";
     });
     var lastBtn = ex ? '<button class="btn primary" id="nop-cuoi">Nộp bài</button>' : '<button class="btn primary" id="xem-kq">Xem kết quả</button>';
-    h += "</div>" + (locked ? explainHTML(it) : "") + "</article>"
+    h += "</div>" + (locked ? explainHTML(it) : "") + "</div></article>"
       + '<div class="nav"><button class="btn" id="truoc"' + (s.cur === 0 ? " disabled" : "") + ">Câu trước</button>"
       + (s.cur === total - 1 ? lastBtn : '<button class="btn primary" id="sau">Câu sau</button>') + "</div>"
       + '<p class="hint">' + (ex ? "Thi thật: bấm đáp án khác để đổi. Đúng sai và điểm hiện sau khi nộp bài. " : "") + (fill ? (ex ? "Chữ bạn gõ được lưu ngay. " : "Gõ xong nhấn Enter. ") + "Không phân biệt chữ hoa, chữ thường.</p>"
@@ -1608,6 +1646,7 @@
   function centerHop(smooth) {
     var cur = main.querySelector(".hop.cur"), r = document.getElementById("route");
     if (!cur || !r) return;
+    if (r.scrollHeight > r.clientHeight + 4) r.scrollTop = cur.offsetTop - r.clientHeight / 2;   /* máy tính: bảng câu hỏi cuộn dọc */
     var x = cur.offsetLeft - r.clientWidth / 2 + 10;
     if (smooth && !REDUCED && r.scrollTo) r.scrollTo({ left: x, behavior: "smooth" }); else r.scrollLeft = x;
   }

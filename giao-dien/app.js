@@ -1742,7 +1742,7 @@
     if (s.streak >= 2) { st.classList.remove("bump"); void st.offsetWidth; st.classList.add("bump"); }
     var ex = main.querySelector(".explain");
     setTimeout(function () {
-      if (ex && ex.getBoundingClientRect().bottom > window.innerHeight - 76) ex.scrollIntoView({ block: "nearest", behavior: REDUCED ? "auto" : "smooth" });
+      if (ex && ex.getBoundingClientRect().bottom > window.innerHeight - 84) ex.scrollIntoView({ block: "nearest", behavior: REDUCED ? "auto" : "smooth" });
     }, 120);
   }
   function submitFill() {
@@ -1762,7 +1762,7 @@
     s.streak = ok ? (s.streak || 0) + 1 : 0;
     recordAnswer(s.d.ma_mon, it.q.id, ok);
     save(); renderQuiz(0);
-    var ex = main.querySelector(".explain"); if (ex && ex.getBoundingClientRect().bottom > window.innerHeight - 76) ex.scrollIntoView({ block: "nearest" });
+    var ex = main.querySelector(".explain"); if (ex && ex.getBoundingClientRect().bottom > window.innerHeight - 84) ex.scrollIntoView({ block: "nearest" });
   }
   function go(d) {
     var s = quiz.s, n = s.cur + d;

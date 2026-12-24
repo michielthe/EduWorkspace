@@ -37,7 +37,7 @@
 
 *{box-sizing:border-box}
 html{background:var(--paper)}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
 h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance;font-family:var(--display);font-weight:700;letter-spacing:-.015em}
 h1{font-size:clamp(1.6rem,4.4vw,2.3rem)}
 h2{font-size:1.3rem}
@@ -452,15 +452,7 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .h-foot-links{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
 .h-foot-links a{color:var(--muted)}
 
-/* Máy tính bảng, cửa sổ hẹp: logo + 6 mục + nút sáng/tối không đủ một hàng, nên cho các mục xuống hàng riêng và vuốt ngang */
-@media (max-width:880px) and (min-width:601px){
-  .topnav-inner{flex-wrap:wrap;gap:2px 12px;padding-block:8px 6px}
-  .theme-btn{order:2;margin-left:auto}
-  .tabs{order:3;margin-left:0;width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .tabs::-webkit-scrollbar{display:none}
-  .tab{flex:none}
-}
-@media (max-width:600px){
+@media (max-width:759px){
   .doc-chip{padding:0 10px;flex-direction:column;gap:2px;font-size:.72rem}
   .modes{grid-template-columns:minmax(0,1fr)}
   .nb-item{padding:14px}
@@ -641,8 +633,8 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .dt-xem{padding:14px 18px}
 .dt-xem summary{cursor:pointer;font-weight:600}
 .dt-xem .review{margin-top:14px}
-@media (min-width:761px){.tw-prac:has(.dt-cau) .tw-de{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}}
-@media (max-width:760px){
+@media (min-width:760px){.tw-prac:has(.dt-cau) .tw-de{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}}
+@media (max-width:759px){
   .page.wide{gap:22px}
   .tw-prac{grid-template-columns:minmax(0,1fr)}
   .tw-grid{grid-template-columns:minmax(0,1fr);gap:18px}
@@ -693,9 +685,9 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .qfig-art[data-svg*="/toeic-doc/"] [stroke="#e09f3e" i]{stroke:var(--save)}
 
 /* =====================================================================
-   MÁY TÍNH (từ 1100px): dùng hết bề ngang màn hình.
+   MÁY TÍNH (từ 760px): dùng hết bề ngang màn hình.
    Thanh trên thành thanh bên; mỗi trang tự xếp cột theo nội dung.
-   Dưới 1100px các phần tử mới ẩn hoặc trong suốt với bố cục, nên điện thoại giữ nguyên như cũ.
+   Dưới 760px các phần tử mới ẩn hoặc trong suốt với bố cục, nên điện thoại giữ nguyên như cũ.
    ===================================================================== */
 .tab-ic{display:none}
 .quiz-side,.q-de,.q-lam,.q-map{display:contents}
@@ -705,7 +697,7 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 .dtab .tab-ic{display:block;width:21px;height:21px;margin-right:12px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
 /* Bảng câu hỏi đánh số: máy tính nằm ở cột phải, điện thoại là tờ trượt từ dưới lên */
-@media (max-width:600px),(min-width:1100px){
+@media (max-width:759px),(min-width:760px){
   .route-inner{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:8px;width:auto;padding:0;counter-reset:cau}
   .route-inner::before{display:none}
   .hop{width:auto;height:38px;margin:0;border-width:1.5px;border-radius:8px;background:var(--paper);color:var(--muted);counter-increment:cau;overflow:hidden}
@@ -719,7 +711,7 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
   .hop.hard::after{right:-7px;top:-7px;width:14px;height:14px;border:0;border-radius:0}
 }
 
-@media (min-width:1100px){
+@media (min-width:760px){
   :root{--side:256px;--pad:clamp(28px,2.6vw,60px);
     --pair-doc:repeating-linear-gradient(180deg,var(--w-or) 0 26px,var(--paper) 26px 30px,var(--w-gr) 30px 56px,var(--paper) 56px 60px,var(--w-bl) 60px 86px,var(--paper) 86px 90px,var(--w-br) 90px 116px,var(--paper) 116px 120px)}
   html{scrollbar-gutter:stable}
@@ -843,19 +835,18 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
   .feature{padding:22px 24px}
   .h-subj{padding:20px}
 }
-/* Màn hình lớn (Full HD trở lên): chữ to hơn một chút */
-@media (min-width:1800px){html{font-size:17px}:root{--side:276px}}
-/* Màn hình 2K trở lên */
-@media (min-width:2300px){html{font-size:20px}:root{--side:320px}}
-/* Cửa sổ hẹp (1100-1299px): thu cột phụ, đề có hình hoặc đoạn văn xếp dọc như cũ */
-@media (min-width:1100px) and (max-width:1299px){
+/* Cỡ chữ gốc đi theo bề rộng cửa sổ, để cửa sổ nhỏ hay màn hình lớn đều cân đối */
+@media (max-width:759px){html{font-size:15px}.fill input{font-size:16px}}   /* ô gõ dưới 16px thì iPhone tự phóng to trang */
+@media (min-width:760px){html{font-size:clamp(14px,calc(.35vw + 9.6px),19px)}}
+/* Cửa sổ vừa (760-1299px): thu cột phụ, đề có hình hoặc đoạn văn xếp dọc như cũ */
+@media (min-width:760px) and (max-width:1299px){
   :root{--side:226px}
   .p-quiz{grid-template-columns:minmax(0,1fr) 250px;column-gap:20px}
   .qcard:has(>.q-de){display:flex}
   .route-inner{grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:6px}
 }
 /* Laptop thấp (768px trở xuống): bớt khoảng đệm để câu hỏi, lựa chọn và giải thích vừa một màn hình */
-@media (min-width:1100px) and (max-height:800px){
+@media (min-width:760px) and (max-height:800px){
   main{padding-top:22px}
   .h-hero{margin-top:-22px;padding-block:32px}
   .topnav-inner{padding-block:14px 12px}
@@ -877,10 +868,10 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
 }
 
 /* =====================================================================
-   ĐIỆN THOẠI (tới 600px): thanh mục nằm dưới, ngay tầm ngón cái; phần đầu trang chỉ còn tên trang.
+   ĐIỆN THOẠI và cửa sổ hẹp (tới 759px): thanh mục nằm dưới, ngay tầm ngón cái; phần đầu trang chỉ còn tên trang.
    Khi làm bài, thanh dưới đổi thành Câu trước, bảng câu hỏi, Câu sau.
    ===================================================================== */
-@media (max-width:600px){
+@media (max-width:759px){
   :root{--day:calc(58px + env(safe-area-inset-bottom,0px))}
   .an-dt{display:none}
   body::before{background:var(--paper)}
@@ -1039,7 +1030,7 @@ span.mh .badge i,span.mh .badge img{width:100%;height:100%}
 .po-tiep .play{color:var(--c)}
 .po-tiep:hover{background:var(--c);color:var(--on-accent)}
 .po-tiep:hover .play{color:inherit}
-@media (max-width:1099px){.po-tiep .an-dt{display:none}.po:has(.po-tiep)>.mh{max-width:60%}}
+@media (max-width:759px){.po-tiep .an-dt{display:none}.po:has(.po-tiep)>.mh{max-width:60%}}
 .po-so{height:150px;font-family:var(--display);font-weight:800;font-size:8.4rem;line-height:1;color:var(--c);opacity:.5}
 .pos.nho{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
 .pos.nho .po,.pos.nho .po-mo{border-radius:22px}
@@ -1149,7 +1140,7 @@ main:has(>.p-quiz){overflow-x:clip}
 /* Câu không có nhãn: nút tim nằm cùng hàng với câu hỏi */
 .p-quiz .qtags:not(:has(.tag)):has(+.q-lam){position:absolute;right:0;top:0;z-index:1}
 .p-quiz .qtags:not(:has(.tag))+.q-lam>.qtext{padding-right:52px}
-@media (min-width:1100px){.p-quiz .qtags:not(:has(.tag)):has(+.q-lam){top:14px}}
+@media (min-width:760px){.p-quiz .qtags:not(:has(.tag)):has(+.q-lam){top:6px}}
 .qcard.from-next,.qcard.from-prev{animation-duration:.24s;animation-delay:.07s}
 .qcard.from-next .opt:not(.wrong){animation:tuPhai .3s var(--ease) both}
 .qcard.from-prev .opt:not(.wrong){animation:tuTrai .3s var(--ease) both}
@@ -1166,7 +1157,7 @@ main:has(>.p-quiz){overflow-x:clip}
 @keyframes nhich{50%{transform:translateX(5px)}}
 /* Số câu đã nằm trên sợi dây; chữ "Câu N" chỉ để máy đọc màn hình */
 .p-quiz .qnum{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media (min-width:1100px){.p-quiz>.day-cau{margin-bottom:6px}.p-quiz>.quiz-top{margin-bottom:6px}}
+@media (min-width:760px){.p-quiz>.day-cau{margin-bottom:6px}.p-quiz>.quiz-top{margin-bottom:6px}}
 .doan-part{border:0;border-radius:18px;background:var(--surface);padding:20px 22px}
 .qfig,.qaudio,pre.code{border:0;border-radius:18px;background:var(--surface)}
 
@@ -1254,7 +1245,7 @@ main:has(.h-hero) .page{gap:88px}
 .dtab[aria-current="page"]{color:var(--accent);background:var(--accent-soft)}
 .dtab[aria-current="page"]::before{display:none}
 
-@media (min-width:1100px){
+@media (min-width:760px){
   :root{--side:104px;--pad:clamp(32px,4vw,96px)}
   main{padding:48px var(--pad) 88px}
   .page{gap:40px}
@@ -1321,7 +1312,7 @@ main:has(.h-hero) .page{gap:88px}
   .features{gap:44px 56px}
   .feature{padding:0}
 }
-@media (min-width:1100px),(max-width:600px){
+@media (min-width:760px),(max-width:759px){
   /* Bảng câu hỏi: số trên nền trống, chỉ câu đã làm mới có màu */
   .hop,.hop:not(.ok,.bad,.done).cur{border-color:transparent;background:none;border-radius:50%}
   .hop{height:auto;aspect-ratio:1;max-height:46px;justify-self:center;width:100%;max-width:46px}
@@ -1334,12 +1325,12 @@ main:has(.h-hero) .page{gap:88px}
   .hop.hard{overflow:visible}
   .hop.hard::after{right:auto;left:calc(50% + 7px);top:3px;border:0;width:6px;height:6px;border-radius:50%}
 }
-@media (min-width:1100px){.route-inner{grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px}}
-@media (min-width:1100px) and (max-width:1299px){
+@media (min-width:760px){.route-inner{grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px}}
+@media (min-width:760px) and (max-width:1299px){
   .p-quiz{grid-template-columns:minmax(0,1fr) 250px;column-gap:32px}
   .pos.nho{grid-template-columns:repeat(5,minmax(0,1fr))}
 }
-@media (min-width:1100px) and (max-height:800px){
+@media (min-width:760px) and (max-height:800px){
   main{padding-top:30px}
   .h-hero{margin-top:-6px;padding-block:32px}
   .topnav-inner{padding-block:14px 10px}
@@ -1354,7 +1345,7 @@ main:has(.h-hero) .page{gap:88px}
   .opts{gap:9px}
   .opt{padding:12px 48px 12px 14px}
 }
-@media (max-width:600px){
+@media (max-width:759px){
   .page,.page.wide{gap:22px}
   h1{font-size:1.5rem}
   .topnav{box-shadow:0 -6px 24px rgba(27,35,51,.07)}
@@ -1453,4 +1444,82 @@ main:has(.h-hero) .page{gap:88px}
   .h-sample{background:var(--surface);box-shadow:none!important}
   .features{gap:22px}
 }
-@media (min-width:1100px){.route{max-height:calc(100vh - 190px)}}
+@media (min-width:760px){.route{max-height:calc(100vh - 190px)}}
+
+/* ----- Máy tính: gọn lại một bậc; Câu trước, Câu sau luôn nằm ở đáy màn hình ----- */
+@media (min-width:760px){
+  :root{--side:92px;--pad:clamp(24px,3.6vw,88px);--cot:clamp(200px,19vw,330px);--ke:clamp(22px,3.4vw,72px)}
+  main{padding:30px var(--pad) 56px}
+  .page{gap:28px}
+  h1{font-size:2rem}
+  .tab{font-size:max(11.5px,.76rem)}
+  .tab-ic{width:50px;height:32px;padding:6px 0}
+  .crumbs{margin-bottom:-16px}
+  .pos:not(.nho){gap:18px}
+  .pos:not(.nho)>.po{--cao:clamp(190px,25vh,290px);min-height:var(--cao)}
+  .pos:not(.nho)>.po>.mh{height:calc(var(--cao) - 116px);margin:16px auto 0 18px}
+  .po,.po-mo{border-radius:22px}
+  .po-mo{padding:18px 20px;gap:7px}
+  .po-mo b{font-size:1.24rem}
+  .pos.nho{gap:16px}
+  .pos.nho .po{min-height:172px}
+  .pos.nho .po>.mh{height:74px}
+  .pos.nho .po-so{font-size:4.6rem}
+  .ocs{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}
+  .oc{min-height:84px}
+  .oc-mo{padding:10px 14px 10px 16px;gap:12px;border-radius:18px}
+  .oc-mo:not(:last-child){border-radius:18px 7px 7px 18px}
+  .oc-so{font-size:2.3rem}
+  .oc-so.dai{font-size:1.35rem}
+  .oc-canh{width:80px}
+  .oc-ben{font-size:max(12px,.86rem);gap:4px}
+  .oc-ben svg{width:23px;height:23px}
+  .oc-ben:first-child:not(.to){border-top-right-radius:18px}
+  .oc-ben:last-child{border-bottom-right-radius:18px}
+  .tiep,.dau{min-height:140px;padding-block:20px;border-radius:24px}
+  .tiep{padding-left:28px;padding-right:210px;gap:28px}
+  .tiep .btn:not(.phu)::after{border-radius:24px}
+  .tiep .oc-so{font-size:5.4rem}
+  .tiep .oc-so.dai{font-size:2.8rem}
+  .tiep h2{font-size:1.4rem}
+  .tiep>div{gap:4px}
+  .tiep>.mh,.dau>.mh{width:148px}
+
+  .page.p-quiz{grid-template-columns:minmax(0,1fr) var(--cot);gap:0 var(--ke);padding-bottom:20px}
+  .route{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+  .p-quiz>*{margin-bottom:12px}
+  .p-quiz .quiz-side h2{font-size:1.2rem}
+  .route-inner{grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:4px}
+  .hop{max-width:38px;max-height:38px;font-size:.84rem}
+  .day-cau{height:28px}
+  .p-quiz>.day-cau{margin-bottom:20px}
+  .day-cau b{height:28px;min-width:42px;font-size:.98rem}
+  .qcard{padding:6px 0;gap:16px}
+  .q-de,.q-lam{gap:16px}
+  .qtext{font-size:1.2rem}
+  .opts{gap:9px}
+  .opt{padding:10px 46px 10px 12px;font-size:1rem}
+  .opt .key{width:30px;height:30px}
+  .explain{padding:13px 18px;gap:5px;font-size:.98rem;scroll-margin-bottom:84px}
+  .page.p-quiz{animation:none}   /* transform làm thanh đáy lệch chỗ */
+  .p-quiz>.nav{position:fixed;z-index:4;left:calc(var(--side) + var(--pad));right:calc(var(--pad) + var(--cot) + var(--ke));bottom:0;margin:0;padding:10px 0 14px;background:var(--paper)}
+}
+@media (min-width:760px) and (max-height:800px){
+  main{padding-top:20px}
+  .page{row-gap:20px}
+  .tiep,.dau{min-height:120px;padding-block:14px}
+  .tiep>.mh,.dau>.mh{width:128px}
+  .oc{min-height:76px}
+}
+/* Cửa sổ nhỏ (nửa màn hình, khung xem trong app): cột phụ xếp xuống dưới */
+@media (min-width:760px) and (max-width:999px){
+  .p-home{display:flex;gap:52px!important}
+  .pos.nho{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .tw-grid{column-gap:24px;grid-template-columns:170px minmax(0,1fr)}
+  .lt-sec{padding:22px 24px}
+  .h-hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:36px}
+  .h-title{font-size:4rem}
+  .h-stats{margin-top:0}
+  .nb-mon{display:flex;flex-direction:column;align-items:stretch;gap:16px}
+  .nb-mon>.nb-head-mon{position:static;flex-direction:row;align-items:center}
+}

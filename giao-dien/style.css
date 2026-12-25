@@ -1553,3 +1553,15 @@ main:has(.h-hero) .page{gap:88px}
 @media (min-width:1000px){
   .p-home>#ve-minh+.h-sec{border-top:0;border-left:1px solid var(--line);padding:0 0 0 clamp(28px,3vw,56px)}
 }
+
+/* ---------- Đồng bộ và Ôn hôm nay ---------- */
+.tk-btn{position:relative}
+.tk-btn::after{content:"";position:absolute;right:8px;bottom:8px;width:9px;height:9px;border-radius:50%;border:2px solid var(--surface);box-sizing:content-box;display:none}
+.tk-btn.xong::after{display:block;background:var(--ok)}
+.tk-btn.dang::after{display:block;background:var(--accent)}
+.tk-btn.loi::after,.tk-btn.het-phien::after{display:block;background:var(--bad)}
+.seg-btn.on[data-tab="nay"] b{background:color-mix(in srgb,var(--accent) 15%,var(--surface));color:var(--accent)}
+.so-on{min-width:18px;padding:0 5px;border-radius:999px;background:var(--accent);color:#fff;font-size:.7rem;line-height:18px;text-align:center;font-variant-numeric:tabular-nums}
+.tab .so-on{position:absolute;top:2px;left:calc(50% + 6px)}
+.dtab .so-on{margin-left:auto}
+.topnav-inner .tk-btn+.theme-btn{margin-top:4px}

@@ -1,0 +1,48 @@
+= Chương 4: Nạp chồng toán tử
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[font=\footnotesize\bfseries,rd]at(1.2,1.05){Shallow};\node[hop=b1](a)at(0,0.5){a};\node[hop=b1](b)at(0,-0.1){b};\node[hop=rd](m)at(2.4,0.2){1 2 3};\draw[mui](a)--(m);\draw[mui](b)--(m);\begin{scope}[xshift=5.2cm]\node[font=\footnotesize\bfseries,b2]at(1.2,1.05){Deep};\node[hop=b1](a)at(0,0.5){a};\node[hop=b1](b)at(0,-0.1){b};\node[hop=b2](m)at(2.4,0.5){1 2 3};\node[hop=b2](n)at(2.4,-0.1){1 2 3};\draw[mui](a)--(m);\draw[mui](b)--(n);\end{scope}\end{tikzpicture}}
+# A\\Operator\\Function
+## 1. Khái niệm
+* `return_type operator op (parameters);`
+- Định nghĩa toán tử cho **kiểu do người dùng định nghĩa**, để viết được `frac1 = frac2 + frac3;`
+## 1. Hai loại
+- **Member**: `Fraction Fraction::operator+(Fraction frac)`; a + b là `a.add(b)`
+- **Non-member**: `Fraction operator+(Fraction f1, Fraction f2)`; a + b là `add(a, b)`
+## 1. Quy tắc và giới hạn
+- **Không** tạo toán tử mới, **không** overload cho kiểu có sẵn
+- **Không** đổi số toán hạng, độ ưu tiên, tính kết hợp
+* Không overload được: `::` (scope resolution), `.` (member access)
+- **Unary**: `++ --`, dấu `+ -`, `! ~`, `* &`, ép kiểu. **Binary**: số học, so sánh, logic, `<< >>`, gán, `[]`
+# B\\Gán, tăng,\\nhập xuất
+## 2. Toán tử gán
+- Chép giá trị sang object **đã có**. Bản ngầm định là **shallow copy**
+- \giua\hbA
+* Các bước: `if (this != &arr)`, `delete[] data`, `new`, chép từng phần tử, `return *this;`
+- Gán ghép: `Fraction& operator+=(const Fraction& frac);`
+## 3. Toán tử ++ và -{}-
+* Pre `++a`: `Fraction& operator++()`, trả về `*this`\\ Post `a++`: `Fraction operator++(int)`, trả về **bản sao giá trị cũ**
++ a = 1/2: `++a` in **3/2**; `a++` in **3/2** nhưng a thành **5/2**
+## 4. Friend Function
+- **Không thuộc class** nhưng truy cập được **private**
+- `friend` chỉ viết khi **khai báo trong class**, cài đặt ngoài class thì không viết
+* `friend ostream& operator<<(ostream& os, const Fraction& f);`
+- Trả về `ostream&` để viết nối `cout << a << b`
+# C\\The Big\\Three
+## 5. Quy tắc
+* Class **cấp phát tài nguyên động** phải tự cài cả ba:\\ **Destructor**, **Copy Constructor**, **Assignment Operator**
+## 5. Bản mặc định và tự cài
+- Destructor: không giải phóng bộ nhớ động; tự cài để **giải phóng**
+- Copy constructor: shallow; tự cài để **deep copy**
+- Assignment: shallow, không bỏ vùng cũ; tự cài để **giải phóng rồi deep copy**
+## 6. Bài tập trong slide
+- **Fraction**: số học, so sánh, gán, `++ --`, ép kiểu, nhập xuất
+- **Array**: nối mảng bằng `+`, gán, `[]`, ép kiểu `(int*)`, nhập xuất
+# D\\Dễ nhầm
+## Các cặp dễ nhầm
+- **Member**: ít hơn một tham số. **Non-member**: nhận đủ toán hạng
+- **Copy constructor** tạo object **mới**. **Assignment** gán vào object **đã tồn tại**
+- **Friend** không thuộc class; **method** thuộc class
+## Lỗi thường gặp
+- Quên tham số `int` giả của post-increment
+- Không kiểm tra tự gán: xóa mất dữ liệu của chính mình
+- Có con trỏ mà chỉ cài destructor; dùng `delete` thay cho `delete[]`

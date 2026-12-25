@@ -1,0 +1,48 @@
+= Chương 8: Đa hình (Polymorphism)
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=b1](a)at(0,0.27){phần Animal};\node[hop=b3](b)at(0,-0.3){phần Dog};\node[hop=b1](c)at(3,0.27){phần Animal};\node[font=\scriptsize,gy]at(3,-0.3){bị cắt mất};\draw[mui](a)--node[above,font=\scriptsize]{a = d}(c);\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\footnotesize\begin{tabular}{l|l|l}f1 của A&f2 của A&Kết quả\\\hline thường&thường&morning, afternoon\\thường&virtual&morning, \textbf{night}\\virtual&thường&\textbf{evening, night}\\virtual&virtual&\textbf{evening, night}\end{tabular}}
+# A\\Lớp cha trỏ\\lớp con
+## 1. Object Slicing
+- \haicot[6.4cm]{Gán object lớp con cho **biến** lớp cha: phần của lớp con **bị cắt bỏ**\\ `Dog d; Animal a = d;`}{\usebox\hbA}
+## 1. Con trỏ, tham chiếu lớp cha
+- Trỏ tới hoặc làm bí danh cho object lớp con, **không bị cắt**
++ `Animal* pA = &d;`\quad `void makeTalk(Animal& a);`
+# B\\Binding,\\đa hình
+## 2. Static binding (early)
+- Chọn hàm lúc **biên dịch**; method không khai báo `virtual`
+## 2. Dynamic binding (late)
+* Cần **virtual** ở lớp cha **và** gọi qua **con trỏ hoặc tham chiếu** lớp cha
+- Chọn hàm lúc **chạy**, theo kiểu thật của object
+## 2. Ví dụ (pA trỏ tới Dog)
++ Không virtual: `pA->talk()` in Animal talks. Có virtual: in **Dog barks**\\ `a = d; a.talk();` luôn in **Animal talks** (slicing)
+## 3. Hai loại polymorphism
+- **Compile-time**: Function Overloading, Operator Overloading
+- **Runtime**: virtual function + dynamic binding
+## 3. override, final
+- **override**: đảm bảo đang ghi đè một virtual function (tùy chọn)
+- **final**: ngăn override tiếp ở các lớp sau
+* `void talk() override final`
+# C\\Abstract,\\destructor
+## 4. Pure virtual function
+* `virtual void talk() = 0;`\quad chỉ khai báo, không cài đặt
+## 4. Abstract class
+- Có **ít nhất một** pure virtual function, **không tạo được object**
+- Lớp con không override hết thì **cũng là abstract**
+- Vẫn có hàm thường, data member, được kế thừa. Cung cấp interface mà không lộ cài đặt
+## 5. Virtual destructor
+- **Không có** virtual constructor. **Nên có** virtual destructor
+* `virtual ~Base();`\quad để `delete p` gọi đúng destructor của object thật
++ `Base* p = new Derived; delete p;` in `~Derived ~Base`
+## 6. Bài f1, f2: A* p = new B; p->f1();
++ \giua\hbB
+- f1 in Good morning (A), Good evening (B) rồi gọi f2; f2 in Good afternoon (A), Good night (B)
+# D\\Dễ nhầm
+## Các cặp dễ nhầm
+- **Virtual**: có cài đặt. **Pure virtual**: `= 0`, lớp chứa nó là abstract
+- **override** đảm bảo ghi đè; **final** cấm ghi đè tiếp
+- **Slicing** mất phần lớp con; **con trỏ, tham chiếu** giữ nguyên
+## Lỗi thường gặp
+- Quên `virtual` ở lớp cha: gọi nhầm bản của lớp cha
+- Destructor lớp cha không virtual: có thể gây **memory leak**
+- Tạo object của abstract class: lỗi biên dịch

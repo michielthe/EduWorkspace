@@ -1,0 +1,81 @@
+= Chương 3: Chủ nghĩa duy vật lịch sử
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3.5pt,font=\small},mui/.style={-{Stealth[length=2.2mm]},line width=0.7pt,draw=gy}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=b1,text width=2.2cm](a)at(0,0){\textbf{LLSX}\\nội dung};\node[hop=b2,text width=2.9cm](b)at(4.45,0){\textbf{QHSX = CSHT}\\hình thức xã hội};\node[hop=b4,text width=2.9cm](c)at(8.8,0){\textbf{KTTT}\\tư tưởng, thiết chế};\foreach \x/\y in {a/b,b/c}{\draw[mui]([yshift=3pt]\x.east)--([yshift=3pt]\y.west);\draw[mui]([yshift=-3pt]\y.west)--([yshift=-3pt]\x.east);}\node[font=\footnotesize,gy]at(4.45,-0.95){mũi tên phải: quyết định\quad mũi tên trái: tác động trở lại};\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}\node[hop=b3,text width=2.35cm](a)at(0,0){LLSX phát triển, dư của cải};\node[hop=b3,text width=1.9cm](b)at(3,0){\textbf{Tư hữu} về TLSX};\node[hop=b3,text width=1.9cm](c)at(5.8,0){\textbf{Giai cấp} đối kháng};\node[hop=b3,text width=2.3cm](d)at(8.85,0){Không điều hòa: \textbf{nhà nước}};\draw[mui](a)--(b);\draw[mui](b)--(c);\draw[mui](c)--(d);\end{tikzpicture}}
+%% \newsavebox\hbC\sbox\hbC{\begin{tikzpicture}\node[hop=b3,text width=2.2cm](a)at(0,0){\textbf{Thị tộc}\\cùng tổ tiên, bình đẳng};\node[hop=b3,text width=2.2cm](b)at(3,0){\textbf{Bộ lạc}\\nhiều thị tộc, công hữu};\node[hop=b3,text width=2.2cm](c)at(6,0){\textbf{Bộ tộc}\\không cùng huyết thống, có nhà nước};\node[hop=b3,text width=2.2cm](d)at(9,0){\textbf{Dân tộc}\\phổ biến nhất hiện nay};\draw[mui](a)--(b);\draw[mui](b)--(c);\draw[mui](c)--(d);\end{tikzpicture}}
+%% \newsavebox\hbD\sbox\hbD{\begin{tikzpicture}\node[hop=b4,text width=4.1cm](a)at(0,0){\textbf{Tồn tại xã hội}\\PTSX (quan trọng nhất),\\tự nhiên – địa lý, dân số};\node[hop=b4,text width=3.6cm](b)at(7.5,0){\textbf{Ý thức xã hội}\\tâm lý XH, hệ tư tưởng;\\thông thường, lý luận};\draw[mui]([yshift=3pt]a.east)--([yshift=3pt]b.west)node[midway,above,font=\footnotesize]{quyết định};\draw[mui]([yshift=-3pt]b.west)--([yshift=-3pt]a.east)node[midway,below,font=\footnotesize]{độc lập tương đối};\end{tikzpicture}}
+# A\\Hình thái\\kinh tế –\\xã hội
+## 1. Sản xuất vật chất
+* Con người dùng công cụ tác động vào tự nhiên, cải biến nó để tạo của cải
+- Sản xuất xã hội gồm: sản xuất **vật chất** (quyết định), **tinh thần**, **bản thân con người**
+- Tạo tư liệu sinh hoạt, là cơ sở của mọi quan hệ xã hội. Muốn cải tạo xã hội phải bắt đầu từ **sản xuất, kinh tế**
+## 2. Phương thức sản xuất
+* PTSX = **LLSX** (nội dung) + **QHSX** (hình thức xã hội)
+- **LLSX**: người lao động (quan trọng nhất) + tư liệu sản xuất (tư liệu lao động, đối tượng lao động)
+- **QHSX**: sở hữu TLSX, tổ chức – quản lý, phân phối
+- Tính chất LLSX: cá nhân hoặc xã hội. Trình độ LLSX: công cụ, tổ chức, khoa học, kỹ năng, phân công. **Khoa học thành LLSX trực tiếp**
+## 3. QHSX phù hợp trình độ LLSX
+* Quy luật **cơ bản nhất** của xã hội: LLSX quyết định QHSX, QHSX tác động trở lại
+- Phù hợp thì thúc đẩy, không phù hợp thì kìm hãm. Vòng lặp: phù hợp, không phù hợp, phù hợp mới cao hơn
+- Mâu thuẫn LLSX – QHSX biểu hiện thành **mâu thuẫn giai cấp**, đỉnh cao là cách mạng xã hội
+- **Ý nghĩa**: phát triển LLSX trước (người lao động, công cụ); đổi QHSX theo trình độ LLSX, không bằng mệnh lệnh hành chính
+## 4. CSHT và KTTT
+- **CSHT**: toàn bộ QHSX (thống trị, tàn dư, mầm mống). **KTTT**: tư tưởng xã hội + thiết chế tương ứng; mạnh nhất là **nhà nước**
+- \giua\hbA
+- CSHT quyết định sự ra đời, cơ cấu, tính chất của KTTT. KTTT bảo vệ CSHT sinh ra nó; **cùng chiều** quy luật kinh tế thì thúc đẩy, ngược lại thì kìm hãm
+## 5. Quá trình lịch sử – tự nhiên
+* HTKT-XH: xã hội ở một nấc thang lịch sử, gồm **LLSX, QHSX, KTTT** tương ứng
+- Cộng sản nguyên thủy, chiếm hữu nô lệ, phong kiến, TBCN, cộng sản chủ nghĩa
+# B\\Giai cấp,\\dân tộc
+## 6. Giai cấp
+* Những tập đoàn người khác nhau về **địa vị** trong sản xuất, **quan hệ với TLSX**, **vai trò tổ chức** lao động, **cách hưởng thụ** của cải; tập đoàn này chiếm đoạt lao động của tập đoàn khác
+- \giua\hbB
+- Kết cấu: giai cấp cơ bản, không cơ bản, tầng lớp – nhóm xã hội
+## 6. Đấu tranh giai cấp
+- Tất yếu, do **lợi ích căn bản đối lập**. Là **động lực trực tiếp** của xã hội có giai cấp, không phải duy nhất
+- Vô sản: dùng bạo lực giành chính quyền, thời quá độ dùng nhiều hình thức. **Việt Nam**: độc lập dân tộc và CNXH
+## 7. Dân tộc
+- \giua\hbC
+* Cộng đồng ổn định, thống nhất về **lãnh thổ, ngôn ngữ, kinh tế, văn hóa – tâm lý, nhà nước và pháp luật**
+- **Nation**: quốc gia. **Ethnie**: tộc người. Châu Âu: gắn với CNTB. Việt Nam: hình thành rất sớm, gắn với chống ngoại xâm
+- Giai cấp quyết định dân tộc; giải phóng dân tộc là tiền đề giải phóng giai cấp
+---
+# B\\Nhà nước,\\cách mạng
+## 8. Nhà nước
+- **Sâu xa**: LLSX phát triển, dư của cải, tư hữu. **Trực tiếp**: mâu thuẫn giai cấp không thể điều hòa
+* 3 đặc trưng: quản lý dân cư theo **lãnh thổ**; bộ máy **cưỡng chế** chuyên nghiệp; **thuế khóa**
+- **Bản chất**: tổ chức chính trị của giai cấp thống trị về kinh tế\\ **Chức năng**: thống trị chính trị và xã hội; đối nội và đối ngoại
+- Kiểu: chủ nô, phong kiến, tư sản, **vô sản** (số đông thống trị số ít). Hình thức: quân chủ, cộng hòa, tập quyền, phân quyền, liên bang…
+## 9. Cách mạng xã hội
+* Thay đổi **căn bản về chất** toàn bộ đời sống xã hội, lật đổ chính quyền cũ; đỉnh cao của đấu tranh giai cấp
+- **Sâu xa**: LLSX tiến bộ mâu thuẫn QHSX lỗi thời. **Trực tiếp**: đấu tranh giai cấp
+- Phụ thuộc: lực lượng, động lực, đối tượng, điều kiện khách quan, nhân tố chủ quan, thời cơ. Phương pháp: **bạo lực** (phổ biến), hòa bình
+# C\\Ý thức\\xã hội
+## 10. Tồn tại và ý thức xã hội
+- \giua\hbD
+- Hình thái: chính trị, pháp quyền, đạo đức, tôn giáo, thẩm mỹ, khoa học, triết học. Ý thức xã hội có **tính giai cấp**
+* Độc lập tương đối: **lạc hậu**, **vượt trước**, **kế thừa**, các hình thái **tác động qua lại**, **tác động trở lại** tồn tại xã hội
+- **Ý nghĩa**: giải thích ý thức phải đi vào tồn tại xã hội; tránh duy ý chí; phát huy văn hóa, giáo dục
+# C\\Con người
+## 11. Bản chất con người
+- Thực thể **sinh học – xã hội**, chủ thể của lịch sử; sản phẩm của tự nhiên, của lịch sử và của chính mình
+* "Trong tính hiện thực của nó, bản chất con người là **tổng hòa các quan hệ xã hội**", thay đổi cùng xã hội
+## 12. Tha hóa, giải phóng
+- Thực chất: **lao động bị tha hóa**, sản phẩm trở thành lực lượng nô dịch con người. Nguyên nhân: **tư hữu** về TLSX
+- "Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người"
+## 13. Quần chúng, lãnh tụ
+- Ai làm nên lịch sử? Tôn giáo: Thượng đế. Duy tâm: vua chúa, vĩ nhân. Duy vật trước Mác: đạo đức, tình thương
+* Mác – Lênin: **quần chúng nhân dân** là chủ thể sáng tạo chân chính, động lực của lịch sử
+- Lãnh tụ xuất hiện từ quần chúng. Tuyệt đối hóa lãnh tụ là sùng bái cá nhân, tuyệt đối hóa quần chúng là xem thường sáng kiến cá nhân
+## 14. Con người ở Việt Nam
+- Hồ Chí Minh: "người" là gia đình, bầu bạn; rộng là đồng bào; rộng nữa là loài người
+- Con người vừa là **mục tiêu** vừa là **động lực**. Xây dựng: yêu nước, tập thể, lành mạnh, sáng tạo, học tập
+# D\\Dễ nhầm
+## LLSX và QHSX
+- LLSX: người với **tự nhiên**. QHSX: người với **người**. CSHT là **toàn bộ** QHSX
+## Sâu xa / trực tiếp
+- **Giai cấp**: LLSX phát triển / tư hữu\\ **Nhà nước**: tư hữu / mâu thuẫn giai cấp không điều hòa\\ **Cách mạng**: mâu thuẫn LLSX – QHSX / đấu tranh giai cấp
+## Các kiểu thay đổi xã hội
+- **Cách mạng**: đổi căn bản chế độ. **Cải cách**: từng bộ phận. **Tiến hóa**: dần dần. **Đảo chính**: đổi người cầm quyền
+## Tâm lý XH, hệ tư tưởng
+- Tâm lý: tình cảm, tâm trạng, truyền thống. Hệ tư tưởng: quan điểm, học thuyết

@@ -1,0 +1,38 @@
+= Chương 6: Tầng vận chuyển
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[x=0.36cm,y=0.42cm]\foreach \i in {0,...,12}{\pgfmathtruncatemacro\k{\i<3?1:(\i<6?2:(\i<9?3:4))}\ifcase\k\or\def\mm{b2!35}\or\def\mm{ybg}\or\def\mm{b1!25}\or\def\mm{white}\fi\draw[gy,fill=\mm](\i,0)rectangle++(1,1);\node[font=\tiny]at(\i+0.5,0.5){\i};}\draw[rd,thick](3,-0.12)rectangle(9,1.12);\node[font=\scriptsize,anchor=west]at(13.3,0.5){cửa sổ N = 6};\node[font=\tiny]at(1.5,-0.55){đã ACK};\node[font=\tiny]at(4.5,-0.55){chưa ACK};\node[font=\tiny]at(7.5,-0.55){được gửi};\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[x=1cm,y=0.42cm,>={Stealth[length=1.6mm]}]\draw[gy](0,0.3)--(0,-4)(3.4,0.3)--(3.4,-4);\draw[->,b3,thick](0,0)--node[above,sloped,font=\scriptsize,inner sep=1pt]{SYN, seq=x}(3.4,-0.6);\draw[->,b3,thick](3.4,-1.5)--node[above,sloped,font=\scriptsize,inner sep=1pt]{SYN+ACK, ack=x+1}(0,-2.1);\draw[->,b3,thick](0,-3)--node[above,sloped,font=\scriptsize,inner sep=1pt]{ACK, ack=y+1}(3.4,-3.6);\end{tikzpicture}}
+# A\\Tổng quan
+## 1. Nhiệm vụ
+- Kênh logic giữa 2 **tiến trình**; chỉ chạy ở host. Không bảo đảm độ trễ, băng thông
+## 2. Dồn, phân kênh
+- **Dồn** (gửi): gom socket, gắn header. **Phân** (nhận): đưa đúng socket nhờ **port**
+# B\\Truyền\\tin cậy
+## 3. RDT
+- **1.0** kênh lý tưởng. **2.0** checksum + ACK/NAK. **2.1** thêm số thứ tự 0/1\\ **2.2** bỏ NAK, dùng ACK trùng. **3.0** thêm **timer** (mất gói)
+* Dừng và chờ: $U=\dfrac{L/R}{RTT+L/R}$
++ 1 Gbps, RTT 30 ms, gói 8 Kb: $U\approx0{,}00027$; gửi liền 3 gói thì gấp 3
+## 4. Pipeline
+- \giua\hbA
+- **GBN**: ACK **tích lũy**, 1 đồng hồ, timeout gửi lại **cả cửa sổ**, bỏ gói sai thứ tự\\ **SR**: ACK **riêng**, mỗi gói 1 đồng hồ, chỉ gửi lại gói lỗi, có buffer nhận
+# C\\TCP
+## 5. Đặc điểm
+- Point-to-point, full-duplex, hướng kết nối, dòng byte, header tối thiểu **20 byte**
+- Cờ: **SYN** mở, **FIN** đóng, **RST** reset. Receive window: số byte còn nhận được
+* Seq = byte **đầu** của data;\quad ACK = byte **đang chờ** = Seq + số byte data
++ Seq 100, mang 50 byte thì ACK trả về 150
+## 6. Kết nối
+- \haicot[8cm]{Mở: **bắt tay 3 bước**. Đóng: mỗi chiều FIN rồi ACK\\ Thiếu gói: gửi **ACK trùng**; hết giờ: gửi lại}{\giua\hbB}
+## 7. Luồng, tắc nghẽn
+- **Luồng**: bảo vệ **bên nhận**, dùng receive window; WIN = 0 thì ngừng gửi\\ **Tắc nghẽn**: bảo vệ **mạng**, dùng cwnd; slow start, congestion avoidance
+## 9. Bổ sung\\tiếng Anh
+* $EstRTT=0{,}875\,EstRTT+0{,}125\,SampleRTT$\\ Throughput trung bình $\approx\dfrac34\cdot\dfrac{W}{RTT}$
+- Slow start gấp đôi mỗi RTT tới ssthresh, rồi +1 MSS. 3 ACK trùng: cwnd còn **nửa**; timeout: cwnd về **1 MSS**
+# D\\UDP
+## 8. UDP
+- Không kết nối, nỗ lực tốt nhất, header **8 byte**: port nguồn, port đích, length, checksum
+- Dùng cho DNS, SNMP, TFTP, multimedia. Checksum: cộng 16 bit, cộng vòng, lấy bù 1
+# E\\Dễ nhầm
+## Lớp vận chuyển, mạng
+- Vận chuyển nối **tiến trình**; mạng nối **host**
+## Length của UDP
+- Tính **cả header**

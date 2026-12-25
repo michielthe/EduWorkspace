@@ -1,0 +1,35 @@
+= Chương 5: Ước lượng tham số thống kê
+%% \newsavebox\hbA\sbox\hbA{\tikz{\draw[b1,thick,fill=b1!12,domain=-3:3,samples=60,smooth] plot ({\x/2.6},{1.0*exp(-\x*\x/2)});\fill[white](-1.2,-0.01) rectangle (-0.72,0.9);\fill[white](0.72,-0.01) rectangle (1.2,0.9);\draw[b1,thick,domain=-3:3,samples=60,smooth] plot ({\x/2.6},{1.0*exp(-\x*\x/2)});\draw[gy](-1.25,0)--(1.25,0);\draw[rd,thick](-0.72,0)--(-0.72,0.32)(0.72,0)--(0.72,0.32);\node[font=\footnotesize] at (0,0.35){$1-\alpha$};\node[font=\scriptsize,rd] at (1.25,0.3){$\alpha/2$};\node[font=\scriptsize,rd] at (-1.25,0.3){$\alpha/2$};\node[font=\scriptsize,below] at (0.72,0){$z_{1-\alpha/2}$};\node[font=\scriptsize,below] at (-0.72,0){$-z_{1-\alpha/2}$};}}
+# A\\Ước lượng\\điểm
+## 1. Ước lượng điểm
+- Dùng thống kê $\hat\Theta=h(X_1,\dots,X_n)$ để ước lượng tham số $\theta$ chưa biết
+* $\bar X=\dfrac1n\sum X_i$ ước lượng $\mu$;\quad $S^2=\dfrac{1}{n-1}\sum(X_i-\bar X)^2$ ước lượng $\sigma^2$
+## 2. Ba tiêu chuẩn\\ước lượng tốt
+- **Không chệch**: $E(\hat\Theta)=\theta$ (độ chệch $=E(\hat\Theta)-\theta$)\\ **Hiệu quả**: không chệch và Var nhỏ hơn (cùng cỡ mẫu $n$)\\ **Vững**: $n\to\infty$ thì $P(|\hat\Theta_n-\theta|\le\varepsilon)\to1$
+- $\bar X$, $S^2$ (chia $n-1$): không chệch. $\hat S^2$ (chia $n$): **chệch**. $\hat p=Y/n$: vững
+# B\\Khoảng\\tin cậy\\(KTC)
+## 3. Ý nghĩa
+- \haicot{$P\{L(X)\le\theta\le U(X)\}=1-\alpha$\\ Lấy mẫu nhiều lần: $100(1-\alpha)\%$ khoảng chứa $\theta$\\ Tin cậy **cao** thì khoảng **rộng**\\ Muốn hẹp thì tăng $n$}{\usebox\hbA}
+## 4. KTC cho $\mu$,\\biết $\sigma$
+* $\bar x\pm e$, với $e=z_{1-\alpha/2}\dfrac{\sigma}{\sqrt n}$;\quad cỡ mẫu $n\ge\Big(\dfrac{z_{1-\alpha/2}\,\sigma}{e}\Big)^2$
+- $z_{1-\alpha/2}$:\quad 90% là **1,645**;\quad 95% là **1,960**;\quad 99% là **2,576**
++ Piston: $\sigma=0{,}001$; $n=15$; $\bar x=74{,}036$; 99%: $e=0{,}000665$
+## 5. KTC cho $\mu$,\\chưa biết $\sigma$
+* $\bar x\pm e$, với $e=t^{\,n-1}_{1-\alpha/2}\dfrac{s}{\sqrt n}$\quad (Student, $n-1$ bậc tự do)
++ Cd trong nấm: $n=12$; $s=0{,}3521$; $t^{11}_{0{,}995}=3{,}106$ nên $e=0{,}3157$
+## 6. KTC cho\\tỷ lệ~$p$
+* $\hat p\pm\varepsilon$, với $\varepsilon=z_{1-\alpha/2}\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$;\quad $n\ge\Big(\dfrac{z_{1-\alpha/2}}{\varepsilon}\Big)^2\hat p(1-\hat p)$
+* Chưa có $\hat p$ (lấy $p=0{,}5$, xấu nhất):\quad $n\ge\Big(\dfrac{z_{1-\alpha/2}}{2\varepsilon}\Big)^2$
++ $\hat p=0{,}2$; $n=50$; 95%: $\varepsilon=0{,}1109$ nên KTC $=[0{,}089;\ 0{,}311]$
+# C\\Cách làm bài
+## Chọn công thức
+- Trung bình, biết $\sigma$: dùng $z$. Trung bình, chỉ có $s$: dùng $t(n-1)$\\ Tỷ lệ, $n$ lớn: dùng $z$
+## Biết sai số,\\tìm độ tin cậy
+- Giữ $n$: tính $t=\varepsilon\sqrt n/s$, rồi độ tin cậy $=P(|T|<t)$
+# D\\Dễ nhầm
+## Phân vị
+- KTC $1-\alpha$ tra mức $1-\alpha/2$: tin cậy 95% thì tra $z_{0{,}975}$
+## Làm tròn cỡ mẫu
+- Luôn làm tròn **lên**: $n\ge96{,}04$ thì lấy $n=97$
+## Khảo sát thêm
+- Số cần khảo sát **thêm** = $n$ cần có trừ $n$ đã có

@@ -1,0 +1,40 @@
+= Chương 7: Tầng mạng
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[b/.style={draw=b4,fill=white,font=\scriptsize,inner sep=2.5pt,align=center},>={Stealth[length=1.6mm]}]\node[b](a)at(0,0){192.168.1.3\\cổng 3345};\node[b,fill=b4!15](n)at(3.1,0){NAT};\node[b](c)at(6.2,0){IP public\\cổng 4590};\draw[->,b4,thick](a)--node[above,font=\scriptsize]{đi ra}(n);\draw[->,b4,thick](n)--node[above,font=\scriptsize]{đổi nguồn}(c);\end{tikzpicture}}
+# A\\Tổng quan
+## 1. Nhiệm vụ
+- Chuyển packet từ host tới **host** qua nhiều router; router chỉ có **3 tầng dưới**
+## 2. Hai dịch vụ
+- **Virtual Circuit**: có kết nối, tra theo **số VC** (đổi trên mỗi link), router giữ trạng thái (ATM)\\ **Datagram**: không kết nối, tra theo **địa chỉ đích** (Internet)
+## 3. Hai việc
+- **Định tuyến**: chọn cả lộ trình (toàn cục). **Chuyển tiếp**: cổng vào ra cổng ra (cục bộ)
+# B\\Định tuyến
+## 4. Bảng định tuyến
+- Mỗi dòng: Destination/mask, Out interface, Next hop, chi phí
+* IP đích **AND** subnet mask, so với Destination; khớp thì gửi theo dòng đó
++ 210.245.10.5 AND /24 = 210.245.10.0 nên khớp dòng 210.245.10.0/24
+## 5. Tĩnh
+- Quản trị viên khai báo **mạng ở phía bên kia**, next hop = IP cổng router kế; ra Internet dùng default route 0.0.0.0
+## 5. Động
+- **Distance Vector** (RIP, IGRP): gửi **cả bảng**, **định kỳ**\\ **Link State** (OSPF, IS-IS): gửi **tình trạng link**, **khi có thay đổi**
++ N3–R1–N4–R2–N2–R3–N1: R1 tới N4 là 0 hop, tới N2 là 1, tới N1 là 2
+# C\\IP và ICMP
+## 6. Hai loại protocol
+- **Routed**: đóng gói dữ liệu (IP, IPSec). **Routing**: tạo bảng định tuyến (RIP, OSPF)
+## 6. IP header\\(20 byte)
+- **TTL**: giảm 1 mỗi router, bằng 0 thì bỏ. **Checksum**: chỉ kiểm tra header
+- Chia mảnh: cùng **Identifier**; **DF** cấm chia; **MF** còn mảnh sau; Fragment offset = vị trí
+* Protocol: **TCP = 6, UDP = 17, ICMP = 1**
+## 7. ICMP
+- Báo lỗi, nằm trong gói IP. Type 8/0: echo request/reply (ping); 3: không tới được; 11: hết TTL
+- **Không** gửi khi lỗi nằm ở chính gói ICMP, gói broadcast/multicast, mảnh không phải mảnh đầu
+# D\\NAT
+## 8. Ý tưởng
+- \giua\hbA
+- **Inside local**: IP private của máy. **Inside global**: IP public đại diện
+## 8. Bốn loại
+- **Static**: 1 đổi 1 cố định. **Dynamic**: n private dùng m public đang rảnh\\ **Overloading** (PAT): n private chung 1 public, phân biệt bằng **port**\\ **Overlapping**: cố định IP và port để **publish** dịch vụ
+# E\\Dễ nhầm
+## Ngoài vào được?
+- Được: Static, Overlapping. Không: Dynamic, Overloading
+## DF và MF
+- DF = 1: không được chia. MF = 1: **còn** mảnh phía sau (mảnh cuối MF = 0)

@@ -1,0 +1,42 @@
+= Tuần 6: Giới thiệu về đồ thị
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[n/.style={circle,draw=b1,fill=b1!10,inner sep=1.2pt,font=\scriptsize},scale=0.62]\node[n](A)at(0,1){A};\node[n](B)at(1.4,1){B};\node[n](D)at(0,0){D};\node[n](C)at(1.4,0){C};\draw[b1,thick](A)--(B)--(D)--(A)(B)--(C);\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[n/.style={circle,draw=b3,fill=b3!10,inner sep=1pt,font=\scriptsize,minimum size=13pt},>={Stealth[length=1.6mm]},scale=0.62]\node[n](CA)at(0,0){CA};\node[n](AT)at(1,0.8){AT};\node[n](TG)at(2.6,0.8){TG};\node[n](GT)at(3.6,0){GT};\node[n](TC)at(1.8,-0.75){TC};\node[n](AG)at(-1.5,0){AG};\draw[->,b3,thick](CA)--(AT);\draw[->,b3,thick](AT)--(TG);\draw[->,b3,thick](TG)--(GT);\draw[->,b3,thick](GT)--(TC);\draw[->,b3,thick](TC)--(CA);\draw[->,b3,thick](CA)--(AG);\end{tikzpicture}}
+# A\\Đồ thị
+## 2. Khái niệm
+- \haicot[9.6cm]{Vô hướng: cạnh $\{A,B\}$; $\deg(A)$ = số cạnh chứa $A$\\ Có hướng: cạnh $(A,B)$; $d^+$ = số cạnh **ra**, $d^-$ = số cạnh **vào**}{\usebox\hbA}
+* Bắt tay: vô hướng $\sum\deg(A)=2|E|$;\quad có hướng $\sum d^+=\sum d^-=|E|$
+## Đường đi
+- **Cách đi**: lặp cạnh được. **Đường đi**: cạnh phân biệt. **Chu trình**: đầu $\equiv$ cuối\\ **Liên thông**: hai đỉnh bất kỳ đều có đường đi
+## Euler, Hamilton
+- **Euler**: qua mọi **cạnh** đúng 1 lần. **Hamilton**: qua mọi **đỉnh** đúng 1 lần
+## 3. Định lý Euler\\($G$ liên thông)
+* Vô hướng: **chu trình** khi mọi bậc chẵn; **đường đi** khi đúng 2 đỉnh bậc lẻ
+* Có hướng: **chu trình** khi mọi $d^+=d^-$; **đường đi** khi 1 đỉnh đầu có $d^+=d^-+1$ và 1 đỉnh cuối có $d^-=d^++1$
++ 7 cầu Königsberg: 4 đỉnh bậc lẻ nên **không** có đường đi Euler
+## 5. Fleury
+- Kiểm tra điều kiện Euler $\to$ xuất phát ở đỉnh $d^+>d^-$ $\to$ đi rồi xóa cạnh, **để cạnh làm mất liên thông lại sau cùng**. $O(|E|^2)$; Hierholzer $O(|E|)$
+# B\\Giải trình\\tự gen
+## 1. $k$-mer
+* Chuỗi dài $n$ có đúng $n-k+1$ đoạn $k$-mer
+- Bài toán: cho tập $k$-mer (có lặp), tìm lại chuỗi $s$ (có thể không duy nhất)
+## 4. Chồng lấp
+- Đỉnh = $k$-mer; nối khi hậu tố $k-1$ = tiền tố $k-1$; tìm **Hamilton** (NP, khó)
+## 4. de Bruijn
+- Đỉnh = $(k-1)$-mer (trùng thì gộp); cạnh = $k$-mer; tìm **Euler** (P, nhanh)
++ \haicot{CA, AT, TG, GT, TC, CA, AG\\ nên $s$ = CATGTCAG}{\usebox\hbB}
+# C\\Sắp xếp\\lại gen
+## 6. Đảo đoạn
+- Đảo **thứ tự** và đổi **dấu** từng gen.\quad VD: $+4\ +5\ \to\ -5\ -4$
+## 6. Điểm gãy
+* Thêm $0$ đầu, $n+1$ cuối; điểm nối $(a,b)$ tốt khi $b=a+1$, ngược lại là gãy
+* $d(S,T)\ge\dfrac{\text{số điểm gãy}}{2}$ (mỗi phép đảo sửa được tối đa 2 điểm nối)
++ Mèo thành Hổ: 7 điểm gãy nên $d\ge4$; làm được đúng 4 phép
+## 7. Vòng gen, 2-break
+- 3 loại: đảo ngược một đoạn; cắt 1 vòng thành 2; nối 2 vòng thành 1
+# D\\Dễ nhầm
+## Điểm nối âm
+- $(-3,-2)$ là điểm **tốt**; $(+3,+2)$ là điểm **gãy**
+## Chặn dưới
+- Số điểm gãy chia 2 rồi làm tròn **lên**; đó là chặn dưới, chưa chắc là đáp số
+## 8. Set có lỗi lặp
+- Đếm đỉnh lệch: nhiều hơn 1 đỉnh có $d^+=d^-+1$ thì chắc chắn có lỗi

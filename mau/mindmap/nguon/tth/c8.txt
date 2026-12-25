@@ -1,0 +1,36 @@
+= Tuần 8: Cây, BFS, DFS và Dijkstra
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[n/.style={circle,draw=b2,fill=b2!10,inner sep=1.2pt,font=\scriptsize},scale=0.55]\foreach \i/\t in {0/A,1/B,2/C,3/D,4/E}\node[n](\t)at(\i,0){\t};\draw[b2,thick](A)--(B)--(C)--(D)--(E);\node[font=\scriptsize]at(2,-0.65){DFS: cao 4};\begin{scope}[xshift=5.9cm,yshift=0.55cm]\node[n](a)at(0,0){A};\node[n](b)at(-0.6,-0.8){B};\node[n](e)at(0.6,-0.8){E};\node[n](c)at(-0.6,-1.7){C};\node[n](d)at(0.6,-1.7){D};\draw[b2,thick](a)--(b)--(c)(a)--(e)--(d);\node[font=\scriptsize,right]at(0.75,-0.2){BFS: cao 2};\end{scope}\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[n/.style={circle,draw=b3,fill=b3!10,inner sep=1.2pt,font=\scriptsize},w/.style={font=\scriptsize,inner sep=1.5pt},scale=0.62]\node[n](A)at(0,0){A};\node[n](B)at(1.5,0.85){B};\node[n](C)at(3,0){C};\node[n](D)at(1.5,-0.85){D};\draw[b3](A)--node[w,above]{3}(B)(D)--node[w,below]{4}(C);\draw[rd,thick](A)--node[w,below]{1}(D)--node[w,right]{1}(B)--node[w,above]{2}(C);\end{tikzpicture}}
+# A\\Cây
+## 1. Định nghĩa
+* Vô hướng, **liên thông**, **không chu trình**; $n$ đỉnh thì có $n-1$ cạnh
+- Tương đương: giữa 2 đỉnh có **đúng 1** đường đi; bỏ 1 cạnh thì mất liên thông; thêm 1 cạnh thì có chu trình
+## 2. Cây có gốc
+- **Mức**: khoảng cách từ gốc. **Chiều cao**: mức lớn nhất. **Lá**: không có con\\ **Cân bằng**: lá ở mức $h$ hoặc $h-1$. **Đầy đủ**: đỉnh trong có số con bằng nhau
+* Nhị phân đầy đủ, $i$ đỉnh trong: $n=2i+1$, số lá $=i+1$
++ 10 lá thì $i=9$, $n=19$
+## 3. Cây bao trùm
+- Đồ thị con, là cây, chứa **mọi đỉnh**. Có cây bao trùm $\Leftrightarrow$ $G$ liên thông
++ Chu trình $n$ đỉnh có $n$ cây bao trùm (hình vuông: 4)
+# B\\Duyệt cây
+## 4. Khung chung
+- $T=\{A\}$, lặp: chọn cạnh $(B,C)$ với $B\in T$, $C\notin T$, thêm $C$ và cạnh $BC$; đủ đỉnh thì dừng
+## 4. DFS và BFS
+- **DFS** (sâu): chọn $C$ có mức **lớn nhất**, cây cao\\ **BFS** (rộng): chọn $C$ có mức **nhỏ nhất**, mức = khoảng cách ngắn nhất
++ Ngũ giác từ $A$:\quad \giua\hbA
+# C\\Đường đi\\ngắn nhất
+## 5. Bài toán
+- Độ dài = **tổng trọng số**. Vét cạn không nổi: có thể tới $(N-1)!$ đường
+## 6. Dijkstra
+- Khởi tạo Distance$(S)=0$, đỉnh khác $=\infty$. Lặp: lấy đỉnh $U$ **chưa thăm có Distance nhỏ nhất**, cập nhật các đỉnh kề, đánh dấu đã thăm
+* Nếu $D(U)+w(UP)<D(P)$ thì $D(P)=D(U)+w(UP)$ và Previous$(P)=U$
++ \haicot{Thứ tự thăm: A, D, B, C\\ Truy vết Previous: C, B, D, A\\ Đường ngắn nhất ADBC dài **4**}{\usebox\hbB}
+## 7. Độ phức tạp
+* Thời gian $O(|E|+|V|\log|V|)$;\quad bộ nhớ $O(|V|)$
+## 7. Điều kiện
+- Tham lam, chỉ đúng khi trọng số **không âm** (có cạnh âm thì có thể sai)
+# D\\Dễ nhầm
+## BFS và Dijkstra
+- BFS: đường **ít cạnh** nhất. Dijkstra: **tổng trọng số** nhỏ nhất
+## Lá
+- Cây có gốc: đỉnh không có con. Đồ thị thường: đỉnh bậc 1

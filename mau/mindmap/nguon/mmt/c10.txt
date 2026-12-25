@@ -1,0 +1,37 @@
+= Chương 10: Thiết bị mạng
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[y=0.55cm]\foreach \i/\t/\c in {0/{Tầng 3 (Network): router, brouter}/b4,1/{Tầng 2 (Data link): bridge, switch}/b1,2/{Tầng 1 (Physical): modem, repeater, hub}/b2}\draw[\c,fill=\c!10](0,-\i)rectangle(7.4,-\i+0.9)node[midway,font=\footnotesize]{\t};\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[b/.style={draw=nav,fill=white,font=\scriptsize,inner sep=2pt},p/.style={circle,fill=gy,inner sep=1.2pt}]\draw[b1,dashed,rounded corners](-0.35,-0.8)rectangle(1.75,0.4);\draw[b1,dashed,rounded corners](2.65,-0.8)rectangle(4.75,0.4);\node[b](s)at(0.7,0.1){SW1};\node[b](r)at(2.2,0.1){R};\node[b](t)at(3.7,0.1){SW2};\foreach \x in {0,0.7,1.4}{\node[p](p)at(\x,-0.6){};\draw[b3,thick](s)--(p);}\foreach \x in {3,3.7,4.4}{\node[p](p)at(\x,-0.6){};\draw[b3,thick](t)--(p);}\draw[b3,thick](s)--(r)--(t);\end{tikzpicture}}
+# A\\Tổng quan
+## 1. Thiết bị\\theo tầng
+- \giua\hbA
+# B\\Tầng 1
+## 2. Modem
+- Điều chế số thành tương tự và ngược lại, đi qua đường điện thoại
+## 2. Repeater, hub
+- **Repeater**: 2 nhánh, chỉ khuếch đại, không đọc gói. **Hub**: vào 1 port, ra **mọi** port
+- Hub **passive** không khuếch đại; **active** có; **intelligent** thêm chuyển đúng port
+# C\\Tầng 2
+## 3. Bridge
+- Nối 2 nhánh, bảng **MAC – Port**; cùng segment thì hủy, khác segment thì chuyển
+## 3. Switch
+- Bridge nhiều port, full-duplex, bảng **CAM**\\ Tự học: ghi **MAC nguồn** + port đến; đích đã biết thì gửi đúng port, chưa biết thì **flood**
+- **Store-and-forward**: đọc hết, chính xác. **Cut-through**: đọc 14 byte, nhanh, không bắt lỗi. **Fragment-free**: ở giữa
++ A gửi A': học A ở port 1, flood. A' trả lời: học A', gửi thẳng port 1
+## 4. VLAN
+- Gom port thành LAN ảo, **tách broadcast**. Trunk mang nhiều VLAN: 802.1Q, VLAN ID **12 bit**
+# D\\Tầng 3,\\khác
+## 5. Router
+- Nối các mạng logic, dùng địa chỉ **IP**; định tuyến (OSPF, RIP, BGP) và chuyển tiếp
+## 5. NIC, AP
+- **NIC**: card mạng, nối vật lý. **Access point**: truy cập không dây, như một hub
+# E\\Đếm miền
+## 6. Định nghĩa
+- **Collision domain**: miền có thể đụng độ. **Broadcast domain**: miền nhận broadcast
+## 6. Cách đếm
+* **Collision**: mỗi port đang dùng của switch, bridge, router là 1; cả cụm hub là 1
+* **Broadcast**: mỗi cổng router (hoặc mỗi VLAN) là 1
++ \giua\hbB\quad Collision **8**, broadcast **2**
++ 4 máy: hub 1 và 1; switch 4 và 1; router 4 và 4 (collision và broadcast)
+# F\\Dễ nhầm
+## Mở rộng hay tách
+- Hub, repeater **mở rộng** collision domain; switch, bridge **tách**\\ Chỉ router và switch có VLAN tách broadcast domain

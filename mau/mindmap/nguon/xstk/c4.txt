@@ -1,0 +1,52 @@
+= Chương 4: Thống kê mô tả
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[x=1cm,y=1cm,baseline=0]\foreach \k/\t/\d/\f in {0/{Lệch trái}/{Mean $<$ Median}/{12.2*\x^4*(1-\x)},3.9/{Đối xứng}/{Mean $=$ Median}/{exp(-((\x-0.5)*6)^2/2)},7.8/{Lệch phải}/{Median $<$ Mean}/{12.2*\x*(1-\x)^4}}{\draw[nav,fill=nav!15,thick,domain=0:1,samples=50,smooth] plot ({\k+1.3*\x},{0.62*(\f)})--cycle;\node[anchor=west,align=left,font=\footnotesize,inner sep=2pt] at (\k+1.35,0.32) {\textbf{\t}\\ \d};}\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[x=0.083cm,y=1cm,baseline=0]\draw[nav,thick,fill=nav!12] (30,0) rectangle (57,0.42);\draw[nav,very thick] (45,0)--(45,0.42);\draw[nav] (-10.5,0.21)--(30,0.21) (57,0.21)--(97.5,0.21) (-10.5,0.06)--(-10.5,0.36) (97.5,0.06)--(97.5,0.36);\foreach \x/\t in {30/$Q_1$,45/$Q_2$,57/$Q_3$,-10.5/{$Q_1-1{,}5\,IQR$},97.5/{$Q_3+1{,}5\,IQR$}}\node[font=\footnotesize,below,inner sep=2pt] at (\x,0) {\t};\node[font=\footnotesize,above,inner sep=2pt] at (43.5,0.42) {$IQR=Q_3-Q_1$};\fill[rd] (106,0.21) circle (1.6pt) node[above=1pt,font=\footnotesize,rd]{outlier};\end{tikzpicture}}
+%% \newsavebox\hbC\sbox\hbC{\tikz{\draw[gy] (0,0)--(2.1,0);\draw[b4,thick,fill=b4!12,domain=0:1,samples=60,smooth] plot ({2*\x},{8.6*\x*(1-\x)^4});\node[font=\footnotesize,anchor=west,align=left,inner sep=0,text width=1.75cm] at (2.2,0.33){Lệch phải,\\chỉ dương};}}
+%% \newsavebox\hbD\sbox\hbD{\tikz{\draw[gy] (0,0)--(2.1,0);\draw[gy,dashed,domain=-3:3,samples=60,smooth] plot ({1.05+\x/3},{0.75*exp(-\x*\x/2)});\draw[b4,thick,domain=-3:3,samples=60,smooth] plot ({1.05+\x/3},{0.6/(1+\x*\x/2)^1.5});\node[font=\footnotesize,anchor=west,align=left,inner sep=0,text width=1.95cm] at (2.15,0.38){Đuôi dày hơn\\$N(0,1)$ (đứt)};}}
+# A\\Khái niệm\\cơ bản
+## 1. Biến, dữ liệu
+- **Định tính**: phân loại (nhóm máu, giới tính)\\ **Định lượng**: **rời rạc** = đếm (số con); **liên tục** = đo (cân nặng)
+## 2. Tổng thể, mẫu
+* **Tổng thể** ($N$ phần tử) $\to$ **tham số** $\mu,\ \sigma^2,\ p$\\ **Mẫu** ($n$ phần tử) $\to$ **thống kê** $\bar x,\ s^2,\ \hat p$
+## 3. Chọn mẫu
+- Ngẫu nhiên, độc lập, khả năng như nhau; bốc phiếu **có hoàn lại**
+## 4. Mô tả và\\suy luận
+- **Mô tả**: thu thập, biểu diễn, tổng hợp dữ liệu\\ **Suy luận**: từ mẫu kết luận về tổng thể (ước lượng, kiểm định)
+# B\\Bảng và\\đồ thị
+## 5. Phân phối\\tần số
+- Sắp tăng $\to$ miền $x_{\max}-x_{\min}$ $\to$ chọn **5 đến 20 khoảng** $\to$ độ rộng $\approx$ miền / số khoảng $\to$ khoảng $[a,b)$ $\to$ đếm
+- **Tần suất** = tần số / $n$.\quad **Histogram**: các cột liền nhau
+## 6. Hình dạng
+- \usebox\hbA
+## 7. Stem-and-leaf
++ $21\to2\,|\,1$;\quad $613\to6\,|\,1$;\quad $776\to7\,|\,8$ (làm tròn hàng chục)
+## 8. Scatter plot
+- Mỗi điểm $(x_i,y_i)$: xem **mối liên hệ** giữa hai biến $X$ và $Y$
+# C\\Mô tả\\bằng số
+## 9. Xu hướng\\trung tâm
+* **Trung bình** $\bar x=\dfrac{\sum x_i}{n}=\dfrac{\sum n_ix_i}{n}$: **bị** outlier kéo lệch
+- **Trung vị**: vị trí $(n+1)/2$; $n$ chẵn lấy trung bình 2 số giữa\\ **Mode**: xuất hiện nhiều nhất, dùng được cho dữ liệu phân loại
+## 10. Độ biến thiên
+- **Miền** $R=x_{\max}-x_{\min}$;\quad $Q_1,Q_2,Q_3$ ở vị trí $0{,}25;\ 0{,}5;\ 0{,}75\times(n+1)$
+- \usebox\hbB
+* $s^2=\dfrac{\sum(x_i-\bar x)^2}{n-1}=\dfrac{\sum n_ix_i^2-n\bar x^2}{n-1}$\quad tổng thể: $\sigma^2=\dfrac{\sum(x_i-\mu)^2}{N}$
+* $CV=\dfrac{s}{\bar x}\cdot100\%$: so sánh các tập khác đơn vị, khác trung bình
+## 11. Ví dụ: chiều\\cao 15 sinh viên
++ $\bar x\approx162{,}27$; trung vị $=x_8=162$; $Q_1=x_4=158$; $Q_3=x_{12}=169$\\ $IQR=11$ (không có outlier); $s\approx7{,}63$; $CV\approx4{,}70\%$
+# D\\Phân phối\\thường dùng
+## 12. Chi bình\\phương $\chi^2(n)$
+* \haicot{$X=X_1^2+\dots+X_n^2$, các $X_i\sim N(0,1)$ độc lập\\ $E=n$,\quad $Var=2n$\\ $\chi^2(n)+\chi^2(m)=\chi^2(n+m)$ nếu độc lập}{\usebox\hbC}
+## 13. Student $t(n)$
+* \haicot{$T=\dfrac{Z}{\sqrt{Y/n}}$, với $Z\sim N(0,1)$, $Y\sim\chi^2(n)$ độc lập\\ $E=0$ ($n>1$),\quad $Var=\dfrac{n}{n-2}$ ($n>2$)}{\usebox\hbD}
+## 14. Phân phối\\mẫu
+* **Tổng thể chuẩn**: $\bar X\sim N\Big(\mu,\dfrac{\sigma^2}{n}\Big)$;\quad $\dfrac{(n-1)S^2}{\sigma^2}\sim\chi^2(n-1)$;\\ $\dfrac{(\bar X-\mu)\sqrt n}{S}\sim t(n-1)$;\quad $\bar X$ và $S^2$ độc lập
+- **Bất kỳ, $n$ lớn**: $\dfrac{(\bar X-\mu)\sqrt n}{\sigma}$ và $\dfrac{(\bar X-\mu)\sqrt n}{S}\approx N(0,1)$
+* **Sai số chuẩn** $\sigma_{\bar X}=\dfrac{\sigma}{\sqrt n}$: $n$ gấp 4 thì sai số giảm một nửa
+* **Tỷ lệ**: $\hat P\approx N\Big(p,\dfrac{p(1-p)}{n}\Big)$ khi $np\ge5$ và $n(1-p)\ge5$
+# E\\Dễ nhầm
+## Chọn độ đo
+- Không có outlier: **trung bình**, $s$. Có outlier: **trung vị**, **IQR**
+## Chia số nào?
+- $s^2$ (mẫu) chia $n-1$;\quad $\sigma^2$ (tổng thể) chia $N$
+## $\sigma$ và $\sigma_{\bar X}$
+- $\sigma$: biến thiên của từng quan trắc;\quad $\sigma_{\bar X}$: của **trung bình mẫu**

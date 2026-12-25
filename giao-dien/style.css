@@ -950,7 +950,7 @@ main:has(.h-hero) .page{max-width:1040px;gap:56px}
   .q-map.mo .route{max-height:60vh;overflow:hidden auto;padding:16px 14px 10px;background:var(--surface);border-radius:16px 16px 0 0;overscroll-behavior:contain}
   .route-inner{grid-template-columns:repeat(auto-fill,minmax(44px,1fr))}
   .hop{height:44px}
-  .page:not(.p-quiz) .quiz-top{margin:-10px 0 -8px -8px}
+  .p-ketqua>.quiz-top{margin:-10px 0 -8px -8px}
 
   /* ----- Thi thử, kết quả ----- */
   .form{padding:14px;gap:18px}

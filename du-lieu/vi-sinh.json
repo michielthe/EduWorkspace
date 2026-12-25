@@ -1,7 +1,7 @@
 {
   "mon": "Vi sinh vật học",
   "ma_mon": "vi-sinh",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -2764,7 +2764,7 @@
     {
       "id": "c42",
       "nhom": "Bài giảng",
-      "ten": "Chương 4-2 - Kỹ thuật di truyền",
+      "ten": "Chương 4-2a - Kỹ thuật di truyền",
       "cau": [
         {
           "id": "c42-01",
@@ -3317,7 +3317,7 @@
     {
       "id": "c43",
       "nhom": "Bài giảng",
-      "ten": "Chương 4-2 - Virus",
+      "ten": "Chương 4-2b - Virus",
       "cau": [
         {
           "id": "c43-01",

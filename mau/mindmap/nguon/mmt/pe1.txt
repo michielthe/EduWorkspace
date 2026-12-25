@@ -1,0 +1,51 @@
+= PerfectEN 1: Network Control Plane
+%% \tikzset{nut/.style={circle,draw=b1,fill=b1!9,font=\scriptsize\bfseries,inner sep=0pt,minimum size=4.6mm},hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[x=0.72cm,y=0.62cm]\node[nut](u)at(0,1){u};\node[nut](v)at(1.5,2){v};\node[nut](w)at(3.5,2){w};\node[nut](x)at(1.5,0){x};\node[nut](y)at(3.5,0){y};\node[nut](z)at(5,1){z};\begin{scope}[every node/.style={font=\tiny,fill=gbg,inner sep=0.6pt}]\draw[b2,line width=1.4pt](u)--node{2}(v)(u)--node{1}(x)(x)--node{1}(y)(y)--node{1}(w)(y)--node{2}(z);\draw[gy](v)--node{2}(x)(v)--node{3}(w)(x)--node{3}(w)(w)--node{5}(z);\draw[gy](u)to[out=85,in=130,looseness=1.1]node{5}(w);\end{scope}\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}\foreach \i/\x in {1/0,2/4,3/8}{\draw[b3!60,fill=b3!7,rounded corners=5pt](\x-1.25,-0.38)rectangle(\x+1.25,0.38);\node[font=\footnotesize\bfseries,b3]at(\x,0){AS\i\ (iBGP)};}\draw[rd,thick](1.25,0)--node[above,font=\scriptsize]{eBGP}(2.75,0);\draw[rd,thick](5.25,0)--node[above,font=\scriptsize]{eBGP}(6.75,0);\node[font=\footnotesize]at(10.1,0){prefix X};\draw[gy](9.25,0)--(9.5,0);\end{tikzpicture}}
+%% \newsavebox\hbC\sbox\hbC{\begin{tikzpicture}\node[hop=b3](a)at(0,0){Ứng dụng điều khiển};\node[hop=b1](b)at(4.7,0){\textbf{SDN controller}};\node[hop=b2](c)at(9.3,0){Switch (flow table)};\draw[mui,{Stealth[length=2mm]}-{Stealth[length=2mm]}](a)--node[above,font=\scriptsize]{northbound}(b);\draw[mui,{Stealth[length=2mm]}-{Stealth[length=2mm]}](b)--node[above,font=\scriptsize]{southbound}(c);\end{tikzpicture}}
+# A\\Thuật toán\\định tuyến
+## 1. Hai cách tổ chức
+- **Per-router**: từng router tự tính bảng. **SDN**: controller từ xa tính và nạp bảng
+- Đồ thị $G=(N,E)$, chi phí $c_{a,b}$ ($\infty$ nếu không nối). Tìm đường chi phí thấp nhất, nhanh nhất hoặc ít tắc nghẽn nhất
+## 2. Link state: Dijkstra
+* $D(v)=\min(D(v),\,D(w)+c_{w,v})$;\quad $O(n^2)$, tốt hơn $O(n\log n)$
+- Mọi nút biết cả topo nhờ **broadcast**. Lặp: chọn $w\notin N'$ có $D(w)$ nhỏ nhất, thêm vào $N'$, cập nhật các nút kề. Có thể **dao động**
++ \haicot[7.4cm]{Từ u: $D(x)=1$, $D(y)=2$, $D(v)=2$, $D(w)=3$, $D(z)=4$.\\ Thứ tự vào $N'$: u, x, y, v, w, z.\\ Trừ v, mọi đích đều đi link (u,x)}{\usebox\hbA}
+## 3. Distance vector: Bellman-Ford
+* $d_x(y)=\min_v\{c_{x,v}+d_v(y)\}$
++ $c=2,1,5$; $d_x(z)=5$, $d_v(z)=3$, $d_w(z)=3$: $d_u(z)=\min\{7,4,8\}=4$, qua v
+- Chỉ trao đổi vector với **láng giềng**; lặp, bất đồng bộ, phân tán, tự dừng
+- Chi phí giảm lan nhanh; chi phí tăng lan chậm: **count-to-infinity**
+## 3. So sánh LS, DV
+- Router lỗi: LS chỉ sai chi phí **link**; DV sai chi phí **đường đi**, lỗi lan truyền
+# B\\Định tuyến\\trên Internet
+## 4. AS
+- **Intra-AS**: trong một AS, cùng giao thức. **Gateway router**: ở rìa AS, làm cả intra-AS và inter-AS
+- Đích trong AS: intra-AS. Đích ngoài AS: **cả hai** cùng quyết định
+## 4. Giao thức intra-AS
+- **RIP**: DV, mỗi 30 s. **EIGRP**: dựa trên DV, của Cisco. **IS-IS**: giống OSPF
+- **OSPF**: link state, flood **LSA thẳng trên IP**, Dijkstra; 2 mức: area và backbone
+## 5. BGP (inter-AS)
+- \giua\hbB
+- **Path vector**, chạy trên **TCP**. Route = prefix + **AS-PATH** + **NEXT-HOP**
+- 4 thông điệp: **OPEN**, **UPDATE** (thêm, thu hồi đường), **KEEPALIVE**, **NOTIFICATION** (lỗi)
+* Chọn đường: local preference, AS-PATH ngắn nhất, NEXT-HOP gần nhất (**hot potato**), tiêu chí khác
+- **Policy**: ISP chỉ chuyển lưu lượng của khách hàng mình. Inter-AS coi trọng policy, intra-AS coi trọng hiệu năng
+# C\\SDN và\\quản lý mạng
+## 6. Kiến trúc SDN
+- \giua\hbC
+- Lợi ích: dễ quản lý, lập trình được, dễ traffic engineering (chia tải, tách luồng cùng đích)
+## 6. OpenFlow
+- Chạy trên **TCP**. Xuống switch: features, configure, modify-state, **packet-out**\\ Lên controller: **packet-in**, flow-removed, port status
++ Link đứt: port status, controller cập nhật, Dijkstra tính lại, nạp flow table mới
+## 6. Controller thực tế
+- **ODL**: lớp SAL. **ONOS**: intent framework (nói "cái gì"), lõi phân tán
+## 7. Quản lý mạng
+- 3 cách: **CLI**, **SNMP/MIB**, **NETCONF/YANG**
+- **SNMP**: Get, GetNext, GetBulk, Set, Response, **Trap** (thiết bị tự báo). MIB định nghĩa bằng SMI
+- **NETCONF**: RPC, XML, trên TLS; atomic-commit. `<get-config>` chỉ cấu hình, `<get>` thêm dữ liệu vận hành. **YANG**: mô hình dữ liệu
+# D\\Dễ nhầm
+## Các cặp dễ nhầm
+- **eBGP** giữa các AS, **iBGP** trong cùng AS. **Hot potato** chỉ xét chi phí nội miền, không xét số AS
+- **Northbound**: với ứng dụng. **Southbound**: với switch
+- **OpenFlow message**: giao thức controller – switch. **OpenFlow API**: chỉ định hành động forwarding

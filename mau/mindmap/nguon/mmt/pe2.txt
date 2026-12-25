@@ -1,0 +1,52 @@
+= PerfectEN 2: Data Plane nâng cao
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=b1](a)at(0,0){\textbf{Input port}\\tra bảng, hàng đợi};\node[hop=b3](b)at(4.3,0){\textbf{Switching fabric}\\bộ nhớ, bus, liên kết};\node[hop=b2](c)at(8.7,0){\textbf{Output port}\\hàng đợi, scheduling};\draw[mui](a)--(b);\draw[mui](b)--(c);\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[x=0.165cm,y=0.42cm,every node/.style={font=\tiny}]\newcommand{\oo}[4]{\draw[b4!70,fill=b4!8](#1,#2)rectangle(#3,#2+1);\node at({(#1+#3)/2},#2+0.5){#4};}\oo{0}{4}{4}{ver}\oo{4}{4}{12}{priority}\oo{12}{4}{32}{flow label}\oo{0}{3}{16}{payload length}\oo{16}{3}{24}{next hdr}\oo{24}{3}{32}{hop limit}\oo{0}{2}{32}{source address 128 bit}\oo{0}{1}{32}{destination address 128 bit}\end{tikzpicture}}
+%% \newsavebox\hbC\sbox\hbC{\begin{tikzpicture}[every node/.style={hop=b4,font=\footnotesize}]\node(a)at(0,0){IPv6};\node(b)at(1.9,0){IPv6/v4};\node[draw=gy!60,fill=gy!8](c)at(4,0){IPv4};\node[draw=gy!60,fill=gy!8](d)at(5.8,0){IPv4};\node(e)at(7.9,0){IPv6/v4};\node(f)at(9.8,0){IPv6};\draw[b4,thick](a)--(b)(e)--(f);\draw[b3,line width=2pt](b)--(c)--(d)--(e);\end{tikzpicture}}
+%% \newsavebox\hbD\sbox\hbD{\begin{tikzpicture}[y=0.42cm]\draw[b1!70,fill=b1!8](-1.7,3.3)--(1.7,3.3)--(0.35,2)--(0.35,1.3)--(1.7,0)--(-1.7,0)--(-0.35,1.3)--(-0.35,2)--cycle;\node[font=\tiny]at(0,2.9){HTTP, TCP, UDP…};\node[font=\footnotesize\bfseries,rd]at(0,1.65){IP};\node[font=\tiny]at(0,0.4){Ethernet, WiFi…};\end{tikzpicture}}
+# A\\Bên trong\\router
+## 1. Kiến trúc
+- \giua\hbA
+- **Data plane**: phần cứng, nanosecond. **Control plane**: phần mềm, millisecond
+## 1. Tra bảng
+- **Destination-based**: chỉ IP đích. **Generalized**: nhiều trường header. Tra ngay ở input port (phân tán)
+* **Longest prefix matching**: khớp nhiều entry thì chọn tiền tố **dài nhất**. TCAM: 1 chu kỳ clock
++ …00011000 khớp cả `00011000` (link 1) và `00011***` (link 2): chọn link 1
+## 1. Switching fabric
+- **Bộ nhớ**: giới hạn băng thông bộ nhớ. **Bus**: tranh chấp bus. **Mạng liên kết**: crossbar, Clos, cắt thành cell, chạy song song
+* Switching rate mong muốn: $N\cdot R$
+# A\\Hàng đợi,\\scheduling
+## 2. Hàng đợi
+- **Input**: fabric chậm hơn tổng input. **HOL blocking**: gói đầu bị chặn làm các gói sau kẹt\\ **Output**: gói đến nhanh hơn tốc độ đường ra. Cả hai gây trễ, mất gói
+## 2. Buffer
+* Buffer $=RTT\times C$ (RFC 3439);\quad $250\ \text{ms}\times10\ \text{Gbps}=2{,}5$ Gbit
+- Quá nhiều buffer thì tăng trễ. Quản lý: **drop** (tail drop, theo ưu tiên), **marking** (ECN, RED)
+## 2. Packet scheduling
+- **FCFS**: theo thứ tự đến. **Priority**: lớp ưu tiên cao nhất đang có gói đi trước\\ **RR**: xoay vòng, mỗi lớp một gói. **WFQ**: RR có trọng số, phần $w_i/\sum w_j$, bảo đảm băng thông tối thiểu
+## 3. Network neutrality
+- FCC 2015: **no blocking**, **no throttling**, **no paid prioritization**
+- Title II: viễn thông, bị quản lý. Title I: dịch vụ thông tin, ít bị điều tiết
+# B\\IPv6
+## 4. Header
+- \haicot[6.2cm]{Cố định **40 byte**, địa chỉ **128 bit**.\\ **Next header**: như protocol.\\ **Hop limit**: như TTL}{\usebox\hbB}
+- Bỏ so với IPv4: **checksum**, **phân mảnh**, **options**. Động lực: hết địa chỉ IPv4, xử lý nhanh
+## 4. Tunneling
+- \giua\hbC\\[2pt] Datagram **IPv6 làm payload của IPv4** vì không thể nâng cấp mọi router cùng lúc
+# B\\OpenFlow
+## 5. Flow table
+* Entry = **match** + **actions** + **priority** + **counters**
+- Action: drop, forward, modify, gửi lên controller. Priority dùng khi các mẫu chồng nhau
++ IP đích 51.6.0.8: ra port 6. TCP port đích 22: drop (chặn ssh)
+## 5. Match + action
+- **Router**: tiền tố IP dài nhất. **Switch**: MAC đích, forward hoặc flood\\ **Firewall**: IP + port, permit/deny. **NAT**: IP + port, viết lại
+# B\\Kiến trúc\\Internet
+## 6. Middlebox
+- Làm chức năng khác router IP chuẩn: NAT, firewall, IDS, load balancer, cache
+- Xu hướng **whitebox**, API mở. **SDN**: điều khiển tập trung. **NFV**: dịch vụ mạng lập trình được
+## 6. Nguyên lý
+- \haicot[7.9cm]{**IP hourglass**: chỉ một IP ở eo.\\ **RFC 1958**: kết nối đơn giản, IP là eo hẹp, trí tuệ ở rìa mạng.\\ **End-end argument**: truyền tin cậy chỉ đúng và đủ khi hai đầu tham gia}{\usebox\hbD}
+# C\\Dễ nhầm
+## Các cặp dễ nhầm
+- **HOL blocking** ở **input** queue, không phải output
+- Tunneling: IPv6 nằm **trong** IPv4, không phải ngược lại
+- **RR**: mỗi lớp một gói mỗi vòng. **WFQ**: theo trọng số, bảo đảm băng thông tối thiểu

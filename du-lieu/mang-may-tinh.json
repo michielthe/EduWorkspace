@@ -1,7 +1,7 @@
 {
   "mon": "Mạng máy tính",
   "ma_mon": "mang-may-tinh",
-  "phien_ban": 9,
+  "phien_ban": 10,
   "chuong": [
     {
       "id": "c1",
@@ -6767,7 +6767,7 @@
           ],
           "giai_thich": "u-x = 1, x-y = 1, y-z = 2: tổng 4. Các đường khác đều đắt hơn: u-x-y-w-z = 1+1+1+5 = 8, u-x-w-z = 1+3+5 = 9, u-v-w-z = 2+3+5 = 10, u-w-z = 10. Chạy Dijkstra: chốt x (1), v (2), y (2), w (3, qua y), z (4, qua y).",
           "kho": true,
-          "nguon": "PerfectEN 1, mục 2, thực hành gợi ý (slide-en Chapter 5)"
+          "nguon": "PerfectEN 1, mục 2, ví dụ Dijkstra (slide-en Chapter 5)"
         },
         {
           "id": "pe1-12",
@@ -6962,7 +6962,7 @@
           ],
           "giai_thich": "Gateway router nằm ở rìa AS, có link sang AS khác, chạy cả intra-AS và inter-AS. Router chỉ chạy intra-AS là router bên trong.",
           "kho": false,
-          "nguon": "PerfectEN 1, mục 4 và câu ôn tập 6 (slide-en Chapter 5)"
+          "nguon": "PerfectEN 1, mục 4 và câu tự kiểm tra 6 (slide-en Chapter 5)"
         },
         {
           "id": "pe1-27",
@@ -7014,7 +7014,7 @@
           ],
           "giai_thich": "OSPF flood LSA tới mọi router trong AS, gửi trực tiếp trên IP, không qua TCP/UDP. Kết nối TCP bán thường trực là của BGP.",
           "kho": false,
-          "nguon": "PerfectEN 1, mục 4 và câu ôn tập 5 (slide-en Chapter 5)"
+          "nguon": "PerfectEN 1, mục 4 và câu tự kiểm tra 5 (slide-en Chapter 5)"
         },
         {
           "id": "pe1-31",
@@ -7053,7 +7053,7 @@
           ],
           "giai_thich": "eBGP (external) chạy giữa các AS, lấy reachability từ AS láng giềng. iBGP (internal) truyền thông tin đó tới mọi router trong cùng AS. Đáp án nói \"eBGP truyền trong AS, iBGP lấy từ AS láng giềng\" đã đảo ngược. Cả eBGP và iBGP đều chạy trên TCP; hai loại này không phân biệt theo IPv4 và IPv6.",
           "kho": false,
-          "nguon": "PerfectEN 1, mục 5 và lỗi thường gặp (slide-en Chapter 5)"
+          "nguon": "PerfectEN 1, mục 5 và các cặp dễ nhầm (slide-en Chapter 5)"
         },
         {
           "id": "pe1-34",
@@ -7118,7 +7118,7 @@
           ],
           "giai_thich": "Hot potato: \"đẩy\" lưu lượng ra khỏi AS mình càng sớm càng tốt bằng cách chọn gateway có chi phí nội miền (theo OSPF) thấp nhất, không quan tâm số AS hop phía sau. Ít AS nhất là tiêu chí AS-PATH.",
           "kho": false,
-          "nguon": "PerfectEN 1, mục 5 và lỗi thường gặp (slide-en Chapter 5)"
+          "nguon": "PerfectEN 1, mục 5 và các cặp dễ nhầm (slide-en Chapter 5)"
         },
         {
           "id": "pe1-39",
@@ -7196,7 +7196,7 @@
           ],
           "giai_thich": "Controller giao tiếp lên ứng dụng (routing, access control, load balance) qua northbound API, và xuống switch qua southbound API (ví dụ OpenFlow). Đáp án nói \"northbound tới switch, southbound tới ứng dụng\" đã đảo hai chiều. Hai API này đều đi từ controller, không phải giữa switch với switch hay giữa controller với người quản trị.",
           "kho": false,
-          "nguon": "PerfectEN 1, mục 6 và lỗi thường gặp (slide-en Chapter 5)"
+          "nguon": "PerfectEN 1, mục 6 và các cặp dễ nhầm (slide-en Chapter 5)"
         },
         {
           "id": "pe1-45",
@@ -7333,7 +7333,7 @@
           ],
           "giai_thich": "Destination-based (truyền thống) chỉ dùng IP đích. Generalized forwarding dùng nhiều trường header ở nhiều tầng (link, network, transport). Đáp án nói \"destination-based dựa vào bất kỳ trường nào, generalized chỉ dựa vào IP đích\" đã đảo hai khái niệm. Destination-based không dựa vào MAC đích, và hai kiểu này không phân biệt theo IPv4 hay IPv6.",
           "kho": false,
-          "nguon": "PerfectEN 2, mục 1 và lỗi thường gặp (slide-en Chapter 4)"
+          "nguon": "PerfectEN 2, mục 1 và các cặp dễ nhầm (slide-en Chapter 4)"
         },
         {
           "id": "pe2-05",
@@ -7502,7 +7502,7 @@
           ],
           "giai_thich": "HOL blocking xảy ra ở input queue: gói đầu hàng đợi chờ vì output port nó cần đang bận, nên các gói phía sau, dù cần output port khác đang rảnh, cũng bị chặn.",
           "kho": false,
-          "nguon": "PerfectEN 2, mục 2 và lỗi thường gặp (slide-en Chapter 4)"
+          "nguon": "PerfectEN 2, mục 2 và các cặp dễ nhầm (slide-en Chapter 4)"
         },
         {
           "id": "pe2-18",
@@ -7515,7 +7515,7 @@
           ],
           "giai_thich": "Bảng lỗi thường gặp: HOL blocking xảy ra ở input queue. Output queue gây trễ và mất gói do tràn buffer, không gọi là HOL blocking.",
           "kho": false,
-          "nguon": "PerfectEN 2, lỗi thường gặp (slide-en Chapter 4)"
+          "nguon": "PerfectEN 2, các cặp dễ nhầm (slide-en Chapter 4)"
         },
         {
           "id": "pe2-19",
@@ -7554,7 +7554,7 @@
           ],
           "giai_thich": "Buffer = 0,25 s × 10 Gbps = 2,5 Gbit. 25 Gbit là nhầm 250 ms thành 2,5 s. 40 Gbit là chia thay vì nhân.",
           "kho": false,
-          "nguon": "PerfectEN 2, mục 2 và câu ôn tập 5 (slide-en Chapter 4)"
+          "nguon": "PerfectEN 2, mục 2 và câu tự kiểm tra 5 (slide-en Chapter 4)"
         },
         {
           "id": "pe2-22",
@@ -7775,7 +7775,7 @@
           ],
           "giai_thich": "IPv6 bỏ checksum (để router xử lý nhanh), phân mảnh/tái lắp ghép, và options (có thể dùng qua next-header). Flow label, next header, hop limit là các trường mới hoặc đổi tên trong IPv6.",
           "kho": false,
-          "nguon": "PerfectEN 2, mục 4 và câu ôn tập 8 (slide-en Chapter 4)"
+          "nguon": "PerfectEN 2, mục 4 và câu tự kiểm tra 8 (slide-en Chapter 4)"
         },
         {
           "id": "pe2-39",
@@ -7801,7 +7801,7 @@
           ],
           "giai_thich": "Tunneling: IPv6 đóng gói trong payload của IPv4 (\"gói trong gói\") giữa các router IPv4; nhìn logic là một đường hầm nối hai router IPv6. Không phải ngược lại. Không có \"flag day\" vì không thể nâng cấp mọi router cùng lúc.",
           "kho": false,
-          "nguon": "PerfectEN 2, mục 4 và lỗi thường gặp (slide-en Chapter 4)"
+          "nguon": "PerfectEN 2, mục 4 và các cặp dễ nhầm (slide-en Chapter 4)"
         },
         {
           "id": "pe2-41",

@@ -3,8 +3,16 @@
    Trên máy, cạnh dữ liệu cũ: "dong-bo:goc:<khóa>" = bản đã khớp lần trước, để biết bên nào vừa đổi. */
 var DongBo = (function () {
   "use strict";
-  /* Dán firebaseConfig vào đây. Không phải mật khẩu: dữ liệu được giữ riêng bằng Rules của Firestore. null = tắt đồng bộ. */
-  var CAU_HINH = null;
+  /* firebaseConfig của project michieledu. Không phải mật khẩu: dữ liệu được giữ riêng bằng Rules của Firestore. null = tắt đồng bộ. */
+  var CAU_HINH = {
+    apiKey: "AIzaSyDZISD-Ne_OGxvKpf8zy-kWAtjY13kf1RE",
+    authDomain: "michieledu-bf6f9.firebaseapp.com",
+    projectId: "michieledu-bf6f9",
+    storageBucket: "michieledu-bf6f9.firebasestorage.app",
+    messagingSenderId: "695787728172",
+    appId: "1:695787728172:web:719dd3f9ae976779c9d089",
+    measurementId: "G-2C61T7DS8P"
+  };
   var PREFIX = "hoc-tap:v1:", GOC = "dong-bo:goc:", CHO = 15000;
   var DUOC = /^(so-on-tap:|lich-su$|tien-do:|thi-thu:|diem:|luyen:|tu-nho:|on-nho:|toeic:de-)/;
 

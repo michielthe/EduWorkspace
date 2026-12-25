@@ -1,0 +1,44 @@
+= Chương 7: Vòng đời của object trong kế thừa
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=b1](a)at(0,0){Base()};\node[hop=b1](b)at(2.4,0){Derived()};\node[dam](c)at(4.9,0){sử dụng};\node[hop=rd](d)at(7.5,0){\textasciitilde Derived()};\node[hop=rd](e)at(10.2,0){\textasciitilde Base()};\draw[mui](a)--(b);\draw[mui](b)--(c);\draw[mui](c)--(d);\draw[mui](d)--(e);\end{tikzpicture}}
+# A\\Tạo object
+## Thứ tự gọi
+- \giua\hbA
+## 1. Constructor trong kế thừa
+* **Lớp cha chạy trước**, rồi mới tới lớp con
+- Gọi lớp cha bằng danh sách khởi tạo: `Derived(int x, int y) : Base(x) { ... }`
+## 1. Có cần gọi tường minh?
+- Cha **có default constructor**: không cần
+* Cha **chỉ có constructor có tham số**: **bắt buộc**, ví dụ `Derived() : Base(0)`, nếu không sẽ lỗi biên dịch
+## 1. Ví dụ
++ `Derived d(1, 2);` in ra `Base(1) Derived(2)`, hết main in `~Derived ~Base`
++ A chỉ có `A(int x)`, B kế thừa A, C kế thừa B. Tạo C gọi A, B, C\\ `B()` không gọi `A(x)`: **không biên dịch được**
+# B\\Hủy object
+## 2. Destructor trong kế thừa
+* **Lớp con chạy trước**, rồi tới lớp cha: ngược với constructor
+- **Không cần** gọi destructor lớp cha trong lớp con, `~Base()` tự chạy
+- Mỗi lớp chỉ giải phóng tài nguyên **của chính mình**
++ Base giữ `int* x`, Derived giữ `int* y`: `~Derived()` chỉ viết `delete y;`
+# C\\The Big Three\\trong kế thừa
+## 3. Khi nào cần
+* Lớp con **cũng quản lý tài nguyên**: tự cài đủ destructor, copy constructor, assignment operator
+- Mỗi hàm gọi phần của lớp cha, rồi chỉ xử lý thêm thuộc tính mới
+## 3. Copy constructor
+* `Derived(const Derived& b) : Base(b) { y = new int(*b.y); }`
+## 3. Assignment operator
+* `if (this != &b) { Base::operator=(b); *y = *b.y; }`\\ `return *this;`
+## 3. Destructor
+* `~Derived() { delete y; }`
+# D\\Bài tập
+## 4. Bài 6.1
+- Array (`int* data`, size, đủ Big Three) và **HistogramArray** kế thừa, tự tính lại histogram khi giá trị đổi
+## 4. Bài 6.2
+- Cinema, Screen, **VIPScreen**: ghế trống, giá vé, phụ phí theo phần trăm, đặt ghế, doanh thu
+# E\\Dễ nhầm
+## Các cặp dễ nhầm
+- **Constructor**: cha rồi con. **Destructor**: con rồi cha
+- Copy constructor nối bằng `: Base(b)`. Assignment nối bằng `Base::operator=(b);`
+## Lỗi thường gặp
+- Cha chỉ có constructor có tham số mà con không gọi tường minh
+- Viết lời gọi `~Base()` trong destructor lớp con
+- Quên `: Base(b)`: phần của cha không được sao chép đúng

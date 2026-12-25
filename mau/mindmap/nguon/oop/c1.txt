@@ -1,0 +1,45 @@
+= Chương 1: Lập trình tổng quát trong C++
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[dam](c)at(0,0){calc(x, y, p)};\node[hop=b2](a)at(3.4,0.35){add};\node[hop=b2](b)at(3.4,-0.35){mul};\draw[mui](c)--node[above,font=\scriptsize,pos=0.4]{p}(a.west);\draw[mui](c)--(b.west);\end{tikzpicture}}
+# A\\Coding\\Convention
+## 1. Mục đích
+- Code **dễ đọc, dễ bảo trì, dễ làm việc nhóm**
+- **Không có chuẩn chung duy nhất**: tùy ngôn ngữ, công ty, cộng đồng
+## 1. Đặt tên
+- **Biến**: snake\_case hoặc camelCase, tên mô tả rõ: `total_count`, `totalCount`
+- **Hàm**: snake\_case hoặc camelCase, tên là **động từ**: `calculateDistance()`
+- **Class, struct**: PascalCase, tên là **danh từ**: `UserAccount`
+- **Hằng**: UPPER\_CASE: `const double PI = 3.14159;`
+## 1. Trình bày
+- Khoảng trắng quanh toán tử; mỗi lệnh một dòng; thụt lề trong khối; nhóm lệnh cách nhau dòng trống
+* Hàm dài hơn **10 câu lệnh** thì tách thành hàm nhỏ
+- Mỗi hàm có chú thích. **Doxygen**: `/** ... */` với `@brief`, `@param`, `@return`
+# B\\Overloading,\\Template
+## 2. Function Overloading
+* Cùng tên, **khác danh sách tham số** (kiểu hoặc số lượng)
+- Compiler chọn hàm theo **function signature**. Kiểu trả về và tên tham số **không tính**
+## 2. Hợp lệ với int add(int, int)?
++ **Có**: `add(int, float)`, `add(float, int)`, `add(int, int, int)`\\ **Không**: chỉ khác tên tham số; chỉ khác kiểu trả về `float add(int, int)`
+## 3. Function Template
+* `template <typename T> T add(T a, T b) { return a + b; }`
+- Một khuôn hàm cho **mọi kiểu dữ liệu**. Có thể thay `typename` bằng `class`
+- Dòng template có ở **cả khai báo và cài đặt**; cài đặt nằm **cùng file** với khai báo và `main()`
+# C\\Function\\Pointer
+## 4. Ý nghĩa
+- Gọi hàm một cách **động**, **truyền hàm như một tham số**
+- \giua\hbA
+## 4. Cách viết
+- Truyền trực tiếp: `int calc(int x, int y, int (*p)(int, int))`
+- typedef: `typedef int (*Operation)(int, int);`
+- using: `using Operation = int (*)(int, int);`
+- Kết hợp template: `T calc(T x, T y, T (*p)(T, T))`
+## 4. Ví dụ
++ calc bình phương x, y rồi gọi p:\\ `calc(2, 3, add)` = 4 + 9 = **13**\\ `calc(2, 3, mul)` = 4 × 9 = **36**
+# D\\Dễ nhầm
+## Các cặp dễ nhầm
+- **Overloading**: nhiều hàm riêng cùng tên. **Template**: một khuôn hàm cho nhiều kiểu
+- **typedef** và **using**: cùng mục đích, chỉ khác cú pháp
+## Lỗi thường gặp
+- `plus2(5, 2.5)`: lỗi, vì T vừa là int vừa là double
+- Để cài đặt template ở file khác với khai báo và `main()`
+- Tên hàm là danh từ `distance()`; tên class kiểu snake\_case

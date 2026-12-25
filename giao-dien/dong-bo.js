@@ -104,8 +104,25 @@ var DongBo = (function () {
     return dangChay;
   }
 
+  /* ---------- Đếm lượt truy cập bằng Google Analytics ----------
+     Chỉ gửi tên trang đang xem. Không gửi email, bài làm hay điểm; tắt phần quảng cáo. Chạy thử trên máy (localhost) thì không đếm. */
+  function demXem(ten) {
+    var ma = CAU_HINH && CAU_HINH.measurementId;
+    if (!ma || /^(localhost|127\.)/.test(location.hostname)) return;
+    if (!window.dataLayer) {
+      window.dataLayer = [];
+      gui("js", new Date());
+      gui("config", ma, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false });
+      var t = document.createElement("script"); t.async = true; t.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(ma);
+      document.head.appendChild(t);
+    }
+    gui("event", "page_view", { page_title: ten });
+  }
+  function gui() { window.dataLayer.push(arguments); }     /* gtag chỉ nhận đúng đối tượng arguments, không nhận mảng */
+
   return {
     gop: gop,
+    demXem: demXem,
     bat: function () { return !!CAU_HINH; },
     chu: chu,
     trangThai: function () { return dangChay ? "dang" : loi ? (loi === "het-phien" ? "het-phien" : "loi") : "xong"; },

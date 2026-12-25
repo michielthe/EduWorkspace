@@ -24,7 +24,7 @@
   var registry = null;
   var subjects = {};
   var quiz = { view: "mon" };
-  var lastView = "", lanVe = 0;
+  var lastView = "", daDem = "", lanVe = 0;
 
   /* ---------- Tiện ích ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -192,7 +192,9 @@
     document.body.classList.toggle("focus", v === "quiz" || v === "toeic:de-lam");   /* điện thoại: đang làm bài thì thanh dưới là nút chuyển câu */
     closeDrawer();
     main.innerHTML = '<div class="page' + (anim ? " enter" : "") + (/^toeic/.test(v) ? " wide" : "") + " p-" + v.split(":")[0] + '">' + html + "</div>";
-    if (!/^(loading|err)?$/.test(v)) sync(v);
+    if (/^(loading|err)?$/.test(v)) return;
+    sync(v);
+    if (v !== daDem) DongBo.demXem((daDem = v) + (/^(quiz|ketqua)$/.test(v) ? ":" + quiz.mon : ""));
   }
   function top() { window.scrollTo(0, 0); }
   /* Tải p rồi chạy xong(); tải lâu mà màn hình đã vẽ sang mục khác thì bỏ, không chiếm màn hình. */
@@ -543,7 +545,7 @@
           + '<section class="h-sec"><div class="h-sec-head"><h2>Học cho mình, chia sẻ cho mọi người</h2></div>'
           + '<div class="h-values">'
           + value("free", "Miễn phí, phi lợi nhuận", "Không thu phí, không quảng cáo.")
-          + value("lock", "Không cần tài khoản", "Mở là làm, dữ liệu nằm trên máy của bạn.")
+          + value("lock", "Không cần tài khoản", "Mở là làm, tiến độ nằm trên máy của bạn.")
           + value("book", "Bám sát bài giảng", "Soạn theo slide, câu nào cũng có giải thích.")
           + "</div></section>"
 
@@ -570,7 +572,8 @@
         });
         h += "</section>"
           + '<footer class="h-foot"><span class="brand-mark">' + logoSVG() + "</span><div><b>MichielEdu</b><span>Dự án học tập phi lợi nhuận của " + esc(ABOUT.ten) + ", " + new Date().getFullYear() + ".</span>"
-          + "<span>" + (DongBo.chu() ? "Dữ liệu học của bạn được đồng bộ qua tài khoản Google." : "Dữ liệu học của bạn chỉ lưu trên trình duyệt này.") + "</span></div>"
+          + "<span>" + (DongBo.chu() ? "Dữ liệu học của bạn được đồng bộ qua tài khoản Google." : "Dữ liệu học của bạn chỉ lưu trên trình duyệt này.") + "</span>"
+          + "<span>Web dùng Google Analytics để đếm lượt truy cập, không gửi tên hay bài làm của bạn.</span></div>"
           + '<div class="h-foot-links"><a href="' + esc(ABOUT.facebook) + '" target="_blank" rel="noopener">Facebook</a></div></footer>';
         render(h, "home");
         main.querySelectorAll("[data-scroll]").forEach(function (b) { b.addEventListener("click", function () { document.getElementById(b.getAttribute("data-scroll")).scrollIntoView({ behavior: REDUCED ? "auto" : "smooth" }); }); });

@@ -1,0 +1,33 @@
+= Tuần 9: Mạng, luồng và Ford–Fulkerson
+%% \newcommand{\mang}[8]{\begin{tikzpicture}[n/.style={circle,draw=b1,fill=b1!10,inner sep=1.2pt,font=\scriptsize},w/.style={font=\scriptsize,inner sep=1.5pt},>={Stealth[length=1.6mm]},x=0.92cm,y=0.75cm]\node[n](A)at(0,0){A};\node[n](B)at(1.1,1){B};\node[n](C)at(1.1,-1){C};\node[n](D)at(3,1){D};\node[n](E)at(3,-1){E};\node[n](Z)at(4.1,0){Z};\draw[->,b1](A)--node[w,above left]{#1}(B);\draw[->,b1](A)--node[w,below left]{#2}(C);\draw[->,b1](B)--node[w,above]{#3}(D);\draw[->,b1](B)--node[w,above,pos=0.25,xshift=2pt]{#4}(E);\draw[->,b1](C)--node[w,below,pos=0.25,xshift=2pt]{#5}(D);\draw[->,b1](C)--node[w,below]{#6}(E);\draw[->,b1](D)--node[w,above right]{#7}(Z);\draw[->,b1](E)--node[w,below right]{#8}(Z);\end{tikzpicture}}
+%% \newsavebox\hbA\sbox\hbA{\mang55633166}\newsavebox\hbB\sbox\hbB{\mang{5,5}{5,4}{6,3}{3,2}{3,3}{1,1}{6,6}{6,3}}
+# A\\Mạng\\và luồng
+## 1. Mạng
+- Có hướng, một **nguồn** $S$ (không cung vào), một **thu** $T$ (không cung ra), thông lượng $c(e)\ge0$
++ \giua\hbA\quad Nguồn A, thu Z
+## 2. Luồng $f$
+* $0\le f(e)\le c(e)$;\quad mọi đỉnh khác $S,T$: tổng **vào** = tổng **ra**
+* val$(f)$ = tổng luồng ra khỏi $S$ = tổng luồng vào $T$
+# B\\Lát cắt
+## 3. Lát cắt $S$-$T$
+- Chia $V$ thành $P$ và $\bar P$ với $S\in P$, $T\in\bar P$
+* val$(P|\bar P)$ = tổng $c(e)$ của các cung đi **từ $P$ sang $\bar P$**
++ $P=\{A,C\}$: $AB+CD+CE=5+3+1=9$
+## 3. Định lý
+* val$(f)\le$ val$(P|\bar P)$. Bằng nhau thì **luồng cực đại = lát cắt cực tiểu**
+# C\\Ford–\\Fulkerson
+## 4. Đồ thị\\thặng dư $G_f$
+* Cạnh **thuận** $c-f$ (còn đẩy thêm được); cạnh **nghịch** $f$ (thu hồi được)
+- Xóa cạnh có trọng số 0
+## 5. Thuật toán
+- Dựng $G_f$ $\to$ tìm đường $p$ từ $S$ đến $T$ $\to$ giá trị $p$ = trọng số **nhỏ nhất** trên $p$
+- Qua cạnh thuận: $f$ **cộng** $p$. Qua cạnh nghịch: $f$ **trừ** $p$. Lặp đến khi hết đường
++ Từ val 7: đường A, C, D, B, E, Z (DB là cạnh nghịch), giá trị 2 nên val $=9$\\ \giua\hbB\quad ghi “$c,f$”
+## 5. Khi dừng
+- $P$ = $S$ và các đỉnh đi tới được trong $G_f$: đó là lát cắt nhỏ nhất
+* Thông lượng nguyên thì chắc chắn dừng;\quad $O(|E|\cdot\max\text{val}(f))$
+# D\\Dễ nhầm
+## Cung ngược
+- Cung đi từ $\bar P$ về $P$ **không** cộng vào giá trị lát cắt
+## Lát cắt thường
+- Nếu $S\notin P$ thì không phải lát cắt $S$-$T$, không dùng để chặn luồng

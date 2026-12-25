@@ -1,0 +1,44 @@
+= Chương 7: Kiểm định giả thuyết thống kê
+%% \newcommand{\duoi}[2]{\tikz[baseline=0.1cm]{\draw[b1,thick,domain=-3:3,samples=50,smooth] plot ({\x/3.4},{0.55*exp(-\x*\x/2)});\ifnum#1=1\fill[rd,domain=-3:-1.3,samples=20] (-0.88,0)--plot ({\x/3.4},{0.55*exp(-\x*\x/2)})--(-0.382,0)--cycle;\fi\ifnum#2=1\fill[rd,domain=1.3:3,samples=20] (0.382,0)--plot ({\x/3.4},{0.55*exp(-\x*\x/2)})--(0.88,0)--cycle;\fi\draw[gy](-0.95,0)--(0.95,0);}}
+%% \newsavebox\hbA\sbox\hbA{\duoi11}\newsavebox\hbB\sbox\hbB{\duoi10}\newsavebox\hbC\sbox\hbC{\duoi01}
+# A\\Khái niệm
+## 1. Giả thuyết
+- $H_0$: giả thuyết cần kiểm định;\quad $H_1$: đối thuyết, thay thế cho $H_0$
+## 2. Ba dạng $H_1$
+- \usebox\hbA\ $\theta\ne\theta_0$\qquad\usebox\hbB\ $\theta<\theta_0$\qquad\usebox\hbC\ $\theta>\theta_0$
+## 3. Quy trình
+- Đặt $H_0,H_1$ $\to$ tính thống kê $\to$ tra miền bác bỏ $W_\alpha$ $\to$ kết luận
+## 4. Sai lầm I, II
+- **Loại I** ($\alpha$): bác bỏ $H_0$ **đúng**. **Loại II** ($\beta$): không bác bỏ $H_0$ **sai**\\ Cùng cỡ mẫu: giảm $\alpha$ thì $\beta$ tăng
+## 5. $p$-giá trị
+* Bác bỏ $H_0$ khi $p\le\alpha$\\ Hai phía: $p=2[1-\Phi(|z_0|)]$; trái: $\Phi(z_0)$; phải: $1-\Phi(z_0)$
+# B\\Một mẫu
+## 6. $\mu$, biết $\sigma$
+* $z_0=\dfrac{\bar x-\mu_0}{\sigma/\sqrt n}\sim N(0,1)$.\quad Bác bỏ: $|z_0|>z_{1-\alpha/2}$; $z_0<-z_{1-\alpha}$; $z_0>z_{1-\alpha}$
+## 7. $\mu$, chưa\\biết $\sigma$
+* $t_0=\dfrac{\bar x-\mu_0}{s/\sqrt n}\sim t(n-1)$, miền bác bỏ như trên, thay $z$ bằng $t^{\,n-1}$
+## 8. Tỷ lệ $p$
+* $z_0=\dfrac{\hat p-p_0}{\sqrt{p_0(1-p_0)/n}}$,\quad cần $np_0\ge5$ và $n(1-p_0)\ge5$
+# C\\Hai mẫu
+## 9. Hai tỷ lệ
+* $z_0=\dfrac{\hat p_1-\hat p_2-D_0}{\sqrt{\hat p(1-\hat p)(\frac1n+\frac1m)}}$, với $\hat p=\dfrac{X+Y}{n+m}$ (gộp)
+## 10. Hai $\mu$,\\biết $\sigma_1,\sigma_2$
+* $z_0=\dfrac{\bar x-\bar y-D_0}{\sqrt{\sigma_1^2/n+\sigma_2^2/m}}\sim N(0,1)$
+## 11. Hai $\mu$,\\chưa biết $\sigma_1,\sigma_2$
+- Bước 1: kiểm định $\sigma_1^2=\sigma_2^2$ bằng $f=s_1^2/s_2^2\sim F(n-1,m-1)$
+* **Bằng nhau**: $t_0=\dfrac{\bar x-\bar y-D_0}{s_p\sqrt{\frac1n+\frac1m}}$, $s_p^2=\dfrac{(n-1)s_1^2+(m-1)s_2^2}{n+m-2}$\\ $df=n+m-2$
+* **Khác nhau**: $t_0=\dfrac{\bar x-\bar y-D_0}{\sqrt{s_1^2/n+s_2^2/m}}$,\quad $df=\dfrac{(s_1^2/n+s_2^2/m)^2}{\frac{(s_1^2/n)^2}{n-1}+\frac{(s_2^2/m)^2}{m-1}}$
+## 12. Ghép cặp
+* $d_i=x_{1i}-x_{2i}$;\quad $t_0=\dfrac{\bar d-D_0}{s_d/\sqrt n}\sim t(n-1)$ (đo trước và sau, cùng đối tượng)
+# D\\Kiểm định $\chi^2$
+## 13. Dạng phân phối
+* $Q^2=\sum\dfrac{(O_j-E_j)^2}{E_j}\approx\chi^2(k-r-1)$, $E_j=np_j\ge5$
+- $E_j<5$ thì gộp lớp; $k$: số lớp sau khi gộp;\quad $r$: số tham số ước lượng từ mẫu
+## 14. Tính độc lập
+* $e_{ij}=\dfrac{n_im_j}{N}$;\quad $Q^2=\sum\dfrac{n_{ij}^2}{e_{ij}}-N\approx\chi^2((r-1)(s-1))$
+- Cả hai: bác bỏ khi $Q^2$ **lớn hơn** $\chi^2_{1-\alpha}$ (chỉ một phía)
+# E\\Dễ nhầm
+## Kết luận
+- Không bác bỏ được $H_0$: viết “**chưa đủ cơ sở bác bỏ**”
+## $\alpha$ hay $\alpha/2$
+- Hai phía tra $1-\alpha/2$; một phía tra $1-\alpha$

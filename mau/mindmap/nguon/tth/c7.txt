@@ -1,0 +1,35 @@
+= Tuần 7: Ma trận kề, định lý Ore
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[n/.style={circle,draw=b1,fill=b1!10,inner sep=1.5pt,font=\scriptsize},scale=0.7]\node[n](1)at(0.9,1){1};\node[n](3)at(0,0.4){3};\node[n](4)at(1.8,0.4){4};\node[n](2)at(0.9,-0.3){2};\draw[b1,thick](1)--(2)--(3)--(1)--(4);\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[n/.style={circle,draw=b3,fill=b3!10,inner sep=0.5pt,font=\tiny,minimum size=15pt},scale=1.05]\node[n](A)at(0,0.5){$A$};\node[n](B)at(3,0.5){$B$};\node[n](I)at(0.95,0){$X_i$};\node[n](J)at(2.05,0){$X_{i+1}$};\draw[b3](A)--(I)(J)--(B);\draw[gy,dashed](I)--(J);\draw[rd,thick](A)to[bend left=12](J)(I)to[bend left=12](B);\end{tikzpicture}}
+# A\\Biểu diễn\\đồ thị
+## 1. Đồ thị đơn
+- Không có **khuyên**, không có **cạnh song song**
+## 1. Danh sách kề
+- $\text{adj}(x_i)=\{x_j:(x_i,x_j)\in E\}$
+## 1. Ma trận kề
+* $[M]_{i,j}=1$ nếu $(x_i,x_j)\in E$, ngược lại $=0$ (cỡ $n\times n$)
++ \haicot{adj(1) = \{2, 3, 4\}, adj(2) = \{1, 3\},\\ adj(3) = \{1, 2\}, adj(4) = \{1\}\\ Tổng hàng = bậc: 3, 2, 2, 1}{\usebox\hbA}
+## 2. So sánh
+- **Danh sách**: bộ nhớ $O(V+E)$; hỏi có cạnh $(A,B)$: $O(\deg A)$; duyệt đỉnh kề: $O(\deg A)$
+- **Ma trận**: bộ nhớ $O(V^2)$; hỏi có cạnh $(A,B)$: $O(1)$; duyệt đỉnh kề: $O(V)$
+- Đồ thị **thưa** chọn danh sách; **dày** hoặc hỏi cạnh nhiều thì chọn ma trận
+# B\\Tính chất\\ma trận kề
+## 3. Vô hướng
+* $M$ đối xứng;\quad $[M^2]_{i,i}=\deg(x_i)$
+* $[M^k]_{i,j}$ = số **cách đi** độ dài $k$ từ $x_i$ đến $x_j$
+- Chứng minh bằng quy nạp: $[M^{k+1}]_{i,j}=\sum_\ell[M^k]_{i,\ell}[M]_{\ell,j}$
++ $[M^2]_{1,2}=1$: chỉ có $1\to3\to2$. Tổng đường chéo $M^2=8=2|E|$
+# C\\Định lý\\Ore
+## 4. Phát biểu
+* Đồ thị đơn vô hướng; mọi cặp $X,Y$ **không kề**: $\deg X+\deg Y\ge|V|$\\ thì $G$ có **chu trình Hamilton**
+## 4. Ý chứng minh
+- \haicot{Phản chứng: thêm cạnh đến “tối đa”, có đường Hamilton từ $A$ đến $B$; tìm $i$ sao cho $X_i$ kề $B$ và $X_{i+1}$ kề $A$ rồi nối thành chu trình}{\usebox\hbB}
+## 4. Áp dụng
++ 6 đỉnh, mọi bậc 3: $3+3\ge6$ nên **có**\\ 8 đỉnh, mọi bậc 3: $6<8$ nên **chưa kết luận được**
+# D\\Dễ nhầm
+## Ore chỉ là đủ
+- $C_5$: $2+2<5$ nhưng vẫn có chu trình Hamilton (Euler mới là cần và đủ)
+## So với $|V|$
+- Chỉ xét cặp **không kề**, so với $|V|$, không phải $|V|-1$
+## Số số 1 trong $M$
+- Vô hướng: $2|E|$. Có hướng: $|E|$ (không nhất thiết đối xứng)

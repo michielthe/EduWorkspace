@@ -1,0 +1,37 @@
+= Chương 9: Phương tiện truyền dẫn
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\foreach \r/\c in {0.62/gy!50,0.5/b3!45,0.36/white,0.13/b3}\fill[\c,draw=gy!70,line width=0.3pt](0,0)circle(\r);\foreach \y/\r/\t in {0.55/0.06/{lõi đồng},0.2/0.3/{cách điện},-0.15/0.45/{lưới đồng, nối đất},-0.5/0.55/{vỏ plastic}}{\draw[gy](\r,{\y*0.5})--(1,\y);\node[font=\scriptsize,anchor=west,inner sep=1pt]at(1.02,\y){\t};}\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[x=0.0075cm,y=0.42cm]\foreach \i/\t/\l/\c/\s in {0/UTP/100/b1/{100 m},1/STP/100/b1/{100 m},2/ThinNet/185/b1/{185 m},3/ThickNet/500/b1/{500 m},4/Cáp quang/760/rd/{vài km}}{\fill[\c!60](0,-\i)rectangle(\l,-\i+0.6);\node[font=\scriptsize,anchor=east]at(-10,-\i+0.3){\t};\node[font=\scriptsize,anchor=west]at(\l+10,-\i+0.3){\s};}\end{tikzpicture}}
+# A\\Tổng quan
+## 1. Phân loại
+- **Hữu tuyến**: đồng trục, xoắn, quang. **Vô tuyến**: sóng
+## 1. Tiêu chí chọn
+- Chi phí, tốc độ, suy giảm tín hiệu, nhiễu, an toàn
+# B\\Hữu tuyến
+## 2. Cáp đồng trục
+- \haicot[7.2cm]{**ThinNet** 10BASE2: 6 mm, **185 m**\\ **ThickNet** 10BASE5: 13 mm, **500 m**\\ Lưới ngoài nối đất để chống nhiễu}{\giua\hbA}
+## 3. Cáp xoắn
+- Xoắn để chống nhiễu ngoài và **crosstalk**; xoắn càng dày càng tốt
+- **UTP**: rẻ nhất, dễ nhiễu, RJ-45. **STP**: đắt hơn, chống nhiễu tốt. Cả hai **100 m**
+- T568A và T568B: chỉ **đổi cặp cam và cặp xanh lá**
++ T568B: trắng cam, cam, trắng xanh lá, xanh dương, trắng xanh dương, xanh lá, trắng nâu, nâu
+## 4. Cáp quang
+- Dùng ánh sáng: không nhiễu, suy giảm thấp, đi vài km; đắt, khó lắp
+- **Tx**: điện thành sáng (**LED** đa mode, **LASER** đơn mode)\\ **Rx**: sáng thành điện (PIN photodiode)
+## So chiều dài
+- \giua\hbB
+# C\\Vô tuyến
+## 5. Vì sao dùng
+- Địa hình khó đi cáp, thiết bị di động, đường tạm. Bất lợi: **bảo mật**
+## 5. Loại sóng
+- **Radio**: vô hướng, broadcast. **Viba**: có hướng, tần số cao, không xuyên kim loại
+## 5. Phạm vi
+- **WPAN** Bluetooth 802.15.1, ZigBee 802.15.4. **WLAN** WiFi 802.11\\ **WMAN** WiMAX 802.16. **WWAN** 802.20, 802.22, mạng di động 2G, 3G
+# D\\So sánh
+## 6. Nhớ nhanh
+- Rẻ nhất: UTP. An toàn, ít nhiễu nhất: cáp quang. Viba, vệ tinh nhanh nhưng đắt
++ Nối 2 tòa nhà cách 2 km, nhiều nhiễu: chọn **cáp quang**
+# E\\Dễ nhầm
+## Tên chuẩn
+- 10BASE**2** dài 185 m (gần 200); 10BASE**5** dài 500 m
+## S/UTP
+- Còn gọi là **FTP**

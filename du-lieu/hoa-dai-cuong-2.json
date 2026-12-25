@@ -1,7 +1,7 @@
 {
   "mon": "Hóa đại cương 2",
   "ma_mon": "hoa-dai-cuong-2",
-  "phien_ban": 3,
+  "phien_ban": 4,
   "chuong": [
     {
       "id": "c1",
@@ -2217,7 +2217,7 @@
         },
         {
           "id": "c6-15",
-          "hoi": "Phản ứng $\\mathrm{Cr_2O_7^{2-} + 6Fe^{2+} + 14H^+ \\rightarrow 2Cr^{3+} + 6Fe^{3+} + 7H_2O}$ có $n = 6$, $E^\\circ(\\mathrm{Cr_2O_7^{2-}/Cr^{3+}}) = 1{,}33\\ \\mathrm{V}$, $E^\\circ(\\mathrm{Fe^{3+}/Fe^{2+}}) = 0{,}77\\ \\mathrm{V}$. Giá trị $\\log K$ ở $298\\ \\mathrm{K}$ gần nhất là",
+          "hoi": "Phản ứng $\\mathrm{Cr_2O_7^{2-}} + \\mathrm{6Fe^{2+}} + \\mathrm{14H^+} \\rightarrow \\mathrm{2Cr^{3+}} + \\mathrm{6Fe^{3+}} + \\mathrm{7H_2O}$ có $n = 6$, $E^\\circ(\\mathrm{Cr_2O_7^{2-}/Cr^{3+}}) = 1{,}33\\ \\mathrm{V}$, $E^\\circ(\\mathrm{Fe^{3+}/Fe^{2+}}) = 0{,}77\\ \\mathrm{V}$. Giá trị $\\log K$ ở $298\\ \\mathrm{K}$ gần nhất là",
           "dap_an": [
             "$56{,}8$",
             "$9{,}47$",

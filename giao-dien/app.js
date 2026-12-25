@@ -24,7 +24,7 @@
   var registry = null;
   var subjects = {};
   var quiz = { view: "mon" };
-  var lastView = "";
+  var lastView = "", lanVe = 0;
 
   /* ---------- Tiện ích ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -181,7 +181,9 @@
 
   /* Vẽ một màn hình. Chỉ chạy hiệu ứng vào trang khi đổi sang màn hình khác. Rời màn làm bài thì dừng đồng hồ. */
   function render(html, viewName) {
-    var v = viewName || "";
+    var v = viewName || "", huy = document.getElementById("modal-cancel");
+    if (huy) huy.click();   /* đổi màn hình thì đóng hộp thoại đang mở */
+    lanVe++;
     if (!/^(loading|err)?$/.test(lastView)) cuon[khoa(duong(lastView))] = window.scrollY;
     if (v !== "quiz") pauseClock();
     if (stopPractice) { stopPractice(); stopPractice = null; }
@@ -193,6 +195,12 @@
     if (!/^(loading|err)?$/.test(v)) sync(v);
   }
   function top() { window.scrollTo(0, 0); }
+  /* Tải p rồi chạy xong(); tải lâu mà màn hình đã vẽ sang mục khác thì bỏ, không chiếm màn hình. */
+  function taiRoi(p, xong, loi) {
+    var n = lanVe, chay = false;
+    return p.then(function (x) { if (n === lanVe) { chay = true; return xong(x); } })
+      .catch(function (e) { if (chay || n === lanVe) (loi || function () { render(errorBox(e), "err"); })(e); });
+  }
 
   function fetchJSON(path) {
     return fetch(path, { cache: "no-cache" }).then(function (r) {
@@ -224,10 +232,10 @@
   function chapLabel(ch, pos) {
     if (/^Chương\s+Thực tập/i.test(ch.ten)) return "TT";
     if (ch.nhom === "Bài tập") return "BT";
-    var m = ch.ten.match(/(\d+(?:[-.]\d+)?)(?:\s+([A-ZĐ]{2,4})\b)?/), n = m ? m[1] + (m[2] ? "-" + m[2] : "") : String(pos);
+    var m = ch.ten.match(/(\d+(?:[-.]\d+[a-z]?)?)(?:\s+([A-ZĐ]{2,4})\b)?/), n = m ? m[1] + (m[2] ? "-" + m[2] : "") : String(pos);
     return (ch.nhom === "PerfectEN" ? "E" : "") + n;
   }
-  function chapShort(ch) { return ch.ten.replace(/^Chương\s+(?=Thực tập)/, "").replace(/^(Chương|Bài|Tuần|PerfectEN)\s*\d+(?:[-.]\d+)?(?:\s+[A-ZĐ]{2,4})?\s*-\s*/, ""); }
+  function chapShort(ch) { return ch.ten.replace(/^Chương\s+(?=Thực tập)/, "").replace(/^(Chương|Bài|Tuần|PerfectEN)\s*\d+(?:[-.]\d+[a-z]?)?(?:\s+[A-ZĐ]{2,4})?\s*-\s*/, ""); }
   function chapPos(d, ch) { return d.chuong.indexOf(ch) + 1; }
   /* khu: "hien-tai" = môn của người dùng, "tong" = môn của người khác, "toeic" = ôn TOEIC (môn = mục, chương = bài). Thiếu thì là "hien-tai". */
   var KHU = { "hien-tai": { hash: "#trac-nghiem", ten: "Trắc nghiệm môn học" },
@@ -416,7 +424,6 @@
   window.addEventListener("popstate", function (e) {
     if (choLui) { choLui = false; sync(lastView); return; }
     if (!e.state || !e.state.duong) return;
-    var huy = document.getElementById("modal-cancel"); if (huy) huy.click();
     moTang(e.state.duong); daLui = true;
     if (location.hash === hashCu) route();
   });
@@ -447,12 +454,13 @@
       var withQ = reg.mon.filter(function (m) { return m.file_cau_hoi; });
       return Promise.all(withQ.map(function (m) { return getSubject(m).catch(function () { return null; }); })).then(function (list) {
         if (mucHienTai() !== "trang-chu") return;   /* tải lâu, người dùng đã sang mục khác */
-        var nQ = 0, nC = 0, pool = [];
+        var nQ = 0, nC = 0, pool = [], nMon = withQ.filter(function (m) { return !m.de; }).length;   /* nửa đề TOEIC không phải môn */
         list.forEach(function (d, i) {
           if (!d) return;
           d.chuong.forEach(function (c) {
             if (!c.cau.length) return;
-            nC++; nQ += c.cau.length;
+            if (!withQ[i].de) nC++;
+            nQ += c.cau.length;
             c.cau.forEach(function (q) {
               if (!q.hinh && !q.nghe && !q.loai && !q.doan && q.hoi.length < 120 && !/[$\n]/.test(q.hoi + q.dap_an.join("")) && q.dap_an.every(function (a) { return a.length <= 70; }))
                 pool.push({ q: q, m: withQ[i], d: d, ch: c });
@@ -470,7 +478,7 @@
           + '</div>' + sampleCard(sample) + "</section>"
 
           + '<div class="h-stats">'
-          + stat(withQ.length, "môn học") + stat(nC, "chương") + stat(nQ, "câu hỏi") + stat(nDoc, "bản tóm tắt")
+          + stat(nMon, "môn học") + stat(nC, "chương") + stat(nQ, "câu hỏi") + stat(nDoc, "bản tóm tắt")
           + "</div>"
 
           + '<section class="h-sec" id="ve-minh"><div class="h-sec-head"><h2>Chào bạn, mình là Tùng</h2></div>'
@@ -496,7 +504,7 @@
           + feature(1, "Công thức và code rõ ràng", "Hiển thị như trong sách.")
           + "</div></section>"
 
-          + '<section class="h-sec"><div class="h-sec-head"><h2>' + withQ.length + " môn, " + nQ.toLocaleString("vi-VN") + " câu hỏi</h2></div>";
+          + '<section class="h-sec"><div class="h-sec-head"><h2>' + nMon + " môn, " + nQ.toLocaleString("vi-VN") + " câu hỏi</h2></div>";
         [["hien-tai", "Môn học kỳ này", "Trắc nghiệm"], ["tong", "Môn học khác", "Trắc nghiệm Tổng"], ["toeic", "Ôn TOEIC", "TOEIC"]].forEach(function (g, gi) {
           var ms = withQ.filter(function (m) { return khuOf(m) === g[0] && !m.de; });
           if (!ms.length) return;
@@ -577,20 +585,23 @@
   /* ================= TRẮC NGHIỆM ================= */
   function quizRoute(khu) {
     render('<p class="loading">Đang tải...</p>', "loading");
-    getRegistry().then(function () {
-      if (quiz.khu !== khu) return subjectsView(khu);
+    taiRoi(getRegistry(), function () {
+      if (quiz.khu !== khu || (quiz.mon && !findSubject(quiz.mon))) return subjectsView(khu);
       if (quiz.view === "quiz" && quiz.s) return renderQuiz(0);
       if (quiz.view === "ketqua" && quiz.s) return results();
-      if (quiz.view === "quiz" && quiz.ch) return getSubject(findSubject(quiz.mon)).then(function (d) { openChapter(d, findChapter(d, quiz.ch)); });
       if (quiz.view === "thi" && quiz.mon) return examSetup(quiz.mon);
       if (quiz.view === "chuong" && quiz.mon) return chapters(quiz.mon);
-      if ((quiz.view === "bai" || quiz.view === "luyen") && quiz.mon) return getSubject(findSubject(quiz.mon)).then(function (d) {
+      /* Tải lại trang, Back, Forward: về đúng câu đang làm dở; bài đã xong hoặc không còn trong dữ liệu thì về danh sách chương */
+      if (/^(quiz|bai|luyen)$/.test(quiz.view) && quiz.mon) return taiRoi(getSubject(findSubject(quiz.mon)), function (d) {
         var ch = findChapter(d, quiz.ch);
-        if (quiz.view === "luyen") practiceView(d, ch, quiz.bt); else lessonView(d, ch, quiz.tab, quiz.step);
+        if (ch && quiz.view === "quiz" && validProgress(d, ch)) return lamTiep(d, ch);
+        if (ch && quiz.view === "bai") return lessonView(d, ch, quiz.tab, quiz.step);
+        if (ch && quiz.view === "luyen" && (ch.bai_tap || [])[quiz.bt]) return practiceView(d, ch, quiz.bt);
+        chapters(quiz.mon);
       });
       if (quiz.view === "de") return deView(quiz.de);
       subjectsView(khu);
-    }).catch(function (e) { render(errorBox(e), "err"); });
+    });
   }
 
   function subjectsView(khu) {
@@ -622,7 +633,7 @@
     var khu = khuOf(m);
     quiz = { view: "chuong", mon: ma, khu: khu };
     render('<p class="loading">Đang tải câu hỏi...</p>', "loading");
-    getSubject(m).then(function (d) {
+    taiRoi(getSubject(m), function (d) {
       if (khu === "toeic") return toeicSubject(m, d);
       var shuffleOn = load("xao-tron") === true, groups = [];
       d.chuong.forEach(function (ch) {
@@ -660,7 +671,7 @@
       main.querySelectorAll("[data-ch]").forEach(function (b) {
         b.addEventListener("click", function () { openChapter(d, findChapter(d, b.getAttribute("data-ch"))); top(); });
       });
-    }).catch(function (e) {
+    }, function (e) {
       render('<div class="crumbs"><button class="link-btn" id="ve-mon">' + LUI + 'Tất cả môn</button></div>' + errorBox(e), "err");
       document.getElementById("ve-mon").onclick = function () { subjectsView(khu); };
     });
@@ -693,7 +704,12 @@
       if (p.texts) p.texts = keep.map(function (i) { return p.texts[i]; });
       p.cur = Math.min(p.cur, p.ids.length - 1);
     }
-    if (p.picks.every(function (x) { return x !== null; })) return null;
+    if (p.picks.every(function (x) { return x !== null; })) {
+      /* Bài làm hết câu ở bản web cũ nhưng chưa được ghi điểm */
+      if (!p.retry) store("diem:" + d.ma_mon + ":" + ch.id, { dung: p.picks.filter(function (x, i) { return p.orders[i][x] === 0; }).length, tong: p.ids.length });
+      store(progKey(d, ch), null);
+      return null;
+    }
     return p;
   }
   function questionIndex(d) {
@@ -774,7 +790,7 @@
   /* Tiến độ một bài: "xong" | "do" | "" */
   function tState(d, ch) {
     var bt = ch.bai_tap || [], a = bt.length ? pracAll(d.ma_mon) : {}, n = bt.filter(function (b) { return a[b.id] && a[b.id].xong; }).length;
-    var last = load("diem:" + d.ma_mon + ":" + ch.id), prog = ch.cau.length ? validProgress(d, ch) : null;
+    var prog = ch.cau.length ? validProgress(d, ch) : null, last = load("diem:" + d.ma_mon + ":" + ch.id);
     var all = (!ch.cau.length || last) && n === bt.length;
     return { state: all ? "xong" : (last || prog || n) ? "do" : "", last: last, prog: prog, bt: bt.length, btDone: n };
   }
@@ -907,9 +923,10 @@
 
   function deRun(P) {
     quiz = { view: "de", khu: "toeic", de: P.de };
+    P.xong = false;
     var phan = P.phan[P.i], nghe = phan === "nghe", m = deMon(P.de, phan);
     render('<p class="loading">Đang tải đề...</p>', "loading");
-    getSubject(m).then(function (d) {
+    taiRoi(getSubject(m), function (d) {
       var cau = deCau(d), nhom = deNhom(cau), picks = P.picks[phan] || (P.picks[phan] = {}), orders = P.orders[phan] || (P.orders[phan] = cau.map(orderOf));
       var tu = PHAN[phan].tu, dead = false, last = Date.now(), cho = null, au = nghe ? new Audio() : null;
       function luu() { store("toeic:de-lam", P); }
@@ -982,23 +999,24 @@
       }
       function xong() {
         if (P.i < P.phan.length - 1) { P.i++; P.g = 0; luu(); deNghi(P); return; }
-        P.xong = true; store("toeic:de-lam", null); deCham(P);
+        luu(); P.xong = true; deCham(P);
       }
       document.getElementById("de-thoat").onclick = function () { deView(P.de); top(); };
       document.getElementById("de-nop").onclick = hoiNop;
       document.getElementById("de-sau").onclick = function () { if (P.g === nhom.length - 1) return hoiNop(); P.g++; ve(); top(); };
       var t = document.getElementById("de-truoc"); if (t) t.onclick = function () { P.g--; ve(); top(); };
       ve(); top();
-    }).catch(function (e) { render(errorBox(e), "err"); });
+    });
   }
   function deNghi(P) {
     render('<div class="panel tw-stage"><h2>Xong phần Nghe</h2><p>Phần Đọc có 100 câu trong ' + PHAN.doc.phut + ' phút. Bạn được quay lại câu trước trong phần này.</p><button class="btn primary" id="de-doc">Bắt đầu phần Đọc</button></div>', "toeic:de-nghi");
     document.getElementById("de-doc").onclick = function () { deRun(P); }; top();
   }
 
-  /* Chấm: lưu kết quả từng nửa đề, ghi lịch sử và Sổ ôn tập (câu bỏ trống không đưa vào sổ). */
+  /* Chấm: lưu kết quả từng nửa đề, ghi lịch sử và Sổ ôn tập (câu bỏ trống không đưa vào sổ). Có kết quả rồi mới xóa bài đang làm. */
   function deCham(P) {
-    Promise.all(P.phan.map(function (p) { return getSubject(deMon(P.de, p)); })).then(function (ds) {
+    render('<p class="loading">Đang chấm bài...</p>', "loading");
+    taiRoi(Promise.all(P.phan.map(function (p) { return getSubject(deMon(P.de, p)); })), function (ds) {
       var kq = load("toeic:de-kq") || {}, dung = 0;
       ds.forEach(function (d, j) {
         var p = P.phan[j], picks = P.picks[p] || {}, by = {}, n = 0;
@@ -1010,15 +1028,18 @@
         dung += n;
         kq[P.de + "-" + p] = { t: Date.now(), giay: P.giay[p] || 0, picks: picks, orders: P.orders[p], dung: n, yeu: Object.keys(by).map(function (k) { return by[k]; }).filter(function (b) { return b[1]; }) };
       });
-      store("toeic:de-kq", kq);
+      store("toeic:de-kq", kq); store("toeic:de-lam", null);
       logHistory({ d: { ma_mon: ds[0].ma_mon, mon: "TOEIC - Thi thử" }, title: deTen(P.de, P.phan), kind: "thi", mode: "that", ms: P.phan.reduce(function (s, p) { return s + (P.giay[p] || 0); }, 0) * 1000 }, dung, ds.length * 100);
       deKetQua(P.de, P.phan);
-    }).catch(function (e) { render(errorBox(e), "err"); });
+    }, function (e) {
+      render(errorBox(e) + '<p>Bài làm vẫn được lưu. Có mạng lại thì bấm chấm lại.</p><div class="row-actions"><button class="btn primary" id="cham-lai">Chấm lại</button></div>', "err");
+      document.getElementById("cham-lai").onclick = function () { deCham(P); };
+    });
   }
   function deKetQua(n, phan) {
     quiz = { view: "de", khu: "toeic", de: n };
     var kq = load("toeic:de-kq") || {}, ks = phan.map(function (p) { return n + "-" + p; });
-    Promise.all(phan.map(function (p) { return getSubject(deMon(n, p)); })).then(function (ds) {
+    taiRoi(Promise.all(phan.map(function (p) { return getSubject(deMon(n, p)); })), function (ds) {
       var parts = [];
       ds.forEach(function (d, j) {
         var k = kq[ks[j]];
@@ -1049,7 +1070,7 @@
           wireHearts(box);
         });
       });
-    }).catch(function (e) { render(errorBox(e), "err"); });
+    });
   }
 
   /* Thanh mục bên trái (điện thoại: hàng ngang vuốt được). items: [{ html, on, done }] */
@@ -1457,7 +1478,7 @@
     var m = findSubject(ma); if (!m) return subjectsView(quiz.khu);
     quiz = { view: "thi", mon: ma, khu: khuOf(m) };
     render('<p class="loading">Đang tải câu hỏi...</p>', "loading");
-    getSubject(m).then(function (d) {
+    taiRoi(getSubject(m), function (d) {
       var chs = d.chuong.filter(function (c) { return c.cau.length; }), u = unitOf(ma);
       var prev = load("thi-cai-dat:" + ma) || {};
       var cfg = { chs: (prev.chs || []).filter(function (id) { return findChapter(d, id); }), n: prev.n || 30, mode: prev.mode || "that", minutes: prev.minutes || 45 };
@@ -1530,7 +1551,7 @@
         };
       }
       paint();
-    }).catch(function (e) { render(errorBox(e), "err"); });
+    });
   }
 
   /* ---------- Đồng hồ: đếm thời gian làm bài, và đếm ngược khi thi thật ----------
@@ -1660,7 +1681,11 @@
       bong.removeAttribute("id"); bong.setAttribute("aria-hidden", "true"); bong.inert = true;
       bong.className = "panel qcard bong"; bong.style.cssText = "left:" + (o0.left - t0.left) + "px;top:" + (o0.top - t0.top) + "px;width:" + o0.width + "px";
     }
+    var nghe = main.querySelector("#qcard audio");
     render(h, "quiz");
+    /* Câu sau chung audio: giữ nguyên thanh phát để không dừng, không về đầu */
+    var ngheMoi = main.querySelector("#qcard audio");
+    if (nghe && ngheMoi && nghe.getAttribute("src") === ngheMoi.getAttribute("src")) ngheMoi.replaceWith(nghe);
     if (bong && bong.animate) {
       main.querySelector(".page").appendChild(bong);
       bong.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateX(" + -dir * 90 + "px) rotate(" + -dir * 1.5 + "deg)" }], { duration: 140, easing: "ease-in", fill: "forwards" }).onfinish = function () { bong.remove(); };
@@ -1722,7 +1747,7 @@
     var ok = it.order[pos] === 0;
     s.streak = ok ? (s.streak || 0) + 1 : 0;
     recordAnswer(s.d.ma_mon, it.q.id, ok);
-    save();
+    save(); xongLuyen(s);
     main.querySelectorAll(".opt").forEach(function (o) {
       var p = +o.getAttribute("data-p");
       o.disabled = true;
@@ -1761,7 +1786,7 @@
     var ok = it.pick === 0;
     s.streak = ok ? (s.streak || 0) + 1 : 0;
     recordAnswer(s.d.ma_mon, it.q.id, ok);
-    save(); renderQuiz(0);
+    save(); xongLuyen(s); renderQuiz(0);
     var ex = main.querySelector(".explain"); if (ex && ex.getBoundingClientRect().bottom > window.innerHeight - 84) ex.scrollIntoView({ block: "nearest" });
   }
   function go(d) {
@@ -1828,6 +1853,16 @@
     requestAnimationFrame(step);
   }
 
+  /* Luyện tập trả lời đủ câu = đã xong: ghi lịch sử và điểm, xóa tiến độ ngay, không chờ bấm "Xem kết quả" */
+  function xongLuyen(s) {
+    if (s.finished || s.items.some(function (it) { return it.pick === null; })) return;
+    pauseClock();
+    var dung = s.items.filter(function (it) { return it.order[it.pick] === 0; }).length, tong = s.items.length;
+    logHistory(s, dung, tong);
+    s.finished = true;
+    store(s.key, null);
+    if (s.kind === "chuong" && !s.retry) store("diem:" + s.d.ma_mon + ":" + s.ch.id, { dung: dung, tong: tong });
+  }
   function results() {
     var s = quiz.s;
     pauseClock();
@@ -1837,13 +1872,6 @@
     var wrong = s.items.filter(function (it) { return it.pick !== null && it.order[it.pick] !== 0; });
     var skip = s.items.filter(function (it) { return it.pick === null; });
     var pr = total ? right.length * 100 / total : 0, pw = total ? (ex ? wrong.length + skip.length : wrong.length) * 100 / total : 0;
-    if (!ex && !skip.length && !s.finished) {
-      /* Luyện tập làm đủ câu = đã xong: ghi lịch sử, xóa tiến độ */
-      logHistory(s, right.length, total);
-      s.finished = true;
-      store(s.key, null);
-      if (s.kind === "chuong" && !s.retry) store("diem:" + s.d.ma_mon + ":" + s.ch.id, { dung: right.length, tong: total });
-    }
     var redo = ex ? wrong.concat(skip) : wrong, review = ex ? redo : wrong;
     var h = '<div class="quiz-top"><button class="btn q-ve" id="ve-chuong">' + LUI + "<span>Các " + unitOf(s.d.ma_mon) + " " + esc(s.d.mon) + "</span></button></div>"
       + '<section class="panel score"><h2>' + esc(s.title) + "</h2>"
@@ -1883,8 +1911,12 @@
     if (b) b.onclick = function () { var c = load("thi-cai-dat:" + s.d.ma_mon); if (s.exam && s.exam.de && findChapter(s.d, s.exam.de)) startPaper(s.d, findChapter(s.d, s.exam.de)); else if (c) startExam(s.d, c); else examSetup(s.d.ma_mon); };
     b = document.getElementById("lai-sai");
     if (b) b.onclick = function () {
-      if (s.kind === "thi") startRetryList(s.d, redo, s);
-      else { start(s.d, s.ch, redo.map(function (it) { return it.q.id; })); top(); }
+      function lai() {
+        if (s.kind === "thi") startRetryList(s.d, redo, s);
+        else { start(s.d, s.ch, redo.map(function (it) { return it.q.id; })); top(); }
+      }
+      if (s.finished) lai();
+      else modal({ title: "Bỏ lượt đang làm dở?", body: "<p>Còn <b>" + skip.length + "</b> câu chưa làm. Làm lại câu sai bây giờ sẽ bỏ lượt này.</p>", okText: "Làm lại câu sai", onOk: lai });
     };
     b = document.getElementById("lam-tiep");
     if (b) b.onclick = function () { quiz.view = "quiz"; s.cur = s.items.indexOf(skip[0]); save(); renderQuiz(0); top(); };
@@ -1894,7 +1926,7 @@
   var docsMon = null;
   function docs() {
     render('<p class="loading">Đang tải...</p>', "loading");
-    getRegistry().then(function (reg) {
+    taiRoi(getRegistry(), function (reg) {
       if (docsMon && findSubject(docsMon)) return docsSubject(docsMon);
       var h = "<h1>Tài liệu môn học</h1>";
       ["hien-tai", "tong"].forEach(function (k) {
@@ -1905,12 +1937,12 @@
       });
       render(h, "tai-lieu");
       main.querySelectorAll("[data-mon]").forEach(function (b) { b.addEventListener("click", function () { docsSubject(b.getAttribute("data-mon")); top(); }); });
-    }).catch(function (e) { render(errorBox(e), "err"); });
+    });
   }
   function docsSubject(ma) {
     var m = findSubject(ma); docsMon = ma;
     var p = m.file_cau_hoi ? getSubject(m).catch(function () { return null; }) : Promise.resolve(null);
-    p.then(function (d) {
+    taiRoi(p, function (d) {
       var list = m.tai_lieu || [];
       var h = '<div class="crumbs"><button class="link-btn" id="ve-tl">' + LUI + 'Tài liệu</button><span>/</span><span>' + esc(m.ten) + "</span></div>"
         + '<header class="dau" style="--c:' + monMau(m) + '">' + hinhMon(m) + "<h1>" + esc(m.ten) + '</h1><span class="po-sub">' + list.length + ' tài liệu</span></header><div class="ocs giay" style="--c:' + monMau(m) + '">';
@@ -2044,7 +2076,7 @@
   /* ================= LỊCH SỬ ================= */
   function historyView() {
     render('<p class="loading">Đang tải...</p>', "loading");
-    getRegistry().then(function () {
+    taiRoi(getRegistry(), function () {
       var list = load("lich-su") || [];
       var h = "<h1>Lịch sử làm bài</h1>";
       if (!list.length) h += '<div class="panel empty"><p><b>Chưa có lần làm bài nào.</b></p><p class="muted">Làm xong một chương hoặc một bài thi thử thì kết quả sẽ hiện ở đây.</p><a class="btn" href="#trac-nghiem">Làm trắc nghiệm</a></div>';
@@ -2065,13 +2097,13 @@
       });
       if (day) h += "</div></section>";
       render(h, "lich-su");
-    }).catch(function (e) { render(errorBox(e), "err"); });
+    });
   }
 
   /* ---------- Phím tắt khi làm bài ---------- */
   document.addEventListener("keydown", function (e) {
     if (!quiz.s || quiz.view !== "quiz" || !main.querySelector(".qcard") || e.ctrlKey || e.metaKey || e.altKey || document.querySelector(".modal-wrap")) return;
-    var t = e.target; if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA")) return;
+    var t = e.target; if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || (t.tagName === "AUDIO" && /^Arrow/.test(e.key)))) return;   /* mũi tên ở thanh audio là tua */
     var map = { A: 0, B: 1, C: 2, D: 3, "1": 0, "2": 1, "3": 2, "4": 3 }, k = e.key.toUpperCase();
     if (k in map) { choose(map[k]); e.preventDefault(); }
     else if (e.key === "ArrowRight") { go(1); e.preventDefault(); }
@@ -2121,5 +2153,7 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });
   }
 
+  /* Tải lại trang: mở lại đúng tầng đang xem */
+  if (history.state && history.state.duong) { duongCu = history.state.duong; moTang(duongCu); }
   setTimeout(route, 0);
 })();

@@ -11,7 +11,9 @@ web-hoc-tap/
 ├─ index.html              trang web duy nhất
 ├─ giao-dien/
 │  ├─ style.css            giao diện dùng chung (có nền sáng và tối)
-│  └─ app.js               code dùng chung cho mọi môn
+│  ├─ app.js               code dùng chung cho mọi môn
+│  ├─ dong-bo.js           đăng nhập Google, đồng bộ tiến độ giữa các máy
+│  └─ dong-bo.test.js      kiểm tra phần gộp dữ liệu: node giao-dien/dong-bo.test.js
 ├─ du-lieu/
 │  ├─ danh-sach-mon.json   danh sách môn học
 │  └─ <ma-mon>.json        câu hỏi của từng môn (vd: mang-may-tinh.json)
@@ -20,7 +22,8 @@ web-hoc-tap/
 │  ├─ logo.svg             logo MichielEdu (biểu tượng tab trình duyệt)
 │  └─ mon/<ma-mon>.svg     biểu tượng của từng môn
 ├─ images/                 ảnh cá nhân dùng ở trang chủ (anh-dai-dien.jpg)
-└─ thu-vien/katex/         thư viện vẽ công thức toán (không cần mạng)
+├─ thu-vien/katex/         thư viện vẽ công thức toán (không cần mạng)
+└─ thu-vien/firebase/      Firebase JS SDK 13.5.1 (Apache-2.0), chỉ tải khi đăng nhập
 ```
 
 ## Thêm hoặc sửa nội dung
@@ -33,4 +36,5 @@ web-hoc-tap/
 
 ## Lưu ý
 - Mở `index.html` bằng cách bấm đúp sẽ KHÔNG đọc được file .json (trình duyệt chặn). Xem trên GitHub Pages hoặc chạy server nhỏ (vd: VS Code + Live Server).
-- Tiến độ, điểm, Sổ ôn tập, lịch sử và lựa chọn sáng/tối chỉ lưu trong trình duyệt của từng máy.
+- Tiến độ, điểm, Sổ ôn tập và lịch sử lưu trong trình duyệt; ai đăng nhập Google thì được đồng bộ qua Firestore (gói miễn phí). Lựa chọn sáng/tối chỉ lưu trên từng máy.
+- `firebaseConfig` nằm ở đầu `giao-dien/dong-bo.js`; để `null` thì web tắt đăng nhập. Rules của Firestore phải giữ: mỗi người chỉ đọc, ghi `nguoi-dung/<uid của mình>`.

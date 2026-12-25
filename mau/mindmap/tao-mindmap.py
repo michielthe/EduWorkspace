@@ -24,6 +24,7 @@ def tex(s):
         elif p.startswith("$"):
             ra.append(p)
         else:
+            p = re.sub(r'"([^"]*)"', r"“\1”", p)
             ra.append(re.sub(r"(?<!\\)([%&#_])", r"\\\1", p))
     return re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", "".join(ra))
 

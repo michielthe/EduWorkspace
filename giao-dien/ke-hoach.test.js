@@ -1,0 +1,30 @@
+/* Chạy: node giao-dien/ke-hoach.test.js */
+var assert = require("assert"), K = require("./ke-hoach.js"), eq = assert.deepStrictEqual;
+/* chưa có ngày thi: lịch như cũ */
+var r = null, nay = 100, moc = [];
+for (var i = 0; i < 6; i++) { r = K.hen(r, true, nay); moc.push(r[0]); nay = r[1]; }
+eq(moc, [3, 8, 20, 50, 125, 180]);
+eq(K.hen([8, 105], false, 100), [0, 100]); eq(K.hen([0, 100], true, 100), [1, 101]); eq(K.hen([3, 103], true, 101), [3, 103]);
+/* còn 10 ngày thi: gặp lại ở ngày 3 và ngày 7, không câu nào bị hẹn ra sau hôm thi */
+r = K.hen(null, true, 100, 110); eq(K.han(r, 110, 100), 103);
+r = K.hen(r, true, 103, 110); eq(r, [8, 111]); eq(K.han(r, 110, 103), 107);
+r = K.hen(r, true, 107, 110); eq(r, [10, 117]); eq(K.han(r, 110, 107), 117);
+/* học mới 3 ngày trước hôm thi thì vẫn gặp lại một lần; thi xong thì về lịch thường */
+r = K.hen(null, true, 107, 110); eq(K.han(r, 110, 107), 109); eq(K.han(r, 110, 111), 110);
+
+function tong(k, i) { return k.lich.reduce(function (s, o) { return s + o.filter(function (x) { return x.i === i && !x.thu; }).reduce(function (a, x) { return a + x.p; }, 0); }, 0); }
+function mon(con, viec, xong, nay) { return { con: con, viec: viec, xong: xong || 0, nay: nay == null ? viec : nay }; }
+/* đủ giờ: làm hết việc, không ngày nào quá giờ, không học môn đã thi */
+var ds = [mon(10, 100), mon(4, 120), mon(-2, 50), mon(20, 200)], k = K.chia(ds, 60);
+eq(k.thieu, []); [100, 120, 0, 200].forEach(function (v, i) { assert(Math.abs(tong(k, i) - v) < 1, i); });
+k.lich.forEach(function (o, d) { assert(o.reduce(function (s, x) { return s + x.p; }, 0) <= 60.01); o.forEach(function (x) { assert(d < ds[x.i].con); }); });
+/* làm xong phần hôm nay thì hôm nay hết việc, không đẻ thêm */
+eq(K.chia([mon(11, 90, 10)], 60).lich[0], []);
+/* câu chưa đến hạn thì hôm nay không có việc */
+eq(K.chia([mon(11, 90, 0, 0)], 60).lich[0], []);
+/* không kịp thì báo thiếu, và số phút gợi ý là vừa đủ */
+ds = [mon(4, 300), mon(6, 60)]; eq(K.chia(ds, 60).thieu.length > 0, true);
+var c = K.canPhut(ds); eq(K.chia(ds, c).thieu, []); assert(K.chia(ds, c - 5).thieu.length);
+/* mai thi: hôm nay vẫn học */
+assert(tong(K.chia([mon(1, 20)], 60), 0) > 19); eq(K.chia([], 60).lich, []);
+console.log("ok");

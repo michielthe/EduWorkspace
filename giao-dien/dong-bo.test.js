@@ -16,4 +16,8 @@ eq(gop("tien-do:m:c1", { cur: 1 }, { cur: 5 }, { cur: 3 }, true), { cur: 5 });
 eq(gop("tien-do:m:c1", { cur: 1 }, { cur: 1 }, null, true), null);
 /* lịch sử: gộp, không trùng, mới lên trước */
 eq(gop("lich-su", null, [{ t: 3, ma: "a" }, { t: 1, ma: "a" }], [{ t: 2, ma: "b" }, { t: 1, ma: "a" }], true).map(function (r) { return r.t; }), [3, 2, 1]);
+/* số câu mỗi ngày: mỗi máy giữ phần của mình, cộng được với nhau */
+eq(gop("hoc:ngay", { 1: { a: { m: 2 } } }, { 1: { a: { m: 5 } } }, { 1: { a: { m: 2 }, b: { m: 3 } } }, false), { 1: { a: { m: 5 }, b: { m: 3 } } });
+/* ngày thi hai môn khác nhau đặt ở hai máy */
+eq(gop("hoc:thi", null, { m: "2026-12-31" }, { n: "2027-01-02" }, false), { n: "2027-01-02", m: "2026-12-31" });
 console.log("ok");

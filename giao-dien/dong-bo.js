@@ -14,7 +14,7 @@ var DongBo = (function () {
     measurementId: "G-2C61T7DS8P"
   };
   var PREFIX = "hoc-tap:v1:", GOC = "dong-bo:goc:", CHO = 15000;
-  var DUOC = /^(so-on-tap:|lich-su$|tien-do:|thi-thu:|diem:|luyen:|tu-nho:|on-nho:|toeic:de-)/;
+  var DUOC = /^(so-on-tap:|lich-su$|tien-do:|thi-thu:|diem:|luyen:|tu-nho:|on-nho:|hoc:|toeic:de-)/;
 
   function doc(k) { try { return JSON.parse(localStorage.getItem(PREFIX + k)); } catch (e) { return null; } }
   /* Không nuốt lỗi như store() của app.js: ghi hỏng mà vẫn ghi mốc thì lần sau dữ liệu cũ sẽ đè dữ liệu mới. */
@@ -23,7 +23,7 @@ var DongBo = (function () {
   /* ---------- Gộp hai máy ---------- */
   function bang(a, b) { return JSON.stringify(a == null ? null : a) === JSON.stringify(b == null ? null : b); }
   /* Số tầng gộp theo từng mục; 0 = cả khóa là một khối, máy sửa sau thắng. */
-  function tang(k) { return /^so-on-tap:/.test(k) ? 2 : /^(luyen:|on-nho:|toeic:de-kq$)/.test(k) ? 1 : 0; }
+  function tang(k) { return k === "hoc:ngay" ? 3 : /^(so-on-tap:|hoc:bo$)/.test(k) ? 2 : /^(luyen:|on-nho:|hoc:|toeic:de-kq$)/.test(k) ? 1 : 0; }
   function gopTang(goc, may, xa, n, mayMoi) {
     if (bang(may, goc)) return xa;
     if (bang(xa, goc) || bang(may, xa)) return may;
@@ -55,7 +55,8 @@ var DongBo = (function () {
     }).catch(function (e) { fb = null; throw e; });
     return fb;
   }
-  function chu() { return doc("dong-bo:chu"); }                     /* { uid, email }: tiến độ trên máy này thuộc tài khoản nào */
+  function chu() { return doc("dong-bo:chu"); }                     /* { uid, email, ten, anh }: tiến độ trên máy này thuộc tài khoản nào */
+  function nhoChu(u) { ghi("dong-bo:chu", { uid: u.uid, email: u.email, ten: u.displayName || "", anh: u.photoURL || "" }); }
   function khoaMay() {
     var ks = {};
     for (var i = 0; i < localStorage.length; i++) {
@@ -102,12 +103,13 @@ var DongBo = (function () {
     if (!CAU_HINH || !chu()) return Promise.resolve();
     if (dangChay) { chayLai = true; return dangChay; }
     clearTimeout(hen); hen = null;
-    var doi = [];
+    var doi = [], veLai = false;
     dangChay = tai().then(function (o) {
       if (!nguoi || nguoi.uid !== chu().uid) throw { code: "het-phien" };
+      if (chu().ten === undefined) { nhoChu(nguoi); ghi("dong-bo:moc", null); veLai = true; }     /* đăng nhập từ bản cũ, bản đó bỏ qua các mục hoc:* nên kéo lại từ đầu */
       bao([]);
       return motLuot(o, nguoi.uid);
-    }).then(function (d) { doi = d; loi = ""; lanCuoi = Date.now(); }, function (e) { loi = e && e.code || "loi"; if (window.console) console.warn("Đồng bộ:", e); })
+    }).then(function (d) { doi = veLai ? d.concat("dong-bo:chu") : d; loi = ""; lanCuoi = Date.now(); }, function (e) { loi = e && e.code || "loi"; if (window.console) console.warn("Đồng bộ:", e); })
       .then(function () { dangChay = null; bao(doi); if (chayLai) { chayLai = false; return chay(); } });
     return dangChay;
   }
@@ -148,7 +150,7 @@ var DongBo = (function () {
       return o.A.signInWithPopup(o.auth, new o.A.GoogleAuthProvider()).then(function (r) {
         var c = chu(), u = r.user;
         if (c && c.uid !== u.uid) return o.A.signOut(o.auth).then(function () { throw { code: "khac-chu", email: c.email }; });
-        nguoi = u; ghi("dong-bo:chu", { uid: u.uid, email: u.email });
+        nguoi = u; nhoChu(u);
         return chay();
       });
     },
@@ -159,7 +161,7 @@ var DongBo = (function () {
         return tai();
       }).then(function (o) { return o.A.signOut(o.auth); }).then(function () {
         khoaMay().forEach(function (k) { ghi(k, null); ghi(GOC + k, null); });
-        ["chu", "moc", "t"].forEach(function (x) { ghi("dong-bo:" + x, null); });
+        ["chu", "moc", "t", "may"].forEach(function (x) { ghi("dong-bo:" + x, null); });
         bao(["*"]);
       });
     },

@@ -21,7 +21,8 @@ web-hoc-tap/
 ├─ tai-lieu/<ma-mon>/      file PDF tóm tắt của môn đó
 ├─ hinh/
 │  ├─ logo.svg             logo MichielEdu (biểu tượng tab trình duyệt)
-│  └─ mon/<ma-mon>.svg     biểu tượng của từng môn
+│  ├─ mon/<ma-mon>.svg     biểu tượng của từng môn
+│  └─ gioi-thieu/          ảnh trang tóm tắt dùng ở trang Giới thiệu
 ├─ docs/Quy tac mindmap.md  cách làm trang mindmap đầu bản tóm tắt
 ├─ mau/mindmap/            khuôn, công cụ và nội dung nguồn của mindmap
 ├─ images/                 ảnh cá nhân dùng ở trang chủ (anh-dai-dien.jpg)
@@ -35,6 +36,7 @@ web-hoc-tap/
 - Thêm tài liệu: chép PDF vào `tai-lieu/<ma-mon>/`, thêm một dòng vào `tai_lieu` của môn, dạng
   `{ "ten": "Chương 1 - ...", "loai": "Tóm tắt", "chuong": "c1", "file": "tai-lieu/<ma-mon>/tt-chuong-01-....pdf" }`.
   `chuong` là id chương để hiện nút “Tóm tắt” cạnh chương đó.
+- Bài thử TOEIC ở trang Giới thiệu: mã câu nằm trong `GT_KY` của `app.js`. Đổi mã câu đó trong dữ liệu thì sửa cả ở đây.
 - Biểu tượng môn: hình SVG nét một màu trong `hinh/mon/`, web tự tô màu. Chi tiết trong “Quy định tổng cho website”.
 
 ## Lưu ý

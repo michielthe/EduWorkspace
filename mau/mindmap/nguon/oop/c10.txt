@@ -1,0 +1,51 @@
+= Chương 10: Xử lý ngoại lệ
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=rd](f)at(0,0){f(): throw 1};\node[hop=b3](u)at(3.6,0){hủy b, rồi a};\node[hop=b2](m)at(7.2,0){main: catch (int)};\draw[mui](f)--(u);\draw[mui](u)--(m);\end{tikzpicture}}
+# A\\Cơ bản
+## 1. Cách truyền thống
+- **Dừng ngay**: thường vẫn xử lý được rồi chạy tiếp
+- **Trả giá trị đặc biệt**: có thể đã dùng hết miền giá trị; phải kiểm tra mỗi lần gọi; constructor không có return
+- **Error state** (`errno`): dễ bị bỏ qua, không hợp xử lý song song
+- **Gọi một hàm khi có lỗi**
+## 2. try, throw, catch
+* `try { ... throw x; } catch (kieu e) { ... }`
+- **Tách phần xử lý lỗi** khỏi chương trình chính. Mỗi `try` có **ít nhất một** `catch`
+- Sau `throw`, lệnh còn lại trong `try` bị bỏ qua. Không catch nào khớp: **terminate**
++ `throw "divide by zero";` phải bắt bằng `const char*`, bắt `char*` không khớp
+## 3. Catch khớp khi
+* (1) Cùng kiểu\quad (2) Catch là **lớp cơ sở**\\ (3) Con trỏ và (1) hoặc (2)\quad (4) **Tham chiếu** và (1) hoặc (2)
+- Xét **từ trên xuống**, cái đầu tiên khớp sẽ chạy: **lớp con trước, lớp cha sau**
+- `catch(...)` bắt mọi kiểu, đặt **cuối cùng**
+# B\\Lan truyền
+## 4. Ném lại
+- Ném giá trị mới, hoặc `throw;` để ném lại **đúng ngoại lệ vừa nhận**
+## 4. Stack unwinding
+- Chạy ngược lên các tầng gọi hàm tìm catch khớp; **object cục bộ bị hủy** theo thứ tự ngược lúc tạo
++ \giua\hbA
+## 4. Đặc tả throw
+- Mặc định: ném mọi kiểu. `throw(char, int)`: chỉ hai kiểu đó. `throw()`: không ném gì
+- Hiện đại dùng **noexcept**; `throw(int)` bị báo lỗi từ C++17
+# C\\Tài nguyên,\\constructor
+## 5. Rò rỉ tài nguyên
+- `throw` làm lệnh `delete[] p;` phía sau bị bỏ qua: **memory leak**
+- `operator=`: cấp phát vào biến tạm trước, thành công mới `delete[]` vùng cũ
+- Không hợp với template: mỗi kiểu có thể ném ngoại lệ khác nhau
+## 5. RAII
+* **Acquire trong constructor, release trong destructor**
+- Destructor luôn chạy khi unwinding. Dùng cho thread lock, bộ nhớ động, file
++ Guard g rồi throw: in `open use close caught`
+## 6. Constructor ném ngoại lệ
+* Destructor của **chính nó không chạy**, member đã tạo xong **vẫn được hủy**
++ A chứa R, `A()` ném lỗi: in `R A ~R caught`
+## 6. try lồng nhau, class ngoại lệ
+- Catch trong không khớp thì ra **try ngoài** tìm tiếp
+- Class riêng cho từng lỗi: `class bad_index{};` rồi `throw bad_index();`
+- Bắt lớp cha **bằng giá trị**: object bị **slicing**
+# D\\Dễ nhầm
+## Các cặp dễ nhầm
+- `throw x;` ném cái mới; `throw;` ném lại cái đang xử lý (chỉ trong catch)
+- `throw()` là đặc tả cũ; `noexcept` là cách hiện đại
+## Lỗi thường gặp
+- Đặt catch lớp cha trước lớp con: catch sau không bao giờ chạy
+- `new`, `delete` thủ công mà giữa chừng có throw: dùng RAII
+- Viết `try` mà không có `catch`: lỗi biên dịch

@@ -22,6 +22,8 @@ web-hoc-tap/
 ├─ hinh/
 │  ├─ logo.svg             logo MichielEdu (biểu tượng tab trình duyệt)
 │  └─ mon/<ma-mon>.svg     biểu tượng của từng môn
+├─ docs/Quy tac mindmap.md  cách làm trang mindmap đầu bản tóm tắt
+├─ mau/mindmap/            khuôn, công cụ và nội dung nguồn của mindmap
 ├─ images/                 ảnh cá nhân dùng ở trang chủ (anh-dai-dien.jpg)
 ├─ thu-vien/katex/         thư viện vẽ công thức toán (không cần mạng)
 └─ thu-vien/firebase/      Firebase JS SDK 13.5.1 (Apache-2.0), chỉ tải khi đăng nhập

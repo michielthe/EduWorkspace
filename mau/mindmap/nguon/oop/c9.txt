@@ -1,0 +1,45 @@
+= Chương 9: Mẫu thiết kế (Design Pattern)
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=b3](c)at(0,0){Component};\node[hop=b3](l)at(-1.1,-1.05){Leaf};\node[hop=b3](b)at(1.1,-1.05){Composite};\draw[line width=0.7pt,draw=b1](l)|-(0,-0.6);\draw[line width=0.7pt,draw=b1](b)|-(0,-0.6);\draw[kt](0,-0.6)--(c);\draw[{Diamond[open,length=3mm,width=1.8mm]}-,line width=0.7pt,draw=b1](b.east)--++(0.3,0)|-(c.east);\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}\node[hop=b1](a)at(0,0){App (XML)};\node[dam](b)at(2.8,0){Adapter};\node[hop=b2](c)at(5.9,0){Thư viện (JSON)};\draw[mui](a)--(b);\draw[mui](b)--(c);\end{tikzpicture}}
+# A\\Pattern
+## 1. Khái niệm
+- Mô tả **một vấn đề và cốt lõi của giải pháp**, đủ trừu tượng để tái sử dụng; thường dùng inheritance, polymorphism
+* 4 thành phần: **Name**, **Problem description**, **Solution description**, **Consequences**
+## 1. Lợi ích
+- Đã kiểm chứng, dễ tái sử dụng; có tên chung để giao tiếp; giảm refactoring, giảm codebase
+# B\\Creational:\\tạo object
+## 2. Singleton
+- **Một instance duy nhất** + **điểm truy cập toàn cục**
+* Constructor **private** + **static** creation method `getInstance()`
++ `if (instance == nullptr) instance = new Config();`\\ `return instance;`
+- Dùng cho: database dùng chung, configuration, logger, caching
+- Nhược: vi phạm **Single Responsibility**; phải xử lý riêng khi **đa luồng**
+## 4. Factory Method
+- Interface tạo object ở **superclass**, **subclass** thay đổi kiểu object được tạo
++ `IAnimal* a = create(DOG); a->speak();`\quad in Woof
+- Ví dụ slide là hàm tĩnh dùng `switch`, thường gọi là **simple factory**
+## 5. Prototype
+- Sao chép object mà **không phụ thuộc class** của nó
+* Giao việc sao chép cho chính object: `virtual Shape* clone() = 0;`
++ `Shape* clone() { return new Circle(*this); }`\\ Clone lúc x = 7, sửa bản gốc thành 9, bản sao vẫn 7
+# C\\Structural:\\tổ chức class
+## 3. Composite
+- \haicot[6.6cm]{Ghép object thành **cấu trúc cây**, xử lý phần tử đơn và phức hợp **đồng nhất**\\ Client làm việc qua Component}{\usebox\hbA}
+- **Leaf**: phần tử đơn. **Composite**: chứa children kiểu Component (add, remove, get)
++ Box ngoài chứa Box trong (10, 20) và Product 5: `price()` = 30 + 5 = **35**
+## 6. Adapter
+- Cho các object có interface **không tương thích** làm việc cùng nhau
+- \giua\hbB
+- **Client** dùng **Target** (`Request()`); **Adapter** cài Target, bên trong gọi **Adaptee** (`SpecificRequest()`)
+## 7. Exercise 8.1: hệ thống file
+- Dùng **Composite**: File, Shortcut (1KB) là Leaf; Folder là Composite, có `getSize()` chung
+* `getFreeSpace()` = capacity $-$ tổng `getSize()` các phần tử trong Disk
+# D\\Dễ nhầm
+## Các cặp dễ nhầm
+- **Singleton**: chỉ một instance. **Prototype**: tạo thêm bản sao
+- **Composite**: cấu trúc cây. **Adapter**: đổi interface
+- **Factory**: tạo qua interface tạo. **Prototype**: clone object có sẵn
+## Lỗi thường gặp
+- Constructor của Singleton để public
+- Chép ví dụ Java, C# sang C++ mà không đổi cú pháp

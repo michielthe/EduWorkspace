@@ -235,7 +235,68 @@
       "khu": "hien-tai",
       "icon": "hinh/mon/oop.svg",
       "file_cau_hoi": "du-lieu/oop.json",
-      "tai_lieu": []
+      "tai_lieu": [
+        {
+          "ten": "Chương 1 - Lập trình tổng quát trong C++",
+          "loai": "Tóm tắt",
+          "chuong": "c1",
+          "file": "tai-lieu/oop/tt-chuong-01-lap-trinh-tong-quat-trong-c.pdf"
+        },
+        {
+          "ten": "Chương 2 - Giới thiệu lập trình hướng đối tượng",
+          "loai": "Tóm tắt",
+          "chuong": "c2",
+          "file": "tai-lieu/oop/tt-chuong-02-gioi-thieu-lap-trinh-huong-doi-tuong.pdf"
+        },
+        {
+          "ten": "Chương 3 - Vòng đời của object",
+          "loai": "Tóm tắt",
+          "chuong": "c3",
+          "file": "tai-lieu/oop/tt-chuong-03-vong-doi-cua-object.pdf"
+        },
+        {
+          "ten": "Chương 4 - Nạp chồng toán tử",
+          "loai": "Tóm tắt",
+          "chuong": "c4",
+          "file": "tai-lieu/oop/tt-chuong-04-nap-chong-toan-tu.pdf"
+        },
+        {
+          "ten": "Chương 5 - Sơ đồ lớp (Class Diagram)",
+          "loai": "Tóm tắt",
+          "chuong": "c5",
+          "file": "tai-lieu/oop/tt-chuong-05-so-do-lop-class-diagram.pdf"
+        },
+        {
+          "ten": "Chương 6 - Kế thừa",
+          "loai": "Tóm tắt",
+          "chuong": "c6",
+          "file": "tai-lieu/oop/tt-chuong-06-ke-thua.pdf"
+        },
+        {
+          "ten": "Chương 7 - Vòng đời của object trong kế thừa",
+          "loai": "Tóm tắt",
+          "chuong": "c7",
+          "file": "tai-lieu/oop/tt-chuong-07-vong-doi-cua-object-trong-ke-thua.pdf"
+        },
+        {
+          "ten": "Chương 8 - Đa hình",
+          "loai": "Tóm tắt",
+          "chuong": "c8",
+          "file": "tai-lieu/oop/tt-chuong-08-da-hinh.pdf"
+        },
+        {
+          "ten": "Chương 9 - Mẫu thiết kế (Design Pattern)",
+          "loai": "Tóm tắt",
+          "chuong": "c9",
+          "file": "tai-lieu/oop/tt-chuong-09-mau-thiet-ke-design-pattern.pdf"
+        },
+        {
+          "ten": "Chương 10 - Xử lý ngoại lệ",
+          "loai": "Tóm tắt",
+          "chuong": "c10",
+          "file": "tai-lieu/oop/tt-chuong-10-xu-ly-ngoai-le.pdf"
+        }
+      ]
     },
     {
       "ma_mon": "vi-sinh",

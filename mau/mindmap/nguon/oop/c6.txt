@@ -1,0 +1,44 @@
+= Chương 6: Kế thừa (Inheritance)
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=b1](a)at(0,0){Student};\node[hop=b1](b)at(0,-1.05){ExchangeStudent};\draw[kt](b)--(a);\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}\node[hop=b2](e)at(0,0){ExchangeStudent};\node[hop=b2](s)at(3.6,0){Student};\node[hop=b2](a)at(6.8,0){Address};\draw[kt](e)--node[above,font=\scriptsize]{IS-A}(s);\draw[{Diamond[length=3.2mm,width=2mm]}-,line width=0.7pt](s)--node[above,font=\scriptsize]{HAS-A}(a);\end{tikzpicture}}
+%% \newsavebox\hbC\sbox\hbC{\footnotesize\begin{tabular}{l|ccc}Trong cha&public&protected&private\\\hline public&public&protected&private\\protected&protected&protected&private\\private&\multicolumn{3}{c}{\color{rd}inaccessible ở mọi kiểu}\end{tabular}}
+# A\\Cơ bản
+## 1. Kế thừa
+- \haicot[7.6cm]{**Tái sử dụng** phần chung, tránh lặp code\\ **Base** = superclass = parent: phần chung\\ **Derived** = subclass = child: class mới}{\usebox\hbA}
+## 2. Cú pháp
+* `class Derived : public Base { ... };`
+- Gọi constructor lớp cha bằng **danh sách khởi tạo**: `: Student(name, id, gpa)`
+- Thứ tự tạo: (1) phần lớp cha, (2) thuộc tính theo thứ tự khai báo, (3) thân hàm
+- **protected**: lớp con dùng được, bên ngoài không dùng được
+## 2. Bắt buộc dùng dấu : khi
+- Lớp cha chỉ có constructor có tham số; thuộc tính `const`; thuộc tính tham chiếu; thuộc tính là object không có constructor mặc định
+# B\\Quyền\\truy cập
+## 3. Bảng quyền
+- \giua\hbC
+## 3. Cái "cổng"
+* Kiểu kế thừa chỉ làm quyền **chặt hơn**, không bao giờ nới ra
+- Không ảnh hưởng thành viên **lớp con tự viết** và **object của lớp cha**
++ `class Con : protected Cha`, trong main: `c.hamCon()` được, `c.hamCha()` lỗi, `x.hamCha()` được
+- protected và private chỉ khác ở **lớp cháu**: protected thì cháu còn dùng được
+# C\\Ghi đè,\\quan hệ
+## 4. Method Overriding
+* Lớp con định nghĩa lại method của cha với **cùng signature**
+- **Hiding**: viết lại một bản `test` thì **che mọi overload** còn lại của cha
+* Giữ lại các bản của cha: `using A::test;`
++ Có using, B viết `test(int)`, `test(double)`:\\ `test()` A0, `test(1)` B1, `test(1, 2)` A2, `test(1.5)` Bd
+## 5. IS-A và HAS-A
+- \giua\hbB
+- **IS-A** (kế thừa): khởi tạo bằng tên **lớp cha**, gọi thẳng hàm, dùng được protected
+- **HAS-A** (thành viên): khởi tạo bằng tên **thuộc tính**, gọi `addr.display()`, chỉ dùng public
++ IS-A: Dog–Animal, Car–Vehicle. HAS-A: Car–Engine, Book–Author
+## 6. Bài tập trong slide
+- 5.1: Address, Student, ExchangeStudent. 5.2: Client, Account, SavingAccount (cộng lãi `balance * interestRate`)
+# D\\Dễ nhầm
+## Các cặp dễ nhầm
+- **Overriding**: lớp con viết lại, cùng signature. **Overloading**: cùng tên, khác tham số
+- **Khởi tạo**: sau dấu `:`, lúc vừa tạo. **Gán**: `=` trong thân hàm
+## Lỗi thường gặp
+- Tưởng private của cha dùng được trong lớp con
+- Gọi `Cha(v)` trong thân constructor: phần cha đã tạo xong trước đó
+- Dùng kế thừa cho quan hệ HAS-A (Car kế thừa Engine)

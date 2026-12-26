@@ -1,0 +1,38 @@
+= Chương 8: Tầng liên kết dữ liệu
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[x=0.62cm,y=0.5cm]\foreach \i/\t/\c in {1/p1/rd,2/p2/rd,3/d/b2,4/p4/rd,5/d/b2,6/d/b2,7/d/b2,8/p8/rd,9/d/b2,10/d/b2,11/d/b2}{\draw[\c,fill=\c!12](\i,0)rectangle++(1,1);\node[font=\scriptsize]at(\i+0.5,0.5){\t};\node[font=\tiny,gy]at(\i+0.5,-0.3){\i};}\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[y=0.55cm]\draw[b5,fill=b5!10](0,0)rectangle(2,1)node[midway,font=\scriptsize]{Preamble 8};\draw[b5,fill=b5!10](2,0)rectangle(4,1)node[midway,font=\scriptsize]{MAC đích 6};\draw[b5,fill=b5!10](4,0)rectangle(6.2,1)node[midway,font=\scriptsize]{MAC nguồn 6};\draw[b5,fill=b5!10](6.2,0)rectangle(7.6,1)node[midway,font=\scriptsize]{Type 2};\draw[b5,fill=white](7.6,0)rectangle(9.6,1)node[midway,font=\scriptsize]{Data};\draw[b5,fill=b5!10](9.6,0)rectangle(10.8,1)node[midway,font=\scriptsize]{CRC};\end{tikzpicture}}
+# A\\Tổng quan
+## 1. Nhiệm vụ
+- Chuyển **frame** giữa 2 **node kề** qua 1 link\\ **LLC**: luồng, kiểm lỗi, báo nhận. **MAC**: truy cập đường truyền
+# B\\Phát hiện\\và sửa lỗi
+## 2. Parity
+- **1 chiều**: bắt được khi số bit lỗi **lẻ**, không sửa. **2 chiều**: sửa 1 bit, thêm $N+M+1$ bit
+## 3. Hamming
+* $2^p\ge d+p+1$; parity ở vị trí 1, 2, 4, 8;\quad vị trí lỗi = tổng các nhóm sai
+- \giua\hbA
+- p1: 1, 3, 5, 7, 9, 11;\quad p2: 2, 3, 6, 7, 10, 11;\quad p4: 4–7, 12–15;\quad p8: 8–15
++ Gửi 1011, odd: 1011011. Nhận 1011001: nhóm 2 và 4 sai nên lỗi bit 6
+## 4. Checksum
+- Cộng các số $k$ bit, **cộng vòng**, lấy **bù 1**. Bên nhận cộng ra toàn bit 1 là đúng
+## 4. CRC
+* $R$ = dư của $D\cdot2^r$ chia $G$ (XOR); gửi $\langle D,R\rangle$; bên nhận chia dư 0 là đúng
++ $D=101110$, $G=1001$ thì $R=011$
+# C\\Truy cập\\đường truyền\\(MAC)
+## 5. Phân chia kênh
+- TDM, FDM (mỗi node $R/N$), CDMA (mỗi node một code)
+## 5. Tranh chấp
+- **ALOHA**: pure gửi bất cứ lúc nào (0,18), slotted chỉ đầu khe (0,37)\\ **CSMA/CD** (Ethernet): vừa gửi vừa nghe, đụng thì dừng, chờ **gấp đôi**\\ **CSMA/CA**: tránh đụng độ bằng RTS/CTS
+## 5. Luân phiên
+- **Token passing**: giữ thẻ bài mới gửi. **Polling**: node điều phối hỏi lần lượt
+# D\\ARP
+## 6. ARP
+- Đổi **IP thành MAC**, chỉ trong **cùng mạng**. ARP table trong RAM: IP, MAC, TTL
+- Request **broadcast** (ff.ff.ff.ff.ff.ff), reply **unicast**
+# E\\Ethernet
+## 7. Frame
+- Chuẩn 802.3, bus hoặc star, dùng CSMA/CD\\[2pt] \giua\hbB
+## 7. Type, cáp
+- 0x0800 IPv4, 0x0806 ARP, 0x86DD IPv6\\ 10BASE5: 500 m; 10BASE2: 185 m; 10BASE-T, 100BASE-TX: 100 m
+# F\\Dễ nhầm
+## Địa chỉ khi đi xa
+- **IP giữ nguyên** từ nguồn tới đích; **MAC đổi** ở mỗi node kề

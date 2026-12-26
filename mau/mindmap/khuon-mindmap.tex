@@ -1,0 +1,29 @@
+% Khuôn trang mindmap A4 dọc. Không biên dịch trực tiếp: tao-mindmap.py chèn nội dung rồi chạy xelatex.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=0.8cm,bottom=0.7cm,left=1cm,right=1cm]{geometry}
+\usepackage{fontspec}\setmainfont{Carlito}\setmonofont{DejaVu Sans Mono}[Scale=0.84]
+\usepackage{unicode-math}\setmathfont{Latin Modern Math}
+\usepackage{amsmath,xcolor,tikz}\usetikzlibrary{arrows.meta}\usepackage[edges]{forest}
+\relpenalty=10000\binoppenalty=10000 % không ngắt dòng giữa công thức
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\definecolor{nav}{HTML}{1F4E79}\definecolor{cbg}{HTML}{EAF1F9}\definecolor{ybg}{HTML}{FFF8DC}\definecolor{ybd}{HTML}{E2CF8A}
+\definecolor{gbg}{HTML}{EEF7F0}\definecolor{gbd}{HTML}{9FD0AE}\definecolor{gy}{HTML}{6B6B6B}\definecolor{rd}{HTML}{C0392B}
+\definecolor{b1}{HTML}{2E75B6}\definecolor{b2}{HTML}{1E7B3C}\definecolor{b3}{HTML}{C55A11}\definecolor{b4}{HTML}{6C4FD6}\definecolor{b5}{HTML}{0F7F8E}\definecolor{b6}{HTML}{A23B72}
+\newcommand{\mmtieude}[1]{\centering\begin{tikzpicture}\node[fill=nav,text=white,text width=18.5cm,align=center,inner sep=6pt]{{\Large\bfseries #1}\quad{\small Mindmap ôn nhanh, số mục trùng với bản tóm tắt}};\end{tikzpicture}\par\vspace{4pt}}
+% ô có hình bên phải: \haicot[bề rộng chữ]{chữ}{hình}; hình nằm giữa dòng: \giua\hbA
+\newcommand{\haicot}[3][7.75cm]{\begin{minipage}[c]{#1}\raggedright #2\end{minipage}\hfill\begin{minipage}[c]{\dimexpr11.85cm-#1\relax}\raggedleft #3\end{minipage}}
+\newcommand{\giua}[1]{\raisebox{-0.45\height}{\usebox#1}}
+\newcommand{\cochu}{\small}
+\tikzset{
+ L1/.style={fill=#1,text=white,font=\bfseries,inner sep=4pt,align=center,text width=2.05cm,minimum height=1.6cm},
+ L2/.style={draw=#1!50,fill=#1!9,line width=0.6pt,font=\cochu\bfseries,inner sep=4pt,text width=2.95cm,align=flush left},
+ L3/.style={draw=#1!35,fill=white,line width=0.5pt,font=\cochu,inner xsep=4pt,inner ysep=2.4pt,text width=11.95cm,align=flush left}}
+% nhanh=<màu>: tô cả nhánh; RU: ô công thức (vàng); EX: ô ví dụ (xanh lá)
+\forestset{
+ nhanh/.style={node options={L1=#1},for descendants={edge={#1!70,line width=0.8pt}},
+   for children={node options={L2=#1},for children={node options={L3=#1}}}},
+ RU/.style={before typesetting nodes={node options={draw=ybd,fill=ybg}}},
+ EX/.style={before typesetting nodes={node options={draw=gbd,fill=gbg}}}}
+\begin{document}
+%NOIDUNG%
+\end{document}

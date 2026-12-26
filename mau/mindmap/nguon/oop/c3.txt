@@ -1,0 +1,45 @@
+= Chương 3: Vòng đời của object
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=b2](a)at(0,0){Tạo object\\\textbf{constructor}};\node[hop=b1](b)at(3.9,0){Sử dụng\\gọi method};\node[hop=rd](c)at(8.1,0){Ra khỏi scope, delete\\\textbf{destructor}};\draw[mui](a)--(b);\draw[mui](b)--(c);\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}\node[dam](s)at(0,0.9){Fraction::count = 3};\foreach \x/\t in {-1.5/{a: 0/1},0/{b: 1/2},1.5/{c: 1/2}}{\node[hop=b3,inner sep=2pt](n)at(\x,0){\t};\draw[mui,dashed](n)--(s);}\end{tikzpicture}}
+# A\\Tạo và hủy\\object
+## Vòng đời
+- \giua\hbA
+## 1. Constructor
+* **Trùng tên class**, **không có kiểu trả về**, tự gọi khi tạo object, **overload được**
+- **Default**: không tham số. Class **chưa có constructor nào** thì C++ cung cấp bản ngầm định
+- **Parameterized**: nhận tham số, overload nhiều bản. `Fraction f(1, 2);`
+- **Copy**: nhận `const Fraction& frac`. Không tự viết thì có bản ngầm định. `Fraction f2(f1);`
+- Nên có ít nhất **3 constructor**: default, copy, parameterized khởi tạo tất cả attribute
+## 1. Khi nào gọi copy constructor?
+* (1) Khởi tạo object từ object đã có\\ (2) Truyền object **theo giá trị** vào hàm\\ (3) Trả về object **theo giá trị** từ hàm
+## 2. Destructor
+* `~Tên_class()`: không tham số, không kiểu trả về, **chỉ có một**, không overload
+- Dọn dẹp tài nguyên. Gọi khi object **ra khỏi scope** hoặc bị `delete`
++ `this->data = new int[length];` thì destructor viết `delete[] this->data;`
+# B\\Static,\\Template
+## 3. Static attribute
+- **Một bản** trong bộ nhớ, dùng chung, thuộc về **class**
+* Khởi tạo **ngoài class**: `int Fraction::count = 0;`
+## 3. Static function
+- **Không có `this`**, chỉ truy cập được static attribute
+- Gọi: `Fraction::printCount();` hoặc `obj.printCount();`
+## 3. Ví dụ đếm object
++ \haicot[6.6cm]{Tạo a, b, c: in **3**\\ Vào khối, tạo d: in **4**\\ Ra khỏi khối, d bị hủy: in **3**}{\usebox\hbB}
+- Ứng dụng: tạo ID duy nhất, đếm object, cài đặt toàn ứng dụng, log tập trung
+## 4. Class Template
+* `template <class T> class Array { int size; T* data; ... };`
+- Một class cho **mọi kiểu**: tái sử dụng, an toàn kiểu, giảm trùng lặp
+- Khi dùng phải ghi kiểu: `Array<int>`, `Array<Fraction>`
+## 5. Bài tập trong slide
+- Fraction nhiều constructor (kể cả từ chuỗi "1/2"); đếm số Fraction; Array giải phóng bộ nhớ; Array kiểu bất kỳ
+# C\\Dễ nhầm
+## Các cặp dễ nhầm
+- **Constructor** overload được; **destructor** thì không
+- **Static attribute**: một bản dùng chung. **Attribute thường**: mỗi object một bản
+- `delete` cho một object; `delete[]` cho mảng tạo bằng `new[]`
+## Lỗi thường gặp
+- Viết kiểu trả về cho constructor (kể cả `void`)
+- Quên khởi tạo static attribute ngoài class; dùng `this` trong static function
+- Quên `delete[]` trong destructor: **memory leak**
+- `Fraction frac();` là khai báo hàm, không tạo object. Đúng: `Fraction frac;`

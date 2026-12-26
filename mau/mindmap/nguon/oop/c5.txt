@@ -1,0 +1,50 @@
+= Chương 5: Sơ đồ lớp (Class Diagram)
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3pt,font=\footnotesize},dam/.style={draw=b1,fill=b1,text=white,align=center,inner sep=3pt,font=\footnotesize\bfseries},mui/.style={-{Stealth[length=2mm]},line width=0.7pt,draw=gy},kt/.style={-{Triangle[open,length=2.4mm,width=2.4mm]},line width=0.7pt,draw=b1}}
+%% \newcommand{\qh}[1]{\begin{tikzpicture}[baseline=-2.5pt]\draw[b1,line width=0.9pt,#1](0,0)--(1.7,0);\end{tikzpicture}}
+%% \newsavebox\hbA\sbox\hbA{\footnotesize\begin{tabular}{|l|}\hline\multicolumn{1}{|c|}{\textbf{Employee}}\\\hline- title: String\\- baseSalary: float\\\hline+ calcSalary(year: int): float\\\hline\end{tabular}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}\node[hop=b1](a)at(0,0){\textless\textless interface\textgreater\textgreater\\Diagnosis};\node[font=\scriptsize]at(1.6,0){hoặc};\node[circle,draw=b1,minimum size=5mm]at(2.7,0.15){};\node[font=\scriptsize]at(2.7,-0.3){Diagnosis};\end{tikzpicture}}
+# A\\Thành phần
+## 1. Bốn thành phần
+* **Classes**, **Interfaces**, **Relationships**, **Common mechanisms**
+- Sơ đồ được dùng phổ biến nhất trong thực tế
+## 2. Class gồm 3 ngăn
+- \haicot[6.2cm]{**Class**: tập object chung attribute, operation, quan hệ, ngữ nghĩa; tên **duy nhất** trong nhóm\\ **Attribute**: `-title: String`\\ **Operation**: dịch vụ yêu cầu từ object}{\usebox\hbA}
+## 2. Visibility
+* `+` **public**\qquad `#` **protected**\qquad `-` **private**
+## 3. Interface
+- \haicot[6.2cm]{Tập các operation mô tả **hành vi**\\ Hai cách ký hiệu: stereotype hoặc hình tròn có tên}{\usebox\hbB}
+# B\\Quan hệ
+## 4. Dependency
+* \qh{dashed,-{Straight Barb[length=2mm]}}\quad **dùng** class kia; ít ràng buộc nhất
++ Patient uses Prescription
+## 4. Generalization
+* \qh{-{Triangle[open,length=2.6mm,width=2.6mm]}}\quad **kế thừa**, tam giác rỗng chỉ về **superclass**
++ Doctor, Nurse, Clerk kế thừa Employee
+## 4. Association
+* \qh{}\quad object **nối với** object; có tên, có role ở hai đầu
++ Person (employee) works for Company (employer)
+- **Multiplicity** ghi ở hai đầu: số object được nối, ví dụ `1..*`, `0..*`
+## 4. Aggregation
+* \qh{{Diamond[open,length=3.6mm,width=2.2mm]}-}\quad toàn thể – bộ phận, bộ phận **có thể thuộc nơi khác**
++ Faculty – Lecturer
+## 4. Composition
+* \qh{{Diamond[length=3.6mm,width=2.2mm]}-}\quad toàn thể – bộ phận, bộ phận **chỉ thuộc một whole**
++ University – Faculty
+# C\\Cơ chế chung,\\mẹo vẽ
+## 5. Common Mechanisms
+- **Stereotype**, mở rộng từ vựng UML: `<<interface>>`, `<<abstract>>`, `<<constructor>>`
+- **Tagged value**, mở rộng thuộc tính: `{default = "Staff"}`
+- **Constraint**, thêm hoặc sửa luật: `{age > 0}`, `{secure}`
+## 6. Mẹo vẽ
+- Tìm class: những thứ người dùng và lập trình viên sử dụng
+- Tìm attribute, operation từ **trách nhiệm** của class
+- Gom vào **package**; mỗi sơ đồ chỉ vẽ class liên quan, chỉ hiện phần quan trọng
+- Class quan trọng trước, class khác sau
+# D\\Dễ nhầm
+## Các cặp dễ nhầm
+- **Thoi đặc**: composition. **Thoi rỗng**: aggregation. Cả hai là dạng đặc biệt của association
+- **Nét đứt**: dependency, chỉ "dùng". **Nét liền**: association, object nối object
+- `<< >>` stereotype; `{tên = giá trị}` tagged value; `{luật}` constraint
+## Lỗi thường gặp
+- Vẽ ngược mũi tên generalization
+- Nhầm `#` (protected) với `-` (private); vẽ quá nhiều chi tiết

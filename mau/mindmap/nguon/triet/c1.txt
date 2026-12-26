@@ -1,0 +1,72 @@
+= Chương 1: Khái luận về triết học\\và triết học Mác – Lênin
+%% \tikzset{hop/.style={draw=#1!60,fill=#1!9,align=center,inner sep=3.5pt,font=\small},mui/.style={-{Stealth[length=2.2mm]},line width=0.7pt,draw=gy}}
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}\node[hop=b2,text width=3.9cm](m1)at(0,0){\textbf{Mặt 1: bản thể luận}\\cái nào có trước,\\cái nào quyết định?};\node[hop=b4,text width=3.9cm](m2)at(6.2,0){\textbf{Mặt 2: nhận thức luận}\\con người nhận thức\\được thế giới không?};\node[hop=b2,text width=1.6cm](a)at(-2,-1.75){Duy vật\\VC trước};\node[hop=b2,text width=1.6cm](b)at(0,-1.75){Duy tâm\\YT trước};\node[hop=b2,text width=1.75cm](c)at(2.05,-1.75){Nhị nguyên\\song song};\node[hop=b4,text width=1.6cm](d)at(4.3,-1.75){Khả tri\\thừa nhận};\node[hop=b4,text width=1.6cm](e)at(6.3,-1.75){Bất khả tri\\phủ nhận};\node[hop=b4,text width=1.5cm](f)at(8.25,-1.75){Hoài nghi\\nghi ngờ};\foreach \x in {a,b,c}{\draw[mui](m1)--(\x);}\foreach \x in {d,e,f}{\draw[mui](m2)--(\x);}\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[x=1.93cm]\foreach \i/\n/\t/\c in {0/1841–1844/{duy tâm\\sang duy vật}/b3,1/1844–1848/{nguyên lý\\DVBC, DVLS}/b3,2/1848–1895/{bổ sung,\\toàn diện}/b3,3/1893–1907/{bảo vệ,\\phát triển}/b1,4/1907–1917/{cách mạng\\tháng Mười}/b1,5/1917–1924/{tổng kết,\\xây CNXH}/b1}{\node[draw=\c!60,fill=\c!10,align=center,inner sep=2pt,text width=1.78cm,minimum height=1.3cm,font=\footnotesize]at(\i,0){\textbf{\n}\\\t};}\node[font=\footnotesize\bfseries,b3]at(1,0.95){Mác – Ăngghen};\node[font=\footnotesize\bfseries,b1]at(4,0.95){Lênin};\end{tikzpicture}}
+# A\\Triết học
+## 1. Nguồn gốc ra đời
+- TK **VIII–VI TCN**, chế độ **chiếm hữu nô lệ**, ở Trung Quốc, Ấn Độ, Hy Lạp
+- **Nhận thức**: vốn hiểu biết, tư duy trừu tượng, năng lực khái quát
+- **Xã hội**: phân công lao động, tư hữu, giai cấp, nhà nước, lao động trí óc
+## 2. Khái niệm
+- **Trung Quốc**: biểu hiện cao của trí tuệ, thiên – địa – nhân. **Ấn Độ**: Darshana, chiêm ngưỡng. **Hy Lạp**: philo (yêu) + sophia (thông thái)
+* Triết học là hệ thống **tri thức lý luận phổ quát nhất** của con người về thế giới; về vị thế và khả năng của con người trong thế giới ấy
+## 3. Đối tượng qua các thời kỳ
+- **Hy Lạp cổ đại**: triết học tự nhiên, gồm mọi tri thức\\ **Trung cổ**: triết học kinh viện, mang tính tôn giáo\\ **Phục hưng, cận đại**: các khoa học tách khỏi triết học\\ **Cổ điển Đức**: "khoa học của mọi khoa học", đỉnh cao ở Hêghen
+- **Mác**: quy luật **chung nhất** của tự nhiên, xã hội, tư duy, trên lập trường DVBC
+## 4. Thế giới quan
+* Hệ thống tri thức, quan điểm, tình cảm, niềm tin, lý tưởng về thế giới và vị trí con người. Thành phần chủ yếu: **tri thức, niềm tin, lý tưởng**
+- 4 hình thức: **huyền thoại** (thực – ảo đan xen), **tôn giáo** (niềm tin, siêu nhiên), **triết học** (lý luận, phổ biến nhất), **khoa học** (thành tựu khoa học)
+- Triết học là **hạt nhân lý luận** của thế giới quan. Thế giới quan đúng là tiền đề cho tư duy hợp lý, nhân sinh quan tích cực
+# A\\Vấn đề\\cơ bản
+## 5. Vấn đề cơ bản của triết học
+* Mối quan hệ giữa **vật chất và ý thức** (tồn tại và tư duy)
+- \giua\hbA
+- Duy vật và duy tâm là **nhất nguyên**; nhị nguyên coi cả hai đều là bản nguyên
+## 6. Ba hình thức của CNDV
+- **Chất phác** (cổ đại): vật chất là nước, lửa, không khí…; trực quan, ngây thơ
+- **Siêu hình** (TK XV–XVIII): thế giới biệt lập, tĩnh tại; đẩy lùi duy tâm, tôn giáo; Spinôza, Điđơrô, Đêcáctơ
+- **Biện chứng** (1840s): Mác, Ăngghen xây dựng, Lênin phát triển; thống nhất thế giới quan duy vật với phép biện chứng
+## 6. Chủ nghĩa duy tâm
+- **Chủ quan**: ý thức con người có trước, sự vật là "phức hợp cảm giác"\\ **Khách quan**: tinh thần khách quan có trước, độc lập với con người
+- Nguồn gốc: tuyệt đối hóa một mặt của nhận thức; được dùng để củng cố quyền lực
+# A\\Biện chứng,\\siêu hình
+## 7. Hai phương pháp
+- **Siêu hình**: xem đối tượng cô lập, tách rời, tĩnh; bắt nguồn từ toán và vật lý học cổ điển
+- **Biện chứng**: xem trong mối liên hệ phổ biến, vận động, phát triển; công cụ nhận thức và cải tạo thế giới
+- Nghĩa xưa: biện chứng là nghệ thuật tranh luận tìm chân lý; siêu hình là triết học siêu cảm tính, phi thực nghiệm
+## 7. Ba hình thức của phép biện chứng
+- **Tự phát** (cổ đại): thấy thế giới vận động nhưng trực kiến, chưa có khoa học chứng minh
+- **Duy tâm** (cổ điển Đức): Cantơ khởi đầu, Hêghen hoàn thiện; có hệ thống nhưng bắt đầu và kết thúc ở tinh thần
+- **Duy vật** (Mác, Ăngghen, Lênin): kế thừa "hạt nhân hợp lý" của Hêghen
+---
+# B\\Triết học\\Mác – Lênin\\ra đời
+## 8. Điều kiện, tiền đề
+- **Kinh tế – xã hội**: những năm 40 TK XIX, cách mạng công nghiệp, phong trào công nhân
+- **Lý luận**: triết học cổ điển Đức (Hêghen, Phoiơbắc); KTCT cổ điển Anh (A.Xmít, Ricácđô); CNXH không tưởng Pháp (Xanh Ximông, Phuriê, Ôoen)
+- **Khoa học tự nhiên**: bảo toàn và chuyển hóa năng lượng (Mayer), tế bào (Schwann), tiến hóa (Darwin)
+- **Chủ quan**: tài năng, lập trường của Mác và Ăngghen
+## 9. Các thời kỳ
+- \giua\hbB
+- Từ 1924 đến nay: các Đảng Cộng sản và công nhân tiếp tục bổ sung, phát triển
+## 9. Thực chất cuộc cách mạng
+- Khắc phục tính siêu hình của CNDV cũ và tính duy tâm của biện chứng Hêghen, tạo ra **CNDV biện chứng**
+* Vận dụng vào lịch sử xã hội, tạo ra **CNDV lịch sử**: nội dung chủ yếu của bước ngoặt cách mạng
+- **Hoàn cảnh Lênin**: chủ nghĩa đế quốc; trung tâm cách mạng sang Nga; khủng hoảng thế giới quan trong vật lý; chủ nghĩa Mác bị xuyên tạc
+# B\\Đối tượng,\\chức năng,\\vai trò
+## 10. Khái niệm, đối tượng
+* Hệ thống quan điểm **DVBC** về tự nhiên, xã hội, tư duy; thế giới quan và phương pháp luận **khoa học, cách mạng** của giai cấp công nhân, nhân dân lao động
+- Giải quyết quan hệ vật chất – ý thức theo DVBC; nghiên cứu quy luật vận động, phát triển chung nhất. Phân biệt nhưng gắn bó với khoa học cụ thể
+## 10. Hai chức năng
+- **Thế giới quan**: nhận thức đúng thế giới và bản thân, chống duy tâm, phản khoa học\\ **Phương pháp luận**: nguyên tắc chung nhất cho nhận thức và thực tiễn
+## 11. Vai trò
+- Thế giới quan, phương pháp luận cho nhận thức và thực tiễn; cơ sở phân tích xu hướng xã hội thời khoa học – công nghệ; cơ sở lý luận xây dựng CNXH và **đổi mới** ở Việt Nam
+# C\\Dễ nhầm
+## Hai mặt của vấn đề cơ bản
+- **Bản thể luận**: cái nào có trước. **Nhận thức luận**: có nhận thức được không
+## Trường phái
+- **Bất khả tri** phủ nhận, **hoài nghi** chỉ nghi ngờ khả năng nhận thức
+- **Duy tâm chủ quan**: ý thức con người. **Khách quan**: tinh thần bên ngoài con người
+- **CNDV siêu hình**: tĩnh tại, biệt lập. **Biện chứng**: liên hệ, phát triển
+## Tiền đề lý luận
+- **KTCT Anh** dẫn tới quan niệm duy vật về lịch sử; **CNXH Pháp** dẫn tới CNXH khoa học
+- **Cantơ** khởi đầu, **Hêghen** hoàn thiện phép biện chứng duy tâm

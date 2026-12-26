@@ -2,7 +2,7 @@
 
 Dự án học tập phi lợi nhuận của Nguyễn Xuân Tùng. Web tĩnh chạy trên GitHub Pages: đưa nguyên thư mục này lên GitHub là chạy. Tên file và thư mục không dấu, phân biệt chữ hoa/thường.
 
-Các mục: Trang chủ, Trắc nghiệm, Trắc nghiệm Tổng, Tài liệu, Sổ ôn tập, Lịch sử.
+Các mục: Hôm nay, Trang chủ, Trắc nghiệm, Trắc nghiệm Tổng, Tài liệu, Sổ ôn tập, Lịch sử.
 
 ## Cấu trúc
 
@@ -13,6 +13,7 @@ web-hoc-tap/
 │  ├─ style.css            giao diện dùng chung (có nền sáng và tối)
 │  ├─ app.js               code dùng chung cho mọi môn
 │  ├─ dong-bo.js           đăng nhập Google, đồng bộ tiến độ giữa các máy
+│  ├─ ke-hoach.js          lịch ôn từng câu, chia việc theo ngày thi (kiểm tra: node giao-dien/ke-hoach.test.js)
 │  └─ dong-bo.test.js      kiểm tra phần gộp dữ liệu: node giao-dien/dong-bo.test.js
 ├─ du-lieu/
 │  ├─ danh-sach-mon.json   danh sách môn học

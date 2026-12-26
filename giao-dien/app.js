@@ -327,6 +327,7 @@
   /* Sai thì cộng 1 lần sai và đếm lại số lần đúng. Đúng 2 lần liên tiếp thì câu rời danh sách (số lần sai về 0). */
   function recordAnswer(ma, id, ok, boTrong) {
     if (!boTrong) demCau(ma);
+    if (ok) dungTuan(ma, id);
     var a = statsAll(), m = a[ma] || (a[ma] = {}), r = m[id];
     if (ok) { if (r) { r.dung = (r.dung || 0) + 1; if (r.dung >= 2) delete m[id]; } }
     else { r = r || { sai: 0, dung: 0 }; r.sai++; r.dung = 0; m[id] = r; }
@@ -416,7 +417,7 @@
 
   /* ---------- Điều hướng ---------- */
   var ROUTES = { "hom-nay": homNayView, "trang-chu": home, "trac-nghiem": function () { quizRoute("hien-tai"); }, "trac-nghiem-tong": function () { quizRoute("tong"); }, "toeic": function () { quizRoute("toeic"); },
-    "tai-lieu": docs, "so-on-tap": function () { notebook(false); }, "lich-su": historyView };
+    "tai-lieu": docs, "so-on-tap": function () { notebook(false); }, "lich-su": historyView, "xep-hang": xepHangView };
   function route() {
     var r = mucHienTai();
     document.querySelectorAll(".tab, .dtab").forEach(function (t) {
@@ -1953,7 +1954,7 @@
       + (redo.length ? '<button class="btn primary" id="lai-sai">Làm lại ' + redo.length + " câu sai</button>" : "")
       + (!ex && skip.length ? '<button class="btn' + (redo.length ? "" : " primary") + '" id="lam-tiep">Làm tiếp ' + skip.length + " câu chưa làm</button>" : "")
       + (s.onTap ? (con ? '<button class="btn primary" id="on-tiep">Ôn tiếp ' + Math.min(con, LUOT_ON) + " câu</button>" : "") + '<a class="btn' + (con ? "" : " primary") + '" href="#hom-nay">Về Hôm nay</a>'
-        : s.kind === "thi" ? '<button class="btn" id="thi-lai">' + (s.exam && s.exam.de ? "Thi lại đề này" : "Thi lại đề mới") + '</button>' : '<button class="btn" id="lai-het">Làm lại cả ' + unitOf(s.d.ma_mon) + "</button>") + "</div></section>";
+        : s.kind === "thi" ? '<button class="btn" id="thi-lai">' + (s.exam && s.exam.de ? "Thi lại đề này" : "Thi lại đề mới") + '</button>' : '<button class="btn" id="lai-het">Làm lại cả ' + unitOf(s.d.ma_mon) + "</button>") + '</div><a class="xh-dong" id="kq-xh" href="#xep-hang" hidden></a></section>';
     function xemLai(it) {
         var q = it.q, sk = it.pick === null;
         return '<div class="review-item"><div class="review-top"><div class="review-q">' + qrich(q.hoi) + "</div>" + heartBtn(s.d.ma_mon, q.id) + "</div>" + qbody(q, true, "")
@@ -1965,6 +1966,7 @@
     render(h, "ketqua"); top();
     wireHearts(main);
     countUp(document.getElementById("so-dung"), right.length);
+    dongXepHang(document.getElementById("kq-xh"), true);
     document.getElementById("ve-chuong").onclick = function () { chapters(s.d.ma_mon); top(); };
     var b = document.getElementById("lai-het"); if (b) b.onclick = function () { start(s.d, s.ch); top(); };
     b = document.getElementById("on-tiep"); if (b) b.onclick = function () { onHomNay(s.d.ma_mon); };
@@ -2103,7 +2105,7 @@
     function $(id) { return document.getElementById(id); }
     render('<div class="hn-dau"><button class="hn-ava" id="hn-ava" aria-expanded="' + !!mo + '" aria-controls="hn-chon" aria-label="Đổi ảnh đại diện" title="Đổi ảnh đại diện"></button><div class="hn-chao"><h1 id="hn-ten"></h1><p class="muted" id="hn-ngay"></p></div>'
       + '<div class="hn-tuan"><div id="hn-tuan"></div><p class="small muted" id="hn-muc"></p></div></div><div class="hn-chon" id="hn-chon"' + (mo ? "" : " hidden") + "></div>"
-      + '<div class="hn-tren"><section id="hn-tiep" aria-label="Phần nên ôn tiếp"></section><div class="hn-khac" id="hn-khac"></div></div>'
+      + '<div class="hn-tren"><section id="hn-tiep" aria-label="Phần nên ôn tiếp"></section><div class="hn-khac" id="hn-khac"></div></div><a class="xh-dong" id="hn-xh" href="#xep-hang" hidden></a>'
       + '<section class="hn-thi' + (hn.ke ? " mo-ke" : "") + '"><div class="hn-thi-dau"><h2>Đường tới kỳ thi</h2><div class="hn-cap"><span class="muted">Mỗi ngày học</span><span class="seg" id="hn-cap" role="group" aria-label="Thời gian học mỗi ngày"></span></div></div>'
       + '<p id="hn-bao" role="status"></p><div id="hn-lich-khung"><div class="hn-lich" id="hn-lich" role="img"></div><p class="small muted">Mỗi cột là một ngày, cột cao là học nhiều. Cờ là ngày thi, phần sọc là buổi thi thử trước hôm thi.</p></div>'
       + '<div id="hn-ds"></div><button class="hn-ngan" id="hn-ke" aria-expanded="' + !!hn.ke + '">Kế hoạch từng ngày</button>'
@@ -2210,7 +2212,7 @@
         h.querySelector(".hn-con").innerHTML = oCon(x); h.querySelector(".hn-tien").innerHTML = oTien(x); h.querySelector(".hn-nay").innerHTML = oNay(x, i);
       });
     }
-    ve(); veSoOn();
+    ve(); veSoOn(); dongXepHang($("hn-xh"));
     if (same) window.scrollTo(0, y);
     if (hn.vuaThem) {
       var oMoi = main.querySelector('[data-mon="' + hn.vuaThem + '"]'); hn.vuaThem = null;
@@ -2255,6 +2257,123 @@
     });
   }
   function ngayThang(n) { var d = new Date(n * 864e5); return d.getUTCDate() + "/" + (d.getUTCMonth() + 1); }
+
+  /* ================= XẾP HẠNG TUẦN =================
+     Điểm = số câu khác nhau làm đúng từ 6:00 thứ Hai. "hoc:dung" = { tuần: { ma_mon: { id_câu: 1 } } }, giữ hai tuần gần nhất.
+     "hoc:xep-hang" = { ten, hinh: ma_mon của hình | "anh" là ảnh Google | "" là chữ cái, nhom: { ma, ten } }; chưa tham gia thì chưa có.
+     XepHang.lay(tuần, mã nhóm) trả về Promise của [{ id, ten, hinh, anh, diem }]; cùng vaoNhom, taoNhom là phần nói chuyện với máy chủ. */
+  var CUP = '<circle class="n" cx="100" cy="66" r="56"/><path d="M68 34H42c0 26 10 38 30 40M132 34h26c0 26-10 38-30 40"/><path class="d" d="M66 22h68v30c0 26-14 40-34 40S66 78 66 52z"/><path class="d" d="M94 90h12v18H94z"/><path class="d" d="M74 106h52v18H74z"/><path class="tl" d="M100 38l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z"/><path d="M62 132h76"/>';
+  var xh = { nhom: false, cu: null };
+  function tuanNay() { return XepHang.tuan(Date.now()); }
+  function dungTuan(ma, id) {
+    var a = load("hoc:dung") || {}, n = tuanNay(), t = a[n] || (a[n] = {});
+    (t[ma] = t[ma] || {})[id] = 1;
+    Object.keys(a).forEach(function (k) { if (k < n - 1) delete a[k]; });
+    store("hoc:dung", a);
+  }
+  function diemTuan(n) { var t = (load("hoc:dung") || {})[n] || {}; return Object.keys(t).reduce(function (s, ma) { return s + Object.keys(t[ma]).length; }, 0); }
+  function xhToi() { var c = DongBo.chu(), x = c && load("hoc:xep-hang"); return x ? { id: c.uid, ten: x.ten, hinh: x.hinh, anh: x.hinh === "anh" ? c.anh : "", nhom: x.nhom, diem: diemTuan(tuanNay()) } : null; }
+  /* Bảng tuần n; tuần này thì điểm của mình lấy ngay trên máy, không đợi gửi lên */
+  function layBang(n, nhom) {
+    var toi = xhToi();
+    return XepHang.lay(n, nhom).then(function (ds) {
+      if (n === tuanNay()) ds = ds.filter(function (x) { return !toi || x.id !== toi.id; }).concat(toi || []);
+      return XepHang.xep(ds);
+    });
+  }
+  function xhMau(x) { var m = findSubject(x.hinh), s = 0; if (m) return monMau(m); String(x.id).split("").forEach(function (c) { s += c.charCodeAt(0); }); return MAU[s % MAU.length]; }
+  function xhAva(x) { return '<span class="ava xh-ava" style="--c:' + xhMau(x) + '">' + anhTk({ ten: x.ten, anh: x.anh }, x.hinh) + "</span>"; }
+  function conLai(ms) { var g = Math.max(1, Math.ceil(ms / 36e5)), n = Math.floor(g / 24); return n ? n + " ngày" + (g % 24 ? " " + g % 24 + " giờ" : "") : g + " giờ"; }
+  function hangCua(a, toi) { return toi && a.filter(function (x) { return x.id === toi.id; })[0]; }
+  function cauVuot(a, toi) {
+    var t = XepHang.truoc(a, toi.id), sau = a.filter(function (x) { return x.diem < toi.diem; })[0];
+    return t ? "Thêm <b>" + t.can + " câu đúng</b> là vượt " + esc(t.ten) + "." : sau ? "Bạn đang dẫn đầu, hơn " + esc(sau.ten) + " " + (toi.diem - sau.diem) + " câu." : "Bạn đang dẫn đầu.";
+  }
+
+  function xepHangView() {
+    if (lastView !== "xep-hang") render('<p class="loading">Đang tải...</p>', "loading");
+    var toi = xhToi(), nhom = xh.nhom && toi ? toi.nhom : null, n = tuanNay();
+    taiRoi(getRegistry(), function () {
+      return taiRoi(xh.nhom && !nhom ? Promise.resolve([[], []]) : Promise.all([layBang(n, nhom && nhom.ma), layBang(n - 1, nhom && nhom.ma)]), function (r) { veXepHang(toi, nhom, r[0], r[1]); });
+    });
+  }
+  function veXepHang(toi, nhom, a, cu) {
+    var n = tuanNay(), h = hangCua(a, toi), hCu = hangCua(cu, toi), het = XepHang.het(n), trong = xh.nhom && !nhom, minh;
+    function ngay(t) { return new Date(t).toLocaleDateString("vi-VN", { day: "numeric", month: "numeric", timeZone: "Asia/Ho_Chi_Minh" }); }
+    function lam(chu) { return '<div class="hn-nut"><a class="btn" href="#hom-nay">' + PLAY + chu + "</a></div>"; }
+    if (!toi) minh = "<h2>Tuần này bạn đã đúng " + diemTuan(n) + ' câu</h2><p>Tham gia để có tên trong bảng. Bạn chọn tên và hình cho mọi người thấy.</p><div class="hn-nut"><button class="btn xh-vao" data-xh="ten">Tham gia</button></div>';
+    else if (h) minh = "<h2>Hạng " + h.hang + "</h2><p>" + cauVuot(a, h) + "</p>" + lam("Làm bài");
+    else minh = "<h2>" + (hCu ? "Tuần trước bạn hạng " + hCu.hang : "Tuần mới, ai cũng từ 0") + "</h2><p>" + (hCu ? hCu.diem + " câu đúng. " : "") + "Làm đúng câu đầu tiên là có tên trong bảng tuần này.</p>" + lam("Làm bài");
+    var tran = a.length ? a[0].diem : 1, vuaLen = h && xh.cu && xh.cu.khoa === n + "|" + (nhom ? nhom.ma : "") && xh.cu.hang > h.hang ? xh.cu : null;
+    var bang = trong ? '<div class="xh-trong"><h3>Đua riêng với lớp hoặc nhóm bạn</h3><p class="muted">' + (toi ? "Tạo nhóm rồi gửi mã cho bạn bè, hoặc nhập mã bạn nhận được." : "Bấm Tham gia ở trên trước, rồi tạo nhóm hoặc vào nhóm bằng mã.") + "</p>"
+        + (toi ? '<div class="row-actions"><button class="btn primary" data-xh="tao">Tạo nhóm</button><button class="btn" data-xh="vao">Nhập mã</button></div>' : "") + "</div>"
+      : !a.length ? '<p class="xh-trong muted">Chưa ai làm đúng câu nào tuần này.</p>'
+      : '<ol class="xh-ds">' + XepHang.rut(a, toi && toi.id).map(function (x) {
+          if (!x) return '<li class="xh-luoc" aria-hidden="true"></li>';
+          return '<li class="xh-h' + (h && x.id === h.id ? " toi" : "") + (x.hang < 4 ? " h" + x.hang : "") + '" style="--c:' + xhMau(x) + ";--p:" + x.diem / tran + '"><b class="xh-so">' + x.hang + '</b><span class="xh-ten">' + esc(x.ten) + (h && x.id === h.id ? ' <small>bạn</small>' : "") + '</span><span class="xh-duong"><i></i>' + xhAva(x) + '</span><span class="xh-diem"><b>' + x.diem + '</b><span class="an-doc"> câu đúng</span></span></li>';
+        }).join("") + "</ol>" + (a.length > 10 ? '<p class="small muted">' + a.length + " người có tên trong bảng tuần này.</p>" : "");
+    var buc = cu.slice(0, 3);
+    render('<div class="xh-dau"><h1>Bảng xếp hạng tuần</h1><p class="muted">Chốt lúc 6:00 sáng thứ Hai, còn ' + conLai(het - Date.now()) + "</p></div>"
+      + '<div class="xh-cot"><div class="xh-chinh"><section class="hn-tiep xh-minh" aria-label="Hạng của bạn" style="--c:' + (toi ? xhMau(toi) : "var(--accent)") + '"><svg class="mh" viewBox="0 0 200 140" aria-hidden="true">' + CUP + "</svg>" + minh + "</section>"
+      + '<section><div class="xh-tren"><span class="seg" role="group" aria-label="Chọn bảng">' + [["", "Mọi người"], ["1", toi && toi.nhom ? toi.nhom.ten : "Nhóm"]].map(function (t) { return '<button class="seg-btn' + (!!t[0] === xh.nhom ? " on" : "") + '" data-bang="' + t[0] + '" aria-pressed="' + (!!t[0] === xh.nhom) + '">' + esc(t[1]) + "</button>"; }).join("") + "</span>"
+      + (nhom ? '<span class="xh-ma">Mã nhóm <b>' + esc(nhom.ma) + '</b><button class="link-btn" data-xh="chep">Chép mã</button><button class="link-btn" data-xh="roi-nhom">Rời nhóm</button></span>' : "") + "</div>" + bang + "</section></div>"
+      + '<aside class="xh-ben">' + (buc.length ? '<section><h2>Tuần trước</h2><p class="small muted">' + ngay(XepHang.het(n - 2)) + " đến " + ngay(XepHang.het(n - 1)) + '</p><ol class="xh-buc">' + buc.map(function (x, i) { return '<li class="b' + (i + 1) + '" style="--c:' + xhMau(x) + '">' + xhAva(x) + '<span class="xh-ten">' + esc(x.ten) + "</span><span class=\"xh-khoi\"><b>" + x.hang + "</b>" + x.diem + " câu</span></li>"; }).join("") + "</ol>"
+        + (hCu ? "<p>Bạn: hạng <b>" + hCu.hang + "</b>, <b>" + hCu.diem + "</b> câu đúng.</p>" : "") + "</section>" : "")
+      + (toi ? '<section class="xh-toi"><h2>Mọi người thấy bạn là</h2><p class="xh-the">' + xhAva(toi) + "<b>" + esc(toi.ten) + '</b></p><p class="row-actions"><button class="link-btn" data-xh="ten">Đổi tên và hình</button><button class="link-btn danger" data-xh="roi">Rời bảng</button></p></section>' : "")
+      + '<section><h2>Cách tính</h2><ul class="xh-luat"><li>Mỗi câu làm đúng được 1 điểm, tính ở mọi môn.</li><li>Một câu chỉ tính một lần trong tuần, làm lại nhiều lần không thêm điểm.</li><li>6:00 sáng thứ Hai chốt hạng, rồi mọi người bắt đầu lại từ 0.</li></ul></section></aside></div>', "xep-hang");
+    xh.cu = h ? { khoa: n + "|" + (nhom ? nhom.ma : ""), hang: h.hang } : null;
+    /* Vừa vượt người khác: dòng của mình chạy từ hạng cũ lên hạng mới */
+    var dong = main.querySelector(".xh-h.toi");
+    if (vuaLen && dong) {
+      main.querySelector(".xh-minh p").insertAdjacentHTML("afterbegin", "Vừa lên từ hạng " + vuaLen.hang + ". ");
+      if (dong.animate && !REDUCED) dong.animate([{ transform: "translateY(" + Math.min(vuaLen.hang - h.hang, 6) * dong.offsetHeight + "px)" }, { transform: "none" }], { duration: 900, delay: 250, fill: "backwards", easing: "cubic-bezier(.3,1.2,.4,1)" });
+    }
+    if (xh.vao) { xh.vao = false; xhThamGia(); }     /* vừa đăng nhập để tham gia */
+    main.firstChild.addEventListener("click", function (e) {
+      var b = e.target.closest("button"), v = b && b.getAttribute("data-xh"), t;
+      if (!b) return;
+      if (b.hasAttribute("data-bang")) { xh.nhom = !!b.getAttribute("data-bang"); xepHangView(); return; }
+      function luuNhom(g) { t = load("hoc:xep-hang"); if (g) t.nhom = g; else delete t.nhom; store("hoc:xep-hang", t); xepHangView(); }
+      if (v === "ten") { if (DongBo.chu()) xhThamGia(); else moTaiKhoan(); }
+      else if (v === "roi") modal({ title: "Rời bảng xếp hạng?", body: "<p>Tên, hình và điểm của bạn sẽ được gỡ khỏi bảng. Tiến độ học vẫn còn nguyên.</p>", okText: "Rời bảng", danger: true, onOk: function () { store("hoc:xep-hang", null); xh.nhom = false; xepHangView(); toast("Đã rời bảng xếp hạng."); } });
+      else if (v === "roi-nhom") modal({ title: "Rời nhóm " + nhom.ten + "?", body: "<p>Bạn vẫn còn trong bảng Mọi người. Muốn vào lại thì nhập mã " + esc(nhom.ma) + ".</p>", okText: "Rời nhóm", danger: true, onOk: function () { luuNhom(null); } });
+      else if (v === "chep") navigator.clipboard.writeText(nhom.ma).then(function () { toast("Đã chép mã " + nhom.ma + "."); }, function () { toast("Trình duyệt không cho chép. Mã nhóm là " + nhom.ma + "."); });
+      else if (v === "tao") xhHoi("Tạo nhóm", "Tên nhóm", "Tạo nhóm", 20, function (g) { return XepHang.taoNhom(g).then(luuNhom); });
+      else if (v === "vao") xhHoi("Vào nhóm", "Mã nhóm", "Vào nhóm", 6, function (g) { return XepHang.vaoNhom(g.toUpperCase()).then(luuNhom, function () { toast("Không có nhóm nào mang mã " + g.toUpperCase() + "."); }); });
+    });
+  }
+  function xhHoi(tieuDe, nhan, nut, dai, xong) {
+    modal({ title: tieuDe, okText: nut, body: '<label class="xh-nhap">' + nhan + '<input id="xh-o" maxlength="' + dai + '" autocomplete="off"></label>', onOk: function () { var v = o.value.trim(); if (v) xong(v); } });
+    var o = document.getElementById("xh-o"); o.focus();
+    o.onkeydown = function (e) { if (e.key === "Enter") document.getElementById("modal-ok").click(); };
+  }
+  /* Chọn tên và hình công khai, xem trước đúng như người khác sẽ thấy. Mặc định chỉ lấy tên gọi, không lấy họ tên và ảnh Google. */
+  function xhThamGia() {
+    var c = DongBo.chu(), co = load("hoc:xep-hang"), goi = (c.ten || "").trim().split(/\s+/).pop(), x = { ten: co ? co.ten : goi, hinh: co ? co.hinh : caiDat().ava };
+    var hinh = [""].concat(c.anh ? ["anh"] : [], registry.mon.filter(function (m) { return (window.MINH_HOA || {})[m.ma_mon] && khuOf(m) !== "toeic"; }).map(function (m) { return m.ma_mon; }));
+    function nguoi(h) { return { id: c.uid, ten: x.ten || goi || "Bạn", hinh: h, anh: h === "anh" ? c.anh : "" }; }
+    modal({ title: co ? "Đổi tên và hình" : "Tham gia bảng xếp hạng", okText: co ? "Lưu" : "Tham gia",
+      body: '<p>Ai mở bảng cũng thấy:</p><p class="xh-the" id="xh-xem"></p><label class="xh-nhap">Tên hiện trên bảng<input id="xh-ten" maxlength="16" autocomplete="off" value="' + esc(x.ten) + '"></label><div class="xh-hinh" id="xh-hinh" role="group" aria-label="Hình"></div><p class="small">Email và câu làm sai không hiện cho ai. Bạn rời bảng lúc nào cũng được.</p>',
+      onOk: function () { var t = load("hoc:xep-hang") || {}; t.ten = x.ten || goi || "Bạn"; t.hinh = x.hinh; store("hoc:xep-hang", t); xepHangView(); toast(co ? "Đã lưu." : "Bạn đã có tên trong bảng."); } });
+    var xem = document.getElementById("xh-xem"), o = document.getElementById("xh-ten"), ds = document.getElementById("xh-hinh");
+    function ve() {
+      var p = nguoi(x.hinh); p.diem = diemTuan(tuanNay());
+      xem.innerHTML = xhAva(p) + "<b>" + esc(p.ten) + "</b><span>" + p.diem + " câu đúng</span>";
+      ds.innerHTML = hinh.map(function (h) { return '<button data-h="' + esc(h) + '" aria-pressed="' + (h === x.hinh) + '" aria-label="' + (h === "anh" ? "Ảnh Google" : h ? esc(findSubject(h).ten) : "Chữ cái đầu") + '">' + xhAva(nguoi(h)) + "</button>"; }).join("");
+    }
+    ve();
+    o.oninput = function () { x.ten = o.value.trim(); ve(); };
+    ds.onclick = function (e) { var b = e.target.closest("button"); if (!b) return; x.hinh = b.getAttribute("data-h"); ve(); ds.querySelector('[aria-pressed="true"]').focus(); };
+  }
+  /* Dòng xếp hạng ở trang Hôm nay và trang kết quả làm bài */
+  function dongXepHang(el, ketQua) {
+    var toi = xhToi(); if (!el || (ketQua && !toi)) return;
+    layBang(tuanNay()).then(function (a) {
+      var h = hangCua(a, toi);
+      el.innerHTML = '<svg class="mh" viewBox="0 0 200 140" aria-hidden="true">' + CUP + "</svg><span>" + (h ? "<b>Hạng " + h.hang + " tuần này</b><span>" + cauVuot(a, h) + "</span>" : "<b>Bảng xếp hạng tuần</b><span>" + (toi ? "Tuần mới vừa bắt đầu từ 0." : a.length + " người đang đua.") + "</span>") + "</span>" + TOI;
+      el.hidden = false;
+    }, function () {});     /* mất mạng thì không hiện */
+  }
 
   /* ================= SỔ ÔN TẬP ================= */
   var nbTab = "nay";
@@ -2490,7 +2609,7 @@
       modal({ title: "Đăng nhập để đồng bộ", okText: "Tiếp tục với Google",
         body: "<p>Học trên điện thoại rồi làm tiếp trên laptop, không mất tiến độ.</p><p class=\"muted small\">Tiến độ đang có trên máy này sẽ được gộp vào tài khoản. Không đăng nhập thì web vẫn dùng như cũ.</p>",
         onOk: function () {
-          DongBo.dangNhap(o).then(function () { if (lastView === "hom-nay") homNayView(); toast(DongBo.trangThai() === "xong" ? "Đã đăng nhập và đồng bộ." : "Đã đăng nhập, nhưng chưa đồng bộ được. Web sẽ tự thử lại."); }, function (e) {
+          DongBo.dangNhap(o).then(function () { if (lastView === "hom-nay") homNayView(); else if (lastView === "xep-hang") { xh.vao = !load("hoc:xep-hang"); xepHangView(); } toast(DongBo.trangThai() === "xong" ? "Đã đăng nhập và đồng bộ." : "Đã đăng nhập, nhưng chưa đồng bộ được. Web sẽ tự thử lại."); }, function (e) {
             if (/popup-closed|cancelled-popup/.test(e.code)) return;
             toast(e.code === "khac-chu" ? "Máy này đang giữ tiến độ của " + e.email + ". Đăng nhập lại tài khoản đó rồi đăng xuất trước."
               : e.code === "auth/popup-blocked" ? "Trình duyệt đã chặn cửa sổ đăng nhập. Cho phép cửa sổ bật lên rồi thử lại." : "Chưa đăng nhập được. Mở web bằng Chrome hoặc Safari rồi thử lại.");
@@ -2509,7 +2628,7 @@
       var p = s.kind === "thi" ? examProgress(s.d) : validProgress(s.d, s.ch);
       if (p) quiz.s = sessionFrom(s.d, p, s.kind, s.ch); else quiz = { view: "chuong", mon: s.d.ma_mon, khu: khuOfCode(s.d.ma_mon) };
       if (dangLam) { route(); toast(p ? "Đã lấy bài đang làm từ máy khác." : "Bài này đã làm xong trên máy khác."); }
-    } else if (/^(mon|hom-nay|so-on-tap|lich-su|chuong:.*|toeic:toeic-.*)$/.test(lastView) && !document.querySelector(".modal-wrap")) { daLui = true; route(); }
+    } else if (/^(mon|hom-nay|so-on-tap|lich-su|xep-hang|chuong:.*|toeic:toeic-.*)$/.test(lastView) && !document.querySelector(".modal-wrap")) { daLui = true; route(); }
   }
   if (DongBo.bat()) {
     document.querySelectorAll("[data-theme-btn]").forEach(function (b) { b.insertAdjacentHTML("beforebegin", '<button class="theme-btn tk-btn" data-tk><span class="ava"></span><span class="theme-label"></span></button>'); });

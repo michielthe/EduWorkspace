@@ -23,7 +23,7 @@ var DongBo = (function () {
   /* ---------- Gộp hai máy ---------- */
   function bang(a, b) { return JSON.stringify(a == null ? null : a) === JSON.stringify(b == null ? null : b); }
   /* Số tầng gộp theo từng mục; 0 = cả khóa là một khối, máy sửa sau thắng. */
-  function tang(k) { return k === "hoc:ngay" ? 3 : /^(so-on-tap:|hoc:bo$)/.test(k) ? 2 : /^(luyen:|on-nho:|hoc:|toeic:de-kq$)/.test(k) ? 1 : 0; }
+  function tang(k) { return /^hoc:(ngay|dung)$/.test(k) ? 3 : /^(so-on-tap:|hoc:bo$)/.test(k) ? 2 : /^(luyen:|on-nho:|hoc:|toeic:de-kq$)/.test(k) ? 1 : 0; }
   function gopTang(goc, may, xa, n, mayMoi) {
     if (bang(may, goc)) return xa;
     if (bang(xa, goc) || bang(may, xa)) return may;

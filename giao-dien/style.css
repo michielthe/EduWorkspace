@@ -1749,3 +1749,84 @@ main:has(.h-hero) .page{gap:88px}
   .hn-chuong{grid-column:1/-1;margin-top:6px;padding:0;gap:0}
   .hn-chuong .hn-thanh{display:none}
 }
+
+/* ---------- Bảng xếp hạng tuần: mỗi người một làn, hình chạy tới đâu là đúng nhiều tới đó ---------- */
+.xh-dau{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px}
+.xh-cot{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.xh-chinh{display:grid;gap:26px;min-width:0;align-content:start}
+.xh-minh h2{font-size:2.3rem}
+.xh-minh p{font-size:1.05rem}
+.xh-minh .btn.xh-vao{padding-inline:26px}
+.xh-tren{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
+.xh-ma{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;color:var(--muted);font-size:.92rem}
+.xh-ma b{color:var(--ink);font-weight:600;letter-spacing:.06em}
+.xh-ava{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;--nen:color-mix(in srgb,var(--c) 22%,var(--surface));background:var(--nen);color:var(--c);font-size:1.15rem;overflow:hidden}
+.xh-ds{list-style:none;margin:14px 0 10px;padding:0}
+.xh-h{display:grid;grid-template-columns:34px minmax(96px,170px) minmax(0,1fr) 48px;gap:0 14px;align-items:center;padding:5px 12px 5px 6px;border-radius:18px}
+.xh-so{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.xh-h:is(.h1,.h2,.h3) .xh-so{background:var(--sunk);color:var(--ink)}
+.xh-h.h1 .xh-so{background:var(--save);color:#231a00}
+.xh-ten{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xh-ten small{color:var(--accent);font-weight:500}
+.xh-duong{position:relative;display:block;height:44px;border-radius:22px;background:linear-gradient(var(--line),var(--line)) center/100% 2px no-repeat}
+.xh-duong i{position:absolute;inset:0 auto 0 0;width:calc(44px + (100% - 44px)*var(--p));border-radius:22px;background:color-mix(in srgb,var(--c) 24%,var(--paper))}
+.xh-duong .xh-ava{position:absolute;top:0;left:calc((100% - 44px)*var(--p));background:color-mix(in srgb,var(--c) 40%,var(--surface));--nen:color-mix(in srgb,var(--c) 40%,var(--surface));color:var(--ink)}
+.xh-diem{text-align:right}
+.xh-diem b{font-family:var(--display);font-weight:700;font-size:1.3rem;font-variant-numeric:tabular-nums}
+.xh-h.toi{position:relative;z-index:1;background:var(--accent-soft)}
+.xh-h.toi .xh-ten{font-weight:600}
+.xh-h.toi .xh-duong i{background:var(--c)}
+.xh-luoc{height:26px;margin-left:22px;border-left:3px dotted var(--line)}
+.page.enter .xh-duong i{animation:xhKeo .9s var(--ease) both}
+.page.enter .xh-duong .xh-ava{animation:xhChay .9s var(--ease) both}
+@keyframes xhKeo{from{width:44px}}
+@keyframes xhChay{from{left:0}}
+.xh-trong{padding:26px 0;display:grid;gap:12px;justify-items:start}
+.xh-ben{display:grid;gap:24px;align-content:start}
+.xh-ben>section+section{padding-top:22px;border-top:1px solid var(--line)}
+.xh-buc{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end;margin:16px 0 14px;padding:0;text-align:center}
+.xh-buc li{display:grid;justify-items:center;gap:6px}
+.xh-buc .b1{order:2}.xh-buc .b2{order:1}.xh-buc .b3{order:3}
+.xh-buc .xh-ten{max-width:100%;font-size:.95rem}
+.xh-buc .b1 .xh-ava{width:60px;height:60px;font-size:1.5rem}
+.xh-khoi{width:100%;padding:8px 4px;border-radius:14px 14px 0 0;background:color-mix(in srgb,var(--c) 22%,var(--paper));font-size:.85rem}
+.xh-khoi b{display:block;font-family:var(--display);font-size:1.5rem;line-height:1.2}
+.xh-buc .b1 .xh-khoi{padding-bottom:46px}.xh-buc .b2 .xh-khoi{padding-bottom:26px}
+.xh-the{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:8px;color:var(--ink)}
+.xh-toi .row-actions{gap:20px}
+.xh-luat{margin:10px 0 0;padding-left:20px;display:grid;gap:6px;color:var(--muted)}
+.xh-nhap{display:grid;gap:6px;margin-top:14px;color:var(--ink)}
+.xh-nhap input{min-height:46px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-size:max(16px,1rem)}
+.xh-hinh{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.xh-hinh button{padding:3px;border:0;border-radius:50%;background:none;cursor:pointer}
+.xh-hinh button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--accent)}
+.modal #xh-xem{padding:10px 14px;border-radius:16px;background:var(--sunk)}
+/* Dòng mời ở trang Hôm nay và trang kết quả */
+.xh-dong{display:flex;align-items:center;gap:14px;padding:10px 0;border-block:1px solid var(--line);color:var(--ink);text-decoration:none;text-align:left}
+.xh-dong:has(+.hn-thi){border-bottom:0;padding-bottom:0}
+.xh-dong .mh{--c:var(--save);flex:none;width:60px}
+.xh-dong>span{flex:1;min-width:0;display:grid;line-height:1.4}
+.xh-dong span span{color:var(--muted);font-size:.92rem}
+.xh-dong span span b{color:var(--ink);font-weight:600}
+.xh-dong:hover>span>b{color:var(--accent)}
+.xh-dong .lui{flex:none;width:20px;height:20px;fill:none;stroke:var(--muted);stroke-width:2}
+@media (min-width:1100px){.xh-cot{grid-template-columns:minmax(0,1fr) clamp(290px,25vw,420px);gap:clamp(36px,4vw,72px)}}
+@media (min-width:760px) and (max-width:1099px){.xh-ben{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}.xh-ben>section+section{padding-top:0;border-top:0}}
+@media (max-width:759px){
+  .xh-dau h1{font-size:1.6rem}
+  .xh-cot{gap:24px}.xh-chinh{gap:18px}
+  .xh-minh h2{font-size:1.9rem}
+  .xh-minh p{padding-right:96px}
+  /* tên nằm trên làn chạy để làn đủ dài */
+  .xh-h{grid-template-columns:28px minmax(0,1fr) auto;gap:0 10px;padding:6px 10px 6px 4px}
+  .xh-h .xh-so{grid-row:1/3;width:28px;height:28px;font-size:.92rem}
+  .xh-h .xh-ten{line-height:1.5}
+  .xh-duong{grid-column:2/4;grid-row:2;height:30px}
+  .xh-duong i{width:calc(30px + (100% - 30px)*var(--p))}
+  .xh-duong .xh-ava{width:30px;height:30px;left:calc((100% - 30px)*var(--p));font-size:.9rem}
+  .xh-diem b{font-size:1.1rem}
+  .xh-tren .seg{flex:1}
+  .xh-tren .seg-btn{flex:1;justify-content:center;min-width:0}
+}
+/* Màn hình thấp: thêm mục Xếp hạng mà nút đổi nền vẫn nằm gọn trong cột trái */
+@media (min-width:760px) and (max-height:720px){.topnav-inner{padding:14px 0 10px}.topnav .brand{padding-bottom:12px}.tabs{gap:0}.tab{gap:2px;padding-block:3px}.tab-ic{height:28px;padding:3px 0}.topnav-inner .theme-btn{height:38px}}

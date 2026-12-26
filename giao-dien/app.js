@@ -549,7 +549,7 @@
       + '<div class="gt-loi"><p class="gt-ten"><span class="brand-mark">' + logoSVG() + "</span>MichielEdu</p>"
       + "<h1>Ôn đúng lúc, nhớ tới ngày thi.</h1>"
       + "<p>Trắc nghiệm theo từng chương, lịch ôn tự nhắc và tóm tắt cho mỗi môn. Miễn phí, không cần tài khoản.</p>"
-      + '<div class="row-actions"><a class="btn gt-trang" href="#trac-nghiem">Bắt đầu ôn tập</a><button class="btn gt-vien" data-toi="tinh-nang">Xem tính năng</button></div>'
+      + '<div class="row-actions"><a class="btn primary" href="#trac-nghiem">Bắt đầu ôn tập</a><button class="btn" data-toi="tinh-nang">Xem tính năng</button></div>'
       + '<button class="gt-boi" data-toi="nguoi-tao"><img src="' + esc(ABOUT.anh) + '" alt=""><span>Làm bởi <b>' + esc(ABOUT.ten) + "</b></span></button></div>"
       + (coCau ? '<div class="gt-cau panel" id="gt-cau" aria-label="Làm thử một câu"></div>' : "") + "</section>";
   }

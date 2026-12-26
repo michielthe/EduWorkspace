@@ -1672,28 +1672,22 @@ main:has(>.p-home){padding:0;overflow-x:clip}
 .page.p-home{--le:max(clamp(18px,5vw,104px),calc((100% - 1560px)/2));max-width:none;gap:0;container-type:inline-size}
 .p-home h2{font-size:clamp(1.7rem,3.1cqw,2.9rem);font-weight:800;letter-spacing:-.025em;line-height:1.12}
 .p-home :is(button,a){touch-action:manipulation}
-.gt-bia{--song:clamp(74px,11cqw,170px);position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5cqw,88px);align-items:center;min-height:min(800px,94vh);padding:clamp(32px,4cqw,64px) var(--le) calc(var(--song) + 14px);background:color-mix(in srgb,#2f6fde 82%,#0b1424);color:#fff}
+.gt-bia{--song:clamp(74px,11cqw,170px);position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5cqw,88px);align-items:center;min-height:min(800px,94vh);padding:clamp(32px,4cqw,64px) var(--le) calc(var(--song) + 14px);background:color-mix(in srgb,var(--accent) 13%,var(--paper))}
 .gt-song{position:absolute;z-index:-1;inset:auto 0 0;width:100%;height:var(--song);animation:gtVe 1.8s var(--ease) both}
-.gt-song path{fill:rgba(255,255,255,.09)}
-.gt-song .net{fill:none;stroke:rgba(255,255,255,.42);stroke-width:2.5;vector-effect:non-scaling-stroke}
+.gt-song path{fill:color-mix(in srgb,var(--accent) 12%,transparent)}
+.gt-song .net{fill:none;stroke:color-mix(in srgb,var(--accent) 55%,transparent);stroke-width:2.5;vector-effect:non-scaling-stroke}
 @keyframes gtVe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 .gt-loi{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(16px,1.8cqw,26px);min-width:0}
-.gt-ten{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:1.7rem;letter-spacing:-.02em}
+.gt-ten{display:flex;align-items:center;gap:12px;font-weight:600;font-size:1.45rem}
 .gt-ten .brand-mark,.gt-ten svg{width:44px;height:44px;border-radius:11px}
-.gt-ten .brand-mark{box-shadow:0 0 0 2px rgba(255,255,255,.5)}
-.gt-bia h1{font-size:clamp(2.7rem,6.1cqw,6.2rem);font-weight:800;letter-spacing:-.04em;line-height:1}
-.gt-loi>p:not(.gt-ten){max-width:44ch;font-size:clamp(1.05rem,1.35cqw,1.35rem);line-height:1.5;color:#e4ecfb}
-.gt-bia .gt-trang{background:#fff;border-color:#fff;color:#1c4fae;font-weight:600}
-.gt-bia .gt-vien{background:none;border-color:rgba(255,255,255,.55);color:#fff}
-.gt-bia .gt-trang:hover{background:#e4ecfb;border-color:#e4ecfb}
-.gt-bia .gt-vien:hover{background:rgba(255,255,255,.14);border-color:#fff}
-.gt-bia .gt-loi :focus-visible{outline-color:#fff}
-.gt-boi{display:flex;align-items:center;gap:11px;min-height:48px;padding:3px 14px 3px 0;border:0;background:none;color:#e4ecfb;text-align:left;cursor:pointer}
-.gt-boi img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid rgba(255,255,255,.75)}
-.gt-boi b{color:#fff;font-weight:600}
+.gt-bia h1{font-family:var(--font);font-size:clamp(2.2rem,4.7cqw,4.8rem);font-weight:600;letter-spacing:-.025em;line-height:1.2}
+.gt-loi>p:not(.gt-ten){max-width:44ch;font-size:clamp(1.05rem,1.35cqw,1.35rem);line-height:1.6;color:var(--muted)}
+.gt-boi{display:flex;align-items:center;gap:11px;min-height:48px;padding:3px 14px 3px 0;border:0;background:none;color:var(--muted);text-align:left;cursor:pointer}
+.gt-boi img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.gt-boi b{color:var(--ink);font-weight:600}
 .gt-boi:hover b{text-decoration:underline;text-underline-offset:4px}
-.gt-cau{width:100%;max-width:620px;justify-self:end;display:flex;flex-direction:column;gap:12px;padding:clamp(18px,2cqw,30px);border:0;border-radius:26px;background:var(--paper);color:var(--ink);box-shadow:0 24px 60px rgba(6,16,40,.32)}
-.gt-hoi{font-family:var(--display);font-weight:700;font-size:clamp(1.12rem,1.5cqw,1.4rem);line-height:1.32;text-wrap:balance}
+.gt-cau{width:100%;max-width:620px;justify-self:end;display:flex;flex-direction:column;gap:12px;padding:clamp(18px,2cqw,30px);border:0;border-radius:26px;background:var(--paper);color:var(--ink);box-shadow:0 20px 50px rgba(20,45,100,.14)}
+.gt-hoi{font-weight:600;font-size:clamp(1.08rem,1.4cqw,1.3rem);line-height:1.4;text-wrap:balance}
 .gt-cau .opts{gap:8px}
 .gt-cau .opt{align-items:center;padding:9px 44px 9px 10px}
 .gt-cau .opt .txt{padding:0}

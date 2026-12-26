@@ -192,6 +192,8 @@ pre.code code{font:inherit;background:none;padding:0;white-space:inherit}
   color:#fff;background:var(--c);transition:transform .25s var(--ease),background .25s}
 .opt:hover:not(:disabled) .key{transform:rotate(-6deg)}
 .opt .txt{min-width:0;padding-top:3px}
+/* KaTeX có khung vô hình cao hơn chữ, đè lên ô bên cạnh và nhận nhầm cú bấm */
+.opt .katex,.qtext .katex{pointer-events:none}
 .mark{position:absolute;right:12px;top:50%;width:24px;height:24px;margin-top:-12px;opacity:0}
 .mark path{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30}
 .opt.right{border-color:var(--ok);background:var(--ok-soft)}

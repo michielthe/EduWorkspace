@@ -525,7 +525,7 @@
           });
         });
         var kyNay = mons.filter(function (m) { return khuOf(m) === "hien-tai"; }), toeic = mons.filter(function (m) { return khuOf(m) === "toeic"; });
-        render(gtBia(pool.length, mons) + gtNho() + (kyNay.length ? gtThi() : "")
+        render(gtBia(pool.length) + gtNho() + (kyNay.length ? gtThi() : "")
           + '<div class="gt-doi">' + gtThu() + gtSo() + "</div>" + gtTomTat(reg)
           + (toeic.length ? gtToeic(toeic, soDe) : "") + gtDongBo(kyNay[0] || mons[0]) + gtMon(mons, nQ) + gtNguoi() + gtCuoi(), "home");
         gtChay(pool, kyNay.slice(0, 3));
@@ -544,20 +544,13 @@
     return p;
   }
 
-  var GT_MUC = [["tinh-nang", "Lịch ôn"], ["gt-m-thi", "Ngày thi"], ["gt-m-thu", "Thi thử"], ["gt-m-so", "Sổ ôn tập"], ["gt-m-tom", "Tóm tắt"], ["gt-m-toeic", "TOEIC"], ["nguoi-tao", "Người tạo"]];
-  function gtBia(coCau, mons) {
-    /* hình môn học đứng ở các chỗ trũng của đường nhớ */
-    var hinh = ["vi-sinh", "mang-may-tinh", "sinh-hoc-phan-tu", "xac-suat-thong-ke"].map(function (ma, i) {
-      var m = mons.filter(function (x) { return x.ma_mon === ma; })[0];
-      return m ? '<span style="--x:' + NHO_X[i + 1] / 10 + "%;--c:" + monMau(m) + '">' + hinhMon(m) + "</span>" : "";
-    }).join("");
-    return '<section class="gt-bia"><svg class="gt-song" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"><path d="' + duongNho(4) + 'V200H0Z"/><path class="net" d="' + duongNho(4) + '"/></svg><div class="gt-hinh" aria-hidden="true">' + hinh + "</div>"
-      + '<div class="gt-tren"><p class="gt-ten"><span class="brand-mark">' + logoSVG() + '</span>MichielEdu</p><nav aria-label="Các mục trong trang giới thiệu">' + GT_MUC.map(function (x) { return '<button data-toi="' + x[0] + '">' + x[1] + "</button>"; }).join("") + "</nav></div>"
+  function gtBia(coCau) {
+    return '<section class="gt-bia"><canvas class="gt-nen" id="gt-nen" aria-hidden="true"></canvas>'
+      + '<div class="gt-tren"><p class="gt-ten"><span class="brand-mark">' + logoSVG() + '</span>MichielEdu</p><button class="gt-boi" data-toi="nguoi-tao"><span>Làm bởi <b>' + esc(ABOUT.ten) + '</b></span><img src="' + esc(ABOUT.anh) + '" alt=""></button></div>'
       + '<div class="gt-loi"><h1>Ôn đúng lúc, nhớ tới ngày thi.</h1>'
       + "<p>Trắc nghiệm theo từng chương, lịch ôn tự nhắc và tóm tắt cho mỗi môn. Miễn phí, không cần tài khoản.</p>"
-      + '<div class="row-actions"><a class="btn primary" href="#trac-nghiem">Bắt đầu ôn tập</a><button class="btn" data-toi="tinh-nang">Xem tính năng</button></div>'
-      + '<button class="gt-boi" data-toi="nguoi-tao"><img src="' + esc(ABOUT.anh) + '" alt=""><span>Làm bởi <b>' + esc(ABOUT.ten) + "</b></span></button></div>"
-      + (coCau ? '<div class="gt-chong"><div class="gt-cau" id="gt-cau" aria-label="Làm thử 5 câu"></div></div>' : "") + "</section>";
+      + '<a class="btn primary" href="#trac-nghiem">Bắt đầu ôn tập</a></div>'
+      + (coCau ? '<div class="gt-cau" id="gt-cau" aria-label="Làm thử 5 câu"></div>' : "") + "</section>";
   }
   function gtNho() {
     return '<section class="gt-muc gt-nho" id="tinh-nang" style="--c:var(--w-or)">'
@@ -568,17 +561,17 @@
       + '<p class="gt-bao" id="gt-nho-bao" role="status"></p></section>';
   }
   function gtThi() {
-    return '<section class="gt-muc gt-lich" id="gt-m-thi" style="--c:var(--w-gr)">'
+    return '<section class="gt-muc gt-lich" style="--c:var(--w-gr)">'
       + gtDau("Có ngày thi là có kế hoạch", "Chọn ngày thi và thời gian học mỗi ngày. Web chia việc cho từng ngày, chừa hôm cuối để thi thử.")
       + '<div class="gt-lich-khung"><div class="hn-cap"><span class="muted">Mỗi ngày học</span><span class="seg" id="gt-cap" role="group" aria-label="Thời gian học mỗi ngày"></span></div>'
       + '<div class="hn-lich" id="gt-lich" role="img"></div><p id="gt-lich-bao" role="status"></p></div></section>';
   }
   function gtThu() {
-    return '<section class="gt-muc" id="gt-m-thu" style="--c:var(--w-br)">' + gtDau("Thi thử có đếm giờ", "Tự chọn chương, số câu và thời gian.")
+    return '<section class="gt-muc" style="--c:var(--w-br)">' + gtDau("Thi thử có đếm giờ", "Tự chọn chương, số câu và thời gian.")
       + '<div class="gt-thu"><div class="gt-thu-tren"><b id="gt-gio">44:59</b><span id="gt-thu-chu" class="muted" role="status"></span><button class="btn" id="gt-nop"></button></div><div class="gt-ban-do" id="gt-ban-do" role="group" aria-label="Bảng câu hỏi mẫu"></div></div></section>';
   }
   function gtSo() {
-    return '<section class="gt-muc" id="gt-m-so" style="--c:var(--w-ho)">' + gtDau("Sổ ôn tập giữ câu khó", "Câu bạn thả tim và câu hay sai được gom theo chương. Thuộc rồi thì bỏ tick.") + '<div class="gt-so" id="gt-so"></div></section>';
+    return '<section class="gt-muc" style="--c:var(--w-ho)">' + gtDau("Sổ ôn tập giữ câu khó", "Câu bạn thả tim và câu hay sai được gom theo chương. Thuộc rồi thì bỏ tick.") + '<div class="gt-so" id="gt-so"></div></section>';
   }
   var GT_TRANG = ["mang-may-tinh", "xac-suat-thong-ke", "sinh-hoc-phan-tu"], GT_BAN = { "mang-may-tinh": "chuong-08", "xac-suat-thong-ke": "chuong-05", "sinh-hoc-phan-tu": "chuong-05" };
   function gtTomTat(reg) {
@@ -586,11 +579,11 @@
       var m = findSubject(ma), t = m && (m.tai_lieu || []).filter(function (x) { return x.file.indexOf(GT_BAN[ma]) > 0; })[0];
       return t ? '<a href="' + esc(t.file) + '" target="_blank" rel="noopener"><img src="hinh/gioi-thieu/' + ma + '.webp" width="720" height="1019" loading="lazy" alt="Mở ' + esc(t.ten) + '"><span>' + esc(m.ten) + "</span></a>" : "";
     }).join(""), n = reg.mon.reduce(function (s, m) { return s + (m.tai_lieu || []).length; }, 0);
-    return '<section class="gt-muc gt-tom" id="gt-m-tom" style="--c:var(--w-gr)"><div class="gt-dau"><h2>Cả chương gói trong vài trang</h2><p>' + n + ' bản tóm tắt soạn theo slide, nhiều bản có mindmap ngay trang đầu.</p><div class="row-actions"><a class="btn" href="#tai-lieu">Xem tất cả tóm tắt</a></div></div><div class="gt-trang-giay">' + tr + "</div></section>";
+    return '<section class="gt-muc gt-tom" style="--c:var(--w-gr)"><div class="gt-dau"><h2>Cả chương gói trong vài trang</h2><p>' + n + ' bản tóm tắt soạn theo slide, nhiều bản có mindmap ngay trang đầu.</p><div class="row-actions"><a class="btn" href="#tai-lieu">Xem tất cả tóm tắt</a></div></div><div class="gt-trang-giay">' + tr + "</div></section>";
   }
   function gtToeic(ms, soDe) {
     var de = Object.keys(soDe);
-    return '<section class="gt-muc gt-toeic" id="gt-m-toeic" style="--c:var(--w-bl)">'
+    return '<section class="gt-muc gt-toeic" style="--c:var(--w-bl)">'
       + gtDau("Luyện TOEIC đủ bốn kỹ năng", "Nghe audio, thu âm bài nói, xem bài viết mẫu." + (de.length ? " Có " + de.length + " đề thi thử, mỗi đề " + soDe[de[0]] + " câu." : ""))
       + '<div class="pos nho">' + ms.map(function (m) { return oMon(m, { attr: 'data-open="' + esc(m.ma_mon) + '"', ten: tName(m), sub: subjects[m.ma_mon] ? subjects[m.ma_mon].chuong.length + " bài" : "" }); }).join("") + "</div></section>";
   }
@@ -633,7 +626,7 @@
       var b = e.target.closest("[data-open],[data-toi]");
       if (!b) return;
       if (b.dataset.open) moMon(b.dataset.open);
-      else if ($(b.dataset.toi)) $(b.dataset.toi).scrollIntoView({ behavior: REDUCED ? "auto" : "smooth" });
+      else $(b.dataset.toi).scrollIntoView({ behavior: REDUCED ? "auto" : "smooth" });
     });
 
     /* ----- Lượt thử 5 câu ở banner; câu đang làm đi tiếp xuống phần lịch ôn và sổ ôn tập ----- */
@@ -642,24 +635,21 @@
     var cacMon = Object.keys(theoMon).filter(function (ma) { return theoMon[ma].length >= LUOT; }).sort(function (a, b) { return theoMon[b].length - theoMon[a].length; }).slice(0, 5);
     function luotMoi(ma) { monThu = ma; luot = shuffle(theoMon[ma]).slice(0, LUOT); kq = []; veCau(); }
     function dauCau(m, chu) {
-      return '<div class="gt-cau-dau">' + hinhMon(m) + "<b>" + esc(m.ten) + "</b><span>" + esc(chu) + '</span><div class="gt-luot" role="img" aria-label="Đã làm ' + kq.length + "/" + LUOT + ' câu">'
-        + luot.map(function (_, i) { return '<i class="' + (i < kq.length ? kq[i] ? "dung" : "sai" : i === kq.length ? "nay" : "") + '"></i>'; }).join("") + "</div></div>";
-    }
-    function doiMon() {
-      return '<div class="gt-doi-mon"><span class="muted">Đổi môn</span>' + cacMon.map(function (ma) { var m = findSubject(ma); return '<button data-mon="' + esc(ma) + '" style="--c:' + monMau(m) + '" aria-pressed="' + (ma === monThu) + '" aria-label="' + esc(m.ten) + '" title="' + esc(m.ten) + '">' + subjectBadge(m) + "</button>"; }).join("") + "</div>";
+      return '<div class="gt-luot" role="img" aria-label="Đã làm ' + kq.length + "/" + LUOT + ' câu">' + luot.map(function (_, i) { return '<i class="' + (i < kq.length ? kq[i] ? "dung" : "sai" : i === kq.length ? "nay" : "") + '"></i>'; }).join("") + "</div>"
+        + '<div class="gt-cau-dau">' + hinhMon(m) + "<p><b>" + esc(m.ten) + "</b><span>" + esc(chu) + '</span></p><button class="link-btn" data-mon="' + esc(cacMon[(cacMon.indexOf(monThu) + 1) % cacMon.length]) + '">Đổi môn</button></div>';
     }
     function veCau() {
       var o = $("gt-cau"), m = findSubject(monThu), x = luot[kq.length], dung = kq.filter(Boolean).length;
       o.style.setProperty("--c", monMau(m));
       if (!x) {
         o.innerHTML = dauCau(m, "Hết lượt thử") + '<div class="gt-xong" role="status"><strong>' + dung + "/" + LUOT + "</strong><p>" + (dung === LUOT ? "Đúng hết. Thử sang cả chương xem sao." : dung > 2 ? "Khá ổn. Khi học thật, câu sai sẽ được nhắc lại đúng lúc." : "Chưa sao. Khi học thật, câu sai sẽ được nhắc lại đúng lúc.") + "</p>"
-          + '<div class="row-actions"><button class="btn primary" data-open="' + esc(monThu) + '">Làm tiếp môn này</button><button class="btn" data-mon="' + esc(monThu) + '">Thử 5 câu khác</button></div></div>' + doiMon();
+          + '<div class="row-actions"><button class="btn primary" data-open="' + esc(monThu) + '">Làm tiếp môn này</button><button class="btn" data-mon="' + esc(monThu) + '">Thử 5 câu khác</button></div></div>';
         return;
       }
       var chuong = tenO(x.m, x.d, x.ch)[0].split(" - ").pop();
       o.innerHTML = dauCau(m, chuong) + '<p class="gt-hoi" tabindex="-1">' + esc(x.q.hoi) + '</p><div class="opts">'
         + shuffle([0, 1, 2, 3]).map(function (d, i) { return '<button class="opt" data-d="' + d + '"><span class="key">' + KEYS[i] + '</span><span class="txt">' + esc(x.q.dap_an[d]) + "</span>" + (d ? MARK_BAD : MARK_OK) + "</button>"; }).join("")
-        + '</div><div class="gt-kq" role="status">' + doiMon() + "</div>";
+        + '</div><div class="gt-kq" role="status"><p class="muted">Chọn một đáp án.</p></div>';
       $("gt-nho-mon").textContent = m.ten + ", " + chuong.replace(/^(Chương|Bài|Tuần)/, function (t) { return t.toLowerCase(); }); $("gt-nho-hoi").textContent = x.q.hoi;
       veSo(x, "đã lưu");
     }
@@ -689,6 +679,36 @@
       $("gt-so").onchange = dem; dem();
     }
     if (cacMon.length) luotMoi(cacMon[Math.floor(Math.random() * cacMon.length)]); else { $("gt-so").closest(".gt-muc").remove(); main.querySelector(".gt-nho").remove(); if ($("gt-cau")) $("gt-cau").parentNode.remove(); }
+
+    /* ----- Nền banner: mỗi sợi là đường nhớ của một câu hỏi. Bên trái lên xuống nhiều, càng về phải càng ít quên và chụm lại. ----- */
+    (function () {
+      var cv = $("gt-nen"), g = cv.getContext("2d"), SOI = 38, t0 = 0, hien = true, chay = 0;
+      function ve(t) {
+        var w = cv.clientWidth, h = cv.clientHeight, k = Math.min(2, window.devicePixelRatio || 1), cs = getComputedStyle(cv), hep = w < 700, vua = w < 1000, i, x, u, s, y;
+        if (cv.width !== Math.round(w * k) || cv.height !== Math.round(h * k)) { cv.width = Math.round(w * k); cv.height = Math.round(h * k); }
+        g.setTransform(k, 0, 0, k, 0, 0); g.clearRect(0, 0, w, h);
+        var mau = g.createLinearGradient(0, 0, w, 0);
+        mau.addColorStop(0, cs.getPropertyValue("--w-gr")); mau.addColorStop(.45, cs.getPropertyValue("--accent")); mau.addColorStop(1, cs.getPropertyValue("--w-bl"));
+        g.strokeStyle = mau; g.lineWidth = 1;
+        for (i = 0; i < SOI; i++) {
+          s = i / (SOI - 1);
+          g.globalAlpha = .1 + .3 * Math.pow(Math.sin(Math.PI * s), 2);
+          g.beginPath();
+          for (x = -8; x <= w + 8; x += 8) {
+            u = Math.max(0, Math.min(1, x / w));
+            y = h * ((hep ? .9 : vua ? .92 : .84) - (hep ? .1 : vua ? .5 : .46) * u * u * (3 - 2 * u))
+              + h * (.045 + (hep ? .07 : .17) * Math.pow(1 - u, 1.4)) * (Math.sin(15 * (1 - (1 - u) * (1 - u)) * .9 + s * 2.1 + t * .16) * (.4 + .6 * s) + (s - .5) * 1.1);
+            if (x < 0) g.moveTo(x, y); else g.lineTo(x, y);
+          }
+          g.stroke();
+        }
+      }
+      function buoc(ms) { if (!hien) { chay = 0; return; } chay = requestAnimationFrame(buoc); if (ms - t0 > 32) { t0 = ms; ve(ms / 1000); } }
+      var o = new IntersectionObserver(function (es) { hien = es[0].isIntersecting; if (hien && !chay && !REDUCED) chay = requestAnimationFrame(buoc); }), lai = function () { ve(0); };
+      o.observe(cv); ve(0);
+      if (REDUCED) window.addEventListener("resize", lai);
+      hen.push(function () { hien = false; o.disconnect(); cancelAnimationFrame(chay); window.removeEventListener("resize", lai); });
+    })();
 
     /* ----- Lịch ôn: các mốc lấy từ đúng luật KeHoach.hen mà web dùng ----- */
     if (cacMon.length) (function () {

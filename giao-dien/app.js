@@ -518,8 +518,8 @@
             if (withQ[i].de) soDe[withQ[i].de] = (soDe[withQ[i].de] || 0) + c.cau.length;
             if (khuOf(withQ[i]) === "toeic") return;
             c.cau.forEach(function (q) {
-              if (!q.hinh && !q.nghe && !q.loai && !q.doan && q.giai_thich && q.giai_thich.length < 150 && q.hoi.length < 100
-                && !/[$\n`]/.test(q.hoi + q.dap_an.join("") + q.giai_thich) && q.dap_an.every(function (a) { return a.length <= 42; }))
+              if (!q.hinh && !q.nghe && !q.loai && !q.doan && q.giai_thich && q.giai_thich.length <= 100 && q.hoi.length <= 60
+                && !/[$\n`]|slide|ví dụ|bài giảng/i.test(q.hoi + q.dap_an.join("") + q.giai_thich) && q.dap_an.every(function (a) { return a.length <= 28; }))
                 pool.push({ q: q, m: withQ[i], d: d, ch: c });
             });
           });
@@ -550,7 +550,7 @@
       + '<div class="gt-loi"><h1>Ôn đúng lúc, nhớ tới ngày thi.</h1>'
       + "<p>Trắc nghiệm theo từng chương, lịch ôn tự nhắc và tóm tắt cho mỗi môn. Miễn phí, không cần tài khoản.</p>"
       + '<a class="btn primary" href="#trac-nghiem">Bắt đầu ôn tập</a></div>'
-      + (coCau ? '<div class="gt-cau" id="gt-cau" aria-label="Làm thử 5 câu"></div>' : "") + "</section>";
+      + (coCau ? '<div class="gt-cau" id="gt-cau" aria-label="Làm thử một câu"></div>' : "") + "</section>";
   }
   function gtNho() {
     return '<section class="gt-muc gt-nho" id="tinh-nang" style="--c:var(--w-or)">'
@@ -629,46 +629,30 @@
       else $(b.dataset.toi).scrollIntoView({ behavior: REDUCED ? "auto" : "smooth" });
     });
 
-    /* ----- Lượt thử 5 câu ở banner; câu đang làm đi tiếp xuống phần lịch ôn và sổ ôn tập ----- */
-    var LUOT = 5, theoMon = {}, monThu, luot, kq;
-    pool.forEach(function (x) { (theoMon[x.m.ma_mon] = theoMon[x.m.ma_mon] || []).push(x); });
-    var cacMon = Object.keys(theoMon).filter(function (ma) { return theoMon[ma].length >= LUOT; }).sort(function (a, b) { return theoMon[b].length - theoMon[a].length; }).slice(0, 5);
-    function luotMoi(ma) { monThu = ma; luot = shuffle(theoMon[ma]).slice(0, LUOT); kq = []; veCau(); }
-    function dauCau(m, chu) {
-      return '<div class="gt-luot" role="img" aria-label="Đã làm ' + kq.length + "/" + LUOT + ' câu">' + luot.map(function (_, i) { return '<i class="' + (i < kq.length ? kq[i] ? "dung" : "sai" : i === kq.length ? "nay" : "") + '"></i>'; }).join("") + "</div>"
-        + '<div class="gt-cau-dau">' + hinhMon(m) + "<p><b>" + esc(m.ten) + "</b><span>" + esc(chu) + '</span></p><button class="link-btn" data-mon="' + esc(cacMon[(cacMon.indexOf(monThu) + 1) % cacMon.length]) + '">Đổi môn</button></div>';
-    }
+    /* ----- Câu làm thử ở banner; câu này đi tiếp xuống phần lịch ôn và sổ ôn tập ----- */
+    var dang;
     function veCau() {
-      var o = $("gt-cau"), m = findSubject(monThu), x = luot[kq.length], dung = kq.filter(Boolean).length;
-      o.style.setProperty("--c", monMau(m));
-      if (!x) {
-        o.innerHTML = dauCau(m, "Hết lượt thử") + '<div class="gt-xong" role="status"><strong>' + dung + "/" + LUOT + "</strong><p>" + (dung === LUOT ? "Đúng hết. Thử sang cả chương xem sao." : dung > 2 ? "Khá ổn. Khi học thật, câu sai sẽ được nhắc lại đúng lúc." : "Chưa sao. Khi học thật, câu sai sẽ được nhắc lại đúng lúc.") + "</p>"
-          + '<div class="row-actions"><button class="btn primary" data-open="' + esc(monThu) + '">Làm tiếp môn này</button><button class="btn" data-mon="' + esc(monThu) + '">Thử 5 câu khác</button></div></div>';
-        return;
-      }
+      var x = dang, o = $("gt-cau");
+      while (x === dang) x = pool[Math.floor(Math.random() * pool.length)];
+      dang = x;
       var chuong = tenO(x.m, x.d, x.ch)[0].split(" - ").pop();
-      o.innerHTML = dauCau(m, chuong) + '<p class="gt-hoi" tabindex="-1">' + esc(x.q.hoi) + '</p><div class="opts">'
+      o.style.setProperty("--c", monMau(x.m));
+      o.innerHTML = '<div class="gt-cau-dau">' + hinhMon(x.m) + "<p><b>" + esc(x.m.ten) + "</b><span>" + esc(chuong) + '</span></p><button class="link-btn" data-khac>Câu khác</button></div>'
+        + '<p class="gt-hoi">' + esc(x.q.hoi) + '</p><div class="opts">'
         + shuffle([0, 1, 2, 3]).map(function (d, i) { return '<button class="opt" data-d="' + d + '"><span class="key">' + KEYS[i] + '</span><span class="txt">' + esc(x.q.dap_an[d]) + "</span>" + (d ? MARK_BAD : MARK_OK) + "</button>"; }).join("")
-        + '</div><div class="gt-kq" role="status"><p class="muted">Chọn một đáp án.</p></div>';
-      $("gt-nho-mon").textContent = m.ten + ", " + chuong.replace(/^(Chương|Bài|Tuần)/, function (t) { return t.toLowerCase(); }); $("gt-nho-hoi").textContent = x.q.hoi;
+        + '</div><p class="gt-kq muted" role="status">Chọn một đáp án để xem giải thích.</p>';
+      $("gt-nho-mon").textContent = x.m.ten + ", " + chuong.replace(/^(Chương|Bài|Tuần)/, function (t) { return t.toLowerCase(); }); $("gt-nho-hoi").textContent = x.q.hoi;
       veSo(x, "đã lưu");
     }
-    function traLoi(b) {
-      var o = $("gt-cau"), x = luot[kq.length], ok = b.dataset.d === "0";
-      o.querySelector(".gt-luot .nay").className = ok ? "dung" : "sai";
-      kq.push(ok);
-      o.querySelectorAll(".opt").forEach(function (c) { c.disabled = true; c.classList.add(c.dataset.d === "0" ? "right" : c === b ? "wrong" : "dim"); });
-      o.querySelector(".gt-kq").innerHTML = '<p><b class="' + (ok ? "ans-ok" : "ans-bad") + '">' + (ok ? "Chính xác. " : "Chưa đúng. ") + "</b>" + esc(x.q.giai_thich) + '</p><button class="btn primary" data-tiep>' + (kq.length < LUOT ? "Câu tiếp" : "Xem kết quả") + "</button>";
-      veSo(x, ok ? "vừa làm" : "vừa sai");
-    }
-    if (cacMon.length) $("gt-cau").addEventListener("click", function (e) {
-      var b = e.target.closest("button");
+    if (pool.length > 1) $("gt-cau").addEventListener("click", function (e) {
+      var b = e.target.closest("button"), o = $("gt-cau"), ok, kq;
       if (!b || b.disabled) return;
-      if (b.dataset.mon) luotMoi(b.dataset.mon);
-      else if (b.dataset.d) return traLoi(b);
-      else if ("tiep" in b.dataset) veCau();
-      else return;
-      var h = main.querySelector(".gt-hoi"); if (h) h.focus({ preventScroll: true });
+      if (!b.dataset.d) { veCau(); return o.querySelector("[data-khac]").focus({ preventScroll: true }); }
+      ok = b.dataset.d === "0"; kq = o.querySelector(".gt-kq");
+      o.querySelectorAll(".opt").forEach(function (c) { c.disabled = true; c.classList.add(c.dataset.d === "0" ? "right" : c === b ? "wrong" : "dim"); });
+      kq.classList.remove("muted");
+      kq.innerHTML = '<b class="' + (ok ? "ans-ok" : "ans-bad") + '">' + (ok ? "Chính xác. " : "Chưa đúng. ") + "</b>" + esc(dang.q.giai_thich);
+      veSo(dang, ok ? "vừa làm" : "vừa sai");
     });
     function veSo(x, nhan) {
       var ds = [x].concat(x.ch.cau.filter(function (q) { return q !== x.q && q.hoi.length < 110 && !/[$\n`]/.test(q.hoi); }).slice(0, 3).map(function (q) { return { q: q }; }));
@@ -678,7 +662,7 @@
       function dem() { $("gt-so-n").textContent = "Còn " + $("gt-so").querySelectorAll(":checked").length + "/" + ds.length + " câu"; }
       $("gt-so").onchange = dem; dem();
     }
-    if (cacMon.length) luotMoi(cacMon[Math.floor(Math.random() * cacMon.length)]); else { $("gt-so").closest(".gt-muc").remove(); main.querySelector(".gt-nho").remove(); if ($("gt-cau")) $("gt-cau").parentNode.remove(); }
+    if (pool.length > 1) veCau(); else { $("gt-so").closest(".gt-muc").remove(); main.querySelector(".gt-nho").remove(); if ($("gt-cau")) $("gt-cau").remove(); }
 
     /* ----- Nền banner: mỗi sợi là đường nhớ của một câu hỏi. Bên trái lên xuống nhiều, càng về phải càng ít quên và chụm lại. ----- */
     (function () {
@@ -711,7 +695,7 @@
     })();
 
     /* ----- Lịch ôn: các mốc lấy từ đúng luật KeHoach.hen mà web dùng ----- */
-    if (cacMon.length) (function () {
+    if (pool.length > 1) (function () {
       var net = $("gt-net"), dai = [0], k, moc, ban, i, tam = document.createElementNS("http://www.w3.org/2000/svg", "path");
       for (i = 1; i < 5; i++) { tam.setAttribute("d", duongNho(i)); dai.push(tam.getTotalLength()); }
       function toi(l) { var p = net.getPointAtLength(l); $("gt-cham").style.left = p.x / 10 + "%"; $("gt-cham").style.top = p.y / 2 + "%"; $("gt-qua").style.clipPath = "inset(0 " + (100 - p.x / 10) + "% 0 0)"; }

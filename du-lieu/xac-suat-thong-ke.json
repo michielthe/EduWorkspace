@@ -1,7 +1,7 @@
 {
   "mon": "Xác suất thống kê",
   "ma_mon": "xac-suat-thong-ke",
-  "phien_ban": 3,
+  "phien_ban": 4,
   "chuong": [
     {
       "id": "c1",
@@ -348,7 +348,7 @@
         },
         {
           "id": "c1-27",
-          "hoi": "Với phản ứng trên (tỉ lệ bệnh $0{,}005$, độ dương tính của người bệnh $0{,}97$, của người không bệnh $0{,}01$), xác suất chẩn đoán đúng của phản ứng bằng bao nhiêu?",
+          "hoi": "Một phản ứng chẩn đoán có tỉ lệ người bệnh là $0{,}005$; người bệnh dương tính với xác suất $0{,}97$, người không bệnh dương tính với xác suất $0{,}01$. Xác suất phản ứng chẩn đoán đúng bằng bao nhiêu?",
           "dap_an": [
             "$0{,}9899$",
             "$0{,}9800$",
@@ -374,7 +374,7 @@
         },
         {
           "id": "c1-29",
-          "hoi": "Với dữ kiện nhà máy 4 ca trên, biết sản phẩm được chọn là phế phẩm, xác suất nó do ca 3 sản xuất bằng bao nhiêu?",
+          "hoi": "Một nhà máy có 4 ca với tỉ lệ sản phẩm $3:3:2:2$ và tỉ lệ phế phẩm $4\\%$, $3\\%$, $2\\%$, $1\\%$. Biết sản phẩm được chọn là phế phẩm, xác suất nó do ca 3 sản xuất bằng bao nhiêu?",
           "dap_an": [
             "$\\frac{4}{27}$",
             "$\\frac{1}{5}$",
@@ -423,6 +423,136 @@
           "giai_thich": "$P(A) = 0{,}4$, $P(B) = 0{,}8$, $A \\cap B = \\{w_3\\}$ nên $P(A \\cap B) = 0{,}2$ và $P(A \\cup B) = 0{,}4 + 0{,}8 - 0{,}2 = 1$ (thực ra $A \\cup B = \\Omega$). Giá trị $1{,}2$ là tổng $P(A) + P(B)$ vượt quá 1, chứng tỏ phải trừ phần giao.",
           "kho": false,
           "nguon": "TT Chương 1, Phần III, Bài 1; slide Chương 1, trang 65"
+        },
+        {
+          "id": "c1-33",
+          "hoi": "Công thức cộng cho hai biến cố $A$, $B$ bất kỳ là công thức nào?",
+          "dap_an": [
+            "$P(A \\cup B) = P(A) + P(B) - P(AB)$",
+            "$P(A \\cup B) = P(A) + P(B) + P(AB)$",
+            "$P(A \\cup B) = P(A) + P(B) - 2P(AB)$",
+            "$P(A \\cup B) = P(A) \\cdot P(B)$"
+          ],
+          "giai_thich": "Cộng $P(A) + P(B)$ thì phần chung $AB$ bị đếm hai lần nên trừ đi một lần. Khi $A$, $B$ xung khắc thì $P(AB) = 0$ và công thức chỉ còn $P(A) + P(B)$.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 4 (Công thức cộng xác suất)"
+        },
+        {
+          "id": "c1-34",
+          "hoi": "Điền số hạng còn thiếu: $P(A \\cup B \\cup C) = P(A) + P(B) + P(C) - P(AB) - P(AC) - P(BC) + \\;?$",
+          "dap_an": [
+            "$P(ABC)$",
+            "$2P(ABC)$",
+            "$-P(ABC)$",
+            "$3P(ABC)$"
+          ],
+          "giai_thich": "Phần $ABC$ được cộng 3 lần rồi bị trừ 3 lần nên phải cộng lại một lần $P(ABC)$. Mẹo nhớ: cộng từng biến cố, trừ từng cặp, cộng bộ ba (dấu đan xen).",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 4 (Công thức cộng xác suất)"
+        },
+        {
+          "id": "c1-35",
+          "hoi": "$A_1, A_2, \\dots, A_n$ độc lập. Xác suất để ít nhất một biến cố xảy ra bằng công thức nào?",
+          "dap_an": [
+            "$1 - P(\\overline{A_1})P(\\overline{A_2}) \\cdots P(\\overline{A_n})$",
+            "$1 - P(A_1)P(A_2) \\cdots P(A_n)$",
+            "$P(A_1) + P(A_2) + \\dots + P(A_n)$",
+            "$P(\\overline{A_1})P(\\overline{A_2}) \\cdots P(\\overline{A_n})$"
+          ],
+          "giai_thich": "Đối lập của “ít nhất một xảy ra” là “không biến cố nào xảy ra”, có xác suất $P(\\overline{A_1}) \\cdots P(\\overline{A_n})$ nhờ độc lập. Biểu thức $1 - P(A_1) \\cdots P(A_n)$ là xác suất không phải tất cả cùng xảy ra; cộng thẳng chỉ đúng khi xung khắc.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 3 (tính chất biến cố đối lập) và mục 6 (Sự độc lập)"
+        },
+        {
+          "id": "c1-36",
+          "hoi": "Công thức nhân xác suất nào đúng với $A$, $B$ bất kỳ ($P(A) > 0$, $P(B) > 0$)?",
+          "dap_an": [
+            "$P(AB) = P(B) \\cdot P(A|B)$",
+            "$P(AB) = P(A) \\cdot P(A|B)$",
+            "$P(AB) = P(A|B) / P(B)$",
+            "$P(AB) = P(A) \\cdot P(B)$"
+          ],
+          "giai_thich": "Từ $P(A|B) = P(AB)/P(B)$ nhân chéo được $P(AB) = P(B)P(A|B)$, hoặc viết ngược lại $P(A)P(B|A)$. Mẹo nhớ: nhân với xác suất của biến cố nằm sau dấu gạch. $P(A)P(B)$ chỉ đúng khi độc lập.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 5 (Xác suất có điều kiện, công thức nhân)"
+        },
+        {
+          "id": "c1-37",
+          "hoi": "Công thức nhân cho ba biến cố bất kỳ là công thức nào?",
+          "dap_an": [
+            "$P(A_1)P(A_2|A_1)P(A_3|A_1A_2)$",
+            "$P(A_1)P(A_2|A_1)P(A_3|A_2)$",
+            "$P(A_1)P(A_2)P(A_3)$",
+            "$P(A_1)P(A_1|A_2)P(A_1|A_3)$"
+          ],
+          "giai_thich": "Mỗi thừa số sau lấy điều kiện là tất cả biến cố trước nó: $P(A_1A_2A_3) = P(A_1)P(A_2|A_1)P(A_3|A_1A_2)$. Tích $P(A_1)P(A_2)P(A_3)$ cần ba biến cố độc lập.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 5 (Công thức nhân tổng quát)"
+        },
+        {
+          "id": "c1-38",
+          "hoi": "$A_1, \\dots, A_n$ là hệ đầy đủ. Công thức xác suất đầy đủ của $P(B)$ là gì?",
+          "dap_an": [
+            "$\\sum P(A_i)P(B|A_i)$",
+            "$\\sum P(A_i)P(A_i|B)$",
+            "$\\sum P(B|A_i)$",
+            "$\\sum P(A_i|B)$"
+          ],
+          "giai_thich": "$P(B) = \\sum P(A_i)P(B|A_i)$: tỷ trọng của từng nguyên nhân nhân với xác suất ra $B$ từ nguyên nhân đó, rồi cộng lại. Tổng $\\sum P(A_i|B)$ luôn bằng 1.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 7 (Công thức xác suất đầy đủ và Bayes)"
+        },
+        {
+          "id": "c1-39",
+          "hoi": "Công thức Bayes cho $P(A_k|B)$ là công thức nào?",
+          "dap_an": [
+            "$\\frac{P(A_k)P(B|A_k)}{\\sum P(A_i)P(B|A_i)}$",
+            "$\\frac{P(B|A_k)}{\\sum P(B|A_i)}$",
+            "$\\frac{P(A_k)P(A_k|B)}{\\sum P(A_i)P(A_i|B)}$",
+            "$\\frac{P(B)P(B|A_k)}{P(A_k)}$"
+          ],
+          "giai_thich": "Tử là nhánh $k$, mẫu là tổng mọi nhánh, tức $P(B)$ theo công thức đầy đủ. Biểu thức chỉ có $P(B|A_i)$ là quên nhân tỷ trọng $P(A_i)$.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 7 (Công thức xác suất đầy đủ và Bayes)"
+        },
+        {
+          "id": "c1-40",
+          "hoi": "Đã biết kết quả $B$ xảy ra, hỏi khả năng nó đến từ nguyên nhân $A_k$. Dùng công thức nào?",
+          "dap_an": [
+            "Công thức Bayes",
+            "Công thức xác suất đầy đủ",
+            "Công thức cộng xác suất",
+            "Công thức nhân xác suất"
+          ],
+          "giai_thich": "Bayes đi ngược từ kết quả về nguyên nhân: tính $P(A_k|B)$. Công thức đầy đủ đi xuôi từ các nguyên nhân đến kết quả: tính $P(B)$.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 7 (Cách dùng)"
+        },
+        {
+          "id": "c1-41",
+          "hoi": "Theo luật De Morgan, $(A \\cap B)^c$ bằng biểu thức nào?",
+          "dap_an": [
+            "$A^c \\cup B^c$",
+            "$A^c \\cap B^c$",
+            "$A \\cup B$",
+            "$A^c \\cup B$"
+          ],
+          "giai_thich": "Lấy phần bù thì từng biến cố đổi thành phần bù và $\\cap$ đổi thành $\\cup$. $A^c \\cap B^c$ là phần bù của $A \\cup B$.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 2 (Luật De Morgan)"
+        },
+        {
+          "id": "c1-42",
+          "hoi": "Với $P(B) > 0$, $P(\\overline{A}|B)$ luôn bằng biểu thức nào?",
+          "dap_an": [
+            "$1 - P(A|B)$",
+            "$1 - P(A|\\overline{B})$",
+            "$P(A|\\overline{B})$",
+            "$1 - P(B|A)$"
+          ],
+          "giai_thich": "Khi giữ nguyên điều kiện $B$, xác suất có điều kiện cũng có tính chất đối lập: $P(A|B) + P(\\overline{A}|B) = 1$. Đổi điều kiện sang $\\overline{B}$ hoặc đảo $A$ với $B$ thì không còn đúng.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 5 (tính chất xác suất có điều kiện)"
         }
       ]
     },
@@ -807,6 +937,149 @@
           "giai_thich": "Tổng các xác suất phải bằng 1: $0{,}3 + 0{,}2 + 0{,}2 + b + 0{,}1 = 1$ nên $b = 0{,}2$. Từ $E(X) = 0{,}3$ còn suy ra $a = -0{,}2$.",
           "kho": false,
           "nguon": "TT Chương 2 BNN, Phần III, Bài 1; slide chuong2BNN, trang 101"
+        },
+        {
+          "id": "c2-30",
+          "hoi": "$X$ rời rạc có hàm xác suất $f(x_i) = P(X = x_i)$. Công thức kỳ vọng $E(X)$ là gì?",
+          "dap_an": [
+            "$\\sum x_i f(x_i)$",
+            "$\\sum x_i^2 f(x_i)$",
+            "$\\sum f(x_i)$",
+            "$\\frac{1}{n}\\sum x_i$"
+          ],
+          "giai_thich": "Kỳ vọng là trung bình các giá trị có trọng số là xác suất: $E(X) = \\sum x_i f(x_i)$. $\\sum x_i^2 f(x_i)$ là $E(X^2)$; $\\sum f(x_i)$ luôn bằng 1.",
+          "kho": false,
+          "nguon": "TT Chương 2 BNN, mục 5 (Các đặc trưng số)"
+        },
+        {
+          "id": "c2-31",
+          "hoi": "$X$ liên tục có hàm mật độ $f(x)$. Công thức kỳ vọng $E(X)$ là gì?",
+          "dap_an": [
+            "$\\int_{-\\infty}^{+\\infty} x f(x)\\,dx$",
+            "$\\int_{-\\infty}^{+\\infty} f(x)\\,dx$",
+            "$\\int_{-\\infty}^{+\\infty} x F(x)\\,dx$",
+            "$\\int_{-\\infty}^{+\\infty} x^2 f(x)\\,dx$"
+          ],
+          "giai_thich": "Giống công thức rời rạc, chỉ thay tổng bằng tích phân và $f(x_i)$ bằng $f(x)dx$. $\\int f(x)dx = 1$; $\\int x^2 f(x)dx = E(X^2)$.",
+          "kho": false,
+          "nguon": "TT Chương 2 BNN, mục 5 (Các đặc trưng số)"
+        },
+        {
+          "id": "c2-32",
+          "hoi": "Công thức tính nhanh phương sai $\\mathrm{Var}(X)$ là gì?",
+          "dap_an": [
+            "$E(X^2) - [E(X)]^2$",
+            "$[E(X)]^2 - E(X^2)$",
+            "$E(X^2) - E(X)$",
+            "$E(X^2) + [E(X)]^2$"
+          ],
+          "giai_thich": "Mẹo nhớ: “trung bình của bình phương trừ bình phương của trung bình”. Viết ngược lại sẽ ra số âm, mà phương sai không bao giờ âm.",
+          "kho": false,
+          "nguon": "TT Chương 2 BNN, mục 5 (Công thức tính phương sai)"
+        },
+        {
+          "id": "c2-33",
+          "hoi": "$X$ liên tục, đã biết hàm phân phối $F(x)$. Hàm mật độ $f(x)$ tính bằng cách nào?",
+          "dap_an": [
+            "$f(x) = F'(x)$",
+            "$f(x) = \\int_{-\\infty}^{x} F(t)\\,dt$",
+            "$f(x) = 1 - F(x)$",
+            "$f(x) = F(x)/x$"
+          ],
+          "giai_thich": "$F$ là nguyên hàm của $f$ nên lấy đạo hàm $F$ được $f$. $1 - F(x)$ là $P(X > x)$.",
+          "kho": false,
+          "nguon": "TT Chương 2 BNN, mục 4 (BNN liên tục)"
+        },
+        {
+          "id": "c2-34",
+          "hoi": "$X$ liên tục, đã biết hàm mật độ $f(x)$. Hàm phân phối $F(x)$ tính bằng công thức nào?",
+          "dap_an": [
+            "$\\int_{-\\infty}^{x} f(t)\\,dt$",
+            "$\\int_{x}^{+\\infty} f(t)\\,dt$",
+            "$\\int_{-\\infty}^{+\\infty} f(t)\\,dt$",
+            "$f'(x)$"
+          ],
+          "giai_thich": "$F(x) = P(X \\le x)$ là diện tích dưới đường mật độ từ $-\\infty$ đến $x$. Tích phân từ $x$ đến $+\\infty$ là $P(X > x)$; tích phân trên cả trục số bằng 1.",
+          "kho": false,
+          "nguon": "TT Chương 2 BNN, mục 4 (BNN liên tục)"
+        },
+        {
+          "id": "c2-35",
+          "hoi": "Với $a$, $b$ là hằng số, $\\mathrm{Var}(aX + b)$ bằng biểu thức nào?",
+          "dap_an": [
+            "$a^2\\,\\mathrm{Var}(X)$",
+            "$a\\,\\mathrm{Var}(X) + b$",
+            "$a^2\\,\\mathrm{Var}(X) + b$",
+            "$a\\,\\mathrm{Var}(X)$"
+          ],
+          "giai_thich": "Cộng hằng số $b$ chỉ dịch phân phối, không đổi độ phân tán nên $b$ biến mất; hệ số $a$ ra ngoài thành $a^2$ vì phương sai tính theo bình phương.",
+          "kho": false,
+          "nguon": "TT Chương 2 BNN, mục 5 (Tính chất phương sai)"
+        },
+        {
+          "id": "c2-36",
+          "hoi": "Với $a$, $b$ là hằng số, $E(aX + b)$ bằng biểu thức nào?",
+          "dap_an": [
+            "$aE(X) + b$",
+            "$a^2E(X) + b$",
+            "$aE(X)$",
+            "$aE(X) + ab$"
+          ],
+          "giai_thich": "Kỳ vọng tuyến tính: $E(aX) = aE(X)$ và $E(b) = b$. Khác với phương sai: kỳ vọng giữ lại $b$ và không bình phương $a$.",
+          "kho": false,
+          "nguon": "TT Chương 2 BNN, mục 5 (Tính chất kỳ vọng)"
+        },
+        {
+          "id": "c2-37",
+          "hoi": "$X$, $Y$ độc lập. $\\mathrm{Var}(aX - bY)$ bằng biểu thức nào?",
+          "dap_an": [
+            "$a^2\\mathrm{Var}(X) + b^2\\mathrm{Var}(Y)$",
+            "$a^2\\mathrm{Var}(X) - b^2\\mathrm{Var}(Y)$",
+            "$a\\mathrm{Var}(X) - b\\mathrm{Var}(Y)$",
+            "$a\\mathrm{Var}(X) + b\\mathrm{Var}(Y)$"
+          ],
+          "giai_thich": "$\\mathrm{Var}(-bY) = (-b)^2\\mathrm{Var}(Y) = b^2\\mathrm{Var}(Y)$ nên dấu trừ thành dấu cộng. Phương sai của hiệu hai biến độc lập luôn là tổng, không bao giờ trừ.",
+          "kho": true,
+          "nguon": "TT Chương 2 BNN, mục 5 (Tính chất phương sai)"
+        },
+        {
+          "id": "c2-38",
+          "hoi": "$X$ liên tục có mật độ $f(x)$, $h$ là một hàm số. $E(h(X))$ bằng công thức nào?",
+          "dap_an": [
+            "$\\int_{-\\infty}^{+\\infty} h(x)f(x)\\,dx$",
+            "$h\\left(\\int_{-\\infty}^{+\\infty} xf(x)\\,dx\\right)$",
+            "$\\int_{-\\infty}^{+\\infty} xh(x)f(x)\\,dx$",
+            "$\\int_{-\\infty}^{+\\infty} h(x)F(x)\\,dx$"
+          ],
+          "giai_thich": "Chỉ thay $x$ bằng $h(x)$ trong công thức kỳ vọng, giữ nguyên mật độ. Ví dụ $E(X^2) = \\int x^2f(x)dx$. Nói chung $E(h(X)) \\ne h(E(X))$.",
+          "kho": true,
+          "nguon": "TT Chương 2 BNN, Phần IV (Bảng công thức nhanh)"
+        },
+        {
+          "id": "c2-39",
+          "hoi": "$X$ liên tục có hàm phân phối $F$. Trung vị $m$ tìm từ phương trình nào?",
+          "dap_an": [
+            "$F(m) = \\frac{1}{2}$",
+            "$f(m) = \\frac{1}{2}$",
+            "$f'(m) = 0$",
+            "$F(m) = 1$"
+          ],
+          "giai_thich": "Trung vị chia phân phối thành hai nửa bằng nhau nên $F(m) = P(X \\le m) = 1/2$. $f'(m) = 0$ là cách tìm mode (chỗ mật độ đạt cực đại).",
+          "kho": false,
+          "nguon": "TT Chương 2 BNN, mục 5 (Trung vị, Mode)"
+        },
+        {
+          "id": "c2-40",
+          "hoi": "Công thức nào cần thêm giả thiết $X$ và $Y$ độc lập?",
+          "dap_an": [
+            "$E(XY) = E(X)E(Y)$",
+            "$E(X + Y) = E(X) + E(Y)$",
+            "$E(X - Y) = E(X) - E(Y)$",
+            "$E(2X + 3Y) = 2E(X) + 3E(Y)$"
+          ],
+          "giai_thich": "Kỳ vọng của tổng hoặc hiệu luôn tách được, không cần điều kiện. Kỳ vọng của tích thì cần giả thiết độc lập; $\\mathrm{Var}(X + Y) = \\mathrm{Var}(X) + \\mathrm{Var}(Y)$ cũng cần độc lập.",
+          "kho": true,
+          "nguon": "TT Chương 2 BNN, mục 5 (Tính chất kỳ vọng)"
         }
       ]
     },
@@ -1064,7 +1337,7 @@
         },
         {
           "id": "c3-20",
-          "hoi": "Cho $X \\sim N(10, 4)$. Xác suất $P(X < 13)$ gần với giá trị nào nhất?",
+          "hoi": "Cho $X \\sim N(10, 4)$. Xác suất $P(X < 13)$ gần với giá trị nào nhất? Cho $\\Phi(0{,}75) = 0{,}7734$; $\\Phi(1{,}5) = 0{,}9332$; $\\Phi(3) = 0{,}9987$.",
           "dap_an": [
             "$0{,}9332$",
             "$0{,}7734$",
@@ -1142,7 +1415,7 @@
         },
         {
           "id": "c3-26",
-          "hoi": "Cho $X \\sim N(10, 4)$. Giá trị $x$ thỏa $P(x < X < 10) = 0{,}2$ gần với giá trị nào nhất?",
+          "hoi": "Cho $X \\sim N(10, 4)$. Giá trị $x$ thỏa $P(x < X < 10) = 0{,}2$ gần với giá trị nào nhất? Cho $\\Phi(0{,}524) = 0{,}7$; $\\Phi(0{,}842) = 0{,}8$.",
           "dap_an": [
             "$8{,}95$",
             "$11{,}05$",
@@ -1155,7 +1428,7 @@
         },
         {
           "id": "c3-27",
-          "hoi": "Cho $X \\sim N(10, 4)$. Giá trị $x$ thỏa $P(-x < X - 10 < x) = 0{,}95$ gần với giá trị nào nhất?",
+          "hoi": "Cho $X \\sim N(10, 4)$. Giá trị $x$ thỏa $P(-x < X - 10 < x) = 0{,}95$ gần với giá trị nào nhất? Cho $\\Phi(1{,}645) = 0{,}95$; $\\Phi(1{,}96) = 0{,}975$.",
           "dap_an": [
             "$3{,}92$",
             "$1{,}96$",
@@ -1217,6 +1490,175 @@
           "giai_thich": "Với $T \\sim \\exp(\\lambda)$, $\\mathrm{Var}(T) = \\frac{1}{\\lambda^2} = \\frac{1}{0{,}25} = 4$. Giá trị $2 = \\frac{1}{\\lambda}$ là kỳ vọng; ở phân phối Poisson mới có $\\mathrm{Var} = \\lambda$.",
           "kho": false,
           "nguon": "TT Chương 2 PP, mục 5 (Phân phối mũ); slide chuong2PP, trang 53"
+        },
+        {
+          "id": "c3-32",
+          "hoi": "$X \\sim B(n, p)$, $q = 1 - p$. Công thức $P(X = k)$ là gì?",
+          "dap_an": [
+            "$C_n^k\\,p^k q^{n-k}$",
+            "$C_n^k\\,p^{n-k} q^k$",
+            "$C_n^k\\,p^k q^n$",
+            "$p^k q^{n-k}$"
+          ],
+          "giai_thich": "$k$ lần thành công cho $p^k$, $n - k$ lần thất bại cho $q^{n-k}$, nhân $C_n^k$ cách chọn vị trí thành công. Kiểm nhanh: hai số mũ cộng lại phải bằng $n$.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 1 (Bernoulli và Nhị thức)"
+        },
+        {
+          "id": "c3-33",
+          "hoi": "$X \\sim B(n, p)$, $q = 1 - p$. Kỳ vọng và phương sai lần lượt là gì?",
+          "dap_an": [
+            "$np$ và $npq$",
+            "$np$ và $np^2$",
+            "$npq$ và $np$",
+            "$np$ và $\\sqrt{npq}$"
+          ],
+          "giai_thich": "$X$ là tổng $n$ biến Bernoulli độc lập, mỗi biến có kỳ vọng $p$ và phương sai $pq$, nên nhân $n$. $\\sqrt{npq}$ là độ lệch chuẩn.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 1 (Bernoulli và Nhị thức)"
+        },
+        {
+          "id": "c3-34",
+          "hoi": "$X \\sim P(\\lambda)$ (Poisson). Công thức $P(X = x)$ là gì?",
+          "dap_an": [
+            "$\\frac{e^{-\\lambda}\\lambda^x}{x!}$",
+            "$\\frac{e^{-\\lambda}x^{\\lambda}}{x!}$",
+            "$\\frac{e^{-\\lambda}\\lambda^x}{\\lambda!}$",
+            "$\\frac{e^{\\lambda}\\lambda^{-x}}{x!}$"
+          ],
+          "giai_thich": "Mẹo nhớ: $\\lambda$ ở cơ số, $x$ ở số mũ và giai thừa. Thay $x = 0$ được $e^{-\\lambda}$, đúng với $P(X = 0)$.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 2 (Phân phối Poisson)"
+        },
+        {
+          "id": "c3-35",
+          "hoi": "Phân phối nào có kỳ vọng luôn bằng phương sai?",
+          "dap_an": [
+            "Poisson $P(\\lambda)$",
+            "Nhị thức $B(n, p)$",
+            "Mũ $\\exp(\\lambda)$",
+            "Đều $U[a, b]$"
+          ],
+          "giai_thich": "Poisson có $E(X) = \\mathrm{Var}(X) = \\lambda$. Nhị thức có $np$ và $npq$; mũ có $1/\\lambda$ và $1/\\lambda^2$; đều có $(a + b)/2$ và $(b - a)^2/12$.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, Bảng tổng hợp các phân phối"
+        },
+        {
+          "id": "c3-36",
+          "hoi": "$X \\sim U[a, b]$. Phương sai của $X$ là gì?",
+          "dap_an": [
+            "$\\frac{(b - a)^2}{12}$",
+            "$\\frac{b - a}{12}$",
+            "$\\frac{(a + b)^2}{12}$",
+            "$\\frac{(b - a)^2}{2}$"
+          ],
+          "giai_thich": "Phương sai phụ thuộc bề rộng đoạn nên dùng hiệu $b - a$, bình phương lên rồi chia 12. Tổng $a + b$ thuộc về kỳ vọng $\\frac{a + b}{2}$.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 4 (Phân phối đều)"
+        },
+        {
+          "id": "c3-37",
+          "hoi": "$T \\sim \\exp(\\lambda)$. Hàm mật độ $f(t)$ với $t \\ge 0$ là gì?",
+          "dap_an": [
+            "$\\lambda e^{-\\lambda t}$",
+            "$e^{-\\lambda t}$",
+            "$1 - e^{-\\lambda t}$",
+            "$\\frac{1}{\\lambda}e^{-\\lambda t}$"
+          ],
+          "giai_thich": "Phải có $\\lambda$ phía trước để tích phân từ 0 đến $+\\infty$ bằng 1. $1 - e^{-\\lambda t}$ là hàm phân phối $F(t)$; $e^{-\\lambda t}$ là $P(T > t)$.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 5 (Phân phối mũ)"
+        },
+        {
+          "id": "c3-38",
+          "hoi": "$T \\sim \\exp(\\lambda)$. Kỳ vọng và phương sai lần lượt là gì?",
+          "dap_an": [
+            "$\\frac{1}{\\lambda}$ và $\\frac{1}{\\lambda^2}$",
+            "$\\lambda$ và $\\lambda$",
+            "$\\frac{1}{\\lambda}$ và $\\frac{1}{\\lambda}$",
+            "$\\lambda$ và $\\lambda^2$"
+          ],
+          "giai_thich": "$\\lambda$ là số biến cố trong một đơn vị thời gian nên thời gian chờ trung bình là $1/\\lambda$; phương sai là bình phương của nó. Cặp $\\lambda$, $\\lambda$ thuộc về Poisson.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 5 (Phân phối mũ)"
+        },
+        {
+          "id": "c3-39",
+          "hoi": "$T \\sim \\exp(\\lambda)$. Xác suất phải chờ lâu hơn $t$, tức $P(T > t)$, bằng gì?",
+          "dap_an": [
+            "$e^{-\\lambda t}$",
+            "$1 - e^{-\\lambda t}$",
+            "$\\lambda e^{-\\lambda t}$",
+            "$e^{-t/\\lambda}$"
+          ],
+          "giai_thich": "$P(T > t) = 1 - F(t) = 1 - (1 - e^{-\\lambda t}) = e^{-\\lambda t}$. $1 - e^{-\\lambda t}$ là $P(T \\le t)$.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 5 (Phân phối mũ)"
+        },
+        {
+          "id": "c3-40",
+          "hoi": "$X \\sim N(\\mu, \\sigma^2)$. Biến đổi nào cho $Z \\sim N(0, 1)$?",
+          "dap_an": [
+            "$Z = \\frac{X - \\mu}{\\sigma}$",
+            "$Z = \\frac{X - \\mu}{\\sigma^2}$",
+            "$Z = \\frac{X - \\sigma}{\\mu}$",
+            "$Z = \\frac{X}{\\sigma} - \\mu$"
+          ],
+          "giai_thich": "Trừ kỳ vọng rồi chia độ lệch chuẩn $\\sigma$, không chia phương sai $\\sigma^2$. Với $N(10, 4)$ thì chia cho $2$.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 7 (Phân phối chuẩn hóa)"
+        },
+        {
+          "id": "c3-41",
+          "hoi": "$X \\sim N(\\mu, \\sigma^2)$. $P(|X - \\mu| \\le k\\sigma)$ bằng công thức nào?",
+          "dap_an": [
+            "$2\\Phi(k) - 1$",
+            "$\\Phi(k)$",
+            "$1 - 2\\Phi(k)$",
+            "$2 - 2\\Phi(k)$"
+          ],
+          "giai_thich": "$P(-k \\le Z \\le k) = \\Phi(k) - \\Phi(-k) = \\Phi(k) - (1 - \\Phi(k)) = 2\\Phi(k) - 1$. $2 - 2\\Phi(k)$ là xác suất nằm ngoài khoảng.",
+          "kho": true,
+          "nguon": "TT Chương 2 PP, mục 7 (Quy tắc k-sigma)"
+        },
+        {
+          "id": "c3-42",
+          "hoi": "$X \\sim N(\\mu, \\sigma^2)$ và $Y = aX + b$ với $a \\ne 0$. Phân phối của $Y$ là gì?",
+          "dap_an": [
+            "$N(a\\mu + b;\\; a^2\\sigma^2)$",
+            "$N(a\\mu + b;\\; a\\sigma^2)$",
+            "$N(a\\mu + b;\\; a^2\\sigma^2 + b)$",
+            "$N(a\\mu;\\; a^2\\sigma^2)$"
+          ],
+          "giai_thich": "Kỳ vọng: $E(aX + b) = a\\mu + b$. Phương sai: $a^2\\sigma^2$, không có $b$ vì cộng hằng số không làm đổi độ phân tán.",
+          "kho": false,
+          "nguon": "TT Chương 2 PP, mục 6 (Phân phối chuẩn)"
+        },
+        {
+          "id": "c3-43",
+          "hoi": "$X_1, \\dots, X_n$ độc lập, cùng phân phối, kỳ vọng $\\mu$, phương sai $\\sigma^2$. Khi $n$ lớn, tổng $S_n$ xấp xỉ phân phối nào?",
+          "dap_an": [
+            "$N(n\\mu;\\; n\\sigma^2)$",
+            "$N(\\mu;\\; \\sigma^2/n)$",
+            "$N(n\\mu;\\; n^2\\sigma^2)$",
+            "$N(n\\mu;\\; \\sigma^2)$"
+          ],
+          "giai_thich": "Tổng thì cộng $n$ lần cả kỳ vọng lẫn phương sai: $E = n\\mu$, $\\mathrm{Var} = n\\sigma^2$. $N(\\mu; \\sigma^2/n)$ là phân phối của trung bình $\\overline{X}$, không phải của tổng.",
+          "kho": true,
+          "nguon": "TT Chương 2 PP, mục 8 (Định lý giới hạn trung tâm)"
+        },
+        {
+          "id": "c3-44",
+          "hoi": "$X \\sim B(n, p)$, $n$ lớn. Xấp xỉ chuẩn có hiệu chỉnh liên tục cho $P(X \\le b)$ là gì?",
+          "dap_an": [
+            "$\\Phi\\left(\\frac{b + 0{,}5 - np}{\\sqrt{npq}}\\right)$",
+            "$\\Phi\\left(\\frac{b - 0{,}5 - np}{\\sqrt{npq}}\\right)$",
+            "$\\Phi\\left(\\frac{b + 0{,}5 - np}{npq}\\right)$",
+            "$\\Phi\\left(\\frac{b - np}{\\sqrt{npq}}\\right)$"
+          ],
+          "giai_thich": "$X \\le b$ gồm cả cột $b$ nên nới biên sang phải $0{,}5$. Với $X \\ge a$ thì nới sang trái: dùng $a - 0{,}5$. Mẫu là độ lệch chuẩn $\\sqrt{npq}$.",
+          "kho": true,
+          "nguon": "TT Chương 2 PP, mục 8 (Xấp xỉ Nhị thức bằng Chuẩn)"
         }
       ]
     },
@@ -1279,7 +1721,7 @@
         },
         {
           "id": "c4-05",
-          "hoi": "Nhiệt độ 20 ngày được chia thành các khoảng $[10, 20)$, $[20, 30)$, …, $[50, 60)$; khoảng $[20, 30)$ có 6 giá trị. Tần suất của khoảng này là bao nhiêu?",
+          "hoi": "Histogram dưới là nhiệt độ của 20 ngày, chia theo các khoảng $[10, 20)$, $[20, 30)$, …, $[50, 60)$. Tần suất của khoảng $[20, 30)$ là bao nhiêu?",
           "dap_an": [
             "$0{,}30$",
             "$6$",
@@ -1288,7 +1730,11 @@
           ],
           "giai_thich": "Tần suất bằng tần số chia cho cỡ mẫu: $6/20 = 0{,}30$. Số $6$ là tần số chứ không phải tần suất; $0{,}25$ là tần suất của khoảng $[30, 40)$ (5 giá trị).",
           "kho": false,
-          "nguon": "TT Chương 4, mục 5, Ví dụ 1; slide chuong4, trang 55–64"
+          "nguon": "TT Chương 4, mục 5, Ví dụ 1; slide chuong4, trang 55–64",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-histogram-nhiet-do.svg",
+            "chu_thich": "Chiều cao cột là số ngày (tần số) của mỗi khoảng."
+          }
         },
         {
           "id": "c4-06",
@@ -1344,7 +1790,7 @@
         },
         {
           "id": "c4-10",
-          "hoi": "Một phân phối lệch phải (đuôi dài về bên phải). Quan hệ giữa trung bình và trung vị thường là gì?",
+          "hoi": "Hình dưới là một phân phối lệch phải (đuôi dài về bên phải). Quan hệ giữa trung bình và trung vị thường là gì?",
           "dap_an": [
             "Trung vị nhỏ hơn trung bình",
             "Trung bình nhỏ hơn trung vị",
@@ -1353,7 +1799,11 @@
           ],
           "giai_thich": "Các giá trị lớn ở đuôi phải kéo trung bình lên, còn trung vị ít bị ảnh hưởng, nên trung vị nhỏ hơn trung bình. Trung bình nhỏ hơn trung vị là dấu hiệu lệch trái; bằng nhau ứng với phân phối đối xứng.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 9 (Chọn độ đo, vị trí theo hình dạng); slide chuong4, trang 105"
+          "nguon": "TT Chương 4, mục 9 (Chọn độ đo, vị trí theo hình dạng); slide chuong4, trang 105",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-lech-phai.svg",
+            "chu_thich": "Đường mật độ của phân phối lệch phải."
+          }
         },
         {
           "id": "c4-11",
@@ -1383,7 +1833,7 @@
         },
         {
           "id": "c4-13",
-          "hoi": "Với dữ liệu chiều cao 15 sinh viên ở trên, phát biểu nào về mode là đúng?",
+          "hoi": "Chiều cao (cm) của 15 sinh viên được vẽ stem-and-leaf như hình dưới. Phát biểu nào về mode là đúng?",
           "dap_an": [
             "Có nhiều mode: 155, 158, 160, 165, 170",
             "Chỉ có một mode là 160",
@@ -1392,11 +1842,15 @@
           ],
           "giai_thich": "Các giá trị 155, 158, 160, 165, 170 đều xuất hiện 2 lần, nhiều nhất trong mẫu, nên dữ liệu có nhiều mode. Slide nhấn mạnh mode có thể không duy nhất.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 11, Ví dụ 3; slide chuong4, trang 100 và 143"
+          "nguon": "TT Chương 4, mục 11, Ví dụ 3; slide chuong4, trang 100 và 143",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-stem-leaf-chieu-cao.svg",
+            "chu_thich": "Stem là hai chữ số đầu, leaf là chữ số cuối: $14 \\mid 5$ là 145 cm."
+          }
         },
         {
           "id": "c4-14",
-          "hoi": "Với dữ liệu chiều cao 15 sinh viên đã sắp tăng 145, 155, 155, 158, 158, 160, 160, 162, 165, 165, 167, 169, 170, 170, 175, dùng vị trí $Q_1 = 0{,}25(n + 1)$ và $Q_3 = 0{,}75(n + 1)$. IQR bằng bao nhiêu?",
+          "hoi": "Chiều cao (cm) của 15 sinh viên như hình dưới. Dùng vị trí $Q_1 = 0{,}25(n + 1)$ và $Q_3 = 0{,}75(n + 1)$, $IQR$ bằng bao nhiêu?",
           "dap_an": [
             "$11$",
             "$30$",
@@ -1405,7 +1859,11 @@
           ],
           "giai_thich": "Vị trí $Q_1$ là $0{,}25 \\cdot 16 = 4$ nên $Q_1 = 158$; vị trí $Q_3$ là $12$ nên $Q_3 = 169$. $IQR = 169 - 158 = 11$. Số $30$ là miền giá trị $175 - 145$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 10 (Phân vị, IQR) và mục 11, Ví dụ 3; slide chuong4, trang 115–117 và 143"
+          "nguon": "TT Chương 4, mục 10 (Phân vị, IQR) và mục 11, Ví dụ 3; slide chuong4, trang 115–117 và 143",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-stem-leaf-chieu-cao.svg",
+            "chu_thich": "Stem là hai chữ số đầu, leaf là chữ số cuối: $14 \\mid 5$ là 145 cm."
+          }
         },
         {
           "id": "c4-15",
@@ -1422,7 +1880,7 @@
         },
         {
           "id": "c4-16",
-          "hoi": "Với $Q_1 = 158$, $Q_3 = 169$, dùng quy tắc rào $Q_1 - 1{,}5IQR$ và $Q_3 + 1{,}5IQR$. Giá trị nhỏ nhất $145$ có phải outlier không?",
+          "hoi": "Boxplot dưới là chiều cao (cm) của 15 sinh viên, $Q_1 = 158$, $Q_3 = 169$. Dùng quy tắc rào $Q_1 - 1{,}5IQR$ và $Q_3 + 1{,}5IQR$, giá trị nhỏ nhất $145$ (chấm đỏ) có phải outlier không?",
           "dap_an": [
             "Không, vì rào dưới là $141{,}5$",
             "Có, vì rào dưới là $147{,}5$",
@@ -1431,11 +1889,15 @@
           ],
           "giai_thich": "$IQR = 11$ nên rào dưới $= 158 - 16{,}5 = 141{,}5$; $145 > 141{,}5$ nên không phải outlier. Một giá trị nhỏ hơn $Q_1$ là bình thường (25% dữ liệu như vậy), chưa đủ để coi là outlier.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 10 (Boxplot, rào outlier) và mục 11, Ví dụ 3; slide chuong4, trang 115–116"
+          "nguon": "TT Chương 4, mục 10 (Boxplot, rào outlier) và mục 11, Ví dụ 3; slide chuong4, trang 115–116",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-boxplot-chieu-cao.svg",
+            "chu_thich": "Hộp từ $Q_1$ đến $Q_3$, vạch đậm là trung vị. Nét đứt: chưa biết 145 là điểm cuối râu hay outlier."
+          }
         },
         {
           "id": "c4-17",
-          "hoi": "Thời gian tự học của 90 SV: $x = 1, 2, 3, 4, 5, 6$ giờ với số SV lần lượt $7, 8, 17, 24, 20, 14$. Trung bình mẫu bằng bao nhiêu?",
+          "hoi": "Bảng dưới là thời gian tự học của 90 sinh viên. Trung bình mẫu bằng bao nhiêu giờ?",
           "dap_an": [
             "$3{,}933$",
             "$3{,}500$",
@@ -1444,11 +1906,15 @@
           ],
           "giai_thich": "$\\sum n_i x_i = 7 + 16 + 51 + 96 + 100 + 84 = 354$, chia cho $90$ được $3{,}933$ giờ. Giá trị $3{,}5$ là trung bình cộng các giá trị $x$ mà bỏ qua tần số; $15$ là trung bình các tần số.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 11, Ví dụ 4; slide chuong4, trang 143"
+          "nguon": "TT Chương 4, mục 11, Ví dụ 4; slide chuong4, trang 143",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-tu-hoc.svg",
+            "chu_thich": "Dòng trên là số giờ $x_i$, dòng dưới là số sinh viên $n_i$."
+          }
         },
         {
           "id": "c4-18",
-          "hoi": "Với dữ liệu thời gian tự học của 90 SV ở trên, trung vị bằng bao nhiêu?",
+          "hoi": "Bảng dưới là thời gian tự học của 90 sinh viên. Trung vị bằng bao nhiêu giờ?",
           "dap_an": [
             "$4$",
             "$3{,}5$",
@@ -1457,11 +1923,15 @@
           ],
           "giai_thich": "Vị trí trung vị là $45{,}5$, nằm giữa quan trắc thứ 45 và 46. Tần số tích lũy là 7, 15, 32, 56 nên cả hai quan trắc này đều bằng 4, trung vị là 4. Số $3{,}5$ là giá trị giữa của dãy $1$ đến $6$, bỏ qua tần số.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 11, Ví dụ 4; slide chuong4, trang 93 và 143"
+          "nguon": "TT Chương 4, mục 11, Ví dụ 4; slide chuong4, trang 93 và 143",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-tu-hoc.svg",
+            "chu_thich": "Dòng trên là số giờ $x_i$, dòng dưới là số sinh viên $n_i$."
+          }
         },
         {
           "id": "c4-19",
-          "hoi": "Với dữ liệu thời gian tự học ($n = 90$, $\\sum n_i x_i = 354$, $\\sum n_i x_i^2 = 1580$), phương sai mẫu $s^2$ gần với giá trị nào nhất?",
+          "hoi": "Bảng dưới là thời gian tự học của 90 sinh viên, đã tính $\\sum n_i x_i = 354$ và $\\sum n_i x_i^2 = 1580$. Phương sai mẫu $s^2$ gần với giá trị nào nhất?",
           "dap_an": [
             "$2{,}108$",
             "$2{,}084$",
@@ -1470,11 +1940,15 @@
           ],
           "giai_thich": "$s^2 = \\frac{1580 - 90 \\cdot 3{,}933^2}{89} \\approx \\frac{187{,}6}{89} \\approx 2{,}108$. Chia cho $n = 90$ thay vì $n - 1$ cho $2{,}084$ (phương sai chệch); $1{,}452$ là độ lệch chuẩn $s$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 10 (công thức tính nhanh) và mục 11, Ví dụ 4; slide chuong4, trang 121 và 143"
+          "nguon": "TT Chương 4, mục 10 (công thức tính nhanh) và mục 11, Ví dụ 4; slide chuong4, trang 121 và 143",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-tu-hoc.svg",
+            "chu_thich": "Dòng trên là số giờ $x_i$, dòng dưới là số sinh viên $n_i$."
+          }
         },
         {
           "id": "c4-20",
-          "hoi": "Ba tập dữ liệu mẫu cùng trung bình $15{,}5$: A: 11 12 13 16 16 17 18 21; B: 14 15 15 15 16 16 16 17; C: 11 11 11 12 19 20 20 20. Tập nào có độ lệch chuẩn nhỏ nhất?",
+          "hoi": "Ba tập dữ liệu mẫu trong hình dưới cùng có trung bình $15{,}5$. Tập nào có độ lệch chuẩn nhỏ nhất?",
           "dap_an": [
             "Tập B",
             "Tập A",
@@ -1483,7 +1957,11 @@
           ],
           "giai_thich": "Tập B dồn sát quanh $15{,}5$ nên $s \\approx 0{,}926$, nhỏ nhất. Tập A có $s \\approx 3{,}338$; tập C dồn về hai đầu nên $s \\approx 4{,}567$, lớn nhất. Cùng trung bình không có nghĩa là cùng độ biến thiên.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 10 (Ví dụ cùng trung bình, khác độ lệch chuẩn); slide chuong4, trang 128"
+          "nguon": "TT Chương 4, mục 10 (Ví dụ cùng trung bình, khác độ lệch chuẩn); slide chuong4, trang 128",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-ba-tap-du-lieu.svg",
+            "chu_thich": "Mỗi chấm là một quan trắc, trục ngang là giá trị."
+          }
         },
         {
           "id": "c4-21",
@@ -1535,7 +2013,7 @@
           ],
           "giai_thich": "$\\mathrm{Var}(T) = \\frac{n}{n - 2} = \\frac{10}{8} = 1{,}25$, lớn hơn 1 của $N(0, 1)$ vì phân phối Student có đuôi cao hơn. Giá trị $0{,}8$ là nghịch đảo $\\frac{n-2}{n}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 13 (Student) và ví dụ $\\chi^2(10)$, $t(10)$; slide chuong4, trang 155"
+          "nguon": "TT Chương 4, mục 13 (Student) và ví dụ χ²(10), t(10); slide chuong4, trang 155"
         },
         {
           "id": "c4-25",
@@ -1578,7 +2056,7 @@
         },
         {
           "id": "c4-28",
-          "hoi": "Tổng thể có $\\mu = 50$, $\\sigma = 10$; mẫu $n = 25$, coi $\\bar{X}$ xấp xỉ chuẩn. Tính $P(\\bar{X} > 52)$.",
+          "hoi": "Tổng thể có $\\mu = 50$, $\\sigma = 10$; mẫu $n = 25$, coi $\\bar{X}$ xấp xỉ chuẩn. Tính $P(\\bar{X} > 52)$ (vùng tô trong hình). Cho $\\Phi(0{,}2) = 0{,}5793$; $\\Phi(1) = 0{,}8413$; $\\Phi(2) = 0{,}9772$.",
           "dap_an": [
             "$0{,}1587$",
             "$0{,}4207$",
@@ -1587,7 +2065,11 @@
           ],
           "giai_thich": "$\\bar{X} \\approx N(50; 2^2)$ nên $P(\\bar{X} > 52) = 1 - \\Phi(1) \\approx 0{,}1587$. Dùng $\\sigma = 10$ thay cho sai số chuẩn cho $1 - \\Phi(0{,}2) \\approx 0{,}4207$; $0{,}8413$ là $\\Phi(1)$, quên lấy phần bù.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 14, ví dụ sai số chuẩn và xác suất cho $\\bar{X}$; slide chuong4, trang 167–172"
+          "nguon": "TT Chương 4, mục 14, ví dụ sai số chuẩn và xác suất cho trung bình mẫu; slide chuong4, trang 167–172",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-xbar-lon-hon-52.svg",
+            "chu_thich": "Mật độ của $\\bar{X}$, vùng tô là $P(\\bar{X} > 52)$."
+          }
         },
         {
           "id": "c4-29",
@@ -1604,7 +2086,7 @@
         },
         {
           "id": "c4-30",
-          "hoi": "Tỷ lệ thật $p = 0{,}4$, mẫu $n = 100$. Dùng xấp xỉ chuẩn cho $\\hat{P}$, tính $P(\\hat{P} > 0{,}45)$.",
+          "hoi": "Tỷ lệ thật $p = 0{,}4$, mẫu $n = 100$. Dùng xấp xỉ chuẩn cho $\\hat{P}$, tính $P(\\hat{P} > 0{,}45)$. Cho $\\Phi(0{,}10) = 0{,}5398$; $\\Phi(1{,}02) = 0{,}8461$.",
           "dap_an": [
             "$0{,}154$",
             "$0{,}0024$",
@@ -1614,6 +2096,179 @@
           "giai_thich": "$\\mathrm{Var}(\\hat{P}) = 0{,}4 \\cdot 0{,}6/100 = 0{,}0024$, độ lệch $\\approx 0{,}049$. $P(\\hat{P} > 0{,}45) = 1 - \\Phi(0{,}05/0{,}049) = 1 - \\Phi(1{,}02) \\approx 0{,}154$. $0{,}846$ là $\\Phi(1{,}02)$; $0{,}0024$ là phương sai.",
           "kho": true,
           "nguon": "TT Chương 4, mục 14, ví dụ phân phối của tỷ lệ mẫu; slide chuong4, trang 175–177"
+        },
+        {
+          "id": "c4-31",
+          "hoi": "Bảng tần số có $k$ giá trị $x_i$ với tần số $n_i$, cỡ mẫu $n = \\sum n_i$. Trung bình mẫu $\\bar{x}$ bằng gì?",
+          "dap_an": [
+            "$\\frac{\\sum n_i x_i}{n}$",
+            "$\\frac{\\sum x_i}{k}$",
+            "$\\frac{\\sum n_i x_i}{k}$",
+            "$\\frac{\\sum n_i}{k}$"
+          ],
+          "giai_thich": "Mỗi $x_i$ xuất hiện $n_i$ lần nên tổng dữ liệu là $\\sum n_ix_i$, chia cho số quan trắc $n$, không chia cho số giá trị khác nhau $k$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 9 (Các độ đo xu hướng trung tâm)"
+        },
+        {
+          "id": "c4-32",
+          "hoi": "Công thức phương sai mẫu $s^2$ là gì?",
+          "dap_an": [
+            "$\\frac{\\sum (x_i - \\bar{x})^2}{n - 1}$",
+            "$\\frac{\\sum (x_i - \\bar{x})^2}{n}$",
+            "$\\frac{\\sum (x_i - \\bar{x})}{n - 1}$",
+            "$\\sqrt{\\frac{\\sum (x_i - \\bar{x})^2}{n - 1}}$"
+          ],
+          "giai_thich": "Mẫu thì chia $n - 1$, tổng thể mới chia $N$. Có căn là độ lệch chuẩn $s$. Tổng $\\sum (x_i - \\bar{x})$ không bình phương luôn bằng 0.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 10 (Các độ đo sự biến thiên)"
+        },
+        {
+          "id": "c4-33",
+          "hoi": "Công thức tính nhanh $s^2$ từ bảng tần số là gì?",
+          "dap_an": [
+            "$\\frac{\\sum n_i x_i^2 - n\\bar{x}^2}{n - 1}$",
+            "$\\frac{\\sum n_i x_i^2 - \\bar{x}^2}{n - 1}$",
+            "$\\frac{\\sum n_i x_i^2 - n\\bar{x}}{n - 1}$",
+            "$\\frac{\\sum n_i x_i^2 - n\\bar{x}^2}{n}$"
+          ],
+          "giai_thich": "Khai triển $\\sum n_i(x_i - \\bar{x})^2$ được $\\sum n_ix_i^2 - n\\bar{x}^2$. Hai chỗ hay quên: nhân $n$ trước $\\bar{x}^2$ và chia cho $n - 1$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 10 (công thức tính nhanh)"
+        },
+        {
+          "id": "c4-34",
+          "hoi": "Dữ liệu cỡ $n$ đã sắp tăng. Trung vị nằm ở vị trí nào?",
+          "dap_an": [
+            "$\\frac{n + 1}{2}$",
+            "$\\frac{n}{2}$",
+            "$\\frac{n - 1}{2}$",
+            "$\\frac{n}{2} + 1$"
+          ],
+          "giai_thich": "Vị trí $(n + 1)/2$: $n$ lẻ thì đúng một giá trị giữa; $n$ chẵn thì ra số lẻ $0{,}5$, lấy trung bình hai giá trị hai bên. Ví dụ $n = 15$: vị trí 8.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 9 (Trung vị)"
+        },
+        {
+          "id": "c4-35",
+          "hoi": "Theo bài giảng, vị trí của $Q_3$ trong dữ liệu cỡ $n$ đã sắp tăng là gì?",
+          "dap_an": [
+            "$0{,}75(n + 1)$",
+            "$0{,}25(n + 1)$",
+            "$0{,}5(n + 1)$",
+            "$0{,}75(n - 1)$"
+          ],
+          "giai_thich": "$Q_1$, $Q_2$, $Q_3$ lần lượt ở vị trí $0{,}25$; $0{,}5$; $0{,}75$ nhân $(n + 1)$. $n = 15$ thì $Q_1$ ở vị trí 4, $Q_3$ ở vị trí 12.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 10 (Phân vị)"
+        },
+        {
+          "id": "c4-36",
+          "hoi": "Trên boxplot trong hình dưới, rào trên (vượt qua là outlier) tính bằng công thức nào?",
+          "dap_an": [
+            "$Q_3 + 1{,}5\\,IQR$",
+            "$Q_2 + 1{,}5\\,IQR$",
+            "$Q_3 + IQR$",
+            "$1{,}5\\,Q_3$"
+          ],
+          "giai_thich": "$IQR = Q_3 - Q_1$. Rào trên là $Q_3 + 1{,}5\\,IQR$, rào dưới là $Q_1 - 1{,}5\\,IQR$: đi ra ngoài hộp thêm một lần rưỡi bề rộng hộp.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 10 (Boxplot, rào outlier)",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c4-rao-outlier.svg",
+            "chu_thich": "Boxplot: hộp từ $Q_1$ đến $Q_3$, vạch đậm là trung vị $Q_2$."
+          }
+        },
+        {
+          "id": "c4-37",
+          "hoi": "Công thức hệ số biến thiên $CV$ là gì?",
+          "dap_an": [
+            "$\\frac{s}{\\bar{x}} \\cdot 100\\%$",
+            "$\\frac{\\bar{x}}{s} \\cdot 100\\%$",
+            "$\\frac{s^2}{\\bar{x}} \\cdot 100\\%$",
+            "$\\frac{s}{n} \\cdot 100\\%$"
+          ],
+          "giai_thich": "$CV$ cho biết độ lệch chuẩn bằng bao nhiêu phần trăm của trung bình, nên $s$ ở tử và $\\bar{x}$ ở mẫu. Dùng $s$, không dùng $s^2$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 10 (Hệ số biến thiên)"
+        },
+        {
+          "id": "c4-38",
+          "hoi": "Sai số chuẩn $\\sigma_{\\bar{X}}$ của trung bình mẫu cỡ $n$ bằng gì?",
+          "dap_an": [
+            "$\\frac{\\sigma}{\\sqrt{n}}$",
+            "$\\frac{\\sigma}{n}$",
+            "$\\frac{\\sigma^2}{n}$",
+            "$\\sigma\\sqrt{n}$"
+          ],
+          "giai_thich": "$\\mathrm{Var}(\\bar{X}) = \\sigma^2/n$, lấy căn được $\\sigma/\\sqrt{n}$. Mẹo nhớ: $n$ gấp 4 thì sai số chuẩn giảm một nửa.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 14 (Phân phối mẫu)"
+        },
+        {
+          "id": "c4-39",
+          "hoi": "Kỳ vọng và phương sai của $\\chi^2(n)$ lần lượt là gì?",
+          "dap_an": [
+            "$n$ và $2n$",
+            "$n$ và $n$",
+            "$2n$ và $n$",
+            "$0$ và $\\frac{n}{n-2}$"
+          ],
+          "giai_thich": "$\\chi^2(n)$ là tổng $n$ bình phương của biến $N(0, 1)$; mỗi số hạng có kỳ vọng 1, phương sai 2. Cặp $0$ và $n/(n - 2)$ thuộc về Student $t(n)$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 12 (Chi bình phương)"
+        },
+        {
+          "id": "c4-40",
+          "hoi": "Phương sai của phân phối Student $t(n)$ với $n > 2$ bằng gì?",
+          "dap_an": [
+            "$\\frac{n}{n - 2}$",
+            "$\\frac{n - 2}{n}$",
+            "$\\frac{n}{n - 1}$",
+            "$2n$"
+          ],
+          "giai_thich": "$\\mathrm{Var} = n/(n - 2)$ luôn lớn hơn 1 vì đuôi dày hơn $N(0, 1)$, và tiến về 1 khi $n$ lớn. $2n$ là phương sai của $\\chi^2(n)$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 13 (Student)"
+        },
+        {
+          "id": "c4-41",
+          "hoi": "$Z \\sim N(0, 1)$ và $Y \\sim \\chi^2(n)$ độc lập. Biểu thức nào có phân phối $t(n)$?",
+          "dap_an": [
+            "$\\frac{Z}{\\sqrt{Y/n}}$",
+            "$\\frac{Z}{Y/n}$",
+            "$\\frac{Y}{\\sqrt{Z/n}}$",
+            "$\\frac{Z}{\\sqrt{Y}}$"
+          ],
+          "giai_thich": "Student = chuẩn chia cho căn của ($\\chi^2$ chia bậc tự do). Quên chia $n$ hoặc quên lấy căn thì không còn là $t(n)$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 13 (Student, dạng xây dựng)"
+        },
+        {
+          "id": "c4-42",
+          "hoi": "Mẫu cỡ $n$ từ tổng thể chuẩn, $S$ là độ lệch chuẩn mẫu. $\\frac{(\\bar{X} - \\mu)\\sqrt{n}}{S}$ có phân phối gì?",
+          "dap_an": [
+            "$t(n - 1)$",
+            "$t(n)$",
+            "$N(0, 1)$",
+            "$\\chi^2(n - 1)$"
+          ],
+          "giai_thich": "Có $S$ thay cho $\\sigma$ thì được Student $n - 1$ bậc tự do. Nếu mẫu số là $\\sigma$ thì mới là $N(0, 1)$; $\\chi^2(n - 1)$ là phân phối của $(n - 1)S^2/\\sigma^2$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 14 (Phân phối mẫu, Định lý 3)"
+        },
+        {
+          "id": "c4-43",
+          "hoi": "Tỷ lệ mẫu $\\hat{P} = X/n$ với $X \\sim B(n, p)$. Phương sai của $\\hat{P}$ bằng gì?",
+          "dap_an": [
+            "$\\frac{p(1 - p)}{n}$",
+            "$np(1 - p)$",
+            "$p(1 - p)$",
+            "$\\frac{p(1 - p)}{n^2}$"
+          ],
+          "giai_thich": "$\\mathrm{Var}(X/n) = \\mathrm{Var}(X)/n^2 = np(1 - p)/n^2 = p(1 - p)/n$. $np(1 - p)$ là phương sai của số đếm $X$, chưa chia cho $n$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 14 (Tỷ lệ mẫu)"
         }
       ]
     },
@@ -1741,7 +2396,7 @@
         },
         {
           "id": "c5-10",
-          "hoi": "Đường kính piston có $\\sigma = 0{,}001$ mm; mẫu 15 ống có $\\bar{x} = 74{,}036$ mm. Khoảng tin cậy 90% cho $\\mu$ là gì?",
+          "hoi": "Đường kính piston có $\\sigma = 0{,}001$ mm; mẫu 15 ống có $\\bar{x} = 74{,}036$ mm. Khoảng tin cậy 90% cho $\\mu$ là gì? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$[74{,}03558; 74{,}03642]$",
             "$[74{,}03533; 74{,}03667]$",
@@ -1754,7 +2409,7 @@
         },
         {
           "id": "c5-11",
-          "hoi": "Với ví dụ piston ($\\sigma = 0{,}001$, $n = 15$), sai số $e$ của khoảng tin cậy 99% gần với giá trị nào nhất?",
+          "hoi": "Với ví dụ piston ($\\sigma = 0{,}001$, $n = 15$), sai số $e$ của khoảng tin cậy 99% gần với giá trị nào nhất? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$0{,}000665$",
             "$0{,}000425$",
@@ -1767,7 +2422,7 @@
         },
         {
           "id": "c5-12",
-          "hoi": "IQ của 18 sinh viên có tổng bằng 2398. Trung bình mẫu $\\bar{x}$ gần với giá trị nào nhất?",
+          "hoi": "IQ của 18 sinh viên được vẽ stem-and-leaf như hình dưới, tổng bằng 2398. Trung bình mẫu $\\bar{x}$ gần với giá trị nào nhất?",
           "dap_an": [
             "$133{,}22$",
             "$132{,}50$",
@@ -1776,11 +2431,15 @@
           ],
           "giai_thich": "$\\bar{x} = 2398/18 \\approx 133{,}22$. Giá trị $141{,}06$ là chia cho 17 (nhầm $n - 1$); $135$ là điểm giữa của min $118$ và max $152$.",
           "kho": false,
-          "nguon": "TT Chương 5, Phần II, Ví dụ 2; slide chuong5, trang 44"
+          "nguon": "TT Chương 5, Phần II, Ví dụ 2; slide chuong5, trang 44",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c5-stem-leaf-iq.svg",
+            "chu_thich": "Stem là hai chữ số đầu, leaf là chữ số cuối: $11 \\mid 8$ là 118."
+          }
         },
         {
           "id": "c5-13",
-          "hoi": "IQ của 18 sinh viên có $\\bar{x} \\approx 133{,}22$, biết $\\sigma = 10{,}5$. Khoảng tin cậy 95% cho IQ trung bình là gì?",
+          "hoi": "IQ của 18 sinh viên có $\\bar{x} \\approx 133{,}22$, biết $\\sigma = 10{,}5$. Khoảng tin cậy 95% cho IQ trung bình là gì? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$[128{,}37; 138{,}07]$",
             "$[126{,}85; 139{,}60]$",
@@ -1806,7 +2465,7 @@
         },
         {
           "id": "c5-15",
-          "hoi": "Hàm lượng Cd của 12 cây nấm có $\\bar{x} = 0{,}5258$, $s = 0{,}3521$ ppm; $t_{0{,}995}^{11} = 3{,}106$. Khoảng tin cậy 99% cho $\\mu$ là gì?",
+          "hoi": "Hàm lượng Cd của 12 cây nấm có $\\bar{x} = 0{,}5258$, $s = 0{,}3521$ ppm; $t_{0{,}995}^{11} = 3{,}106$. Khoảng tin cậy 99% cho $\\mu$ là gì? Các quan trắc xem như có phân phối chuẩn.",
           "dap_an": [
             "$[0{,}210; 0{,}842]$",
             "$[0{,}264; 0{,}788]$",
@@ -1819,7 +2478,7 @@
         },
         {
           "id": "c5-16",
-          "hoi": "Biết $\\sigma = 10$, muốn sai số $e = 2$ với độ tin cậy 95%. Cỡ mẫu tối thiểu là bao nhiêu?",
+          "hoi": "Biết $\\sigma = 10$, muốn sai số $e = 2$ với độ tin cậy 95%. Cỡ mẫu tối thiểu là bao nhiêu? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$97$",
             "$96$",
@@ -1832,7 +2491,7 @@
         },
         {
           "id": "c5-17",
-          "hoi": "Lương (triệu đồng) của 50 thanh niên: $x = 1{,}8; 2{,}5; 3{,}2; 3{,}9; 4{,}6; 5{,}3; 6{,}0; 6{,}7; 7{,}4$ với số người $2, 3, 8, 9, 11, 7, 6, 2, 2$. Trung bình mẫu là bao nhiêu?",
+          "hoi": "Bảng dưới là lương tháng (triệu đồng) của 50 thanh niên. Trung bình mẫu là bao nhiêu?",
           "dap_an": [
             "$4{,}474$",
             "$4{,}600$",
@@ -1841,31 +2500,35 @@
           ],
           "giai_thich": "$\\sum n_i x_i = 223{,}7$, chia cho 50 được $4{,}474$. $4{,}6$ là giá trị chính giữa của dãy $x$, bỏ qua tần số; $5{,}556$ là trung bình các tần số.",
           "kho": false,
-          "nguon": "TT Chương 5, Phần II, Ví dụ 4; slide chuong5, trang 59"
+          "nguon": "TT Chương 5, Phần II, Ví dụ 4; slide chuong5, trang 59",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c5-luong-50-nguoi.svg",
+            "chu_thich": "Dòng trên là mức lương (triệu đồng), dòng dưới là số người."
+          }
         },
         {
           "id": "c5-18",
-          "hoi": "Dữ liệu lương 50 thanh niên có $\\bar{x} = 4{,}474$, $s \\approx 1{,}339$. Khoảng tin cậy 95% cho lương trung bình là gì?",
+          "hoi": "Dữ liệu lương 50 thanh niên có $\\bar{x} = 4{,}474$, $s \\approx 1{,}339$. Khoảng tin cậy 95% cho lương trung bình là gì? Cho $t_{0{,}975}^{49} = 2{,}01$; $t_{0{,}95}^{49} = 1{,}677$.",
           "dap_an": [
             "$[4{,}093; 4{,}855]$",
-            "$[4{,}162; 4{,}786]$",
+            "$[4{,}156; 4{,}792]$",
             "$[3{,}968; 4{,}980]$",
             "$[4{,}436; 4{,}512]$"
           ],
-          "giai_thich": "$e = t_{0{,}975}^{49} \\cdot 1{,}339/\\sqrt{50} \\approx 2{,}01 \\cdot 0{,}189 \\approx 0{,}381$ (dùng $1{,}96$ ra $0{,}371$, gần như nhau). $[4{,}162; 4{,}786]$ dùng $1{,}645$ (90%); $[4{,}436; 4{,}512]$ là chia cho $n$ thay vì $\\sqrt{n}$.",
+          "giai_thich": "$e = t_{0{,}975}^{49} \\cdot 1{,}339/\\sqrt{50} \\approx 2{,}01 \\cdot 0{,}189 \\approx 0{,}381$ (dùng $1{,}96$ ra $0{,}371$, gần như nhau). $[4{,}156; 4{,}792]$ dùng $t_{0{,}95}^{49} = 1{,}677$ (khoảng 90%, quên chia đôi $\\alpha$); $[4{,}436; 4{,}512]$ là chia cho $n$ thay vì $\\sqrt{n}$.",
           "kho": true,
           "nguon": "TT Chương 5, Phần II, Ví dụ 4; slide chuong5, trang 59"
         },
         {
           "id": "c5-19",
-          "hoi": "Với dữ liệu lương ($n = 50$, $s \\approx 1{,}339$), nếu muốn sai số $\\varepsilon = 0{,}1$ mà vẫn giữ $n = 50$ thì độ tin cậy còn khoảng bao nhiêu?",
+          "hoi": "Với dữ liệu lương ($n = 50$, $s \\approx 1{,}339$), nếu muốn sai số $\\varepsilon = 0{,}1$ mà vẫn giữ $n = 50$ thì độ tin cậy còn khoảng bao nhiêu? Cho $\\Phi(0{,}53) \\approx 0{,}70$.",
           "dap_an": [
             "Khoảng $40\\%$",
             "Khoảng $95\\%$",
             "Khoảng $53\\%$",
             "Khoảng $70\\%$"
           ],
-          "giai_thich": "$z = \\varepsilon\\sqrt{n}/s = 0{,}1 \\cdot 7{,}071/1{,}339 \\approx 0{,}528$; độ tin cậy $= 2\\Phi(0{,}528) - 1 \\approx 0{,}40$. Lấy luôn $z = 0{,}528$ làm độ tin cậy là quên bước $2\\Phi(z) - 1$.",
+          "giai_thich": "$z = \\varepsilon\\sqrt{n}/s = 0{,}1 \\cdot 7{,}071/1{,}339 \\approx 0{,}528$; độ tin cậy $= 2\\Phi(0{,}528) - 1 \\approx 0{,}40$. $70\\%$ là lấy $\\Phi(z)$ mà quên bước $2\\Phi(z) - 1$; $53\\%$ là lấy luôn $z$ làm độ tin cậy.",
           "kho": true,
           "nguon": "TT Chương 5, mục 3 (Tìm độ tin cậy) và Phần II, Ví dụ 4; slide chuong5, trang 59"
         },
@@ -1884,7 +2547,7 @@
         },
         {
           "id": "c5-21",
-          "hoi": "Trong 50 thanh niên, thu nhập cao nếu lương từ $6{,}0$ triệu trở lên (các mức $6{,}0$; $6{,}7$; $7{,}4$ có $6, 2, 2$ người). Tỷ lệ mẫu $\\hat{p}$ bằng bao nhiêu?",
+          "hoi": "Bảng dưới là lương tháng (triệu đồng) của 50 thanh niên. Lương từ $6{,}0$ triệu trở lên là thu nhập cao. Tỷ lệ mẫu $\\hat{p}$ của nhóm thu nhập cao bằng bao nhiêu?",
           "dap_an": [
             "$0{,}20$",
             "$0{,}12$",
@@ -1893,11 +2556,15 @@
           ],
           "giai_thich": "Có $6 + 2 + 2 = 10$ người nên $\\hat{p} = 10/50 = 0{,}20$. Chỉ đếm mức $6{,}0$ cho $0{,}12$; $0{,}33 = 3/9$ là đếm số mức lương thay vì số người.",
           "kho": false,
-          "nguon": "TT Chương 5, Phần II, Ví dụ 5; slide chuong5, trang 69"
+          "nguon": "TT Chương 5, Phần II, Ví dụ 5; slide chuong5, trang 69",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c5-luong-50-nguoi.svg",
+            "chu_thich": "Dòng trên là mức lương (triệu đồng), dòng dưới là số người."
+          }
         },
         {
           "id": "c5-22",
-          "hoi": "Với $\\hat{p} = 0{,}2$ và $n = 50$, khoảng tin cậy 95% cho tỷ lệ thu nhập cao là gì?",
+          "hoi": "Với $\\hat{p} = 0{,}2$ và $n = 50$, khoảng tin cậy 95% cho tỷ lệ thu nhập cao là gì? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$[0{,}089; 0{,}311]$",
             "$[0{,}107; 0{,}293]$",
@@ -1910,7 +2577,7 @@
         },
         {
           "id": "c5-23",
-          "hoi": "Với $\\hat{p} = 0{,}2$ từ mẫu 50 người, muốn sai số $\\varepsilon \\le 0{,}08$ với độ tin cậy 95% thì cần khảo sát thêm ít nhất bao nhiêu người?",
+          "hoi": "Với $\\hat{p} = 0{,}2$ từ mẫu 50 người, muốn sai số $\\varepsilon \\le 0{,}08$ với độ tin cậy 95% thì cần khảo sát thêm ít nhất bao nhiêu người? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$47$",
             "$97$",
@@ -1923,7 +2590,7 @@
         },
         {
           "id": "c5-24",
-          "hoi": "Theo dõi 1000 bệnh nhân ung thư phổi, 823 người chết trong 10 năm. Khoảng tin cậy 95% cho tỷ lệ chết là gì?",
+          "hoi": "Theo dõi 1000 bệnh nhân ung thư phổi, 823 người chết trong 10 năm. Khoảng tin cậy 95% cho tỷ lệ chết là gì? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$[0{,}799; 0{,}847]$",
             "$[0{,}803; 0{,}843]$",
@@ -1936,7 +2603,7 @@
         },
         {
           "id": "c5-25",
-          "hoi": "Với $\\hat{p} = 0{,}823$, muốn sai số nhỏ hơn $0{,}03$ ở độ tin cậy 95% thì cần theo dõi tối thiểu bao nhiêu bệnh nhân?",
+          "hoi": "Với $\\hat{p} = 0{,}823$, muốn sai số nhỏ hơn $0{,}03$ ở độ tin cậy 95% thì cần theo dõi tối thiểu bao nhiêu bệnh nhân? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$622$",
             "$1068$",
@@ -1949,7 +2616,7 @@
         },
         {
           "id": "c5-26",
-          "hoi": "Không dùng ước lượng $\\hat{p}$, muốn sai số nhỏ hơn $0{,}03$ ở độ tin cậy 95% thì cỡ mẫu tối thiểu là bao nhiêu?",
+          "hoi": "Không dùng ước lượng $\\hat{p}$, muốn sai số nhỏ hơn $0{,}03$ ở độ tin cậy 95% thì cỡ mẫu tối thiểu là bao nhiêu? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$1068$",
             "$4269$",
@@ -2001,7 +2668,7 @@
         },
         {
           "id": "c5-30",
-          "hoi": "IQ của 18 sinh viên có $\\bar{x} \\approx 133{,}22$, biết $\\sigma = 10{,}5$. Khoảng tin cậy 99% cho IQ trung bình là gì?",
+          "hoi": "IQ của 18 sinh viên có $\\bar{x} \\approx 133{,}22$, biết $\\sigma = 10{,}5$. Khoảng tin cậy 99% cho IQ trung bình là gì? Cho $z_{0{,}975} = 1{,}96$; $z_{0{,}99} = 2{,}326$; $z_{0{,}995} = 2{,}576$.",
           "dap_an": [
             "$[126{,}85; 139{,}60]$",
             "$[128{,}37; 138{,}07]$",
@@ -2011,6 +2678,153 @@
           "giai_thich": "$e = 2{,}576 \\cdot 10{,}5/\\sqrt{18} \\approx 6{,}37$, nên khoảng là $133{,}22 \\pm 6{,}37$. $[128{,}37; 138{,}07]$ là khoảng 95%; $[127{,}46; 138{,}98]$ dùng $2{,}326$ (phân vị một phía).",
           "kho": false,
           "nguon": "TT Chương 5, Phần II, Ví dụ 2; slide chuong5, trang 44"
+        },
+        {
+          "id": "c5-31",
+          "hoi": "Khoảng tin cậy $1 - \\alpha$ cho $\\mu$ khi biết $\\sigma$ là gì?",
+          "dap_an": [
+            "$\\bar{x} \\pm z_{1-\\alpha/2}\\frac{\\sigma}{\\sqrt{n}}$",
+            "$\\bar{x} \\pm z_{1-\\alpha}\\frac{\\sigma}{\\sqrt{n}}$",
+            "$\\bar{x} \\pm z_{1-\\alpha/2}\\frac{\\sigma}{n}$",
+            "$\\bar{x} \\pm z_{1-\\alpha/2}\\frac{\\sigma^2}{\\sqrt{n}}$"
+          ],
+          "giai_thich": "Dạng chung: ước lượng điểm $\\pm$ phân vị $\\times$ sai số chuẩn. Khoảng có hai phía nên tra $1 - \\alpha/2$; sai số chuẩn là $\\sigma/\\sqrt{n}$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 (KTC cho kỳ vọng, khi biết σ)"
+        },
+        {
+          "id": "c5-32",
+          "hoi": "Khoảng tin cậy $1 - \\alpha$ cho $\\mu$ khi chưa biết $\\sigma$ (tổng thể chuẩn) là gì?",
+          "dap_an": [
+            "$\\bar{x} \\pm t_{1-\\alpha/2}^{n-1}\\frac{s}{\\sqrt{n}}$",
+            "$\\bar{x} \\pm t_{1-\\alpha/2}^{n}\\frac{s}{\\sqrt{n}}$",
+            "$\\bar{x} \\pm t_{1-\\alpha}^{n-1}\\frac{s}{\\sqrt{n}}$",
+            "$\\bar{x} \\pm t_{1-\\alpha/2}^{n-1}\\frac{s}{n}$"
+          ],
+          "giai_thich": "Từ công thức biết $\\sigma$, đổi đúng hai chỗ: $\\sigma$ thành $s$ và $z$ thành $t$ với $n - 1$ bậc tự do. Mức phân vị vẫn là $1 - \\alpha/2$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 5 (KTC cho kỳ vọng, khi chưa biết σ)"
+        },
+        {
+          "id": "c5-33",
+          "hoi": "Biết $\\sigma$, muốn sai số không quá $e$. Cỡ mẫu $n$ phải thỏa công thức nào?",
+          "dap_an": [
+            "$n \\ge \\left(\\frac{z_{1-\\alpha/2}\\,\\sigma}{e}\\right)^2$",
+            "$n \\ge \\frac{z_{1-\\alpha/2}\\,\\sigma}{e}$",
+            "$n \\ge \\left(\\frac{z_{1-\\alpha/2}\\,\\sigma^2}{e}\\right)^2$",
+            "$n \\ge \\left(\\frac{e}{z_{1-\\alpha/2}\\,\\sigma}\\right)^2$"
+          ],
+          "giai_thich": "Rút $n$ từ $e = z\\sigma/\\sqrt{n}$: $\\sqrt{n} = z\\sigma/e$ rồi bình phương cả cụm. Kết quả luôn làm tròn lên.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 (KTC cho kỳ vọng, khi biết σ)"
+        },
+        {
+          "id": "c5-34",
+          "hoi": "Đã có $\\hat{p}$, muốn sai số tỷ lệ không quá $\\varepsilon$. Với $z = z_{1-\\alpha/2}$, cỡ mẫu $n$ phải thỏa công thức nào?",
+          "dap_an": [
+            "$n \\ge \\left(\\frac{z}{\\varepsilon}\\right)^2\\hat{p}(1-\\hat{p})$",
+            "$n \\ge \\frac{z}{\\varepsilon}\\,\\hat{p}(1-\\hat{p})$",
+            "$n \\ge \\left(\\frac{z}{2\\varepsilon}\\right)^2\\hat{p}(1-\\hat{p})$",
+            "$n \\ge \\left(\\frac{z}{\\varepsilon}\\right)^2\\sqrt{\\hat{p}(1-\\hat{p})}$"
+          ],
+          "giai_thich": "Rút $n$ từ $\\varepsilon = z\\sqrt{\\hat{p}(1 - \\hat{p})/n}$. Số 2 ở mẫu chỉ xuất hiện khi chưa có $\\hat{p}$: thay $\\hat{p}(1 - \\hat{p})$ bằng $1/4$ được $(z/(2\\varepsilon))^2$.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 6 (KTC cho tỷ lệ p)"
+        },
+        {
+          "id": "c5-35",
+          "hoi": "Khoảng tin cậy 95%: vùng giữa của $N(0, 1)$ có diện tích $0{,}95$ như hình dưới. Dấu “?” là phân vị nào?",
+          "dap_an": [
+            "$z_{0{,}975}$",
+            "$z_{0{,}95}$",
+            "$z_{0{,}025}$",
+            "$z_{0{,}995}$"
+          ],
+          "giai_thich": "Mỗi đuôi còn $0{,}025$ nên bên trái điểm “?” có diện tích $0{,}975$: $z_{0{,}975} = 1{,}96$. Phân vị ghi theo diện tích bên trái, vì vậy tin cậy 95% mà tra $z_{0{,}975}$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 (phân vị chuẩn)",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c5-ktc-95.svg",
+            "chu_thich": "Mật độ của $N(0, 1)$, vùng tô có diện tích $0{,}95$."
+          }
+        },
+        {
+          "id": "c5-36",
+          "hoi": "Phân vị $z_{1-\\alpha/2}$ dùng cho khoảng tin cậy 90% bằng bao nhiêu?",
+          "dap_an": [
+            "$1{,}645$",
+            "$1{,}960$",
+            "$2{,}576$",
+            "$1{,}282$"
+          ],
+          "giai_thich": "Ba số cần thuộc: 90% là $1{,}645$; 95% là $1{,}960$; 99% là $2{,}576$. $1{,}282 = z_{0{,}90}$ là tra nhầm mức $1 - \\alpha$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 (bảng phân vị)"
+        },
+        {
+          "id": "c5-37",
+          "hoi": "Biết $\\sigma$, cỡ mẫu $n$ và sai số $\\varepsilon$. Độ tin cậy $1 - \\alpha$ tính bằng công thức nào?",
+          "dap_an": [
+            "$2\\Phi\\left(\\frac{\\varepsilon\\sqrt{n}}{\\sigma}\\right) - 1$",
+            "$\\Phi\\left(\\frac{\\varepsilon\\sqrt{n}}{\\sigma}\\right)$",
+            "$2\\Phi\\left(\\frac{\\varepsilon}{\\sigma}\\right) - 1$",
+            "$1 - \\Phi\\left(\\frac{\\varepsilon\\sqrt{n}}{\\sigma}\\right)$"
+          ],
+          "giai_thich": "Từ $\\varepsilon = z\\sigma/\\sqrt{n}$ được $z = \\varepsilon\\sqrt{n}/\\sigma$, rồi lấy diện tích giữa $-z$ và $z$ là $2\\Phi(z) - 1$. Chưa biết $\\sigma$ thì thay bằng $s$ và dùng Student.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 4 và Phần B, B2 (tìm độ tin cậy)"
+        },
+        {
+          "id": "c5-38",
+          "hoi": "Độ chệch của ước lượng $\\hat{\\Theta}$ cho tham số $\\theta$ được tính bằng gì?",
+          "dap_an": [
+            "$E(\\hat{\\Theta}) - \\theta$",
+            "$\\mathrm{Var}(\\hat{\\Theta}) - \\theta$",
+            "$E(\\hat{\\Theta}^2) - \\theta^2$",
+            "$E(\\hat{\\Theta}) \\cdot \\theta$"
+          ],
+          "giai_thich": "Độ chệch là khoảng cách từ kỳ vọng của ước lượng đến tham số. Bằng 0 thì ước lượng không chệch.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 2 (Ba tiêu chuẩn của ước lượng tốt)"
+        },
+        {
+          "id": "c5-39",
+          "hoi": "Mẫu cỡ $n = 12$ từ tổng thể chuẩn, chưa biết $\\sigma$. Khoảng tin cậy 95% cho $\\mu$ tra phân vị nào?",
+          "dap_an": [
+            "$t_{0{,}975}^{11}$",
+            "$t_{0{,}975}^{12}$",
+            "$t_{0{,}95}^{11}$",
+            "$z_{0{,}975}$"
+          ],
+          "giai_thich": "Chưa biết $\\sigma$ nên dùng Student; bậc tự do $n - 1 = 11$; độ tin cậy 95% có hai đuôi nên tra mức $0{,}975$. $z_{0{,}975}$ chỉ dùng khi biết $\\sigma$ (hoặc mẫu rất lớn).",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 5 và bảng Chọn công thức nhanh"
+        },
+        {
+          "id": "c5-40",
+          "hoi": "Biết khoảng tin cậy đối xứng cho $\\mu$ là $[L; U]$. Sai số $e$ bằng gì?",
+          "dap_an": [
+            "$\\frac{U - L}{2}$",
+            "$U - L$",
+            "$\\frac{U + L}{2}$",
+            "$\\frac{U - L}{4}$"
+          ],
+          "giai_thich": "Khoảng là $[\\bar{x} - e; \\bar{x} + e]$ nên dài $2e$, suy ra $e = (U - L)/2$. $(U + L)/2$ là điểm giữa, tức $\\bar{x}$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 (chiều dài khoảng)"
+        },
+        {
+          "id": "c5-41",
+          "hoi": "Giữ nguyên $\\sigma$ và độ tin cậy, tăng cỡ mẫu $n$ lên 9 lần thì sai số $e = z\\sigma/\\sqrt{n}$ thay đổi thế nào?",
+          "dap_an": [
+            "Giảm còn một phần ba",
+            "Giảm còn một phần chín",
+            "Tăng lên gấp ba",
+            "Không thay đổi"
+          ],
+          "giai_thich": "$e$ tỷ lệ nghịch với $\\sqrt{n}$, mà $\\sqrt{9} = 3$ nên $e$ chia 3. Giảm còn một phần chín là quên căn của $n$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 (KTC cho kỳ vọng, khi biết σ)"
         }
       ]
     },
@@ -2099,7 +2913,7 @@
         },
         {
           "id": "c7-07",
-          "hoi": "Kiểm định $H_0: \\mu = 6$, $H_1: \\mu \\ne 6$ với $n = 30$, $\\bar{x} = 6{,}1$, $\\sigma = 0{,}2$, $\\alpha = 3\\%$. Kết luận nào đúng?",
+          "hoi": "Kiểm định $H_0: \\mu = 6$, $H_1: \\mu \\ne 6$ với $n = 30$, $\\bar{x} = 6{,}1$, $\\sigma = 0{,}2$, $\\alpha = 3\\%$. Kết luận nào đúng? Cho $z_{0{,}97} = 1{,}88$; $z_{0{,}985} = 2{,}17$.",
           "dap_an": [
             "$z_0 \\approx 2{,}74 > 2{,}17$, bác bỏ $H_0$",
             "$z_0 \\approx 0{,}50 < 2{,}17$, chưa bác bỏ $H_0$",
@@ -2112,14 +2926,14 @@
         },
         {
           "id": "c7-08",
-          "hoi": "Kiểm định $H_0: \\mu = 12$, $H_1: \\mu > 12$ với $n = 40$, $\\bar{x} = 13{,}25$, $\\sigma = 3{,}2$. $p$-giá trị gần với giá trị nào nhất?",
+          "hoi": "Kiểm định $H_0: \\mu = 12$, $H_1: \\mu > 12$ với $n = 40$, $\\bar{x} = 13{,}25$, $\\sigma = 3{,}2$. $p$-giá trị gần với giá trị nào nhất? Cho $\\Phi(0{,}39) = 0{,}6517$; $\\Phi(2{,}47) = 0{,}9932$.",
           "dap_an": [
             "$0{,}0067$",
             "$0{,}0135$",
             "$0{,}9933$",
-            "$0{,}3446$"
+            "$0{,}3483$"
           ],
-          "giai_thich": "$z_0 = 1{,}25/(3{,}2/\\sqrt{40}) \\approx 2{,}47$; kiểm định phía phải nên $p = 1 - \\Phi(2{,}47) \\approx 0{,}0067$. $0{,}0135$ là nhân đôi như kiểm định hai phía; $0{,}9933$ là $\\Phi(z_0)$.",
+          "giai_thich": "$z_0 = 1{,}25/(3{,}2/\\sqrt{40}) \\approx 2{,}47$; kiểm định phía phải nên $p = 1 - \\Phi(2{,}47) \\approx 0{,}0067$. $0{,}0135$ là nhân đôi như kiểm định hai phía; $0{,}9933$ là $\\Phi(z_0)$; $0{,}3483 = 1 - \\Phi(0{,}39)$ là quên $\\sqrt{n}$.",
           "kho": true,
           "nguon": "TT Chương 7, Phần II, Ví dụ 3; slide chuong7, trang 44–46"
         },
@@ -2151,7 +2965,7 @@
         },
         {
           "id": "c7-11",
-          "hoi": "Cục ATGT cho rằng 50% vụ tai nạn liên quan rượu bia; khảo sát 120 vụ thấy 67 vụ. Kiểm định hai phía, $\\alpha = 5\\%$. Kết luận nào đúng?",
+          "hoi": "Cục ATGT cho rằng 50% vụ tai nạn liên quan rượu bia; khảo sát 120 vụ thấy 67 vụ. Kiểm định hai phía, $\\alpha = 5\\%$. Kết luận nào đúng? Cho $z_{0{,}95} = 1{,}645$; $z_{0{,}975} = 1{,}96$.",
           "dap_an": [
             "$z_0 \\approx 1{,}28 < 1{,}96$, chưa bác bỏ $H_0$",
             "$z_0 \\approx 1{,}28 > 1{,}645$, bác bỏ $H_0$",
@@ -2177,7 +2991,7 @@
         },
         {
           "id": "c7-13",
-          "hoi": "So sánh hai tỷ lệ: nhóm uống thuốc có 8/200 người lên cơn đau ngực, nhóm giả dược có 25/200. Tỷ lệ gộp $\\hat{p}$ dùng trong thống kê kiểm định bằng bao nhiêu?",
+          "hoi": "So sánh tỷ lệ lên cơn đau ngực của nhóm uống thuốc và nhóm giả dược theo bảng dưới. Tỷ lệ gộp $\\hat{p}$ dùng trong thống kê kiểm định bằng bao nhiêu?",
           "dap_an": [
             "$0{,}0825$",
             "$0{,}0850$",
@@ -2186,11 +3000,15 @@
           ],
           "giai_thich": "Khi $H_0: p_1 = p_2$, tỷ lệ gộp là $(X + Y)/(n + m) = 33/400 = 0{,}0825$. $0{,}085$ là hiệu $\\hat{p}_2 - \\hat{p}_1$; $0{,}165 = \\hat{p}_1 + \\hat{p}_2$ (quên chia đôi).",
           "kho": false,
-          "nguon": "TT Chương 7, mục 4 (Hai tỷ lệ) và Phần II, Ví dụ 6; slide chuong7, trang 72–77"
+          "nguon": "TT Chương 7, mục 4 (Hai tỷ lệ) và Phần II, Ví dụ 6; slide chuong7, trang 72–77",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-thuoc-dau-nguc.svg",
+            "chu_thich": "Số người trong mỗi nhóm."
+          }
         },
         {
           "id": "c7-14",
-          "hoi": "Với nhóm thuốc 8/200 và nhóm giả dược 25/200, kiểm định $H_1: p_1 < p_2$ ở $\\alpha = 0{,}05$. Kết luận nào đúng?",
+          "hoi": "Theo bảng dưới, gọi $p_1$, $p_2$ là tỷ lệ lên cơn đau ngực của nhóm thuốc và nhóm giả dược. Kiểm định $H_0: p_1 = p_2$, $H_1: p_1 < p_2$ ở $\\alpha = 0{,}05$, cho $z_{0{,}95} = 1{,}645$. Kết luận nào đúng?",
           "dap_an": [
             "$z_0 \\approx -3{,}09 < -1{,}645$, thuốc có hiệu quả",
             "$z_0 \\approx -3{,}09$, chưa đủ cơ sở kết luận",
@@ -2199,11 +3017,15 @@
           ],
           "giai_thich": "$z_0 = (0{,}04 - 0{,}125)/\\sqrt{0{,}0825 \\cdot 0{,}9175 \\cdot (1/200 + 1/200)} \\approx -3{,}09$, nhỏ hơn $-1{,}645$ nên bác bỏ $H_0$: thuốc làm giảm cơn đau ($p \\approx 0{,}001$). Dấu âm là vì nhóm thuốc có tỷ lệ thấp hơn.",
           "kho": true,
-          "nguon": "TT Chương 7, Phần II, Ví dụ 6; slide chuong7, trang 72–77"
+          "nguon": "TT Chương 7, Phần II, Ví dụ 6; slide chuong7, trang 72–77",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-thuoc-dau-nguc.svg",
+            "chu_thich": "Số người trong mỗi nhóm."
+          }
         },
         {
           "id": "c7-15",
-          "hoi": "Sơn thường ($\\bar{x} = 121$ phút) và sơn có phụ gia ($\\bar{y} = 112$ phút), mỗi mẫu 10 vật, $\\sigma_1 = \\sigma_2 = 8$. Giá trị $z_0$ là bao nhiêu?",
+          "hoi": "Thời gian khô của sơn thường ($\\bar{x} = 121$ phút) và sơn có phụ gia ($\\bar{y} = 112$ phút), mỗi mẫu 10 vật, biết $\\sigma_1 = \\sigma_2 = 8$ phút. Kiểm định $H_0: \\mu_1 = \\mu_2$, giá trị $z_0$ là bao nhiêu?",
           "dap_an": [
             "$z_0 \\approx 2{,}52$",
             "$z_0 \\approx 0{,}80$",
@@ -2216,7 +3038,7 @@
         },
         {
           "id": "c7-16",
-          "hoi": "Chiều cao SV Toán ($n = 50$, $\\bar{x} = 163$, $s = 5$) và CNTT ($m = 50$, $\\bar{y} = 166$, $s = 8$); kiểm định hai phía ở $\\alpha = 1\\%$. Kết luận nào đúng?",
+          "hoi": "Chiều cao (cm) SV Toán ($n = 50$, $\\bar{x} = 163$, $s_1 = 5$) và CNTT ($m = 50$, $\\bar{y} = 166$, $s_2 = 8$). Kiểm định hai phía $H_0: \\mu_1 = \\mu_2$ ở $\\alpha = 1\\%$, mẫu lớn nên dùng xấp xỉ chuẩn. Cho $z_{0{,}975} = 1{,}96$; $z_{0{,}99} = 2{,}326$; $z_{0{,}995} = 2{,}576$. Kết luận nào đúng?",
           "dap_an": [
             "$|z_0| \\approx 2{,}25 < 2{,}576$, chưa bác bỏ $H_0$",
             "$|z_0| \\approx 2{,}25 > 1{,}96$, bác bỏ $H_0$",
@@ -2268,7 +3090,7 @@
         },
         {
           "id": "c7-20",
-          "hoi": "Hàm lượng thạch tín: $s_1^2 \\approx 58{,}28$, $s_2^2 \\approx 235{,}61$ ($n = m = 10$); $f_{0{,}025}(9, 9) \\approx 0{,}248$. Nên so sánh hai trung bình bằng cách nào?",
+          "hoi": "Hàm lượng thạch tín ở hai khu vực như bảng dưới, có $s_1^2 \\approx 58{,}28$ và $s_2^2 \\approx 235{,}61$. Kiểm định $\\sigma_1^2 = \\sigma_2^2$ ở $\\alpha = 5\\%$ với phân vị $F(9; 9)$ mức $0{,}025$ là $0{,}248$ và mức $0{,}975$ là $4{,}026$. Nên so sánh hai trung bình bằng cách nào?",
           "dap_an": [
             "$f \\approx 0{,}247 < 0{,}248$: dùng Welch",
             "$f \\approx 4{,}04 > 0{,}248$: dùng t gộp",
@@ -2277,7 +3099,11 @@
           ],
           "giai_thich": "$f = 58{,}28/235{,}61 \\approx 0{,}247$, nhỏ hơn ngưỡng dưới $0{,}248$ nên bác bỏ phương sai bằng nhau và dùng Welch. Kết quả này rất sát ngưỡng; kết luận cuối vẫn là hai khu vực khác nhau.",
           "kho": true,
-          "nguon": "TT Chương 7, Phần II, Ví dụ 10; slide chuong7, trang 103–116"
+          "nguon": "TT Chương 7, Phần II, Ví dụ 10; slide chuong7, trang 103–116",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-thach-tin.svg",
+            "chu_thich": "Mỗi khu vực 10 quan trắc."
+          }
         },
         {
           "id": "c7-21",
@@ -2294,7 +3120,7 @@
         },
         {
           "id": "c7-22",
-          "hoi": "Đường huyết 10 bệnh nhân trước và sau chế độ ăn kiêng có hiệu $d_i$ với $\\bar{d} = 71{,}9$, $s_d \\approx 56{,}16$. Thống kê $t_0$ và kết luận ở $\\alpha = 0{,}05$ ($H_1: \\mu_d > 0$) là gì?",
+          "hoi": "Đường huyết của 10 bệnh nhân trước và sau chế độ ăn kiêng như bảng dưới, hiệu $d_i$ có $\\bar{d} = 71{,}9$ và $s_d \\approx 56{,}16$. Kiểm định $H_0: \\mu_d = 0$, $H_1: \\mu_d > 0$ ở $\\alpha = 0{,}05$, cho $t_{0{,}95}^{9} = 1{,}833$; $t_{0{,}975}^{9} = 2{,}262$. Thống kê $t_0$ và kết luận là gì?",
           "dap_an": [
             "$t_0 \\approx 4{,}05 > 1{,}833$, đường huyết giảm",
             "$t_0 \\approx 1{,}28 < 1{,}833$, chưa kết luận",
@@ -2303,7 +3129,11 @@
           ],
           "giai_thich": "$t_0 = 71{,}9/(56{,}16/\\sqrt{10}) \\approx 4{,}05$, lớn hơn $t_{0{,}95}^{9} = 1{,}833$ nên bác bỏ $H_0$. $1{,}28$ là quên $\\sqrt{n}$; $2{,}262$ là ngưỡng hai phía, không hợp với $H_1$ một phía.",
           "kho": true,
-          "nguon": "TT Chương 7, Phần II, Ví dụ 11; slide chuong7, trang 125–130"
+          "nguon": "TT Chương 7, Phần II, Ví dụ 11; slide chuong7, trang 125–130",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-duong-huyet.svg",
+            "chu_thich": "Mỗi cột là một bệnh nhân, hiệu $d$ = trước − sau."
+          }
         },
         {
           "id": "c7-23",
@@ -2320,7 +3150,7 @@
         },
         {
           "id": "c7-24",
-          "hoi": "Số vụ tai nạn/ngày trong 80 ngày: 0, 1, 2, 3, 4 vụ với 34, 25, 11, 7, 3 ngày. Kiểm định Poisson: ước lượng $\\lambda$ từ mẫu, gộp nhóm “từ 3 vụ” để tần số lý thuyết $\\ge 5$. Số bậc tự do là bao nhiêu?",
+          "hoi": "Bảng dưới là số vụ tai nạn mỗi ngày trong 80 ngày. Kiểm định Poisson: ước lượng $\\lambda$ từ mẫu, gộp nhóm “từ 3 vụ” để tần số lý thuyết $\\ge 5$. Số bậc tự do là bao nhiêu?",
           "dap_an": [
             "$2$",
             "$3$",
@@ -2329,11 +3159,15 @@
           ],
           "giai_thich": "$\\hat{\\lambda} = \\bar{x} = 1$ (một tham số ước lượng). Sau khi gộp còn $k = 4$ nhóm (0, 1, 2, $\\ge 3$), nên bậc tự do $= 4 - 1 - 1 = 2$; $Q^2 \\approx 4{,}30 < 5{,}991$, chấp nhận Poisson. Số $3$ là quên trừ tham số ước lượng.",
           "kho": true,
-          "nguon": "TT Chương 7, Phần II, Ví dụ 12; slide chuong7, trang 133–134"
+          "nguon": "TT Chương 7, Phần II, Ví dụ 12; slide chuong7, trang 133–134",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-tai-nan-80-ngay.svg",
+            "chu_thich": "Dòng dưới là số ngày có số vụ tương ứng."
+          }
         },
         {
           "id": "c7-25",
-          "hoi": "Điểm thi 200 SV chia 5 nhóm, kiểm định có tuân theo $N(75, 8^2)$ hay không ($\\alpha = 0{,}05$); tính được $Q^2 \\approx 32{,}1$. Kết luận nào đúng?",
+          "hoi": "Điểm thi của 200 sinh viên chia 5 nhóm như bảng dưới. Kiểm định điểm có theo $N(75, 8^2)$ hay không ở $\\alpha = 0{,}05$, tính được $Q^2 \\approx 32{,}1$. Cho $\\chi^2_{0{,}95}$ với 2, 4, 5 bậc tự do là $5{,}991$; $9{,}488$; $11{,}07$. Kết luận nào đúng?",
           "dap_an": [
             "Bậc tự do 4, $Q^2 > 9{,}488$: bác bỏ",
             "Bậc tự do 2, $Q^2 > 5{,}991$: bác bỏ",
@@ -2342,11 +3176,15 @@
           ],
           "giai_thich": "Tham số $\\mu = 75$, $\\sigma = 8$ đã cho sẵn nên $r = 0$, bậc tự do $= 5 - 0 - 1 = 4$, ngưỡng $\\chi^2_{0{,}95;4} = 9{,}488$. $Q^2 \\approx 32{,}1$ vượt xa nên điểm thi không theo $N(75, 8^2)$. Bậc tự do 2 là trừ nhầm hai tham số không phải ước lượng.",
           "kho": true,
-          "nguon": "TT Chương 7, Phần II, Ví dụ 13; slide chuong7, trang 132–135"
+          "nguon": "TT Chương 7, Phần II, Ví dụ 13; slide chuong7, trang 132–135",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-diem-thi.svg",
+            "chu_thich": "Dòng trên là khoảng điểm, dòng dưới là số sinh viên."
+          }
         },
         {
           "id": "c7-26",
-          "hoi": "Nhóm máu của 500 người: A 75, B 150, AB 15, O 260; tỷ lệ theo từ điển y khoa là $0{,}18$; $0{,}28$; $0{,}05$; $0{,}49$. Tần số lý thuyết của nhóm AB là bao nhiêu?",
+          "hoi": "Bảng dưới là nhóm máu của 500 người và tỷ lệ chuẩn theo từ điển y khoa. Tần số lý thuyết của nhóm AB là bao nhiêu?",
           "dap_an": [
             "$25$",
             "$15$",
@@ -2355,11 +3193,15 @@
           ],
           "giai_thich": "Tần số lý thuyết $E = n p_j = 500 \\cdot 0{,}05 = 25$. Số $15$ là tần số quan sát; $5$ là tỷ lệ phần trăm. Tính đủ được $Q^2 \\approx 8{,}13 < \\chi^2_{0{,}99;3} = 11{,}34$, phù hợp với từ điển y khoa.",
           "kho": false,
-          "nguon": "TT Chương 7, Phần II, Ví dụ 14; slide chuong7, trang 132 và 136"
+          "nguon": "TT Chương 7, Phần II, Ví dụ 14; slide chuong7, trang 132 và 136",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-nhom-mau.svg",
+            "chu_thich": "Tần số quan sát và tỷ lệ chuẩn của từng nhóm máu."
+          }
         },
         {
           "id": "c7-27",
-          "hoi": "Bảng 2×2: sống sót có 28 người nuôi thú cưng, 44 người không nuôi; tử vong có 8 và 15 ($N = 95$). Tần số lý thuyết $e_{11}$ (sống sót, có nuôi) bằng bao nhiêu?",
+          "hoi": "Bảng dưới xét việc nuôi thú cưng và sống sót sau cơn đau tim của $N = 95$ người. Tần số lý thuyết $e_{11}$ (sống sót, có nuôi) bằng bao nhiêu?",
           "dap_an": [
             "$27{,}284$",
             "$28{,}000$",
@@ -2368,11 +3210,15 @@
           ],
           "giai_thich": "$e_{11} = n_1 m_1 / N = 72 \\cdot 36/95 \\approx 27{,}284$ (tổng hàng × tổng cột / N). $28$ là tần số quan sát; $23{,}75 = 95/4$ là chia đều; $44{,}716$ là $e_{12}$.",
           "kho": false,
-          "nguon": "TT Chương 7, mục 6 (Tính độc lập) và Phần II, Ví dụ 15; slide chuong7, trang 140–145"
+          "nguon": "TT Chương 7, mục 6 (Tính độc lập) và Phần II, Ví dụ 15; slide chuong7, trang 140–145",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-thu-cung.svg",
+            "chu_thich": "Tần số quan sát (số người)."
+          }
         },
         {
           "id": "c7-28",
-          "hoi": "Kiểm định tính độc lập giữa loại vé (3 hạng) và loại chuyến bay (nội địa/quốc tế). Thống kê $Q^2$ có bao nhiêu bậc tự do?",
+          "hoi": "Kiểm định tính độc lập giữa hạng vé và loại chuyến bay của 920 hành khách theo bảng dưới. Thống kê $Q^2$ có bao nhiêu bậc tự do?",
           "dap_an": [
             "$2$",
             "$5$",
@@ -2381,11 +3227,15 @@
           ],
           "giai_thich": "Bảng có $r = 3$ hàng, $s = 2$ cột nên bậc tự do $(r - 1)(s - 1) = 2 \\cdot 1 = 2$. Với $Q^2 \\approx 100{,}4 > 5{,}991$ ta bác bỏ $H_0$: loại vé phụ thuộc loại chuyến bay. $5 = 6 - 1$ là dùng nhầm công thức phù hợp phân phối.",
           "kho": false,
-          "nguon": "TT Chương 7, mục 6 (Tính độc lập) và Phần II, Ví dụ 16; slide chuong7, trang 141–147"
+          "nguon": "TT Chương 7, mục 6 (Tính độc lập) và Phần II, Ví dụ 16; slide chuong7, trang 141–147",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-loai-ve.svg",
+            "chu_thich": "Tần số quan sát (số hành khách)."
+          }
         },
         {
           "id": "c7-29",
-          "hoi": "Trong ví dụ thú cưng ($Q^2 \\approx 0{,}125$, $\\chi^2_{0{,}95;1} = 3{,}841$), cách kết luận nào đúng tinh thần kiểm định?",
+          "hoi": "Kiểm định $H_0$: sống sót sau cơn đau tim độc lập với việc nuôi thú cưng, số liệu như bảng dưới. Tính được $Q^2 \\approx 0{,}125$, ngưỡng $\\chi^2_{0{,}95}(1) = 3{,}841$. Cách kết luận nào đúng tinh thần kiểm định?",
           "dap_an": [
             "Chưa đủ cơ sở bác bỏ $H_0$ (độc lập)",
             "Đã chứng minh chắc chắn $H_0$ là đúng",
@@ -2394,7 +3244,11 @@
           ],
           "giai_thich": "$Q^2 < 3{,}841$ nên không bác bỏ $H_0$; kết luận là dữ liệu chưa đủ cơ sở để nói sống sót phụ thuộc việc nuôi thú cưng. Không bác bỏ không có nghĩa là chứng minh $H_0$ đúng.",
           "kho": false,
-          "nguon": "TT Chương 7, mục 1 và Phần II, Ví dụ 15; slide chuong7, trang 146"
+          "nguon": "TT Chương 7, mục 1 và Phần II, Ví dụ 15; slide chuong7, trang 146",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-thu-cung.svg",
+            "chu_thich": "Tần số quan sát (số người)."
+          }
         },
         {
           "id": "c7-30",
@@ -2408,6 +3262,235 @@
           "giai_thich": "Đối thuyết phía trái thì bác bỏ khi $z_0$ quá nhỏ, với toàn bộ $\\alpha$ dồn vào đuôi trái: $z_0 < -z_{1-\\alpha}$. $|z_0| > z_{1-\\alpha/2}$ dành cho hai phía; $z_0 > z_{1-\\alpha}$ cho phía phải.",
           "kho": false,
           "nguon": "TT Chương 7, mục 3 (Kiểm định một mẫu); slide chuong7, trang 33–44"
+        },
+        {
+          "id": "c7-31",
+          "hoi": "Kiểm định $H_0: \\mu = \\mu_0$ khi biết $\\sigma$. Thống kê kiểm định $z_0$ bằng gì?",
+          "dap_an": [
+            "$\\frac{\\bar{x} - \\mu_0}{\\sigma/\\sqrt{n}}$",
+            "$\\frac{\\bar{x} - \\mu_0}{\\sigma}$",
+            "$\\frac{\\bar{x} - \\mu_0}{\\sigma/n}$",
+            "$\\frac{\\bar{x} - \\mu_0}{\\sigma^2/n}$"
+          ],
+          "giai_thich": "Dạng chung: (giá trị mẫu trừ giá trị trong $H_0$) chia sai số chuẩn, ở đây là $\\sigma/\\sqrt{n}$. $\\sigma^2/n$ là phương sai của $\\bar{X}$, chưa lấy căn.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6 (Kiểm định kỳ vọng, khi biết σ)"
+        },
+        {
+          "id": "c7-32",
+          "hoi": "Kiểm định $\\mu$ khi chưa biết $\\sigma$: $t_0 = \\frac{\\bar{x} - \\mu_0}{s/\\sqrt{n}}$ có phân phối nào khi $H_0$ đúng?",
+          "dap_an": [
+            "$t(n - 1)$",
+            "$t(n)$",
+            "$t(n - 2)$",
+            "$\\chi^2(n - 1)$"
+          ],
+          "giai_thich": "Dùng $s$ thay $\\sigma$ thì phân phối là Student $n - 1$ bậc tự do. Công thức giống $z_0$, chỉ đổi $\\sigma$ thành $s$ và tra bảng $t$.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 7 (Kiểm định kỳ vọng, khi chưa biết σ)"
+        },
+        {
+          "id": "c7-33",
+          "hoi": "Kiểm định hai phía dùng $z_0$. Công thức $p$-giá trị là gì?",
+          "dap_an": [
+            "$2[1 - \\Phi(|z_0|)]$",
+            "$1 - \\Phi(|z_0|)$",
+            "$2\\Phi(|z_0|)$",
+            "$\\Phi(z_0)$"
+          ],
+          "giai_thich": "Hai phía thì lấy diện tích một đuôi $1 - \\Phi(|z_0|)$ rồi nhân đôi. $2\\Phi(|z_0|)$ luôn từ 1 trở lên nên không thể là xác suất của hai đuôi.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6 (bảng p-giá trị)"
+        },
+        {
+          "id": "c7-34",
+          "hoi": "Kiểm định bên trái ($H_1: \\mu < \\mu_0$) dùng $z_0$. Công thức $p$-giá trị là gì?",
+          "dap_an": [
+            "$\\Phi(z_0)$",
+            "$1 - \\Phi(z_0)$",
+            "$2\\Phi(z_0)$",
+            "$2[1 - \\Phi(|z_0|)]$"
+          ],
+          "giai_thich": "Bên trái thì lấy diện tích đuôi trái $P(Z < z_0) = \\Phi(z_0)$; bên phải thì $1 - \\Phi(z_0)$. Đuôi cần tính nằm cùng phía với dấu của $H_1$.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6 (bảng p-giá trị)"
+        },
+        {
+          "id": "c7-35",
+          "hoi": "Kiểm định hai phía mức $\\alpha$, miền bác bỏ là hai đuôi tô đỏ trong hình dưới. Dấu “?” là phân vị nào?",
+          "dap_an": [
+            "$z_{1-\\alpha/2}$",
+            "$z_{1-\\alpha}$",
+            "$z_{\\alpha/2}$",
+            "$z_{1-2\\alpha}$"
+          ],
+          "giai_thich": "Mỗi đuôi có diện tích $\\alpha/2$ nên bên trái điểm “?” dương là $1 - \\alpha/2$. Bác bỏ $H_0$ khi $|z_0| > z_{1-\\alpha/2}$. $z_{\\alpha/2}$ là điểm âm ở bên trái.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6 (miền bác bỏ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-hai-phia.svg",
+            "chu_thich": "Mật độ của $N(0, 1)$ khi $H_0$ đúng."
+          }
+        },
+        {
+          "id": "c7-36",
+          "hoi": "Kiểm định bên phải mức $\\alpha$, miền bác bỏ là đuôi tô đỏ trong hình dưới. Dấu “?” là phân vị nào?",
+          "dap_an": [
+            "$z_{1-\\alpha}$",
+            "$z_{1-\\alpha/2}$",
+            "$z_{\\alpha}$",
+            "$z_{1-2\\alpha}$"
+          ],
+          "giai_thich": "Toàn bộ $\\alpha$ dồn vào một đuôi nên tra $1 - \\alpha$, bác bỏ khi $z_0 > z_{1-\\alpha}$. Mẹo nhớ: hai phía mới chia đôi $\\alpha$. $z_{\\alpha}$ là số âm, nằm bên trái.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 6 (miền bác bỏ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c7-phia-phai.svg",
+            "chu_thich": "Mật độ của $N(0, 1)$ khi $H_0$ đúng."
+          }
+        },
+        {
+          "id": "c7-37",
+          "hoi": "So sánh hai tỷ lệ: mẫu 1 có $X$ trong $n$, mẫu 2 có $Y$ trong $m$. Tỷ lệ gộp $\\hat{p}$ bằng gì?",
+          "dap_an": [
+            "$\\frac{X + Y}{n + m}$",
+            "$\\frac{X}{n} + \\frac{Y}{m}$",
+            "$\\frac{X + Y}{nm}$",
+            "$\\frac{X}{n} - \\frac{Y}{m}$"
+          ],
+          "giai_thich": "Khi $H_0$ đúng, hai tỷ lệ bằng nhau nên gộp hai mẫu thành một: tổng số có tính chất chia tổng cỡ mẫu. $\\frac{X}{n} - \\frac{Y}{m}$ là tử số của $z_0$.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 9 (So sánh hai tỷ lệ)"
+        },
+        {
+          "id": "c7-38",
+          "hoi": "Mẫu số của $z_0$ khi so sánh hai tỷ lệ ($\\hat{p}$ là tỷ lệ gộp) là gì?",
+          "dap_an": [
+            "$\\sqrt{\\hat{p}(1-\\hat{p})\\left(\\frac{1}{n}+\\frac{1}{m}\\right)}$",
+            "$\\sqrt{\\frac{\\hat{p}(1-\\hat{p})}{n+m}}$",
+            "$\\sqrt{\\hat{p}(1-\\hat{p})}\\left(\\frac{1}{n}+\\frac{1}{m}\\right)$",
+            "$\\hat{p}(1-\\hat{p})\\sqrt{\\frac{1}{n}+\\frac{1}{m}}$"
+          ],
+          "giai_thich": "Phương sai của hiệu là tổng hai phương sai: $\\frac{\\hat{p}(1 - \\hat{p})}{n} + \\frac{\\hat{p}(1 - \\hat{p})}{m}$, rồi lấy căn của cả cụm. Chia cho $n + m$ dưới căn là nhầm với một mẫu gộp.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 9 (So sánh hai tỷ lệ)"
+        },
+        {
+          "id": "c7-39",
+          "hoi": "So sánh hai kỳ vọng khi biết $\\sigma_1$, $\\sigma_2$. Mẫu số của $z_0$ là gì?",
+          "dap_an": [
+            "$\\sqrt{\\frac{\\sigma_1^2}{n}+\\frac{\\sigma_2^2}{m}}$",
+            "$\\frac{\\sigma_1}{\\sqrt{n}}+\\frac{\\sigma_2}{\\sqrt{m}}$",
+            "$\\sqrt{\\frac{\\sigma_1^2+\\sigma_2^2}{n+m}}$",
+            "$\\sqrt{\\frac{\\sigma_1}{n}+\\frac{\\sigma_2}{m}}$"
+          ],
+          "giai_thich": "Hai mẫu độc lập nên cộng phương sai $\\sigma_1^2/n$ và $\\sigma_2^2/m$ trước, sau đó mới lấy căn. Cộng thẳng hai độ lệch chuẩn là sai.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 10 (So sánh hai kỳ vọng, khi biết σ₁, σ₂)"
+        },
+        {
+          "id": "c7-40",
+          "hoi": "Phương sai gộp $s_p^2$ trong kiểm định $t$ hai mẫu có phương sai bằng nhau là gì?",
+          "dap_an": [
+            "$\\frac{(n-1)s_1^2+(m-1)s_2^2}{n+m-2}$",
+            "$\\frac{(n-1)s_1^2+(m-1)s_2^2}{n+m}$",
+            "$\\frac{n s_1^2+m s_2^2}{n+m-2}$",
+            "$\\frac{s_1^2+s_2^2}{2}$"
+          ],
+          "giai_thich": "Mỗi phương sai mẫu được nhân với bậc tự do của nó rồi chia tổng bậc tự do $(n - 1) + (m - 1) = n + m - 2$. Trung bình cộng $\\frac{s_1^2 + s_2^2}{2}$ chỉ đúng khi $n = m$.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 11 (So sánh hai kỳ vọng, khi chưa biết σ₁, σ₂)"
+        },
+        {
+          "id": "c7-41",
+          "hoi": "Kiểm định ghép cặp với $n$ cặp, hiệu $d_i$ có trung bình $\\bar{d}$ và độ lệch chuẩn $s_d$. Thống kê $t_0$ bằng gì?",
+          "dap_an": [
+            "$\\frac{\\bar{d} - D_0}{s_d/\\sqrt{n}}$",
+            "$\\frac{\\bar{d} - D_0}{s_d/\\sqrt{2n}}$",
+            "$\\frac{\\bar{d} - D_0}{s_d}$",
+            "$\\frac{\\bar{d} - D_0}{s_d^2/n}$"
+          ],
+          "giai_thich": "Lấy hiệu xong thì chỉ còn một mẫu gồm $n$ giá trị $d_i$, nên dùng đúng công thức $t$ một mẫu với $n - 1$ bậc tự do. Không dùng $2n$ dù có $2n$ lần đo.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 12 (Mẫu ghép cặp)"
+        },
+        {
+          "id": "c7-42",
+          "hoi": "Kiểm định $\\chi^2$ về dạng phân phối, $O_j$ là tần số quan sát, $E_j$ là tần số lý thuyết. $Q^2$ bằng gì?",
+          "dap_an": [
+            "$\\sum\\frac{(O_j-E_j)^2}{E_j}$",
+            "$\\sum\\frac{(O_j-E_j)^2}{O_j}$",
+            "$\\sum\\frac{O_j-E_j}{E_j}$",
+            "$\\sum(O_j-E_j)^2$"
+          ],
+          "giai_thich": "Bình phương độ lệch rồi chia cho tần số lý thuyết $E_j$ (cái tính khi $H_0$ đúng). Lệch nhiều thì $Q^2$ lớn, và bác bỏ khi $Q^2$ lớn.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 13 (Kiểm định χ² về dạng phân phối)"
+        },
+        {
+          "id": "c7-43",
+          "hoi": "Kiểm định độc lập: $n_i$ là tổng hàng $i$, $m_j$ là tổng cột $j$, $N$ là tổng tất cả. Tần số lý thuyết $e_{ij}$ bằng gì?",
+          "dap_an": [
+            "$\\frac{n_i m_j}{N}$",
+            "$\\frac{n_i + m_j}{N}$",
+            "$\\frac{n_i m_j}{N^2}$",
+            "$\\frac{N}{n_i m_j}$"
+          ],
+          "giai_thich": "Độc lập thì xác suất ô $(i, j)$ là $\\frac{n_i}{N} \\cdot \\frac{m_j}{N}$, nhân $N$ được $\\frac{n_i m_j}{N}$. Mẹo nhớ: tổng hàng nhân tổng cột chia tổng chung.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 14 (Kiểm định χ² về tính độc lập)"
+        },
+        {
+          "id": "c7-44",
+          "hoi": "Kiểm định độc lập trên bảng $r$ hàng, $s$ cột có bao nhiêu bậc tự do?",
+          "dap_an": [
+            "$(r - 1)(s - 1)$",
+            "$rs - 1$",
+            "$r + s - 2$",
+            "$rs$"
+          ],
+          "giai_thich": "Mỗi hàng và mỗi cột mất một bậc tự do vì tổng đã cố định. Bảng $2 \\times 2$ có 1 bậc, bảng $3 \\times 2$ có 2 bậc.",
+          "kho": false,
+          "nguon": "TT Chương 7, mục 14 (Kiểm định χ² về tính độc lập)"
+        },
+        {
+          "id": "c7-45",
+          "hoi": "Công thức tính nhanh $Q^2$ trong kiểm định độc lập là gì?",
+          "dap_an": [
+            "$\\sum\\frac{n_{ij}^2}{e_{ij}} - N$",
+            "$\\sum\\frac{n_{ij}^2}{e_{ij}}$",
+            "$\\sum\\frac{e_{ij}^2}{n_{ij}} - N$",
+            "$\\sum\\frac{n_{ij}}{e_{ij}} - N$"
+          ],
+          "giai_thich": "Khai triển $\\sum\\frac{(n_{ij} - e_{ij})^2}{e_{ij}} = \\sum\\frac{n_{ij}^2}{e_{ij}} - 2N + N$. Mẹo nhớ: nếu mọi $n_{ij} = e_{ij}$ thì tổng đúng bằng $N$, phải trừ $N$ mới ra $Q^2 = 0$.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 14 (Kiểm định χ² về tính độc lập)"
+        },
+        {
+          "id": "c7-46",
+          "hoi": "Hai mẫu độc lập, chưa biết $\\sigma_1$, $\\sigma_2$, kiểm định $F$ chưa bác bỏ $\\sigma_1^2 = \\sigma_2^2$. So sánh hai kỳ vọng bằng cách nào?",
+          "dap_an": [
+            "Kiểm định $t$ gộp, $n + m - 2$ bậc tự do",
+            "Kiểm định Welch, bậc tự do tính riêng",
+            "Kiểm định $t$ ghép cặp, $n - 1$ bậc tự do",
+            "Kiểm định $z$ với $\\sigma_1$, $\\sigma_2$ thay bằng $s_1$, $s_2$"
+          ],
+          "giai_thich": "Phương sai coi như bằng nhau thì gộp thành $s_p^2$ và dùng $t(n + m - 2)$. Welch dành cho trường hợp phương sai khác nhau; ghép cặp dành cho hai mẫu không độc lập.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 11 và bảng Chọn kiểm định nhanh"
+        },
+        {
+          "id": "c7-47",
+          "hoi": "Mức ý nghĩa $\\alpha$ là xác suất có điều kiện nào?",
+          "dap_an": [
+            "$P(\\text{bác bỏ } H_0 \\mid H_0 \\text{ đúng})$",
+            "$P(\\text{không bác bỏ } H_0 \\mid H_0 \\text{ sai})$",
+            "$P(H_0 \\text{ đúng} \\mid \\text{bác bỏ } H_0)$",
+            "$P(\\text{bác bỏ } H_0 \\mid H_0 \\text{ sai})$"
+          ],
+          "giai_thich": "$\\alpha$ là xác suất sai lầm loại I: $H_0$ đúng mà vẫn bác bỏ. $P(\\text{không bác bỏ } H_0 \\mid H_0 \\text{ sai})$ là $\\beta$; đảo điều kiện thành $P(H_0 \\text{ đúng} \\mid \\text{bác bỏ } H_0)$ là một xác suất khác.",
+          "kho": true,
+          "nguon": "TT Chương 7, mục 4 (Sai lầm loại I và loại II)"
         }
       ]
     }

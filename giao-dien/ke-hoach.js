@@ -42,6 +42,48 @@ var KeHoach = (function () {
     for (var c = 15; c <= 600; c += 5) if (!chia(mon, c).thieu.length) return c;
     return 0;
   }
-  return { NHO: NHO, han: han, hen: hen, chia: chia, canPhut: canPhut };
+
+  /* Đọc lịch thi gõ tay hoặc dán từ trang trường: "xstk 11/1, mạng máy tính 14/1/2027". ds = [{ ma, ten, tat }], nay và den là số ngày.
+     Nhận tên đầy đủ, phần đầu của tên và chữ viết tắt, không cần dấu; cách gọi trùng nhiều môn thì bỏ qua. Trả về { ma: số ngày, hoặc 0 khi chưa thấy ngày }. */
+  function boDau(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[đĐ]/g, "d").toLowerCase(); }
+  function docLich(chu, ds, nay, den) {
+    var ten = {}, du = {}, kq = {}, cho = [];
+    function them(k, ma) { ten[k] = k in ten && ten[k] !== ma ? "" : ma; }
+    ds.forEach(function (m) {
+      var w = boDau(m.ten).match(/[a-z0-9]+/g) || [], i;
+      them(boDau(m.tat), m.ma); du[w.join(" ")] = m.ma;
+      [w, w.filter(function (x) { return x !== "hoc"; })].forEach(function (v) {
+        var tat = v.map(function (x) { return x[0]; }).join("");
+        for (i = 1; i <= v.length; i++) {
+          if (i > 1 || v[0].length > 4) them(v.slice(0, i).join(" "), m.ma);
+          if (i > 2) them(tat.slice(0, i), m.ma);
+        }
+      });
+    });
+    Object.keys(du).forEach(function (k) { ten[k] = du[k]; });
+    function ngay(d, m, y) {
+      var nam = new Date(nay * 864e5).getUTCFullYear(), n;
+      function so(y) { var t = new Date(Date.UTC(y, m - 1, d)); return t.getUTCMonth() === m - 1 && t.getUTCDate() === +d ? t / 864e5 : 0; }
+      n = y ? so(+y < 100 ? 2000 + +y : +y) : so(nam) >= nay ? so(nam) : so(nam + 1);
+      return n >= nay && n <= den ? n : 0;
+    }
+    boDau(chu).replace(/(\d\d?) *thang *(\d\d?)/g, "$1/$2").split("\n").forEach(function (dong) {
+      var o = [], re = /(\d{4})-(\d\d?)-(\d\d?)|(\d\d?)\/(\d\d?)(?:\/(\d{4}|\d\d))?|(\d\d?)[.-](\d\d?)[.-](\d{4})|[a-z0-9]+/g, x, v = [], i, n, k, co, dau;
+      while ((x = re.exec(dong))) v.push(x[1] ? ngay(x[3], x[2], x[1]) : x[4] ? ngay(x[4], x[5], x[6]) : x[7] ? ngay(x[7], x[8], x[9]) : x[0]);
+      for (i = 0; i < v.length; i++) {
+        if (typeof v[i] === "number") { if (v[i]) o.push(v[i]); continue; }
+        for (n = 8; n; n--) { k = v.slice(i, i + n).join(" "); if (ten[k]) { o.push(ten[k]); i += n - 1; break; } }
+      }
+      co = o.some(function (y) { return typeof y === "string"; }); dau = co && typeof o[0] === "number" ? o[0] : 0;
+      if (co) cho = [];
+      o.forEach(function (y) {
+        if (typeof y === "string") { if (!kq[y]) kq[y] = dau; if (!dau) cho.push(y); }
+        else if (dau) dau = y;
+        else { cho.forEach(function (ma) { kq[ma] = kq[ma] || y; }); cho = []; }
+      });
+    });
+    return kq;
+  }
+  return { NHO: NHO, han: han, hen: hen, chia: chia, canPhut: canPhut, boDau: boDau, docLich: docLich };
 })();
 if (typeof module !== "undefined") module.exports = KeHoach;

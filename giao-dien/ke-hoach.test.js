@@ -27,4 +27,12 @@ ds = [mon(4, 300), mon(6, 60)]; eq(K.chia(ds, 60).thieu.length > 0, true);
 var c = K.canPhut(ds); eq(K.chia(ds, c).thieu, []); assert(K.chia(ds, c - 5).thieu.length);
 /* mai thi: hôm nay vẫn học */
 assert(tong(K.chia([mon(1, 20)], 60), 0) > 19); eq(K.chia([], 60).lich, []);
+/* đọc lịch thi: 27/12/2026, năm bỏ trống thì hiểu là lần tới gần nhất */
+var N = Date.UTC(2026, 11, 27) / 864e5, ng = function (y, m, d) { return Date.UTC(y, m - 1, d) / 864e5; }, M = require("../du-lieu/danh-sach-mon.json").mon.filter(function (m) { return !m.de; }).map(function (m) { return { ma: m.ma_mon, ten: m.ten, tat: m.ten.split(/[\s-]+/).map(function (w) { return w[0]; }).join("") }; });
+M.filter(function (m) { return m.ten === "OOP"; })[0].tat = "OOP";
+function doc(t) { return K.docLich(t, M, N, ng(2030, 12, 31)); }
+eq(doc("xstk 11/1, mạng máy tính 14/1/2027; OOP 23-1-2027"), { "xac-suat-thong-ke": ng(2027, 1, 11), "mang-may-tinh": ng(2027, 1, 14), "oop": ng(2027, 1, 23) });
+eq(doc("Lịch thi từ 5/1 đến 25/1\nMTH101\tToán học tổ hợp\t18/01/2027\t7:30\tE.201\ntriet 30 tháng 12\nVLĐC2\n20/1"), { "toan-hoc-to-hop": ng(2027, 1, 18), "triet-hoc": ng(2026, 12, 30), "vat-ly-dai-cuong-2": ng(2027, 1, 20) });
+eq(doc("11/1 TTH 14/1 MMT, hóa đại cương 2"), { "toan-hoc-to-hop": ng(2027, 1, 11), "mang-may-tinh": ng(2027, 1, 14), "hoa-dai-cuong-2": ng(2027, 1, 14) });
+eq(doc("sinh hóa, 31/2 sinh học phân tử 5/1/2020 toeic"), { "sinh-hoa-co-so": 0, "sinh-hoc-phan-tu": 0 }); eq(doc("vị trí 12/1, đại cương"), {});
 console.log("ok");

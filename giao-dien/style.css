@@ -1488,6 +1488,7 @@ main:has(>.p-quiz){overflow-x:clip}
 .hn-date label{flex:1 1 auto;min-width:0}
 .hn-date span{display:none}
 .hn-date .icon-btn{flex:none;width:44px;height:44px}
+.hn-date .icon-btn[hidden]{display:grid!important;visibility:hidden}   /* giữ chỗ để ô ngày không co giãn khi nút hiện ra */
 .hn-date input,.hn-them select{width:100%;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-size:max(16px,1rem)}
 .hn-con,.hn-nay{color:var(--muted);font-size:.9rem;line-height:1.2}
 .hn-con b{display:block;font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1;color:var(--c);font-variant-numeric:tabular-nums}

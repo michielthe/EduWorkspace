@@ -1902,7 +1902,7 @@ main:has(>.p-hom-nay){min-height:100dvh;background:radial-gradient(620px 420px a
 .hn-the.thi{padding-block:12px;background:var(--c)!important;color:var(--surface);font-weight:500}
 .hn-the.thu{background:none!important;box-shadow:inset 0 0 0 1.5px var(--c)}
 
-/* Hộp lịch thi: bên trái chọn môn, bên phải bấm ngày */
+/* Hộp lịch thi: bên trái chọn môn, bên phải gõ hoặc bấm ngày */
 .hn-hop .modal{width:min(880px,100%);max-height:calc(100dvh - 24px);border-radius:24px}
 .hn-hop .modal-body{display:flex;flex-direction:column;min-height:0;color:var(--ink)}
 .hn-go{width:100%;min-height:46px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;font-size:max(16px,1rem)}
@@ -1924,8 +1924,12 @@ main:has(>.p-hom-nay){min-height:100dvh;background:radial-gradient(620px 420px a
 .hn-o-mon .co small{color:color-mix(in srgb,var(--c) 70%,var(--ink));font-weight:500}
 .hn-o-mon .icon-btn{position:absolute;right:2px;top:calc(50% - 20px);width:38px;height:40px;margin:0}
 .hn-o-mon>div:not(.co) .icon-btn{display:none}
-.hn-lich-thang>p{text-align:center}
-.hn-lich-thang p b{color:color-mix(in srgb,var(--c) 75%,var(--ink));font-weight:600}
+.hn-nn{display:flex;align-items:center;justify-content:space-between;gap:12px;line-height:1.25}
+.hn-nn b{display:block;color:color-mix(in srgb,var(--c) 75%,var(--ink));font-weight:600}
+.hn-nn input{flex:none;width:136px;min-height:46px;padding:0 12px;border:1.5px solid var(--c);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-size:max(16px,1rem);font-variant-numeric:tabular-nums;text-align:center}
+.hn-nn input::placeholder{color:var(--muted);opacity:1}
+#hn-nn-bao{margin-top:6px}
+#hn-nn-bao:empty{display:none}
 .hn-lt-dau{display:flex;align-items:center;justify-content:space-between;margin:4px 0}
 .hn-lt-dau b{font-weight:500}
 .hn-lt-dau .icon-btn{display:grid;place-items:center;width:44px;height:44px;margin:0}

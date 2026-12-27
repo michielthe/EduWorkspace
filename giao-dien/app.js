@@ -2515,7 +2515,7 @@
       return ten.length ? (/^(Tuần|Bài) /.exec(ten[0].ten) || ["Chương "])[0] + ten.map(function (c) { return chapLabel(c, chapPos(x.d, c)); }).join(", ") : "Ôn câu cũ";
     }
 
-    /* ----- Lịch thi: chọn một môn rồi bấm ngày trên lịch, hoặc gõ, dán một lần nhiều môn; bấm Lưu mới ghi ----- */
+    /* ----- Lịch thi: chọn một môn rồi gõ hay bấm ngày trên lịch, hoặc dán một lần nhiều môn; bấm Lưu mới ghi ----- */
     function moLich(chon) {
       var cu = load("hoc:thi") || {}, tay = {}, doc = {}, tuDau = Math.max(nay, Date.parse(THI_TU) / 864e5), toi = Date.parse(THI_DEN) / 864e5, th;
       co.forEach(function (m) { var n = ngayThi(m.ma_mon); if (n) tay[m.ma_mon] = n; });
@@ -2524,13 +2524,21 @@
         body: '<input class="hn-go" id="hn-go" aria-label="Tìm môn hoặc dán lịch thi" placeholder="Tìm môn, hoặc dán lịch: xstk 11/1, mmt 14/1" autocomplete="off" spellcheck="false"><p class="small" id="hn-go-bao" role="status"></p>'
           + '<div class="hn-hai"><div class="hn-o-mon">' + co.map(function (m) {
             return '<div data-m="' + esc(m.ma_mon) + '" style="' + mauL(m) + '"><button data-chon="' + esc(m.ma_mon) + '">' + hinhMon(m) + "<span><b>" + esc(tenMon(m)) + '</b><small></small></span></button><button class="icon-btn" data-xoa="' + esc(m.ma_mon) + '" aria-label="Bỏ ngày thi ' + esc(tenMon(m)) + '" title="Bỏ ngày thi">' + THUNG_RAC + "</button></div>";
-          }).join("") + '<p class="muted" id="hn-khong" hidden>Không có môn nào tên như vậy.</p></div><div class="hn-lich-thang" id="hn-lich-thang"></div></div>' });
+          }).join("") + '<p class="muted" id="hn-khong" hidden>Không có môn nào tên như vậy.</p></div><div class="hn-phai" id="hn-phai"><label class="hn-nn"><span>Ngày thi <b id="hn-nn-ten"></b></span><input id="hn-nn" inputmode="numeric" placeholder="ngày/tháng" maxlength="10" autocomplete="off" aria-describedby="hn-nn-bao"></label><p class="small ans-bad" id="hn-nn-bao" role="status"></p><div id="hn-lich-thang"></div></div></div>' });
       w.classList.add("hn-hop");
+      var oNgay = w.querySelector("#hn-nn"), baoNgay = w.querySelector("#hn-nn-bao"), monMoi = "";
       function mauL(m) { return "--c:" + monMau(m); }
       function gop(ma) { return doc[ma] || tay[ma] || 0; }
       function dauThang(n) { var d = new Date(n * 864e5); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1) / 864e5; }
       function thangSau(k) { var d = new Date(th * 864e5); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + k, 1) / 864e5; }
-      function ve() {
+      function chonNgay(n) { delete doc[chon]; if (n) { tay[chon] = n; th = dauThang(n); } else delete tay[chon]; }
+      /* vừa thêm ngày cho một môn: nhảy sang môn kế tiếp chưa có ngày để nhập liền tay */
+      function sangMon() {
+        var m = co.slice(co.indexOf(findSubject(chon))).concat(co).filter(function (m) { return !gop(m.ma_mon) && !w.querySelector('[data-m="' + m.ma_mon + '"]').hidden; })[0];
+        if (m) { chon = m.ma_mon; w.querySelector('[data-chon="' + chon + '"]').scrollIntoView({ block: "nearest" }); }
+      }
+      /* dangGo: đang gõ ngày thì không đụng vào ô đó */
+      function ve(dangGo) {
         var m = findSubject(chon), dau = (th + 3) % 7, het = thangSau(1), h = "", n, o, d = new Date(th * 864e5);
         w.querySelectorAll("[data-m]").forEach(function (r) {
           var v = gop(r.dataset.m);
@@ -2543,8 +2551,10 @@
           h += '<button data-n="' + n + '"' + (n === th ? ' style="grid-column:' + (dau + 1) + '"' : "") + (n < tuDau || n > toi ? " disabled" : "") + ' class="' + (n === nay ? "nay" : "") + (o[0] === m ? " on" : "") + '" aria-label="' + thuNgay(n) + " " + ngayThang(n) + o.map(function (k) { return ", thi " + esc(tenMon(k)); }).join("") + '"' + (o.length ? ' title="' + o.map(function (k) { return esc(tenMon(k)); }).join(", ") + '"' : "") + ">" + new Date(n * 864e5).getUTCDate()
             + "<span>" + o.map(function (k) { return '<i style="' + mauL(k) + '"></i>'; }).join("") + "</span></button>";
         }
-        w.querySelector("#hn-lich-thang").style.cssText = mauL(m);
-        w.querySelector("#hn-lich-thang").innerHTML = '<p>Chọn ngày thi <b>' + esc(tenMon(m)) + '</b></p><div class="hn-lt-dau"><button class="icon-btn" data-th="-1" aria-label="Tháng trước"' + (th <= tuDau ? " disabled" : "") + ">" + LUI + "</button><b>Tháng " + (d.getUTCMonth() + 1) + ", " + d.getUTCFullYear() + '</b><button class="icon-btn" data-th="1" aria-label="Tháng sau"' + (het > toi ? " disabled" : "") + ">" + LUI + '</button></div><div class="hn-lt">' + T.map(function (t) { return "<small>" + t + "</small>"; }).join("") + h + "</div>";
+        w.querySelector("#hn-phai").style.cssText = mauL(m);
+        w.querySelector("#hn-nn-ten").textContent = tenMon(m);
+        if (!dangGo) { n = gop(chon); oNgay.value = n ? ngayThang(n) + "/" + new Date(n * 864e5).getUTCFullYear() : ""; baoNgay.textContent = ""; w.querySelector("#modal-ok").disabled = false; }
+        w.querySelector("#hn-lich-thang").innerHTML = '<div class="hn-lt-dau"><button class="icon-btn" data-th="-1" aria-label="Tháng trước"' + (th <= tuDau ? " disabled" : "") + ">" + LUI + "</button><b>Tháng " + (d.getUTCMonth() + 1) + ", " + d.getUTCFullYear() + '</b><button class="icon-btn" data-th="1" aria-label="Tháng sau"' + (het > toi ? " disabled" : "") + ">" + LUI + '</button></div><div class="hn-lt">' + T.map(function (t) { return "<small>" + t + "</small>"; }).join("") + h + "</div>";
       }
       /* mở đúng tháng của môn đang chọn, chưa có ngày thì mở tháng của môn thi gần nhất */
       th = dauThang(gop(chon) >= tuDau ? gop(chon) : Object.keys(tay).map(function (ma) { return tay[ma]; }).filter(function (n) { return n >= tuDau; }).sort(function (a, b) { return a - b; })[0] || tuDau); ve();
@@ -2555,12 +2565,27 @@
         else if (g.xoa) { delete doc[g.xoa]; delete tay[g.xoa]; chon = g.xoa; tim = '[data-chon="' + chon + '"]'; }
         else if (g.th) { th = thangSau(+g.th); tim = '[data-th="' + g.th + '"]:not(:disabled),[data-th]:not(:disabled)'; }
         else if (g.n) {
-          moi = !gop(chon); delete doc[chon]; tay[chon] = +g.n; tim = '[data-n="' + g.n + '"]';
-          /* vừa thêm ngày cho một môn: nhảy sang môn kế tiếp chưa có ngày để bấm liền tay */
-          if (moi) moi = co.slice(co.indexOf(findSubject(chon))).concat(co).filter(function (m) { return !gop(m.ma_mon) && !w.querySelector('[data-m="' + m.ma_mon + '"]').hidden; })[0];
-          if (moi) { chon = moi.ma_mon; w.querySelector('[data-chon="' + chon + '"]').scrollIntoView({ block: "nearest" }); }
+          moi = !gop(chon); chonNgay(+g.n); tim = '[data-n="' + g.n + '"]';
+          if (moi) sangMon();
         } else return;
         ve(); b = tim && w.querySelector(tim); if (b) b.focus({ preventScroll: true });
+      });
+      /* Gõ ngày của môn đang chọn: 11/1, 11-1-2027 hay 1101 đều được; Enter thì sang môn chưa có ngày */
+      function docNgay() { return KeHoach.docLich("x " + oNgay.value.trim().replace(/[\s.\/-]+/g, "/"), [{ ma: "x", ten: "x", tat: "x" }], tuDau, toi).x || 0; }
+      function kiemNgay() { baoNgay.textContent = oNgay.value.trim() && !docNgay() ? "Gõ như 11/1 hoặc 11/1/2027, từ hôm nay tới hết năm 2030." : ""; return !baoNgay.textContent; }
+      oNgay.addEventListener("input", function (e) {
+        var v = oNgay.value, n;
+        if (/^insert/.test(e.inputType) && oNgay.selectionStart === v.length) oNgay.value = v.replace(/^(\d\d)$/, "$1/").replace(/^(\d\d)(\d)/, "$1/$2").replace(/^(\d\d?\/\d\d)(\d)/, "$1/$2").replace(/\/{2,}/g, "/");
+        n = docNgay();
+        if (n || !oNgay.value.trim()) { if (n && !gop(chon)) monMoi = chon; chonNgay(n); }
+        w.querySelector("#modal-ok").disabled = !n && !!oNgay.value.trim();   /* ngày gõ dở thì chưa cho lưu, kẻo mất mà không biết */
+        baoNgay.textContent = ""; ve(true);
+      });
+      oNgay.addEventListener("change", kiemNgay);
+      oNgay.addEventListener("keydown", function (e) {
+        if (e.key !== "Enter" || !kiemNgay() || !oNgay.value.trim()) return;
+        if (monMoi === chon) sangMon();
+        monMoi = ""; ve(); oNgay.select();
       });
       w.querySelector("#hn-go").addEventListener("input", function (e) {
         var chu = e.target.value, bao = w.querySelector("#hn-go-bao"), loc = KeHoach.boDau(chu).trim(), thay, chua, hien = 0;

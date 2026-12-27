@@ -2269,7 +2269,7 @@
      Trang mở đầu của người đã học: tuần này, phần nên ôn tiếp, ngày thi và kế hoạch từng ngày. Phần tính nằm ở ke-hoach.js.
      "hoc:ngay" = { ngày: { mã máy: { ma_mon: số câu } } }; "hoc:thi" = { ma_mon: "2026-12-31" }; "hoc:bo" = { ma_mon: { id chương không thi: 1 } };
      "hoc:cai-dat" = { cap: phút học mỗi ngày, phut: phút của một lượt, ava: ma_mon của hình đại diện } */
-  var hn = { chon: null, mo: null, them: [] }, MUC_TIEU = 5, SO_COT = 28, XA_NHAT = 730;
+  var hn = { chon: null, mo: null, them: [] }, MUC_TIEU = 5, SO_COT = 28, THI_TU = "2026-12-01", THI_DEN = "2030-12-31";
   function maMay() { var m = load("dong-bo:may"); if (!m) { m = Math.random().toString(36).slice(2, 8); store("dong-bo:may", m); } return m; }
   function demCau(ma) {
     var a = load("hoc:ngay") || {}, n = homNay(), may = maMay(), d = a[n] || (a[n] = {}), x = d[may] || (d[may] = {});
@@ -2282,8 +2282,8 @@
     /* Trước khi có bộ đếm thì lấy theo Lịch sử */
     return ma ? t : Math.max(t, (load("lich-su") || []).reduce(function (s, r) { return s + (ngaySo(new Date(r.t)) === n ? r.tong : 0); }, 0));
   }
-  /* Ngày xa quá XA_NHAT ngày (gõ thừa số năm) coi như chưa đặt: kế hoạch chia theo từng ngày, năm 202612 là treo web */
-  function ngayThi(ma) { var s = (load("hoc:thi") || {})[ma], p = s && s.split("-"), n = p ? Date.UTC(+p[0], p[1] - 1, +p[2]) / 864e5 : 0; return n <= homNay() + XA_NHAT ? n : 0; }
+  /* Ngày đã lưu nằm ngoài THI_TU - THI_DEN coi như chưa đặt: kế hoạch chia theo từng ngày, năm 202612 là treo web */
+  function ngayThi(ma) { var s = (load("hoc:thi") || {})[ma], p = s && s.length === 10 && s >= THI_TU && s <= THI_DEN && s.split("-"); return p ? Date.UTC(+p[0], p[1] - 1, +p[2]) / 864e5 : 0; }
   function daHoc() { return !!(load("lich-su") || load("hoc:ngay") || load("hoc:thi")); }
   function caiDat(o) {
     var c = load("hoc:cai-dat") || {}, k;
@@ -2445,7 +2445,7 @@
       $("hn-ds").innerHTML = tt.map(function (i) {
         var x = xs[i], ma = esc(x.m.ma_mon), moi = hn.mo === x.m.ma_mon;
         return '<div class="hn-hang' + (moi ? " mo" : "") + '" style="' + mau(x.m) + '" data-i="' + i + '">' + hinhMon(x.m) + '<div class="hn-t"><button class="hn-tm" data-mon="' + ma + '">' + esc(tenMon(x.m)) + '</button><button class="link-btn" data-mo="' + ma + '" aria-expanded="' + moi + '">' + (moi ? "Ẩn " : "Xem " + x.ch.length + " ") + unitOf(x.m.ma_mon) + "</button></div>"
-          + '<div class="hn-date"><label><span class="small muted">Ngày thi</span><input type="date" data-thi="' + i + '" min="2020-01-01" max="' + ngayISO(homNay() + XA_NHAT) + '" value="' + (x.thi ? ngayISO(x.thi) : "") + '" aria-label="Ngày thi ' + esc(tenMon(x.m)) + '"></label><button class="icon-btn" data-bo-thi="' + i + '" title="' + (themVao(x.m) ? "Bỏ môn khỏi lịch thi" : "Xóa ngày thi") + '" aria-label="' + (themVao(x.m) ? "Bỏ khỏi lịch thi: " : "Xóa ngày thi: ") + esc(tenMon(x.m)) + '"' + (themVao(x.m) || x.thi ? "" : " hidden") + ">" + THUNG_RAC + "</button></div>"
+          + '<div class="hn-date"><label><span class="small muted">Ngày thi</span><input type="date" data-thi="' + i + '" min="' + THI_TU + '" max="' + THI_DEN + '" value="' + (x.thi ? ngayISO(x.thi) : "") + '" aria-label="Ngày thi ' + esc(tenMon(x.m)) + '"></label><button class="icon-btn" data-bo-thi="' + i + '" title="' + (themVao(x.m) ? "Bỏ môn khỏi lịch thi" : "Xóa ngày thi") + '" aria-label="' + (themVao(x.m) ? "Bỏ khỏi lịch thi: " : "Xóa ngày thi: ") + esc(tenMon(x.m)) + '"' + (themVao(x.m) || x.thi ? "" : " hidden") + ">" + THUNG_RAC + "</button></div>"
           + '<div class="hn-con">' + oCon(x) + '</div><div class="hn-tien">' + oTien(x) + '</div><div class="hn-nay">' + oNay(x, i) + "</div>"
           + (moi ? '<button class="btn primary hn-ngan" data-on="' + i + '">' + PLAY + 'Ôn môn này</button><div class="hn-chuong"><p class="small muted">Bỏ chọn ' + unitOf(x.m.ma_mon) + " không thi để kế hoạch gọn lại.</p>" + x.ch.map(function (c) {
               return '<label class="' + (c.bo ? "bo" : "") + '"><input type="checkbox" data-ch="' + ma + "|" + esc(c.ch.id) + '"' + (c.bo ? "" : " checked") + "><span>" + esc(chapShort(c.ch)) + "</span><em>" + (c.nho >= c.n * .8 ? "Đã nhớ" : c.moi.length === c.n ? "Chưa học" : c.moi.length ? "Đang học" : "Đã làm hết") + "</em>" + thanh(c.nho, c.hoc, c.n) + "</label>";
@@ -2522,15 +2522,17 @@
         hn.them.push(hn.vuaThem = hn.mo = t.value); homNayView();
       }
     });
-    /* Rời ô ngày thi khi ngày chưa hợp lệ: năm gõ 2 số thì hiểu là 20xx, còn lại trả về ngày đã lưu */
+    /* Rời ô ngày thi khi ngày chưa hợp lệ: năm gõ 2 số thì hiểu là 20xx, ngoài khoảng thì về THI_TU, còn thiếu ngày hay tháng thì trả về ngày đã lưu.
+       Không sửa ngay lúc gõ, vì gõ năm 2027 phải đi qua 0002, 0020, 0202 */
     trang.addEventListener("focusout", function (e) {
       var t = e.target, i = t.getAttribute("data-thi"), go = t.value, thi;
       if (i === null || t.validity.valid) return;
+      if (!go) { thi = ngayThi(ms[i].ma_mon); t.value = thi ? ngayISO(thi) : ""; return; }
       t.value = go.replace(/^00/, "20");
-      if (t.value && t.validity.valid) return t.dispatchEvent(new Event("change", { bubbles: true }));
-      thi = ngayThi(ms[i].ma_mon); t.value = thi ? ngayISO(thi) : "";
-      if (go) toast("Ngày thi phải trong vòng 2 năm tới.");
+      if (!t.validity.valid) { t.value = THI_TU; toast("Ngày thi chỉ nhận từ 1/12/2026 đến hết năm 2030, đã đặt về 1/12/2026."); }
+      t.dispatchEvent(new Event("change", { bubbles: true }));
     });
+    trang.addEventListener("keydown", function (e) { if (e.key === "Enter" && e.target.hasAttribute("data-thi")) e.target.blur(); });
   }
   function ngayISO(n) { return new Date(n * 864e5).toISOString().slice(0, 10); }
   function ngayThang(n) { var d = new Date(n * 864e5); return d.getUTCDate() + "/" + (d.getUTCMonth() + 1); }

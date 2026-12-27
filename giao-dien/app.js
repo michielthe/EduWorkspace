@@ -2297,30 +2297,35 @@
     return n < 50 ? .7 : Math.min(2, Math.max(.3, g / n / 60));
   }
   /* Tình hình một môn: từng chương, câu mới (chương nên học trước lên đầu), câu cũ cần ôn, số phút việc còn lại */
+  /* Chương hoàn thành khi đúng từ 80% số câu: lấy lần làm trọn chương gần nhất, hoặc số câu mà lần trả lời gần nhất là đúng (làm lại câu sai cũng được cộng). */
   function tinhHinh(m, d) {
     var ma = m.ma_mon, nay = homNay(), thi = ngayThi(ma), con = thi ? thi - nay : 0, lich = load("on-nho:" + ma) || {}, sai = statsAll()[ma] || {}, bo = (load("hoc:bo") || {})[ma] || {}, den = {}, t = phutCau();
-    var x = { m: m, d: d, con: con, thi: thi, ch: [], moi: [], cu: denHan(ma), nho: 0, hoc: 0, tong: 0 }, chua = [], sapToi = 0, idBo = {}, coCau = {};
+    var x = { m: m, d: d, con: con, thi: thi, ch: [], moi: [], cu: denHan(ma), ht: 0, tong: 0 }, chua = [], sapToi = 0, idBo = {}, coCau = {};
     x.cu.forEach(function (id) { den[id] = 1; });
     d.chuong.forEach(function (ch) {
       if (!ch.cau.length) return;
-      var c = { ch: ch, n: ch.cau.length, nho: 0, hoc: 0, moi: [], bo: !!bo[ch.id], p: load(progKey(d, ch)) }, xong = !!load("diem:" + ma + ":" + ch.id), lam = {};
+      var c = { ch: ch, n: ch.cau.length, dung: 0, moi: [], bo: !!bo[ch.id], p: load(progKey(d, ch)) }, xong = load("diem:" + ma + ":" + ch.id), lam = {};
       if (c.p) c.p.ids.forEach(function (id, i) { if (c.p.picks[i] !== null) lam[id] = 1; });
       ch.cau.forEach(function (q) {
         var r = lich[q.id]; coCau[q.id] = 1;
         if (c.bo) idBo[q.id] = 1;
-        if (r && r[0] >= KeHoach.NHO) c.nho++;
-        else if (r || sai[q.id] || xong || lam[q.id]) c.hoc++;
-        else { c.moi.push(q.id); return; }
+        if (r && r[0]) c.dung++;                       /* sai thì giãn cách về 0 */
+        if (!r && !sai[q.id] && !xong && !lam[q.id]) { c.moi.push(q.id); return; }
         if (c.bo) return;
         if (!r && !sai[q.id]) chua.push(q.id);          /* làm từ trước khi có lịch ôn */
         else if (r && !den[q.id] && con > 0 && KeHoach.han(r, thi, nay) < nay + Math.max(1, con - 1)) sapToi++;
       });
+      if (xong) c.dung = Math.max(c.dung, Math.min(c.n, xong.dung));
+      c.pt = Math.floor(c.dung * 100 / c.n); c.ht = c.pt >= 80;
       x.ch.push(c);
-      if (!c.bo) { x.nho += c.nho; x.hoc += c.hoc; x.tong += c.n; }
+      if (!c.bo) { x.tong++; if (c.ht) x.ht++; }
     });
     x.cu = x.cu.filter(function (id) { return coCau[id] && !idBo[id]; }).concat(chua);
     var hoc = x.ch.filter(function (c) { return !c.bo && c.moi.length; });
-    x.tiep = hoc.filter(function (c) { return c.p; })[0] || hoc.filter(function (c) { return c.moi.length < c.n; })[0] || hoc[0] || null;
+    /* chương chưa hoàn thành học trước: đang làm dở, rồi đã làm một phần, rồi chưa đụng tới */
+    function bac(c) { return (c.ht ? 3 : 0) + (c.p ? 0 : c.moi.length < c.n ? 1 : 2); }
+    hoc.sort(function (a, b) { return bac(a) - bac(b) || x.ch.indexOf(a) - x.ch.indexOf(b); });
+    x.tiep = hoc[0] || null;
     if (x.tiep) x.moi = x.tiep.moi;
     hoc.forEach(function (c) { if (c !== x.tiep) x.moi = x.moi.concat(c.moi); });
     x.nay = x.moi.length * t + x.cu.length * t * .6;
@@ -2476,18 +2481,18 @@
 
       $("hn-xem").innerHTML = d === null ? '<p class="muted">Bấm một ngày để xem hôm đó học gì.</p>' : "<p><b>" + thuoc(d) + "</b> " + ngayThang(nay + d) + "</p>" + theNgay(d);
     }
-    /* Mỗi môn một hàng: còn mấy ngày, đã học tới đâu, hôm nay học bao lâu. Môn chưa có ngày thi thì bấm để thêm ngày. */
+    /* Mỗi môn một hàng: còn mấy ngày, hoàn thành mấy chương (mỗi khúc của thanh là một chương), hôm nay học bao lâu. Môn chưa có ngày thi thì bấm để thêm ngày. */
     function veDs() {
       function hang(i) { var x = xs[i]; return !x.thi ? 1e4 : x.con < 0 ? 1e5 : x.con; }
       $("hn-ds").innerHTML = ms.map(function (m, i) { return i; }).sort(function (a, b) { return hang(a) - hang(b) || a - b; }).map(function (i) {
         var x = xs[i], ma = esc(x.m.ma_mon), mo = x.thi && hn.mo === x.m.ma_mon, p = viec.reduce(function (s, v) { return s + (v.i === i ? v.p : 0); }, 0);
         return '<li style="' + mau(x.m) + '"><button class="hn-m" ' + (x.thi ? 'data-mo="' + ma + '" aria-expanded="' + mo + '"' : 'data-nhap="' + ma + '"') + ">" + hinhMon(x.m) + '<span class="hn-m-ten"><b>' + esc(tenMon(x.m)) + "</b><small>" + (x.thi ? "Thi " + thuNgay(x.thi).toLowerCase() + ", " + ngayThang(x.thi) : "Chưa có ngày thi") + "</small></span>"
           + '<span class="hn-m-con">' + (!x.thi ? '<em class="btn">Thêm ngày</em>' : x.con < 0 ? "Đã thi" : x.con ? "<b>" + x.con + "</b> ngày nữa" : "<b>Thi</b> hôm nay") + "</span>"
-          + '<span class="hn-m-tien"><span class="hn-thanh"><i style="width:' + x.nho * 100 / (x.tong || 1) + '%"></i><i style="width:' + x.hoc * 100 / (x.tong || 1) + '%"></i></span><small>Nhớ ' + x.nho + ", đang học " + x.hoc + ", chưa học " + x.moi.length + "</small></span>"
+          + '<span class="hn-m-tien"><span class="hn-thanh">' + x.ch.filter(function (c) { return !c.bo; }).map(function (c) { return '<i class="' + (c.ht ? "ht" : "") + '" style="--p:' + c.pt + '%"></i>'; }).join("") + "</span><small>" + (x.tong ? "Hoàn thành <b>" + x.ht + "/" + x.tong + "</b> " + unitOf(x.m.ma_mon) : "Chưa chọn " + unitOf(x.m.ma_mon) + " nào") + "</small></span>"
           + '<span class="hn-m-nay">' + (x.con <= 0 ? "" : (p ? "<b>" + gioPhut(p) + "</b>" : x.xong ? "<b>Xong</b>" : "<b>Nghỉ</b>") + " hôm nay") + "</span></button>" + (mo ? chiTiet(x, i) : "") + "</li>";
       }).join("");
     }
-    /* Môn đang mở: các chương sẽ thi, vòng quanh số chương là phần đã học */
+    /* Môn đang mở: các chương sẽ thi, vòng quanh số chương là phần trăm câu đúng */
     function chiTiet(x, i) {
       var dv = unitOf(x.m.ma_mon), b = x.ch.filter(function (c) { return !c.bo; });
       return '<div class="hn-ct"><div class="hn-ch-dau"><h3>' + (hn.sua ? "Chọn " + dv + " sẽ thi" : b.length + " " + dv + " sẽ thi") + "</h3>" + (hn.sua ? '<button class="link-btn" data-het>' + (b.length === x.ch.length ? "Bỏ hết" : "Chọn hết") + '</button><button class="btn" data-sua>Xong</button>'
@@ -2495,8 +2500,8 @@
         + '<div class="hn-ch">' + (hn.sua ? x.ch : b).map(function (c) {
           var so = esc(chapLabel(c.ch, chapPos(x.d, c.ch))), t = "<b" + (so.length > 3 ? ' class="dai"' : "") + ">" + so + "</b><span>" + esc(chapShort(c.ch)) + "</span>";
           return hn.sua ? '<label class="' + (c.bo ? "bo" : "") + '"><input type="checkbox" data-ch="' + esc(c.ch.id) + '"' + (c.bo ? "" : " checked") + ">" + t + "</label>"
-            : '<p style="--p:' + Math.round((c.nho + c.hoc * .4) * 100 / c.n) + '" class="' + (c === x.tiep ? "hn-toi" : "") + '">' + t + "</p>";
-        }).join("") + "</div>" + (b.length ? "" : '<p class="muted">Chưa chọn ' + dv + " nào.</p>") + "</div>";
+            : '<p style="--p:' + c.pt + '" class="' + (c === x.tiep ? "hn-toi" : "") + '">' + t + (c.ht ? '<em class="ans-ok">Hoàn thành</em>' : "<em>" + (c.moi.length < c.n ? "Đúng " + c.pt + "%" : "") + "</em>") + "</p>";
+        }).join("") + "</div>" + (b.length ? hn.sua ? "" : '<p class="small muted">Đúng từ 80% số câu thì ' + dv + " được tính là hoàn thành.</p>" : '<p class="muted">Chưa chọn ' + dv + " nào.</p>") + "</div>";
     }
 
     function viecNgay(d) { return d ? ke.lich[d] || [] : viec; }

@@ -2532,7 +2532,20 @@
       if (!t.validity.valid) { t.value = THI_TU; toast("Ngày thi chỉ nhận từ 1/12/2026 đến hết năm 2030, đã đặt về 1/12/2026."); }
       t.dispatchEvent(new Event("change", { bubbles: true }));
     });
-    trang.addEventListener("keydown", function (e) { if (e.key === "Enter" && e.target.hasAttribute("data-thi")) e.target.blur(); });
+    /* Năm đủ 4 số thì bỏ qua số gõ thừa, không thì trình duyệt đẩy 2027 thành 0272. Bấm chuột hay phím khác thì được gõ lại năm. */
+    var truoc = "", duNam = false;
+    trang.addEventListener("input", function (e) {
+      if (!e.target.hasAttribute("data-thi")) return;
+      duNam = truoc[0] === "0" && /^[1-9]/.test(e.target.value); truoc = e.target.value;
+    });
+    trang.addEventListener("keydown", function (e) {
+      if (!e.target.hasAttribute("data-thi")) return;
+      if (e.key === "Enter") e.target.blur();
+      else if (!/^\d$/.test(e.key)) duNam = false;
+      else if (duNam) e.preventDefault();
+    });
+    trang.addEventListener("focusin", function (e) { duNam = false; truoc = e.target.value || ""; });
+    trang.addEventListener("pointerdown", function (e) { if (duNam && e.target.hasAttribute("data-thi")) e.target.blur(); });   /* bấm lại vào năm: gõ mới từ đầu, không nối vào số cũ */
   }
   function ngayISO(n) { return new Date(n * 864e5).toISOString().slice(0, 10); }
   function ngayThang(n) { var d = new Date(n * 864e5); return d.getUTCDate() + "/" + (d.getUTCMonth() + 1); }

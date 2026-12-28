@@ -2025,6 +2025,9 @@ main:has(>.p-hom-nay){min-height:100dvh;background:radial-gradient(620px 420px a
 .p-mon .pos.nho .po,.ky-chon.pos.nho .po{min-height:200px}
 .p-mon>.ky-moi+section.stack{border-top:0;padding-top:0}
 
+.ky-tim{width:clamp(180px,24vw,340px);background:var(--surface)}
+.p-mon .ky-tim{margin-left:auto}
+.p-mon>.pos[hidden]~section.stack{border-top:0;padding-top:0;margin-top:0}
 .ky-ten{display:flex;align-items:center;gap:12px}
 .ky-ten span{color:var(--muted);white-space:nowrap}
 .ky-ten input{width:240px;min-width:0;min-height:46px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:max(16px,1rem)}
@@ -2085,6 +2088,8 @@ main:has(>.p-hom-nay){min-height:100dvh;background:radial-gradient(620px 420px a
   :is(.p-mon,.p-lich-su)>.ky-dau{padding-right:52px}
   .p-mon .ky-nut{flex:1 0 100%;margin-right:-52px;justify-content:space-between}
   .p-mon .ky-nut .btn{order:-1}
+  .p-mon .pos.nho .po,.ky-chon.pos.nho .po{min-height:180px}
+  .ky-tim{width:100%}.p-mon .ky-tim{order:1;flex:1 0 calc(100% + 52px);margin-right:-52px}
   .ky-ten{flex:1 0 100%}.ky-ten input{flex:1;width:0}
   .ky-tich{right:10px;top:10px}
   .ky-thanh{bottom:calc(var(--day) + 10px);margin-inline:-4px;padding-left:18px}

@@ -925,10 +925,10 @@
     var list = registry.mon.filter(function (m) { return khuOf(m) === khu; }), ky = kyHoc();
     var trong = list.filter(function (m) { return ky.mon.indexOf(m.ma_mon) >= 0; }), ngoai = list.filter(function (m) { return trong.indexOf(m) < 0; });
     function luoi(ms, lop) { return '<div class="pos' + lop + '" data-n="' + ms.length + '">' + ms.map(function (m) { return oMon(m, { attr: 'data-mon="' + esc(m.ma_mon) + '"', tat: !m.file_cau_hoi, sub: m.file_cau_hoi ? "" : "Sắp có" }); }).join("") + "</div>"; }
-    render('<header class="ky-dau"><div><h1>' + (trong.length ? "Môn học kỳ này" : "Môn học") + "</h1>" + (trong.length ? '<p class="muted">' + (ky.ten ? esc(ky.ten) + ", " : "") + trong.length + " môn</p>" : "") + "</div>"
+    render('<header class="ky-dau"><div><h1>' + (trong.length ? "Môn học kỳ này" : "Môn học") + "</h1>" + (trong.length ? '<p class="muted">' + (ky.ten ? esc(ky.ten) + ", " : "") + trong.length + " môn</p>" : "") + "</div>" + O_TIM
       + (trong.length ? '<div class="ky-nut"><button class="link-btn" data-cac-ky>Xem các kỳ</button><button class="btn" data-chon-mon>Chọn môn</button></div>' : "") + "</header>"
       + (trong.length ? luoi(trong, "") : '<section class="ky-moi"><div><h2>Kỳ này bạn học môn nào?</h2><p>Các môn bạn chọn sẽ nằm trên đầu trang này và có trong trang Hôm nay.</p></div><button class="btn primary" data-chon-mon>Chọn môn</button></section>')
-      + (ngoai.length ? '<section class="stack"><h2 class="nhom">' + (trong.length ? "Các môn khác" : "Tất cả môn") + "</h2>" + luoi(ngoai, " nho") + "</section>" : ""), "mon");
+      + (ngoai.length ? '<section class="stack"><h2 class="nhom">' + (trong.length ? "Các môn khác" : "Tất cả môn") + "</h2>" + luoi(ngoai, " nho") + "</section>" : "") + KHONG_THAY, "mon");
     main.querySelectorAll("[data-mon]").forEach(function (b) {
       b.addEventListener("click", function () { chapters(b.getAttribute("data-mon")); top(); });
     });
@@ -961,15 +961,29 @@
     if ("cacKy" in b.dataset) { lsTab = "ky"; location.hash = "#lich-su"; } else moChon(b.dataset.chonMon);
   });
 
+  /* Ô tìm môn trên trang Môn học và Chọn môn: theo tên (không cần dấu) hoặc chữ viết tắt như mmt, xstk, shpt */
+  var O_TIM = '<input type="search" class="hn-go ky-tim" id="ky-tim" aria-label="Tìm môn theo tên" placeholder="Tìm môn" autocomplete="off" spellcheck="false">', KHONG_THAY = '<p class="muted" id="ky-khong" role="status" hidden>Không có môn nào tên như vậy.</p>';
+  main.addEventListener("input", function (e) {
+    if (e.target.id !== "ky-tim") return;
+    var q = KeHoach.boDau(e.target.value).trim().replace(/\s+/g, " "), n = 0;
+    main.querySelectorAll(".pos .po").forEach(function (o) {
+      var x = o.querySelector("[data-mon],input"), m = findSubject(x.dataset.mon || x.value), ten = KeHoach.boDau(m.ten), tat = ten.split(/[\s-]+/).map(function (w) { return w[0]; }).join("");
+      o.hidden = ten.indexOf(q) < 0 && tat.indexOf(q) !== 0 && KeHoach.boDau(tenGon(m)).indexOf(q) !== 0;
+      if (!o.hidden) n++;
+    });
+    main.querySelectorAll(".pos").forEach(function (g) { (g.closest("section") || g).hidden = !g.querySelector(".po:not([hidden])"); });
+    document.getElementById("ky-khong").hidden = n > 0;
+  });
+
   /* Chọn môn cho kỳ này, hoặc mở kỳ mới (quiz.moi): bấm ô để chọn, bấm Lưu mới ghi */
   function chonMon() {
     var ky = kyHoc(), moi = quiz.moi && ky.mon.length, co = registry.mon.filter(function (m) { return m.file_cau_hoi && khuOf(m) !== "toeic"; });
     render('<div class="crumbs"><button class="link-btn" id="ve-mon">' + LUI + 'Môn học</button></div><header class="ky-dau"><div><h1>' + (moi ? "Kỳ mới học môn nào?" : "Chọn môn cho kỳ này") + "</h1>"
-      + (moi ? '<p class="muted">' + esc(tenKy(ky)) + " sẽ được cất vào Lịch sử. Kết quả làm bài vẫn còn nguyên.</p>" : "") + '</div><label class="ky-ten"><span>Tên kỳ</span><input id="ky-ten" maxlength="30" autocomplete="off" placeholder="Ví dụ: Kỳ 3 26-27" value="' + (moi ? "" : esc(ky.ten)) + '"></label></header>'
+      + (moi ? '<p class="muted">' + esc(tenKy(ky)) + " sẽ được cất vào Lịch sử. Kết quả làm bài vẫn còn nguyên.</p>" : "") + '</div><label class="ky-ten"><span>Tên kỳ</span><input id="ky-ten" maxlength="30" autocomplete="off" placeholder="Ví dụ: Kỳ 3 26-27" value="' + (moi ? "" : esc(ky.ten)) + '"></label></header>' + O_TIM
       + '<div class="pos nho ky-chon">' + co.map(function (m) {
         var n = moi ? 0 : ngayThi(m.ma_mon);
         return '<label class="po" style="--c:' + monMau(m) + '">' + hinhMon(m) + '<span class="po-mo"><b>' + esc(m.ten) + '</b><span class="po-sub">' + (n ? "Thi " + ngayThang(n) : "") + '</span></span><input type="checkbox" value="' + esc(m.ma_mon) + '"' + (!moi && ky.mon.indexOf(m.ma_mon) >= 0 ? " checked" : "") + '><svg class="ky-tich" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></label>';
-      }).join("") + '</div><div class="ky-thanh"><p id="ky-dem" role="status"></p><button class="btn" id="ky-huy">Hủy</button><button class="btn primary" id="ky-luu">' + (moi ? "Bắt đầu kỳ mới" : "Lưu") + "</button></div>", "chon-mon");
+      }).join("") + "</div>" + KHONG_THAY + '<div class="ky-thanh"><p id="ky-dem" role="status"></p><button class="btn" id="ky-huy">Hủy</button><button class="btn primary" id="ky-luu">' + (moi ? "Bắt đầu kỳ mới" : "Lưu") + "</button></div>", "chon-mon");
     function $(id) { return document.getElementById(id); }
     function chon() { return [].slice.call(main.querySelectorAll(".ky-chon :checked")).map(function (o) { return o.value; }); }
     function dem() { var n = chon().length; $("ky-dem").innerHTML = n ? "Đã chọn <b>" + n + " môn</b>" : "Bấm vào môn để chọn"; $("ky-luu").disabled = !n; }

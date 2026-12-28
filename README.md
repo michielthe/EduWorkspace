@@ -2,7 +2,7 @@
 
 Dự án học tập phi lợi nhuận của Nguyễn Xuân Tùng. Web tĩnh chạy trên GitHub Pages: đưa nguyên thư mục này lên GitHub là chạy. Tên file và thư mục không dấu, phân biệt chữ hoa/thường.
 
-Các mục: Hôm nay, Giới thiệu (bấm logo), Trắc nghiệm, Trắc nghiệm Tổng, Tài liệu, Sổ ôn tập, Lịch sử.
+Các mục: Hôm nay, Giới thiệu (bấm logo), Môn học (người dùng tự chọn môn cho từng kỳ), TOEIC, Tài liệu, Sổ ôn tập, Lịch sử (các lần làm bài và các kỳ).
 
 ## Cấu trúc
 

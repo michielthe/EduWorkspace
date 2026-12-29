@@ -1,7 +1,7 @@
 {
   "mon": "Xác suất thống kê",
   "ma_mon": "xac-suat-thong-ke",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -3491,6 +3491,700 @@
           "giai_thich": "$\\alpha$ là xác suất sai lầm loại I: $H_0$ đúng mà vẫn bác bỏ. $P(\\text{không bác bỏ } H_0 \\mid H_0 \\text{ sai})$ là $\\beta$; đảo điều kiện thành $P(H_0 \\text{ đúng} \\mid \\text{bác bỏ } H_0)$ là một xác suất khác.",
           "kho": true,
           "nguon": "TT Chương 7, mục 4 (Sai lầm loại I và loại II)"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "nhom": "Bài giảng",
+      "ten": "Chương 8 - Hồi quy và tương quan",
+      "cau": [
+        {
+          "id": "c8-01",
+          "hoi": "Trong phân tích hồi quy, biến phụ thuộc $Y$ là loại biến nào?",
+          "dap_an": [
+            "Biến liên tục",
+            "Biến rời rạc",
+            "Biến phân loại",
+            "Biến định tính"
+          ],
+          "giai_thich": "$Y$ (biến đáp ứng) là biến liên tục. Chỉ các biến giải thích $X_i$ mới có thể là liên tục, rời rạc hoặc phân loại.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 1; slide chuong8, trang 4"
+        },
+        {
+          "id": "c8-02",
+          "hoi": "Trong mô hình $Y = \\beta_0 + \\beta_1 x + \\epsilon$, thành phần $\\epsilon$ thể hiện điều gì?",
+          "dap_an": [
+            "Tác động của các yếu tố khác, không phải $X$",
+            "Mối liên hệ tuyến tính giữa $X$ và $Y$",
+            "Giá trị trung bình của $Y$ khi $x = 0$",
+            "Mức thay đổi của $Y$ khi $x$ tăng 1 đơn vị"
+          ],
+          "giai_thich": "$\\epsilon$ là sai số ngẫu nhiên, gom các yếu tố khác ngoài $X$. Phần $\\beta_0 + \\beta_1 x$ mới là mối liên hệ tuyến tính; $\\beta_0$ là trung bình của $Y$ khi $x = 0$, $\\beta_1$ là mức thay đổi khi $x$ tăng 1.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2; slide chuong8, trang 6"
+        },
+        {
+          "id": "c8-03",
+          "hoi": "Đường hồi quy của doanh thu $y$ (triệu đồng) theo tiền quảng cáo $x$ (triệu đồng) là $\\hat{y} = 50 + 3x$. Hệ số $3$ nghĩa là gì?",
+          "dap_an": [
+            "Quảng cáo thêm 1 triệu thì doanh thu trung bình tăng 3 triệu",
+            "Quảng cáo thêm 3 triệu thì doanh thu trung bình tăng 1 triệu",
+            "Không quảng cáo thì doanh thu trung bình là 3 triệu",
+            "Doanh thu trung bình luôn gấp 3 lần tiền quảng cáo"
+          ],
+          "giai_thich": "Hệ số góc cho biết $y$ thay đổi bao nhiêu khi $x$ tăng 1 đơn vị. Khi không quảng cáo ($x = 0$) thì doanh thu dự đoán là hệ số chặn, 50 triệu, nên doanh thu không phải luôn gấp 3 lần $x$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 2"
+        },
+        {
+          "id": "c8-04",
+          "hoi": "Điều nào KHÔNG phải là giả định về các sai số $\\epsilon_i$ trong hồi quy tuyến tính đơn?",
+          "dap_an": [
+            "Phương sai tăng dần theo $x$",
+            "Độc lập với nhau",
+            "Có kỳ vọng bằng 0",
+            "Có phân phối chuẩn"
+          ],
+          "giai_thich": "Giả định là $\\epsilon_i \\sim N(0, \\sigma^2)$, độc lập, với cùng một $\\sigma^2$ cho mọi $x$. Phương sai thay đổi theo $x$ là vi phạm giả định.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 3; slide chuong8, trang 8"
+        },
+        {
+          "id": "c8-05",
+          "hoi": "Với các giả định của mô hình, $Y$ khi biết $x$ có phân phối nào?",
+          "dap_an": [
+            "$N(\\beta_0 + \\beta_1 x,\\ \\sigma^2)$",
+            "$N(0,\\ \\sigma^2)$",
+            "$N(\\beta_0 + \\beta_1 x,\\ \\sigma^2/n)$",
+            "$t(n - 2)$"
+          ],
+          "giai_thich": "$\\beta_0 + \\beta_1 x$ là hằng số khi biết $x$, cộng với $\\epsilon \\sim N(0, \\sigma^2)$ nên $Y|x \\sim N(\\beta_0 + \\beta_1 x, \\sigma^2)$. $N(0, \\sigma^2)$ là phân phối của $\\epsilon$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 3; slide chuong8, trang 8"
+        },
+        {
+          "id": "c8-06",
+          "hoi": "Phương pháp bình phương bé nhất chọn $\\hat\\beta_0$, $\\hat\\beta_1$ sao cho đại lượng nào nhỏ nhất?",
+          "dap_an": [
+            "$\\sum (y_i - \\hat{y}_i)^2$",
+            "$\\sum (y_i - \\hat{y}_i)$",
+            "$\\sum (\\hat{y}_i - \\bar{y})^2$",
+            "$\\sum (y_i - \\bar{y})^2$"
+          ],
+          "giai_thich": "Đại lượng cần nhỏ nhất là $SSE = \\sum (y_i - \\hat{y}_i)^2$. Tổng $\\sum (y_i - \\hat{y}_i)$ luôn bằng 0 với đường tìm được; $\\sum (\\hat{y}_i - \\bar{y})^2$ là $SSR$, $\\sum (y_i - \\bar{y})^2$ là $SST$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide chuong8, trang 11"
+        },
+        {
+          "id": "c8-07",
+          "hoi": "Công thức ước lượng hệ số góc $\\hat\\beta_1$ là gì?",
+          "dap_an": [
+            "$\\dfrac{S_{xy}}{S_{xx}}$",
+            "$\\dfrac{S_{xx}}{S_{xy}}$",
+            "$\\dfrac{S_{xy}}{SST}$",
+            "$\\dfrac{S_{xy}}{\\sqrt{S_{xx} \\cdot SST}}$"
+          ],
+          "giai_thich": "$\\hat\\beta_1 = S_{xy}/S_{xx}$. Mẹo nhớ: chia cho phần của biến giải thích $x$. Biểu thức có căn $\\sqrt{S_{xx} \\cdot SST}$ ở mẫu là hệ số tương quan $r$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide chuong8, trang 13"
+        },
+        {
+          "id": "c8-08",
+          "hoi": "Đã có $\\hat\\beta_1$. Công thức tính hệ số chặn $\\hat\\beta_0$ là gì?",
+          "dap_an": [
+            "$\\bar{y} - \\hat\\beta_1 \\bar{x}$",
+            "$\\bar{x} - \\hat\\beta_1 \\bar{y}$",
+            "$\\bar{y} + \\hat\\beta_1 \\bar{x}$",
+            "$\\hat\\beta_1 \\bar{x} - \\bar{y}$"
+          ],
+          "giai_thich": "Đường hồi quy đi qua $(\\bar{x}, \\bar{y})$ nên $\\bar{y} = \\hat\\beta_0 + \\hat\\beta_1 \\bar{x}$, chuyển vế được $\\hat\\beta_0 = \\bar{y} - \\hat\\beta_1 \\bar{x}$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide chuong8, trang 13"
+        },
+        {
+          "id": "c8-09",
+          "hoi": "Công thức tính nhanh $S_{xy}$ là gì?",
+          "dap_an": [
+            "$\\sum x_i y_i - n\\bar{x}\\bar{y}$",
+            "$\\sum x_i y_i - \\bar{x}\\bar{y}$",
+            "$\\sum x_i \\sum y_i - n\\bar{x}\\bar{y}$",
+            "$\\sum x_i^2 - n\\bar{x}^2$"
+          ],
+          "giai_thich": "$S_{xy} = \\sum (x_i - \\bar{x})(y_i - \\bar{y}) = \\sum x_i y_i - n\\bar{x}\\bar{y}$. Lỗi hay gặp là quên nhân $n$; $\\sum x_i^2 - n\\bar{x}^2$ là $S_{xx}$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4; slide chuong8, trang 13"
+        },
+        {
+          "id": "c8-10",
+          "hoi": "Đường hồi quy bình phương bé nhất luôn đi qua điểm nào?",
+          "dap_an": [
+            "$(\\bar{x},\\ \\bar{y})$",
+            "$(0,\\ 0)$",
+            "$(x_1,\\ y_1)$",
+            "$(0,\\ \\bar{y})$"
+          ],
+          "giai_thich": "Thay $x = \\bar{x}$ vào $\\hat{y} = \\hat\\beta_0 + \\hat\\beta_1 x$ với $\\hat\\beta_0 = \\bar{y} - \\hat\\beta_1\\bar{x}$ được đúng $\\bar{y}$. Đường này không bắt buộc đi qua gốc tọa độ hay một điểm dữ liệu nào.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4 (Hai tính chất)"
+        },
+        {
+          "id": "c8-11",
+          "hoi": "Mẫu $n = 5$ có $\\sum x = 15$, $\\sum y = 20$, $\\sum x^2 = 55$, $\\sum xy = 66$. Đường hồi quy của $y$ theo $x$ là gì?",
+          "dap_an": [
+            "$\\hat{y} = 2{,}2 + 0{,}6x$",
+            "$\\hat{y} = 0{,}6 + 2{,}2x$",
+            "$\\hat{y} = 0{,}4 + 1{,}2x$",
+            "$\\hat{y} = 5{,}8 - 0{,}6x$"
+          ],
+          "giai_thich": "$\\bar{x} = 3$, $\\bar{y} = 4$; $S_{xx} = 55 - 5 \\cdot 9 = 10$; $S_{xy} = 66 - 5 \\cdot 12 = 6$; $\\hat\\beta_1 = 0{,}6$; $\\hat\\beta_0 = 4 - 0{,}6 \\cdot 3 = 2{,}2$. $1{,}2$ là lấy $66/55$, quên trừ phần trung bình.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4"
+        },
+        {
+          "id": "c8-12",
+          "hoi": "Cho 10 cặp giá trị $(x, y)$ trong bảng dưới. Đường hồi quy bình phương bé nhất của $y$ theo $x$ là gì?",
+          "dap_an": [
+            "$\\hat{y} = -3{,}10 + 2{,}03x$",
+            "$\\hat{y} = 2{,}03 - 3{,}10x$",
+            "$\\hat{y} = -2{,}00 + 1{,}74x$",
+            "$\\hat{y} = 1{,}55 + 0{,}49x$"
+          ],
+          "giai_thich": "$\\sum x = 38$, $\\sum y = 46$, $\\sum x^2 = 408$, $\\sum xy = 709$. $S_{xx} = 408 - 10 \\cdot 3{,}8^2 = 263{,}6$; $S_{xy} = 709 - 10 \\cdot 3{,}8 \\cdot 4{,}6 = 534{,}2$; $\\hat\\beta_1 \\approx 2{,}0266$; $\\hat\\beta_0 = 4{,}6 - 2{,}0266 \\cdot 3{,}8 \\approx -3{,}10$. $1{,}74 = 709/408$ là quên trừ phần trung bình; $0{,}49$ là hồi quy ngược $x$ theo $y$.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 4, Ví dụ 1a; slide chuong8, trang 39",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c8-10-cap.svg",
+            "chu_thich": "Mỗi cột là một cặp (x, y)"
+          }
+        },
+        {
+          "id": "c8-13",
+          "hoi": "Liều thuốc $X$ (mg/kg) và thời gian ngủ $Y$ (giờ) của 8 lần thử cho trong bảng dưới. Biết $S_{xx} = 18{,}875$ và $S_{xy} = 5{,}7875$. Phương trình hồi quy của $Y$ theo $X$ là gì?",
+          "dap_an": [
+            "$\\hat{y} = 0{,}906 + 0{,}307x$",
+            "$\\hat{y} = 0{,}307 + 0{,}906x$",
+            "$\\hat{y} = 2{,}669 + 0{,}307x$",
+            "$\\hat{y} = -7{,}589 + 3{,}261x$"
+          ],
+          "giai_thich": "$\\bar{x} = 23/8 = 2{,}875$; $\\bar{y} = 14{,}3/8 = 1{,}7875$; $\\hat\\beta_1 = 5{,}7875/18{,}875 \\approx 0{,}307$; $\\hat\\beta_0 = 1{,}7875 - 0{,}307 \\cdot 2{,}875 \\approx 0{,}906$. $2{,}669$ là cộng thay vì trừ; $3{,}261$ là lấy $S_{xx}/S_{xy}$.",
+          "kho": true,
+          "nguon": "TT Chương 8, phần E, bài B2; slide chuong8, trang 58",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c8-lieu-ngu.svg",
+            "chu_thich": "Mỗi cột là một lần thử"
+          }
+        },
+        {
+          "id": "c8-14",
+          "hoi": "Đường hồi quy là $\\hat{y} = 2{,}2 + 0{,}6x$. Thặng dư của điểm quan trắc $(3;\\ 5)$ là bao nhiêu?",
+          "dap_an": [
+            "$1$",
+            "$-1$",
+            "$4$",
+            "$2$"
+          ],
+          "giai_thich": "$\\hat{y} = 2{,}2 + 0{,}6 \\cdot 3 = 4$; thặng dư $e = y - \\hat{y} = 5 - 4 = 1$. $-1$ là lấy ngược dấu; $4$ là giá trị dự đoán $\\hat{y}$; $2 = 5 - 3$ là lấy $y - x$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 4"
+        },
+        {
+          "id": "c8-15",
+          "hoi": "Hệ thức nào giữa ba tổng bình phương là đúng?",
+          "dap_an": [
+            "$SST = SSR + SSE$",
+            "$SSR = SST + SSE$",
+            "$SSE = SST + SSR$",
+            "$SST = SSR - SSE$"
+          ],
+          "giai_thich": "Biến thiên toàn phần bằng phần hồi quy giải thích được cộng phần sai số: $SST = SSR + SSE$. Vì vậy $SSE = SST - SSR$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide chuong8, trang 17"
+        },
+        {
+          "id": "c8-16",
+          "hoi": "Trong $SST$, $SSR$, $SSE$, đại lượng nào đo phần biến thiên của $Y$ được giải thích bởi mối liên hệ tuyến tính với $X$?",
+          "dap_an": [
+            "$SSR$",
+            "$SSE$",
+            "$SST$",
+            "$SST - SSR$"
+          ],
+          "giai_thich": "$SSR = \\sum (\\hat{y}_i - \\bar{y})^2$ (R là Regression). $SSE = SST - SSR$ là phần do các yếu tố khác; $SST$ là biến thiên toàn phần.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide chuong8, trang 17"
+        },
+        {
+          "id": "c8-17",
+          "hoi": "Đã có $SST$, $\\hat\\beta_1$ và $S_{xy}$. Công thức tính nhanh $SSE$ là gì?",
+          "dap_an": [
+            "$SST - \\hat\\beta_1 S_{xy}$",
+            "$SST - \\hat\\beta_1 S_{xx}$",
+            "$SST + \\hat\\beta_1 S_{xy}$",
+            "$\\hat\\beta_1 S_{xy}$"
+          ],
+          "giai_thich": "$SSR = \\hat\\beta_1 S_{xy}$ nên $SSE = SST - \\hat\\beta_1 S_{xy}$. Nên giữ nhiều số lẻ của $\\hat\\beta_1$ vì $SSE$ là hiệu của hai số gần nhau.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 5; slide chuong8, trang 16"
+        },
+        {
+          "id": "c8-18",
+          "hoi": "Hệ số xác định $R^2$ được tính bằng công thức nào?",
+          "dap_an": [
+            "$\\dfrac{SSR}{SST}$",
+            "$\\dfrac{SSE}{SST}$",
+            "$\\dfrac{SSR}{SSE}$",
+            "$\\dfrac{SST}{SSR}$"
+          ],
+          "giai_thich": "$R^2 = SSR/SST = 1 - SSE/SST$, luôn nằm trong $[0; 1]$. $SSE/SST$ là tỷ lệ không giải thích được, tức $1 - R^2$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6; slide chuong8, trang 18"
+        },
+        {
+          "id": "c8-19",
+          "hoi": "Hồi quy trọng lượng khô của cây theo diện tích lá có $R^2 = 0{,}664$. Cách hiểu nào đúng?",
+          "dap_an": [
+            "66,4% biến thiên của trọng lượng được giải thích bởi diện tích lá",
+            "66,4% số điểm quan trắc nằm đúng trên đường thẳng hồi quy",
+            "Diện tích lá tăng 1 đơn vị thì trọng lượng tăng 0,664 đơn vị",
+            "Hệ số tương quan giữa diện tích lá và trọng lượng bằng 0,664"
+          ],
+          "giai_thich": "$R^2$ là tỷ lệ biến thiên của $Y$ được $X$ giải thích. Mức tăng khi $x$ tăng 1 đơn vị là $\\hat\\beta_1$; hệ số tương quan là $r = \\sqrt{0{,}664} \\approx 0{,}815$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6 và phần E, bài B1; slide chuong8, trang 18"
+        },
+        {
+          "id": "c8-20",
+          "hoi": "Một mô hình hồi quy có $SST = 6$ và $SSE = 2{,}4$. Hệ số xác định $R^2$ bằng bao nhiêu?",
+          "dap_an": [
+            "$0{,}6$",
+            "$0{,}4$",
+            "$1{,}5$",
+            "$3{,}6$"
+          ],
+          "giai_thich": "$SSR = 6 - 2{,}4 = 3{,}6$ nên $R^2 = 3{,}6/6 = 0{,}6$. $0{,}4$ là $SSE/SST$; $1{,}5 = SSR/SSE$ lớn hơn 1 nên không thể là $R^2$; $3{,}6$ mới là $SSR$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 6"
+        },
+        {
+          "id": "c8-21",
+          "hoi": "Trong hồi quy tuyến tính đơn, ước lượng không chệch của $\\sigma^2$ là gì?",
+          "dap_an": [
+            "$\\dfrac{SSE}{n - 2}$",
+            "$\\dfrac{SSE}{n - 1}$",
+            "$\\dfrac{SSE}{n}$",
+            "$\\dfrac{SST}{n - 1}$"
+          ],
+          "giai_thich": "$\\hat\\sigma^2 = MSE = SSE/(n - 2)$, mất 2 bậc tự do vì đã ước lượng $\\beta_0$ và $\\beta_1$. $SST/(n - 1)$ là phương sai mẫu của $y$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 7; slide chuong8, trang 23"
+        },
+        {
+          "id": "c8-22",
+          "hoi": "Hồi quy với $n = 8$ có $SST = 1{,}9488$, $SSR = 1{,}7746$. Ước lượng $\\hat\\sigma^2$ của phương sai sai số là bao nhiêu?",
+          "dap_an": [
+            "$0{,}0290$",
+            "$0{,}0218$",
+            "$0{,}2958$",
+            "$0{,}1704$"
+          ],
+          "giai_thich": "$SSE = 1{,}9488 - 1{,}7746 = 0{,}1742$; $\\hat\\sigma^2 = 0{,}1742/6 \\approx 0{,}0290$. $0{,}0218$ là chia cho $n = 8$; $0{,}2958$ là dùng $SSR/6$; $0{,}1704$ là $\\hat\\sigma$, đã lấy căn.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 7 và phần E, bài B2; slide chuong8, trang 58"
+        },
+        {
+          "id": "c8-23",
+          "hoi": "Sai số chuẩn của $\\hat\\beta_1$ là công thức nào?",
+          "dap_an": [
+            "$\\sqrt{\\dfrac{\\hat\\sigma^2}{S_{xx}}}$",
+            "$\\sqrt{\\dfrac{\\hat\\sigma^2}{n}}$",
+            "$\\dfrac{\\hat\\sigma^2}{S_{xx}}$",
+            "$\\sqrt{\\hat\\sigma^2 \\cdot S_{xx}}$"
+          ],
+          "giai_thich": "$Var(\\hat\\beta_1) = \\sigma^2/S_{xx}$, thay $\\sigma^2$ bằng $\\hat\\sigma^2$ rồi lấy căn. Các $x_i$ càng trải rộng thì $S_{xx}$ càng lớn và ước lượng càng chính xác.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 8; slide chuong8, trang 27"
+        },
+        {
+          "id": "c8-24",
+          "hoi": "Sai số chuẩn của $\\hat\\beta_0$ là công thức nào?",
+          "dap_an": [
+            "$\\sqrt{\\hat\\sigma^2\\left(\\dfrac{1}{n} + \\dfrac{\\bar{x}^2}{S_{xx}}\\right)}$",
+            "$\\sqrt{\\hat\\sigma^2\\left(1 + \\dfrac{\\bar{x}^2}{S_{xx}}\\right)}$",
+            "$\\sqrt{\\hat\\sigma^2\\left(\\dfrac{1}{n} + \\dfrac{\\bar{y}^2}{S_{xx}}\\right)}$",
+            "$\\sqrt{\\dfrac{\\hat\\sigma^2}{S_{xx}}}$"
+          ],
+          "giai_thich": "Mẹo nhớ: $\\hat\\beta_0$ là giá trị dự đoán trung bình tại $x_0 = 0$, nên lấy công thức $\\frac{1}{n} + \\frac{(x_0 - \\bar{x})^2}{S_{xx}}$ rồi thay $x_0 = 0$. $\\sqrt{\\hat\\sigma^2/S_{xx}}$ là sai số chuẩn của $\\hat\\beta_1$.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 8; slide chuong8, trang 27"
+        },
+        {
+          "id": "c8-25",
+          "hoi": "Định lý Gauss–Markov khẳng định điều gì về ước lượng bình phương bé nhất?",
+          "dap_an": [
+            "Có phương sai nhỏ nhất trong các ước lượng tuyến tính không chệch",
+            "Luôn trùng với giá trị thật của $\\beta_0$ và $\\beta_1$ khi mẫu đủ lớn",
+            "Làm cho hệ số xác định $R^2$ của mô hình luôn bằng 1",
+            "Có phân phối Student với $n - 2$ bậc tự do khi biết $\\sigma$"
+          ],
+          "giai_thich": "Trong lớp ước lượng tuyến tính không chệch, ước lượng bình phương bé nhất là tốt nhất, tức phương sai nhỏ nhất. $\\hat\\beta_0$, $\\hat\\beta_1$ vẫn là biến ngẫu nhiên nên không trùng tham số thật.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 8; slide chuong8, trang 27"
+        },
+        {
+          "id": "c8-26",
+          "hoi": "Khoảng tin cậy và kiểm định cho $\\beta_0$, $\\beta_1$ trong hồi quy tuyến tính đơn dùng phân phối nào?",
+          "dap_an": [
+            "$t(n - 2)$",
+            "$t(n - 1)$",
+            "$\\chi^2(n - 2)$",
+            "$F(n - 1,\\ n - 2)$"
+          ],
+          "giai_thich": "$\\frac{\\hat\\beta_1 - \\beta_1}{SE(\\hat\\beta_1)} \\sim t(n - 2)$. $t(n - 1)$ là của bài toán một trung bình; $\\chi^2(n - 2)$ là phân phối của $SSE/\\sigma^2$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 8 và 9; slide chuong8, trang 28–30"
+        },
+        {
+          "id": "c8-27",
+          "hoi": "Với $n = 10$, tính được $\\hat\\beta_1 = 2{,}0266$ và $SE(\\hat\\beta_1) = 0{,}0609$. Cho $t^{8}_{0{,}975} = 2{,}306$; $t^{8}_{0{,}95} = 1{,}860$; $z_{0{,}975} = 1{,}96$. Khoảng tin cậy 95% cho $\\beta_1$ là gì?",
+          "dap_an": [
+            "$[1{,}886;\\ 2{,}167]$",
+            "$[1{,}913;\\ 2{,}140]$",
+            "$[1{,}907;\\ 2{,}146]$",
+            "$[1{,}966;\\ 2{,}088]$"
+          ],
+          "giai_thich": "$2{,}0266 \\pm 2{,}306 \\cdot 0{,}0609 = 2{,}0266 \\pm 0{,}1404$. $[1{,}913; 2{,}140]$ dùng $1{,}860$ (tin cậy 90%); $[1{,}907; 2{,}146]$ dùng $z$ dù chưa biết $\\sigma$; $[1{,}966; 2{,}088]$ quên nhân phân vị $t$.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 9, Ví dụ 1c; slide chuong8, trang 39"
+        },
+        {
+          "id": "c8-28",
+          "hoi": "Khoảng tin cậy 95% cho $\\beta_1$ là $[-0{,}30;\\ 1{,}50]$. Kết luận nào đúng khi kiểm định $H_0: \\beta_1 = 0$ (hai phía, $\\alpha = 5\\%$)?",
+          "dap_an": [
+            "Chưa bác bỏ $H_0$ vì khoảng chứa 0",
+            "Bác bỏ $H_0$ vì tâm khoảng khác 0",
+            "Bác bỏ $H_0$ vì khoảng chứa số dương",
+            "Chấp nhận chắc chắn $\\beta_1 = 0$"
+          ],
+          "giai_thich": "Khoảng tin cậy 95% gồm các giá trị $b_1$ không bị bác bỏ ở mức 5%. Khoảng này chứa 0 nên chưa đủ cơ sở bác bỏ $\\beta_1 = 0$, nhưng cũng không chứng minh được $\\beta_1$ đúng bằng 0.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 9 và 12"
+        },
+        {
+          "id": "c8-29",
+          "hoi": "Khoảng tin cậy cho giá trị trung bình $\\mu_{Y|x_0}$ dùng sai số chuẩn nào?",
+          "dap_an": [
+            "$\\sqrt{\\hat\\sigma^2\\left(\\dfrac{1}{n} + \\dfrac{(x_0 - \\bar{x})^2}{S_{xx}}\\right)}$",
+            "$\\sqrt{\\hat\\sigma^2\\left(1 + \\dfrac{1}{n} + \\dfrac{(x_0 - \\bar{x})^2}{S_{xx}}\\right)}$",
+            "$\\sqrt{\\hat\\sigma^2\\left(\\dfrac{1}{n} + \\dfrac{\\bar{x}^2}{S_{xx}}\\right)}$",
+            "$\\sqrt{\\hat\\sigma^2\\left(\\dfrac{1}{n} + \\dfrac{x_0 - \\bar{x}}{S_{xx}}\\right)}$"
+          ],
+          "giai_thich": "Trung bình thì không có số 1 trong ngoặc. Có thêm số 1 là khoảng dự đoán cho một giá trị mới $Y_0$; dùng $\\bar{x}^2$ là sai số chuẩn của $\\hat\\beta_0$; $(x_0 - \\bar{x})$ phải bình phương.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 10; slide chuong8, trang 33"
+        },
+        {
+          "id": "c8-30",
+          "hoi": "Muốn dự đoán thời gian ngủ của MỘT bệnh nhân sắp dùng liều $x_0$, nên dùng khoảng nào?",
+          "dap_an": [
+            "Khoảng dự đoán cho giá trị mới $Y_0$",
+            "Khoảng tin cậy cho trung bình $\\mu_{Y|x_0}$",
+            "Khoảng tin cậy cho hệ số góc $\\beta_1$",
+            "Khoảng tin cậy cho hệ số chặn $\\beta_0$"
+          ],
+          "giai_thich": "Một cá thể còn dao động quanh trung bình nên phải dùng khoảng dự đoán, có thêm số 1 trong căn. Khoảng cho $\\mu_{Y|x_0}$ chỉ trả lời câu hỏi về thời gian ngủ trung bình của mọi người dùng liều $x_0$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 11; slide chuong8, trang 34"
+        },
+        {
+          "id": "c8-31",
+          "hoi": "Hình dưới vẽ đường hồi quy (đỏ) cùng hai dải tin cậy 95%: dải nét liền và dải nét đứt. Dải nét đứt là gì?",
+          "dap_an": [
+            "Khoảng dự đoán cho giá trị mới $Y_0$",
+            "Khoảng tin cậy cho trung bình $\\mu_{Y|x_0}$",
+            "Khoảng tin cậy cho hệ số góc $\\beta_1$",
+            "Khoảng tin cậy cho phương sai $\\sigma^2$"
+          ],
+          "giai_thich": "Hai dải cùng tâm là đường hồi quy, nhưng khoảng dự đoán có thêm số 1 trong căn nên luôn rộng hơn. Dải hẹp bên trong là khoảng tin cậy cho trung bình.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 11; slide chuong8, trang 35",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c8-hai-dai.svg",
+            "chu_thich": "Đỏ: đường hồi quy; hai dải có cùng độ tin cậy 95%"
+          }
+        },
+        {
+          "id": "c8-32",
+          "hoi": "Khoảng tin cậy cho $\\mu_{Y|x_0}$ hẹp nhất khi $x_0$ bằng bao nhiêu?",
+          "dap_an": [
+            "$\\bar{x}$",
+            "$0$",
+            "Giá trị $x$ lớn nhất",
+            "Giá trị $x$ nhỏ nhất"
+          ],
+          "giai_thich": "Độ rộng phụ thuộc $(x_0 - \\bar{x})^2$, nhỏ nhất khi $x_0 = \\bar{x}$. Càng xa $\\bar{x}$ thì khoảng càng rộng, nên dự đoán ở hai đầu dữ liệu kém chính xác hơn.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 11"
+        },
+        {
+          "id": "c8-33",
+          "hoi": "Hồi quy thời gian ngủ theo liều thuốc: $n = 8$, $\\hat{y} = 0{,}906 + 0{,}3066x$, $\\hat\\sigma^2 = 0{,}0290$, $\\bar{x} = 2{,}875$, $S_{xx} = 18{,}875$, $t^{6}_{0{,}975} = 2{,}447$. Khoảng dự đoán 95% cho $Y$ tại $x_0 = 4$ là gì?",
+          "dap_an": [
+            "$[1{,}68;\\ 2{,}59]$",
+            "$[1{,}95;\\ 2{,}32]$",
+            "$[2{,}05;\\ 2{,}22]$",
+            "$[1{,}72;\\ 2{,}55]$"
+          ],
+          "giai_thich": "$\\hat{Y}_0 = 2{,}132$; $SE = \\sqrt{0{,}0290\\left(1 + \\frac{1}{8} + \\frac{1{,}125^2}{18{,}875}\\right)} \\approx 0{,}186$; $2{,}132 \\pm 2{,}447 \\cdot 0{,}186$. $[1{,}95; 2{,}32]$ là khoảng cho trung bình (thiếu số 1); $[2{,}05; 2{,}22]$ là quên lấy căn; $[1{,}72; 2{,}55]$ là chỉ giữ số 1, bỏ $\\frac{1}{n}$ và phần $(x_0 - \\bar{x})^2$.",
+          "kho": true,
+          "nguon": "TT Chương 8, phần E, bài B2; slide chuong8, trang 58"
+        },
+        {
+          "id": "c8-34",
+          "hoi": "Kiểm định $H_0: \\beta_1 = b_1$ dùng thống kê nào?",
+          "dap_an": [
+            "$\\dfrac{\\hat\\beta_1 - b_1}{SE(\\hat\\beta_1)}$",
+            "$\\dfrac{\\hat\\beta_1 - b_1}{\\hat\\sigma^2}$",
+            "$\\dfrac{b_1 - \\hat\\beta_1}{S_{xx}}$",
+            "$\\dfrac{\\hat\\beta_1}{b_1 \\cdot SE(\\hat\\beta_1)}$"
+          ],
+          "giai_thich": "Cùng khuôn với mọi kiểm định $t$: (ước lượng trừ giá trị trong $H_0$) chia cho sai số chuẩn của ước lượng. Thống kê này có phân phối $t(n - 2)$ khi $H_0$ đúng.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 12; slide chuong8, trang 44"
+        },
+        {
+          "id": "c8-35",
+          "hoi": "Kiểm định $H_0: \\beta_1 = 0$ với $H_1: \\beta_1 > 0$ ở mức ý nghĩa $\\alpha$. Bác bỏ $H_0$ khi nào?",
+          "dap_an": [
+            "$t_0 > t^{n-2}_{1-\\alpha}$",
+            "$|t_0| > t^{n-2}_{1-\\alpha/2}$",
+            "$t_0 < -t^{n-2}_{1-\\alpha}$",
+            "$t_0 > t^{n-1}_{1-\\alpha/2}$"
+          ],
+          "giai_thich": "Đối thuyết dấu lớn hơn thì miền bác bỏ nằm bên phải và dồn cả $\\alpha$ vào một phía. $|t_0| > t^{n-2}_{1-\\alpha/2}$ dành cho hai phía. Ký hiệu: phân vị $t_{1-\\alpha}$ có diện tích bên trái là $1 - \\alpha$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 12; slide chuong8, trang 45"
+        },
+        {
+          "id": "c8-36",
+          "hoi": "Bác bỏ $H_0: \\beta_1 = 0$ (với $H_1: \\beta_1 \\ne 0$) cho phép kết luận điều gì?",
+          "dap_an": [
+            "$X$ và $Y$ có liên hệ tuyến tính",
+            "$X$ và $Y$ độc lập với nhau",
+            "Đường hồi quy đi qua gốc tọa độ",
+            "$X$ là nguyên nhân gây ra $Y$"
+          ],
+          "giai_thich": "$\\beta_1 \\ne 0$ nghĩa là trung bình của $Y$ thay đổi theo $x$. Đi qua gốc tọa độ là chuyện của $\\beta_0 = 0$; có liên hệ tuyến tính chưa chứng minh được quan hệ nhân quả.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 12"
+        },
+        {
+          "id": "c8-37",
+          "hoi": "Mẫu $n = 5$ có $\\hat\\beta_1 = 0{,}6$, $\\hat\\sigma^2 = 0{,}8$, $S_{xx} = 10$. Kiểm định $H_0: \\beta_1 = 0$ với $H_1: \\beta_1 \\ne 0$, $\\alpha = 5\\%$. Cho $t^{3}_{0{,}975} = 3{,}182$; $z_{0{,}975} = 1{,}96$. Kết luận nào đúng?",
+          "dap_an": [
+            "$t_0 \\approx 2{,}12 < 3{,}182$, chưa bác bỏ $H_0$",
+            "$t_0 \\approx 2{,}12 > 1{,}96$, bác bỏ $H_0$",
+            "$t_0 = 7{,}5 > 3{,}182$, bác bỏ $H_0$",
+            "$t_0 = 0{,}75 < 3{,}182$, chưa bác bỏ $H_0$"
+          ],
+          "giai_thich": "$SE(\\hat\\beta_1) = \\sqrt{0{,}8/10} \\approx 0{,}283$; $t_0 = 0{,}6/0{,}283 \\approx 2{,}12$, so với $t(3)$. $7{,}5$ là quên lấy căn ($0{,}6/0{,}08$); $0{,}75$ là chia thẳng cho $\\hat\\sigma^2$; $1{,}96$ chỉ dùng khi biết $\\sigma$ hoặc mẫu lớn.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 12"
+        },
+        {
+          "id": "c8-38",
+          "hoi": "Tài liệu ghi $Y = 0{,}29x + 0{,}93$. Mẫu $n = 8$ cho $\\hat\\beta_1 = 0{,}3066$, $SE(\\hat\\beta_1) = 0{,}0392$. Kiểm định hai phía xem hệ số góc có phù hợp tài liệu không, $\\alpha = 5\\%$, $t^{6}_{0{,}975} = 2{,}447$. Kết quả nào đúng?",
+          "dap_an": [
+            "$t_0 \\approx 0{,}42$, phù hợp tài liệu",
+            "$t_0 \\approx 7{,}82$, không phù hợp tài liệu",
+            "$t_0 \\approx 7{,}82$, phù hợp tài liệu",
+            "$t_0 \\approx 15{,}9$, không phù hợp tài liệu"
+          ],
+          "giai_thich": "$H_0: \\beta_1 = 0{,}29$ nên $t_0 = (0{,}3066 - 0{,}29)/0{,}0392 \\approx 0{,}42 < 2{,}447$: chưa đủ cơ sở bác bỏ, số liệu phù hợp với tài liệu. $7{,}82$ là kiểm định nhầm $\\beta_1 = 0$; $15{,}9$ là lấy nhầm hệ số chặn $0{,}93$ và bỏ dấu.",
+          "kho": true,
+          "nguon": "TT Chương 8, phần E, bài B2; slide chuong8, trang 58"
+        },
+        {
+          "id": "c8-39",
+          "hoi": "Đồ thị thặng dư của một mô hình hồi quy tuyến tính có dạng như hình dưới. Giả định nào có vẻ bị vi phạm?",
+          "dap_an": [
+            "Liên hệ giữa $x$ và $Y$ là tuyến tính",
+            "Các quan trắc của $Y$ độc lập",
+            "Phương sai bằng nhau với mọi $x$",
+            "Biến phụ thuộc $Y$ là biến liên tục"
+          ],
+          "giai_thich": "Thặng dư tạo thành đường cong: dương ở hai đầu, âm ở giữa. Nghĩa là đường thẳng không mô tả đúng $E(Y|x)$. Đồ thị đạt yêu cầu phải rải ngẫu nhiên quanh trục ngang, không có hình dạng rõ.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide chuong8, trang 48",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c8-thang-du-cong.svg",
+            "chu_thich": "e: thặng dư; trục ngang ứng với e = 0"
+          }
+        },
+        {
+          "id": "c8-40",
+          "hoi": "Đồ thị thặng dư dưới đây cho thấy giả định nào có vẻ bị vi phạm?",
+          "dap_an": [
+            "Phương sai bằng nhau với mọi $x$",
+            "Liên hệ giữa $x$ và $Y$ là tuyến tính",
+            "Tổng các thặng dư bằng 0",
+            "Biến phụ thuộc $Y$ là biến liên tục"
+          ],
+          "giai_thich": "Các điểm vẫn cân quanh 0 nhưng xòe rộng dần khi $x$ tăng, tức $Var(Y|x)$ tăng theo $x$, trái với giả định $Var(Y|x) = \\sigma^2$. Tổng thặng dư bằng 0 là tính chất luôn đúng, không phải giả định.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide chuong8, trang 46–48",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c8-thang-du-quat.svg",
+            "chu_thich": "e: thặng dư; trục ngang ứng với e = 0"
+          }
+        },
+        {
+          "id": "c8-41",
+          "hoi": "Đồ thị phân vị chuẩn (normal Q-Q plot) của thặng dư dùng để kiểm tra giả định nào, và khi nào thì đạt?",
+          "dap_an": [
+            "Phân phối chuẩn, đạt khi các điểm gần một đường thẳng",
+            "Phân phối chuẩn, đạt khi các điểm rải ngẫu nhiên quanh 0",
+            "Phương sai bằng nhau, đạt khi các điểm tạo thành hình chuông",
+            "Tính độc lập, đạt khi các điểm nằm trên một đường cong"
+          ],
+          "giai_thich": "Q-Q plot so phân vị của thặng dư với phân vị chuẩn: gần đường thẳng thì coi như chuẩn. Rải ngẫu nhiên quanh 0 là yêu cầu của đồ thị thặng dư theo $x$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 13; slide chuong8, trang 49"
+        },
+        {
+          "id": "c8-42",
+          "hoi": "Công thức hiệp phương sai $Cov(X, Y)$ là gì?",
+          "dap_an": [
+            "$E(XY) - E(X)E(Y)$",
+            "$E(X)E(Y) - E(XY)$",
+            "$E(XY) + E(X)E(Y)$",
+            "$E(X^2) - E(Y)^2$"
+          ],
+          "giai_thich": "$Cov(X, Y) = E[(X - E(X))(Y - E(Y))] = E(XY) - E(X)E(Y)$. Mẹo nhớ: cho $Y = X$ thì ra đúng $Var(X) = E(X^2) - E(X)^2$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 14; slide chuong8, trang 50"
+        },
+        {
+          "id": "c8-43",
+          "hoi": "Công thức hệ số tương quan mẫu $r$ là gì?",
+          "dap_an": [
+            "$\\dfrac{S_{xy}}{\\sqrt{S_{xx} \\cdot SST}}$",
+            "$\\dfrac{S_{xy}}{S_{xx} \\cdot SST}$",
+            "$\\dfrac{S_{xy}}{S_{xx}}$",
+            "$\\dfrac{S_{xy}^2}{S_{xx} \\cdot SST}$"
+          ],
+          "giai_thich": "$r = S_{xy}/\\sqrt{S_{xx} \\cdot SST}$ với $SST = S_{yy}$. $S_{xy}/S_{xx}$ là $\\hat\\beta_1$; $S_{xy}^2/(S_{xx} \\cdot SST)$ là $r^2 = R^2$.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 15; slide chuong8, trang 51"
+        },
+        {
+          "id": "c8-44",
+          "hoi": "Hệ số tương quan mẫu của dữ liệu trong hình dưới gần với giá trị nào nhất?",
+          "dap_an": [
+            "$-0{,}99$",
+            "$0{,}99$",
+            "$-0{,}30$",
+            "$0$"
+          ],
+          "giai_thich": "Các điểm bám sát một đường thẳng dốc xuống: liên hệ tuyến tính nghịch rất mạnh nên $r$ gần $-1$. $r = -0{,}30$ thì các điểm phải rải rất rộng.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 15; slide chuong8, trang 53–54",
+          "hinh": {
+            "file": "hinh/cau-hoi/xac-suat-thong-ke/c8-r-am-manh.svg",
+            "chu_thich": "Mỗi chấm là một cặp (x, y)"
+          }
+        },
+        {
+          "id": "c8-45",
+          "hoi": "Hồi quy tuyến tính đơn cho $\\hat{y} = 12 - 1{,}4x$ và $R^2 = 0{,}81$. Hệ số tương quan mẫu $r$ bằng bao nhiêu?",
+          "dap_an": [
+            "$-0{,}9$",
+            "$0{,}9$",
+            "$-0{,}81$",
+            "$-0{,}66$"
+          ],
+          "giai_thich": "$r^2 = R^2$ nên $|r| = \\sqrt{0{,}81} = 0{,}9$; $r$ luôn cùng dấu với $\\hat\\beta_1 = -1{,}4$ nên $r = -0{,}9$. $-0{,}66$ là bình phương $R^2$ thay vì lấy căn.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 15; slide chuong8, trang 51"
+        },
+        {
+          "id": "c8-46",
+          "hoi": "Mẫu có $r = 0{,}8$, $S_{xx} = 100$, $SST = 400$. Hệ số góc $\\hat\\beta_1$ của đường hồi quy $y$ theo $x$ là bao nhiêu?",
+          "dap_an": [
+            "$1{,}6$",
+            "$0{,}4$",
+            "$3{,}2$",
+            "$1{,}28$"
+          ],
+          "giai_thich": "$\\hat\\beta_1 = r\\sqrt{SST/S_{xx}} = 0{,}8 \\cdot \\sqrt{4} = 1{,}6$. $0{,}4$ là đảo ngược tỷ số trong căn; $3{,}2$ là quên lấy căn; $1{,}28$ là dùng $r^2$ thay cho $r$.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 15; slide chuong8, trang 51"
+        },
+        {
+          "id": "c8-47",
+          "hoi": "Mẫu có $r = 0$. Kết luận nào chắc chắn đúng về mẫu này?",
+          "dap_an": [
+            "Không có liên hệ tuyến tính giữa $x$ và $y$",
+            "Không có bất kỳ liên hệ nào giữa $x$ và $y$",
+            "Các điểm $(x_i, y_i)$ nằm trên đường dốc",
+            "Mọi giá trị $y_i$ trong mẫu đều bằng 0"
+          ],
+          "giai_thich": "$r$ chỉ đo liên hệ tuyến tính. Ví dụ $x = -1, 0, 1$ và $y = x^2$ có $r = 0$ nhưng $y$ phụ thuộc hoàn toàn vào $x$ theo đường cong.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 15 và bảng Các cặp dễ nhầm; slide chuong8, trang 53"
+        },
+        {
+          "id": "c8-48",
+          "hoi": "Kiểm định $H_0: \\rho = 0$ dùng thống kê nào?",
+          "dap_an": [
+            "$r\\sqrt{\\dfrac{n - 2}{1 - r^2}}$",
+            "$r\\sqrt{\\dfrac{1 - r^2}{n - 2}}$",
+            "$r\\sqrt{\\dfrac{n - 1}{1 - r^2}}$",
+            "$r^2\\sqrt{\\dfrac{n - 2}{1 - r}}$"
+          ],
+          "giai_thich": "$t_0 = r\\sqrt{\\frac{n - 2}{1 - r^2}} \\sim t(n - 2)$. Kiểm tra bằng cảm giác: $n$ lớn hoặc $|r|$ gần 1 thì $|t_0|$ phải lớn, nên $n - 2$ nằm trên tử và $1 - r^2$ nằm dưới mẫu.",
+          "kho": false,
+          "nguon": "TT Chương 8, mục 16; slide chuong8, trang 56"
+        },
+        {
+          "id": "c8-49",
+          "hoi": "Mẫu $n = 20$ có $r = 0{,}5$. Kiểm định $H_0: \\rho = 0$ với $H_1: \\rho \\ne 0$, $\\alpha = 5\\%$. Cho $t^{18}_{0{,}975} = 2{,}101$. Kết luận nào đúng?",
+          "dap_an": [
+            "$t_0 \\approx 2{,}45 > 2{,}101$, bác bỏ $H_0$",
+            "$t_0 \\approx 2{,}12 > 2{,}101$, bác bỏ $H_0$",
+            "$t_0 \\approx 0{,}10 < 2{,}101$, chưa bác bỏ $H_0$",
+            "$t_0 = 0{,}5 < 2{,}101$, chưa bác bỏ $H_0$"
+          ],
+          "giai_thich": "$t_0 = 0{,}5\\sqrt{18/(1 - 0{,}25)} = 0{,}5 \\cdot 4{,}899 \\approx 2{,}45$. $2{,}12$ là quên chia cho $1 - r^2$; $0{,}10$ là đảo ngược phân số trong căn; $0{,}5$ là so thẳng $r$ với phân vị $t$.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 16, Ví dụ"
+        },
+        {
+          "id": "c8-50",
+          "hoi": "Trong hồi quy tuyến tính đơn, kiểm định $H_0: \\beta_1 = 0$ cho $t_0 = 4{,}66$. Trên cùng mẫu đó, thống kê của kiểm định $H_0: \\rho = 0$ bằng bao nhiêu?",
+          "dap_an": [
+            "$4{,}66$",
+            "$21{,}7$",
+            "$2{,}16$",
+            "Chưa tính được nếu thiếu $r$"
+          ],
+          "giai_thich": "Hai kiểm định này tương đương: $r\\sqrt{\\frac{n-2}{1-r^2}}$ biến đổi ra đúng $\\hat\\beta_1/SE(\\hat\\beta_1)$, nên cùng giá trị và cùng kết luận. $21{,}7$ là bình phương, $2{,}16$ là căn của $4{,}66$.",
+          "kho": true,
+          "nguon": "TT Chương 8, mục 16 (Mẹo kiểm tra bài)"
+        },
+        {
+          "id": "c8-51",
+          "hoi": "Lượng kem bán ra và số ca đuối nước có $r = 0{,}9$. Kết luận nào hợp lý nhất?",
+          "dap_an": [
+            "Hai đại lượng có liên hệ tuyến tính thuận mạnh",
+            "Ăn nhiều kem là nguyên nhân gây ra đuối nước",
+            "Giảm lượng kem bán ra thì sẽ giảm số ca đuối nước",
+            "90% số ca đuối nước là do lượng kem bán ra"
+          ],
+          "giai_thich": "$r$ gần 1 cho biết liên hệ tuyến tính thuận mạnh, không cho biết nguyên nhân. Ở đây cả hai cùng tăng vì trời nóng. Tỷ lệ biến thiên giải thích được là $r^2 = 0{,}81$, và cũng không có nghĩa là do kem.",
+          "kho": false,
+          "nguon": "TT Chương 8, bảng Các cặp dễ nhầm (Tương quan và nhân quả)"
         }
       ]
     }

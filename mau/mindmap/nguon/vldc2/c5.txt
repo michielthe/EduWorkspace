@@ -1,0 +1,38 @@
+= Chương 5: Giao thoa ánh sáng
+%% \newsavebox\hbA\sbox\hbA{\tikz[x=5mm,y=5mm]{\draw[b1,very thick](0,1.4)--(0,0.7)(0,0.45)--(0,-0.45)(0,-0.7)--(0,-1.4);\draw[b1,very thick](4.6,1.6)--(4.6,-1.2);\draw[rd,thick](0,0.57)--(4.6,1.1)(0,-0.57)--(4.6,1.1);\draw[gy,dashed](0,0)--(4.6,0);\node[font=\scriptsize] at (-0.4,0){$\ell$};\node[font=\scriptsize] at (2.3,-1.0){$D$};\draw[gy,<->](0.1,-1.4)--(4.5,-1.4);\draw[gy,<->](4.95,0)--(4.95,1.1);\node[font=\scriptsize] at (5.3,0.55){$y$};}}
+%% \newsavebox\hbB\sbox\hbB{\tikz[x=5mm,y=5mm]{\fill[b1!12](0,0)rectangle(4.6,-1);\draw[b1](0,0)--(4.6,0)(0,-1)--(4.6,-1);\draw[rd,thick,->](0.6,1.1)--(1.3,0);\draw[rd,thick,->](1.3,0)--(2,1.1);\draw[b3,thick](1.3,0)--(1.8,-1)--(2.3,0);\draw[b3,thick,->](2.3,0)--(3,1.1);\node[font=\scriptsize] at (0.4,-0.5){$n$};\draw[gy,<->](4.2,0)--(4.2,-1);\node[font=\scriptsize] at (3.8,-0.5){$t$};\node[font=\scriptsize,rd] at (2.0,1.4){1};\node[font=\scriptsize,b3] at (3.0,1.4){2};}}
+%% \newsavebox\hbC\sbox\hbC{\tikz[x=5mm,y=5mm]{\fill[b3!30](0,0)circle(1.25);\foreach \k in {1,2,3,4,5}{\pgfmathsetmacro\q{0.53*sqrt(\k)}\draw[black!75,line width=1.2pt](0,0)circle(\q);}\fill[black!75](0,0)circle(0.14);}}
+# A\\Cơ sở
+## 1. Quang lộ
+* $L=ns$,\quad nhiều môi trường: $L=\sum n_is_i$
+## 2. Hàm sóng
+* Trễ pha $\Delta\varphi=\dfrac{2\pi L}\lambda$,\quad cường độ $I=ka^2$
+## 3. Điều kiện
+- Hai sóng **kết hợp**: cùng tần số, độ lệch pha không đổi (tách từ một nguồn)
+* Sáng: $\Delta L=k\lambda$.\quad Tối: $\Delta L=(k+\frac12)\lambda$
+# B\\Hai khe\\Young
+## 4. Vị trí vân
+* \haicot{$i=\dfrac{\lambda D}\ell$\\[3pt] Sáng: $y=ki$\\ Tối: $y=(k+\frac12)i$}{\usebox\hbA}
+- Góc lớn hay đếm vân theo góc: dùng $\ell\sin\theta=k\lambda$
+## 5. Cường độ
+* $I=I_0\cos^2\dfrac\varphi2$,\quad $\varphi=\dfrac{2\pi}\lambda\Delta L$
+# C\\Phản xạ
+## 6. Đổi pha
+- Phản xạ trên chất **chiết suất lớn hơn**: đổi pha $\pi$, quang lộ thêm $\lambda/2$ (gương Lloyd)
+## 7. Bản mỏng
+* \haicot{**1 lần** đổi pha (bong bóng):\\ sáng $2nt=(k+\frac12)\lambda$, tối $2nt=k\lambda$\\[2pt] **2 lần** (phủ trên thủy tinh):\\ sáng $2nt=k\lambda$, tối $2nt=(k+\frac12)\lambda$}{\usebox\hbB}
++ Chống phản xạ mỏng nhất: $t=\dfrac{\lambda}{4n}$
+## 8. Nêm không khí
+* Tối: $t=k\dfrac\lambda2$,\quad sáng: $t=(k+\frac12)\dfrac\lambda2$,\quad khoảng vân $i=\dfrac\lambda{2\alpha}$
+- Mép nêm là **vân tối**
+## 9. Vân Newton
+* \haicot{Tối: $r=\sqrt{kR\lambda}$\\[2pt] Sáng: $r=\sqrt{(k+\frac12)R\lambda}$\\[2pt] Tâm **tối**, ra xa vân sít dần}{\usebox\hbC}
+# Dễ nhầm
+## Bậc và $k$
+- Sáng Young bậc $k$ dùng đúng $k$. Tối Young, sáng nêm, sáng Newton bậc $m$: $k=m-1$
+## Đổi pha
+- Đếm số lần đổi pha **trước**, rồi mới viết điều kiện
+## Dây chêm nêm
+- Đề cho bán kính dây thì bề dày lớn nhất là $2r$
+## Màu nhìn thấy
+- Giải $380\le\lambda\le760$ nm ra $k$ trước, rồi thế số

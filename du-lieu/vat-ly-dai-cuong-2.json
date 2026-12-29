@@ -1,7 +1,7 @@
 {
   "mon": "Vật lý đại cương 2",
   "ma_mon": "vat-ly-dai-cuong-2",
-  "phien_ban": 3,
+  "phien_ban": 4,
   "chuong": [
     {
       "id": "c1",
@@ -1535,7 +1535,7 @@
           ],
           "giai_thich": "$\\Phi = BS\\cos\\alpha$ nên đơn vị là $\\mathrm{T \\cdot m^2}$, gọi là weber. Tesla là đơn vị của $B$, henry của hệ số tự cảm, vôn của suất điện động ($1\\ \\mathrm{V} = 1\\ \\mathrm{Wb/s}$).",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.1; slide Chương 4, trang 6"
+          "nguon": "TT Chương 4, mục 1; slide Bai giang Chuong 4, trang 3"
         },
         {
           "id": "c4-02",
@@ -1548,7 +1548,7 @@
           ],
           "giai_thich": "Lenz: từ trường cảm ứng $\\vec{B}_c$ chống lại sự biến thiên của $\\Phi$, không phải chống lại $\\vec{B}$. Vì vậy $\\vec{B}_c$ có thể ngược hoặc cùng chiều $\\vec{B}$ tùy $\\Phi$ tăng hay giảm. Đây là ý nghĩa dấu trừ trong $\\varepsilon_c = -N\\,d\\Phi/dt$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.1; slide Chương 4, trang 8"
+          "nguon": "TT Chương 4, mục 2; slide Bai giang Chuong 4, trang 5"
         },
         {
           "id": "c4-03",
@@ -1561,7 +1561,7 @@
           ],
           "giai_thich": "Nam châm ra xa thì $B$ qua vòng giảm, $\\Phi$ giảm. Theo Lenz, $\\vec{B}_c$ cùng chiều $\\vec{B}$ để bù lại phần từ thông bị giảm. Đưa nam châm lại gần thì ngược lại.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.1, ví dụ 4.1; slide Chương 4, trang 8–9"
+          "nguon": "TT Chương 4, mục 2; slide Bai giang Chuong 4, trang 3, 5"
         },
         {
           "id": "c4-04",
@@ -1574,7 +1574,7 @@
           ],
           "giai_thich": "Trong $\\Phi = BS\\cos\\alpha$, $\\alpha$ là góc giữa $\\vec{B}$ và pháp tuyến $\\vec{n}$. $\\vec{B}$ song song mặt phẳng khung thì vuông góc với pháp tuyến, $\\alpha = 90^\\circ$, nên $\\Phi = 0$. $\\Phi = BS$ là khi $\\vec{B}$ vuông góc mặt khung.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.1 (chú ý góc); slide Chương 4, trang 6"
+          "nguon": "TT Chương 4, mục 1"
         },
         {
           "id": "c4-05",
@@ -1587,7 +1587,7 @@
           ],
           "giai_thich": "$S = \\pi \\cdot 0{,}1^2 = 0{,}0314\\ \\mathrm{m^2}$, $dB/dt = 0{,}02 + 0{,}01t = 0{,}1\\ \\mathrm{T/s}$ tại $t = 8$. $|\\varepsilon| = NS\\,dB/dt = 200 \\cdot 0{,}0314 \\cdot 0{,}1 = 0{,}628\\ \\mathrm{V}$. Lấy $r = 20\\ \\mathrm{cm}$ ra $2{,}51\\ \\mathrm{V}$; quên $N$ ra $3{,}14 \\cdot 10^{-3}\\ \\mathrm{V}$; đạo hàm $0{,}005t^2$ thành $0{,}005t$ ra $0{,}377\\ \\mathrm{V}$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.1, ví dụ 4.2; slide Chương 4, trang 6–7; bài tập Chương 4, câu 7"
+          "nguon": "TT Chương 4, mục 3; bài tập Chương 4, câu 7"
         },
         {
           "id": "c4-06",
@@ -1600,7 +1600,7 @@
           ],
           "giai_thich": "$\\varepsilon_0 = 0{,}01 \\cdot 25 \\cdot 10^{-4} \\cdot 100\\pi = 7{,}85 \\cdot 10^{-3}\\ \\mathrm{V}$. Chu vi $\\ell = 4 \\cdot 0{,}05 = 0{,}2\\ \\mathrm{m}$, $R = \\rho\\ell/S_0 = 3{,}2 \\cdot 10^{-3}\\ \\Omega$, $I_0 = \\varepsilon_0/R \\approx 2{,}45\\ \\mathrm{A}$. Lấy chiều dài bằng một cạnh ra $9{,}82\\ \\mathrm{A}$; chia $\\sqrt{2}$ là giá trị hiệu dụng $1{,}74\\ \\mathrm{A}$; quên nhân $100\\pi$ khi đạo hàm ra $7{,}81 \\cdot 10^{-3}\\ \\mathrm{A}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.1, ví dụ 4.3; slide Chương 4, trang 6–7; bài tập Chương 4, câu 12"
+          "nguon": "TT Chương 4, mục 3; bài tập Chương 4, câu 12"
         },
         {
           "id": "c4-07",
@@ -1613,7 +1613,7 @@
           ],
           "giai_thich": "Góc với mặt phẳng $30^\\circ$ thì góc với pháp tuyến $\\alpha = 60^\\circ$: $|\\varepsilon| = NS\\cos 60^\\circ\\,\\Delta B/\\Delta t = 50 \\cdot 0{,}01 \\cdot 0{,}5 \\cdot 0{,}5/0{,}1 = 1{,}25\\ \\mathrm{V}$. Dùng $\\cos 30^\\circ$ ra $2{,}17\\ \\mathrm{V}$; bỏ qua góc ra $2{,}5\\ \\mathrm{V}$; quên $N$ ra $0{,}025\\ \\mathrm{V}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.1 (chú ý góc); slide Chương 4, trang 6–7"
+          "nguon": "TT Chương 4, mục 1 (đọc góc cho đúng), 3; slide Bai giang Chuong 4, trang 6"
         },
         {
           "id": "c4-08",
@@ -1626,7 +1626,7 @@
           ],
           "giai_thich": "$\\varepsilon = B\\ell v = 1 \\cdot 0{,}5 \\cdot 2 = 1\\ \\mathrm{V}$, $I = \\varepsilon/R = 0{,}2\\ \\mathrm{A}$. Để $\\ell = 50$ (cm) ra $20\\ \\mathrm{A}$; lấy $R/\\varepsilon$ ra $5\\ \\mathrm{A}$; $1\\ \\mathrm{A}$ là quên chia điện trở.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.4; slide Chương 4, trang 17; bài tập Chương 4, câu 10"
+          "nguon": "TT Chương 4, mục 4, Ví dụ 4.2; slide Bai giang Chuong 4, trang 10; bài tập Chương 4, câu 10"
         },
         {
           "id": "c4-09",
@@ -1639,7 +1639,7 @@
           ],
           "giai_thich": "Theo Lenz, lực $F = BI\\ell = B^2\\ell^2 v/R$ chống lại chuyển động. Muốn thanh chạy đều phải kéo bằng lực đúng bằng $F$, công suất kéo $Fv$ chuyển hết thành nhiệt $I^2R$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2; slide Chương 4, trang 17"
+          "nguon": "TT Chương 4, mục 4; slide Bai giang Chuong 4, trang 11"
         },
         {
           "id": "c4-10",
@@ -1652,11 +1652,11 @@
           ],
           "giai_thich": "$\\varepsilon = B\\ell v = 6\\ \\mathrm{V}$, $I = 1\\ \\mathrm{A}$, $F = BI\\ell = 2{,}5 \\cdot 1 \\cdot 1{,}2 = 3\\ \\mathrm{N}$. Quên chia $R$ trong $B^2\\ell^2v/R$ ra $18\\ \\mathrm{N}$; dùng $I = 0{,}5\\ \\mathrm{A}$ của câu khác ra $1{,}5\\ \\mathrm{N}$; $6$ là giá trị suất điện động chứ không phải lực.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.5; slide Chương 4, trang 17; bài tập Chương 4, câu 15"
+          "nguon": "TT Chương 4, mục 4; bài tập Chương 4, câu 15"
         },
         {
           "id": "c4-11",
-          "hoi": "Cũng thanh trên ($\\ell = 1{,}2\\ \\mathrm{m}$, $R = 6\\ \\Omega$, $B = 2{,}5\\ \\mathrm{T}$, $v = 2\\ \\mathrm{m/s}$). Công suất tỏa nhiệt trên $R$ là bao nhiêu?",
+          "hoi": "Thanh dài $\\ell = 1{,}2\\ \\mathrm{m}$ trượt đều với $v = 2\\ \\mathrm{m/s}$ trên hai ray nối với $R = 6\\ \\Omega$, trong từ trường đều $B = 2{,}5\\ \\mathrm{T}$ vuông góc mặt phẳng ray. Công suất tỏa nhiệt trên $R$ là bao nhiêu?",
           "dap_an": [
             "$6\\ \\mathrm{W}$",
             "$36\\ \\mathrm{W}$",
@@ -1665,7 +1665,7 @@
           ],
           "giai_thich": "$I = 1\\ \\mathrm{A}$ nên $P = I^2R = 6\\ \\mathrm{W}$, khớp với $Fv = 3 \\cdot 2$. $36$ là $\\varepsilon^2$ quên chia $R$; $1{,}5\\ \\mathrm{W}$ dùng nhầm $I = 0{,}5\\ \\mathrm{A}$; $3\\ \\mathrm{W}$ là $F$ nhân $v = 1\\ \\mathrm{m/s}$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.5; slide Chương 4, trang 17; bài tập Chương 4, câu 15"
+          "nguon": "TT Chương 4, mục 4; bài tập Chương 4, câu 15"
         },
         {
           "id": "c4-12",
@@ -1678,7 +1678,7 @@
           ],
           "giai_thich": "$\\omega = 2\\pi n = 4\\pi\\ \\mathrm{rad/s}$, $U = \\tfrac12 B\\omega\\ell^2 = 0{,}5 \\cdot 0{,}1 \\cdot 4\\pi \\approx 0{,}628\\ \\mathrm{V}$. Quên $\\tfrac12$ (dùng $B\\ell v$ với $v$ ở đầu thanh) ra $1{,}26\\ \\mathrm{V}$; lấy $\\omega = n$ ra $0{,}1\\ \\mathrm{V}$; quên nhân số vòng/s ra $0{,}314\\ \\mathrm{V}$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.6; slide Chương 4, trang 17–19; bài tập Chương 4, câu 4"
+          "nguon": "TT Chương 4, mục 4; bài tập Chương 4, câu 4"
         },
         {
           "id": "c4-13",
@@ -1691,7 +1691,7 @@
           ],
           "giai_thich": "$v$ tăng tuyến tính theo khoảng cách tới trục, nên chia thanh thành đoạn $dr$: $d\\varepsilon = B\\omega r\\,dr$, tích phân từ $0$ đến $\\ell$ được $\\tfrac12 B\\omega\\ell^2$, tức bằng $B\\ell v$ với $v$ lấy ở trung điểm.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2; slide Chương 4, trang 17–19"
+          "nguon": "TT Chương 4, mục 4; bài tập Chương 4, câu 4"
         },
         {
           "id": "c4-14",
@@ -1704,7 +1704,7 @@
           ],
           "giai_thich": "$\\omega = (\\pi/2)/0{,}5 = \\pi\\ \\mathrm{rad/s}$, $\\varepsilon_0 = NBS\\omega = 100 \\cdot 0{,}2 \\cdot 0{,}03 \\cdot \\pi \\approx 1{,}88\\ \\mathrm{V}$. $1{,}2\\ \\mathrm{V}$ là $\\Delta\\Phi/\\Delta t$ (giá trị trung bình, không phải cực đại); coi $0{,}5\\ \\mathrm{s}$ là chu kỳ ra $7{,}54\\ \\mathrm{V}$; quên $N$ ra $1{,}88 \\cdot 10^{-2}\\ \\mathrm{V}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.2, ví dụ 4.7; slide Chương 4, trang 13, 20; bài tập Chương 4, câu 9"
+          "nguon": "TT Chương 4, mục 4; bài tập Chương 4, câu 9"
         },
         {
           "id": "c4-15",
@@ -1717,7 +1717,7 @@
           ],
           "giai_thich": "$\\Phi = NBS\\cos\\omega t$ thì $\\varepsilon = NBS\\omega\\sin\\omega t$, lớn nhất khi $\\cos\\omega t = 0$: từ thông bằng không nhưng biến thiên nhanh nhất. Lúc từ thông cực đại thì $\\varepsilon = 0$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.2; slide Chương 4, trang 13, 20"
+          "nguon": "TT Chương 4, mục 4; bài tập Chương 4, câu 9"
         },
         {
           "id": "c4-16",
@@ -1730,7 +1730,7 @@
           ],
           "giai_thich": "$L = \\mu_0 N^2S/\\ell = 4\\pi \\cdot 10^{-7} \\cdot 5000^2 \\cdot 5 \\cdot 10^{-4}/0{,}5 \\approx 3{,}14 \\cdot 10^{-2}\\ \\mathrm{H}$. Dùng $N$ thay $N^2$ ra $6{,}28 \\cdot 10^{-6}\\ \\mathrm{H}$; để $S$ bằng $\\mathrm{cm^2}$ ra $314\\ \\mathrm{H}$; để $\\ell$ bằng cm ra $3{,}14 \\cdot 10^{-4}\\ \\mathrm{H}$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3, ví dụ 4.8; slide Chương 4, trang 9–10; bài tập Chương 4, câu 6"
+          "nguon": "TT Chương 4, mục 6; slide Bai giang Chuong 4, trang 15; bài tập Chương 4, câu 6"
         },
         {
           "id": "c4-17",
@@ -1743,7 +1743,7 @@
           ],
           "giai_thich": "$L = \\mu_0 N^2 S/\\ell$ tỉ lệ với $N^2$: $B$ trong ống tăng theo $N$ và từ thông tổng $N\\Phi$ lại nhân thêm $N$, nên gấp đôi $N$ thì $L$ tăng $4$ lần.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3; slide Chương 4, trang 10"
+          "nguon": "TT Chương 4, mục 6; slide Bai giang Chuong 4, trang 15"
         },
         {
           "id": "c4-18",
@@ -1756,7 +1756,7 @@
           ],
           "giai_thich": "Ngắt mạch thì $I$ giảm, $\\varepsilon_{tc} = -L\\,dI/dt > 0$ nên dòng tự cảm cùng chiều dòng chính, cố duy trì dòng. Khi đóng mạch ($I$ tăng) thì dòng tự cảm ngược chiều.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3; slide Chương 4, trang 9"
+          "nguon": "TT Chương 4, mục 5; slide Bai giang Chuong 4, trang 13"
         },
         {
           "id": "c4-19",
@@ -1769,7 +1769,7 @@
           ],
           "giai_thich": "$S_1 = \\pi \\cdot 0{,}031^2$, $M = \\mu_0 N_1N_2S_1/\\ell_1 \\approx 2{,}53 \\cdot 10^{-5}\\ \\mathrm{H}$, $|\\varepsilon| = M \\cdot 200 \\approx 5{,}06 \\cdot 10^{-3}\\ \\mathrm{V}$. Coi $3{,}10\\ \\mathrm{cm}$ là đường kính ra $1{,}26 \\cdot 10^{-3}\\ \\mathrm{V}$; quên $N_2$ ra $5{,}06 \\cdot 10^{-4}\\ \\mathrm{V}$; để $\\ell = 75$ (cm) ra $5{,}06 \\cdot 10^{-5}\\ \\mathrm{V}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.3, ví dụ 4.9 (OpenStax 14.1, ngoài slide); slide Chương 4, trang 11–12"
+          "nguon": "TT Chương 4, mục 10 (Đọc thêm); OpenStax University Physics 2, mục 14.1"
         },
         {
           "id": "c4-20",
@@ -1782,7 +1782,7 @@
           ],
           "giai_thich": "Hệ số hỗ cảm của hai mạch bằng nhau, $M_{12} = M_{21} = M$, và không phụ thuộc cường độ dòng điện; nó chỉ phụ thuộc hình dạng, kích thước, vị trí tương đối và môi trường.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.3; slide Chương 4, trang 11–12"
+          "nguon": "TT Chương 4, mục 10 (Đọc thêm); slide Bai giang Chuong 4, trang 21"
         },
         {
           "id": "c4-21",
@@ -1795,7 +1795,7 @@
           ],
           "giai_thich": "$\\tau = L/R = 8 \\cdot 10^{-3}/4 = 2 \\cdot 10^{-3}\\ \\mathrm{s}$. $500\\ \\mathrm{s}$ là lấy nhầm $R/L$; $32\\ \\mathrm{ms}$ là $LR$; $2\\ \\mathrm{s}$ là quên đổi mH sang H.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.10; slide Chương 4, trang 25–26; bài tập Chương 4, câu 20"
+          "nguon": "TT Chương 4, mục 7, Ví dụ 4.6; slide Bai giang Chuong 4, trang 17, 19; bài tập Chương 4, câu 20"
         },
         {
           "id": "c4-22",
@@ -1808,7 +1808,7 @@
           ],
           "giai_thich": "$\\tau = 2\\ \\mathrm{ms}$, $t/\\tau = 0{,}125$, $i = 1{,}5(1 - e^{-0{,}125}) \\approx 0{,}176\\ \\mathrm{A}$. Dùng công thức ngắt mạch $1{,}5e^{-0{,}125}$ ra $1{,}32\\ \\mathrm{A}$; để $t$ theo μs và $\\tau$ theo ms ($t/\\tau = 125$) ra gần $1{,}5\\ \\mathrm{A}$; xấp xỉ tuyến tính $1{,}5 \\cdot 0{,}125$ ra $0{,}188\\ \\mathrm{A}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.10; slide Chương 4, trang 25–26; bài tập Chương 4, câu 20"
+          "nguon": "TT Chương 4, mục 7, Ví dụ 4.6; slide Bai giang Chuong 4, trang 19; bài tập Chương 4, câu 20"
         },
         {
           "id": "c4-23",
@@ -1821,7 +1821,7 @@
           ],
           "giai_thich": "$1 - e^{-t/\\tau} = 0{,}8$ nên $t = -\\tau\\ln 0{,}2 \\approx 3{,}22\\ \\mathrm{ms}$. Giải $e^{-t/\\tau} = 0{,}8$ ra $-\\tau\\ln 0{,}8 = 0{,}446\\ \\mathrm{ms}$; coi $i$ tăng tuyến tính ra $0{,}8\\tau = 1{,}6\\ \\mathrm{ms}$; sau $\\tau = 2\\ \\mathrm{ms}$ dòng mới đạt $63\\%$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.10; slide Chương 4, trang 25–26; bài tập Chương 4, câu 20"
+          "nguon": "TT Chương 4, mục 7, Ví dụ 4.6; slide Bai giang Chuong 4, trang 20; bài tập Chương 4, câu 20"
         },
         {
           "id": "c4-24",
@@ -1834,7 +1834,7 @@
           ],
           "giai_thich": "$\\tau = 7/9 \\approx 0{,}778\\ \\mathrm{s}$, $|\\varepsilon_{tc}| = \\varepsilon e^{-t/\\tau} = 120e^{-0{,}257} \\approx 92{,}8\\ \\mathrm{V}$. $27{,}2\\ \\mathrm{V}$ là điện áp trên $R$; lấy $\\tau = R/L$ ra $102{,}7\\ \\mathrm{V}$; $120\\ \\mathrm{V}$ chỉ đúng tại $t = 0$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.11; slide Chương 4, trang 25–26; bài tập Chương 4, câu 19"
+          "nguon": "TT Chương 4, mục 7, Ví dụ 4.5; slide Bai giang Chuong 4, trang 18; bài tập Chương 4, câu 19"
         },
         {
           "id": "c4-25",
@@ -1847,7 +1847,7 @@
           ],
           "giai_thich": "$I_{max} = 3\\ \\mathrm{A}$, tại $t = \\tau$: $i = 3(1 - e^{-1}) \\approx 1{,}90\\ \\mathrm{A}$, $W = \\tfrac12 Li^2 \\approx 7{,}19\\ \\mathrm{J}$. $18\\ \\mathrm{J}$ là năng lượng khi dòng cực đại; lấy $63\\%$ của $18\\ \\mathrm{J}$ ra $11{,}4\\ \\mathrm{J}$ (quên năng lượng tỉ lệ $i^2$); quên bình phương $i$ ra $3{,}79\\ \\mathrm{J}$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.12; slide Chương 4, trang 21–23; bài tập Chương 4, câu 23"
+          "nguon": "TT Chương 4, mục 8, Ví dụ 4.8; slide Bai giang Chuong 4, trang 27; bài tập Chương 4, câu 23"
         },
         {
           "id": "c4-26",
@@ -1860,7 +1860,7 @@
           ],
           "giai_thich": "$w_m = B^2/(2\\mu_0) \\approx 8{,}06 \\cdot 10^6\\ \\mathrm{J/m^3}$, $V = \\pi \\cdot 0{,}031^2 \\cdot 0{,}26 \\approx 7{,}85 \\cdot 10^{-4}\\ \\mathrm{m^3}$, $W = w_mV \\approx 6{,}32 \\cdot 10^3\\ \\mathrm{J}$. Dùng đường kính làm bán kính ra $2{,}53 \\cdot 10^4\\ \\mathrm{J}$; quên số $2$ ở mẫu ra $1{,}26 \\cdot 10^4\\ \\mathrm{J}$; $8{,}06 \\cdot 10^6$ là mật độ năng lượng, chưa nhân thể tích.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4.4, ví dụ 4.13; slide Chương 4, trang 24; bài tập Chương 4, câu 24"
+          "nguon": "TT Chương 4, mục 9, Ví dụ 4.9; slide Bai giang Chuong 4, trang 28; bài tập Chương 4, câu 24"
         },
         {
           "id": "c4-27",
@@ -1873,7 +1873,7 @@
           ],
           "giai_thich": "Dòng không đổi thì $dI/dt = 0$, không có suất điện động tự cảm, cuộn cảm thuần như dây nối nên công suất bằng $0$; toàn bộ công suất pin tỏa trên $R$. Năng lượng từ trường đã tích là $\\tfrac12 LI^2$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.4, bài tập nhanh câu 22; slide Chương 4, trang 21–23"
+          "nguon": "TT Chương 4, mục 8, Ví dụ 4.7; slide Bai giang Chuong 4, trang 26; bài tập Chương 4, câu 22"
         },
         {
           "id": "c4-28",
@@ -1886,7 +1886,7 @@
           ],
           "giai_thich": "Phương trình $Lq'' + Rq' + q/C = 0$ có nghiệm phức khi $R^2 < 4L/C$: điện tích dao động với biên độ giảm dần. $R^2 > 4L/C$ là phi tuần hoàn, $R^2 = 4L/C$ là tới hạn.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.5; slide Chương 4, trang 27–32"
+          "nguon": "TT Chương 4, mục 11 (Đọc thêm, có trong bài giảng cũ)"
         },
         {
           "id": "c4-29",
@@ -1899,7 +1899,7 @@
           ],
           "giai_thich": "Dòng Foucault trong khối thép liền rất lớn, làm nóng lõi và mất năng lượng. Ghép lá mỏng cách điện cắt nhỏ các vòng dòng xoáy, điện trở mỗi vòng lớn nên dòng và nhiệt hao phí nhỏ.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.5; slide Chương 4, trang 14"
+          "nguon": "TT Chương 4, mục 11 (Đọc thêm, có trong bài giảng cũ)"
         },
         {
           "id": "c4-30",
@@ -1912,7 +1912,980 @@
           ],
           "giai_thich": "Ở tần số cao, dòng Foucault trong dây đẩy dòng điện ra lớp ngoài, phần lõi gần như không dẫn. Vì thế dây cao tần làm bằng ống rỗng hoặc nhiều sợi nhỏ. Điện tích nằm ở mặt ngoài vật dẫn là chuyện tĩnh điện (Chương 2).",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4.5; slide Chương 4, trang 19"
+          "nguon": "TT Chương 4, mục 11 (Đọc thêm, có trong bài giảng cũ)"
+        },
+        {
+          "id": "c4-31",
+          "hoi": "Thanh dẫn $AB$ trượt đều với $v = 2\\ \\mathrm{m/s}$ trên hai cạnh của một góc như hình dưới, $\\alpha = 30^\\circ$, $B = 0{,}5\\ \\mathrm{T}$. Mọi dây (kể cả thanh) có điện trở $R_0 = 0{,}4\\ \\Omega$ trên mỗi mét. Cường độ dòng cảm ứng trong mạch $OAB$ là bao nhiêu?",
+          "dap_an": [
+            "$0{,}833\\ \\mathrm{A}$",
+            "$2{,}5\\ \\mathrm{A}$",
+            "$1{,}16\\ \\mathrm{A}$",
+            "$0{,}417\\ \\mathrm{A}$"
+          ],
+          "giai_thich": "$|\\varepsilon_c| = 2Bv^2t\\tan\\alpha$, $R = R_0(2AH + 2OA)$ nên $I_c = \\dfrac{Bv\\sin\\alpha}{R_0(1+\\sin\\alpha)} = \\dfrac{0{,}5 \\cdot 2 \\cdot 0{,}5}{0{,}4 \\cdot 1{,}5} \\approx 0{,}833\\ \\mathrm{A}$. Chỉ tính điện trở của thanh $AB$ ra $2{,}5\\ \\mathrm{A}$; dùng $\\cos$ thay $\\sin$ ra $1{,}16\\ \\mathrm{A}$; quên số $2$ khi đạo hàm $t^2$ ra $0{,}417\\ \\mathrm{A}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4, Ví dụ 4.1; slide Bai giang Chuong 4, trang 7–9",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-thanh-goc-v.svg",
+            "chu_thich": "Thanh AB trượt đều sang phải trên hai cạnh của góc 2α, đi từ đỉnh O. Dấu × là từ trường hướng vào trang."
+          }
+        },
+        {
+          "id": "c4-32",
+          "hoi": "Thanh $AB$ trượt đều trên hai cạnh của một góc như hình dưới, mọi đoạn dây đều có điện trở tỉ lệ với chiều dài. Khi thanh đi xa dần đỉnh $O$, suất điện động và dòng cảm ứng thay đổi thế nào?",
+          "dap_an": [
+            "$\\varepsilon_c$ tăng dần, $I_c$ không đổi",
+            "$\\varepsilon_c$ không đổi, $I_c$ giảm dần",
+            "$\\varepsilon_c$ và $I_c$ cùng tăng dần",
+            "$\\varepsilon_c$ và $I_c$ cùng không đổi"
+          ],
+          "giai_thich": "$|\\varepsilon_c| = 2Bv^2t\\tan\\alpha$ tăng tỉ lệ với $t$, nhưng chu vi mạch, tức điện trở, cũng tăng tỉ lệ với $t$. Thương số $I_c = \\dfrac{Bv\\sin\\alpha}{R_0(1+\\sin\\alpha)}$ vì thế không phụ thuộc $t$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4, Ví dụ 4.1; slide Bai giang Chuong 4, trang 8–9",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-thanh-goc-v.svg",
+            "chu_thich": "Thanh AB trượt đều sang phải trên hai cạnh của góc 2α, đi từ đỉnh O. Dấu × là từ trường hướng vào trang."
+          }
+        },
+        {
+          "id": "c4-33",
+          "hoi": "Khung có thanh trượt đặt cạnh dây dẫn thẳng dài mang dòng điện $I$ như hình dưới. Thanh chạy đều ra xa điện trở $R$. Dòng cảm ứng trong khung có chiều nào?",
+          "dap_an": [
+            "Ngược chiều kim đồng hồ",
+            "Cùng chiều kim đồng hồ",
+            "Đổi chiều liên tục theo thời gian",
+            "Không có dòng vì $I$ không đổi"
+          ],
+          "giai_thich": "$I$ chạy sang trái nên $\\vec B$ ở phía trên dây hướng vào trang. Diện tích khung tăng, từ thông hướng vào tăng, theo Lenz $\\vec B'$ phải hướng ra khỏi trang, tức dòng ngược chiều kim đồng hồ. Dòng $I$ không đổi nhưng từ thông vẫn đổi vì diện tích đổi.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4, Bài ôn 2; slide Bai giang Chuong 4, trang 30–31; bài tập Chương 4, câu 3",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-khung-gan-day.svg",
+            "chu_thich": "Dòng điện I trong dây thẳng chạy sang trái; thanh màu cam trượt sang phải với vận tốc v."
+          }
+        },
+        {
+          "id": "c4-34",
+          "hoi": "Dây thẳng dài mang dòng $I = 10\\ \\mathrm{A}$. Thanh dẫn dài $40\\ \\mathrm{cm}$ đặt vuông góc với dây, đầu gần cách dây $10\\ \\mathrm{cm}$, chuyển động song song với dây với $v = 5\\ \\mathrm{m/s}$. Suất điện động cảm ứng trên thanh là bao nhiêu? ($\\mu_0 = 4\\pi \\cdot 10^{-7}\\ \\mathrm{H/m}$)",
+          "dap_an": [
+            "$1{,}61 \\cdot 10^{-5}\\ \\mathrm{V}$",
+            "$4{,}0 \\cdot 10^{-5}\\ \\mathrm{V}$",
+            "$1{,}39 \\cdot 10^{-5}\\ \\mathrm{V}$",
+            "$6{,}99 \\cdot 10^{-6}\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "$B$ giảm theo khoảng cách nên phải tích phân: $\\varepsilon_c = \\dfrac{\\mu_0Iv}{2\\pi}\\ln\\left(1+\\dfrac{\\ell}{r}\\right) = 10^{-5}\\ln5 \\approx 1{,}61 \\cdot 10^{-5}\\ \\mathrm{V}$. Coi $B$ đều và bằng giá trị ở đầu gần ra $4{,}0 \\cdot 10^{-5}\\ \\mathrm{V}$; quên số $1$ trong $\\ln$ ra $1{,}39 \\cdot 10^{-5}\\ \\mathrm{V}$; bấm $\\log_{10}$ thay $\\ln$ ra $6{,}99 \\cdot 10^{-6}\\ \\mathrm{V}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4 (bảng các kiểu chuyển động); slide Bai giang Chuong 4, trang 33; bài tập Chương 4, câu 16"
+        },
+        {
+          "id": "c4-35",
+          "hoi": "Dòng điện qua cuộn dây $L = 4{,}0\\ \\mathrm{mH}$ biến thiên như đồ thị dưới. Suất điện động tự cảm $\\varepsilon_{tc}$ trong khoảng từ $4\\ \\mathrm{ms}$ đến $8\\ \\mathrm{ms}$ là bao nhiêu?",
+          "dap_an": [
+            "$-5\\ \\mathrm{mV}$",
+            "$+5\\ \\mathrm{mV}$",
+            "$-3\\ \\mathrm{mV}$",
+            "$-20\\ \\mathrm{mV}$"
+          ],
+          "giai_thich": "Độ dốc: $\\dfrac{di}{dt} = \\dfrac{3-(-2)}{8-4} = 1{,}25\\ \\mathrm{mA/ms} = 1{,}25\\ \\mathrm{A/s}$, nên $\\varepsilon_{tc} = -L\\dfrac{di}{dt} = -4 \\cdot 1{,}25 = -5\\ \\mathrm{mV}$. $+5\\ \\mathrm{mV}$ là quên dấu trừ; $-3\\ \\mathrm{mV}$ là chỉ lấy $\\Delta i = 3$; $-20\\ \\mathrm{mV}$ là quên chia $\\Delta t$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 6, Bài ôn 5; slide Bai giang Chuong 4, trang 34–37; bài tập Chương 4, câu 18",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-do-thi-dong.svg",
+            "chu_thich": "Dòng điện i qua cuộn dây theo thời gian t."
+          }
+        },
+        {
+          "id": "c4-36",
+          "hoi": "Dòng điện qua một cuộn dây biến thiên như đồ thị dưới. Suất điện động tự cảm có độ lớn cực đại trong khoảng thời gian nào?",
+          "dap_an": [
+            "Từ $10$ đến $12\\ \\mathrm{ms}$",
+            "Từ $8$ đến $10\\ \\mathrm{ms}$",
+            "Từ $4$ đến $8\\ \\mathrm{ms}$",
+            "Từ $0$ đến $4\\ \\mathrm{ms}$"
+          ],
+          "giai_thich": "$|\\varepsilon_{tc}| = L\\,|di/dt|$ phụ thuộc độ dốc chứ không phụ thuộc giá trị của $i$. Độ dốc lần lượt là $0{,}5$; $1{,}25$; $0$; $1{,}5\\ \\mathrm{A/s}$, lớn nhất ở đoạn cuối. Từ $8$ đến $10\\ \\mathrm{ms}$ dòng lớn nhất nhưng không đổi nên $\\varepsilon_{tc} = 0$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 6, Bài ôn 5; slide Bai giang Chuong 4, trang 34–37",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-do-thi-dong.svg",
+            "chu_thich": "Dòng điện i qua cuộn dây theo thời gian t."
+          }
+        },
+        {
+          "id": "c4-37",
+          "hoi": "Mạch có $\\varepsilon = 120\\ \\mathrm{V}$, $L = 50\\ \\mathrm{mH}$, $R = 100\\ \\Omega$, dòng đang ổn định thì ngắt khóa, $i = \\dfrac{\\varepsilon}{R}e^{-Rt/L}$. Suất điện động tự cảm lúc $t = 50\\ \\mu\\mathrm{s}$ sau khi ngắt là bao nhiêu?",
+          "dap_an": [
+            "$108{,}6\\ \\mathrm{V}$",
+            "$11{,}4\\ \\mathrm{V}$",
+            "$98{,}2\\ \\mathrm{V}$",
+            "$120\\ \\mathrm{V}$"
+          ],
+          "giai_thich": "$\\varepsilon_{tc} = -L\\dfrac{di}{dt} = \\varepsilon e^{-Rt/L}$, với $\\dfrac{Rt}{L} = \\dfrac{100 \\cdot 50 \\cdot 10^{-6}}{50 \\cdot 10^{-3}} = 0{,}1$, nên $\\varepsilon_{tc} = 120e^{-0{,}1} \\approx 108{,}6\\ \\mathrm{V}$. $11{,}4\\ \\mathrm{V}$ là dùng $1 - e^{-0{,}1}$; $98{,}2\\ \\mathrm{V}$ là nhân đôi số mũ; $120\\ \\mathrm{V}$ chỉ đúng tại $t = 0$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 7 và phần E; đề cuối kỳ 08/2020, câu 3a"
+        },
+        {
+          "id": "c4-38",
+          "hoi": "Mạch có $\\varepsilon = 120\\ \\mathrm{V}$, $L = 50\\ \\mathrm{mH}$, $R = 100\\ \\Omega$. Năng lượng từ trường tích trong cuộn dây lúc $t = 50\\ \\mu\\mathrm{s}$ kể từ khi đóng khóa là bao nhiêu?",
+          "dap_an": [
+            "$0{,}326\\ \\mathrm{mJ}$",
+            "$36\\ \\mathrm{mJ}$",
+            "$29{,}5\\ \\mathrm{mJ}$",
+            "$2{,}86\\ \\mathrm{mJ}$"
+          ],
+          "giai_thich": "$i = 1{,}2(1 - e^{-0{,}1}) \\approx 0{,}114\\ \\mathrm{A}$, $W_m = \\tfrac12Li^2 = 0{,}5 \\cdot 0{,}05 \\cdot 0{,}114^2 \\approx 3{,}26 \\cdot 10^{-4}\\ \\mathrm{J}$. $36\\ \\mathrm{mJ}$ là năng lượng cực đại $\\tfrac12LI^2$; $29{,}5\\ \\mathrm{mJ}$ là dùng nhầm $i$ của lúc ngắt mạch; $2{,}86\\ \\mathrm{mJ}$ là quên bình phương $i$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 8 và phần E; đề cuối kỳ 08/2020, câu 3b"
+        },
+        {
+          "id": "c4-39",
+          "hoi": "Mạch có $\\varepsilon = 80\\ \\mathrm{V}$, $L = 25\\ \\mathrm{mH}$, $R = 50\\ \\Omega$, dòng đang ổn định thì ngắt khóa. Năng lượng từ trường còn lại trong cuộn dây lúc $t = 50\\ \\mu\\mathrm{s}$ sau khi ngắt là bao nhiêu?",
+          "dap_an": [
+            "$26{,}2\\ \\mathrm{mJ}$",
+            "$32\\ \\mathrm{mJ}$",
+            "$5{,}8\\ \\mathrm{mJ}$",
+            "$29{,}0\\ \\mathrm{mJ}$"
+          ],
+          "giai_thich": "$i = 1{,}6e^{-0{,}1} \\approx 1{,}448\\ \\mathrm{A}$, $W_m = \\tfrac12 \\cdot 0{,}025 \\cdot 1{,}448^2 \\approx 26{,}2\\ \\mathrm{mJ}$. $32\\ \\mathrm{mJ}$ là năng lượng lúc vừa ngắt; $5{,}8\\ \\mathrm{mJ}$ là phần đã giải phóng ($32 - 26{,}2$); $29{,}0\\ \\mathrm{mJ}$ là chỉ nhân $e^{-0{,}1}$ một lần, quên năng lượng tỉ lệ $i^2$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 8 và phần E, Bài ôn 6; slide Bai giang Chuong 4, trang 38–39"
+        },
+        {
+          "id": "c4-40",
+          "hoi": "Cuộn dây chữ nhật $40$ vòng, mỗi vòng $10 \\times 20\\ \\mathrm{cm}$, điện trở tổng $10\\ \\Omega$, đặt trong từ trường đều vuông góc mặt cuộn, $B = 1{,}0\\cos(25t)$ (T, s). Dòng cảm ứng cực đại là bao nhiêu?",
+          "dap_an": [
+            "$2\\ \\mathrm{A}$",
+            "$0{,}05\\ \\mathrm{A}$",
+            "$0{,}08\\ \\mathrm{A}$",
+            "$1{,}41\\ \\mathrm{A}$"
+          ],
+          "giai_thich": "$\\varepsilon_0 = NSB_0\\omega = 40 \\cdot 0{,}02 \\cdot 1 \\cdot 25 = 20\\ \\mathrm{V}$, $I_{max} = 20/10 = 2\\ \\mathrm{A}$. Quên $N$ ra $0{,}05\\ \\mathrm{A}$; quên nhân $\\omega = 25$ khi đạo hàm ra $0{,}08\\ \\mathrm{A}$; $1{,}41\\ \\mathrm{A}$ là giá trị hiệu dụng.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 3 và phần E; đề cuối kỳ 04/07/2025, ca 3, câu 2"
+        },
+        {
+          "id": "c4-41",
+          "hoi": "Khung dây hình vuông cạnh $10\\ \\mathrm{cm}$, điện trở $10\\ \\Omega$, mặt phẳng vuông góc đường sức của từ trường $B = 0{,}1\\sin(150t)$ (T, s). Dòng cảm ứng cực đại trong khung là bao nhiêu?",
+          "dap_an": [
+            "$15\\ \\mathrm{mA}$",
+            "$0{,}1\\ \\mathrm{mA}$",
+            "$150\\ \\mathrm{mA}$",
+            "$10{,}6\\ \\mathrm{mA}$"
+          ],
+          "giai_thich": "$\\varepsilon_0 = B_0a^2\\omega = 0{,}1 \\cdot 0{,}01 \\cdot 150 = 0{,}15\\ \\mathrm{V}$, $I_{max} = 0{,}15/10 = 15\\ \\mathrm{mA}$. Quên $\\omega$ ra $0{,}1\\ \\mathrm{mA}$; quên chia $R$ ra số $150$; chia $\\sqrt2$ ra $10{,}6\\ \\mathrm{mA}$ là giá trị hiệu dụng.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 3 và phần E; đề cuối kỳ 04/07/2025, ca 1, câu 2"
+        },
+        {
+          "id": "c4-42",
+          "hoi": "Mặt phẳng diện tích $1{,}0\\ \\mathrm{m^2}$ nằm trong từ trường đều $B = 10^{-3}\\ \\mathrm{T}$, $\\vec B$ hợp với mặt phẳng góc $30^\\circ$. Từ thông qua mặt phẳng là bao nhiêu?",
+          "dap_an": [
+            "$5 \\cdot 10^{-4}\\ \\mathrm{Wb}$",
+            "$8{,}66 \\cdot 10^{-4}\\ \\mathrm{Wb}$",
+            "$10^{-3}\\ \\mathrm{Wb}$",
+            "$0\\ \\mathrm{Wb}$"
+          ],
+          "giai_thich": "Góc $30^\\circ$ là góc với mặt phẳng nên góc với pháp tuyến là $60^\\circ$: $\\Phi = BS\\cos60^\\circ = BS\\sin30^\\circ = 5 \\cdot 10^{-4}\\ \\mathrm{Wb}$. $8{,}66 \\cdot 10^{-4}$ là dùng $\\cos30^\\circ$; $10^{-3}$ chỉ đúng khi $\\vec B$ vuông góc mặt phẳng; $0$ khi $\\vec B$ song song mặt phẳng.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 1 và phần E; đề cuối kỳ 04/07/2025, ca 1, câu 1.2"
+        },
+        {
+          "id": "c4-43",
+          "hoi": "Trong phương trình $\\varepsilon i\\,dt = Ri^2dt + Li\\,di$ của mạch $RL$ lúc đóng khóa, số hạng $Li\\,di$ là gì?",
+          "dap_an": [
+            "Phần năng lượng tích vào từ trường của ống dây",
+            "Phần điện năng biến thành nhiệt trên điện trở",
+            "Toàn bộ điện năng do nguồn điện sinh ra",
+            "Phần năng lượng tích vào điện trường của nguồn"
+          ],
+          "giai_thich": "$\\varepsilon i\\,dt$ là điện năng nguồn sinh ra, $Ri^2dt$ là nhiệt trên điện trở, phần còn lại $Li\\,di$ dự trữ dưới dạng năng lượng từ trường. Cộng dồn từ $0$ đến $I$ được $W_m = \\tfrac12LI^2$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 8; slide Bai giang Chuong 4, trang 23–24"
+        },
+        {
+          "id": "c4-44",
+          "hoi": "Khi ngắt mạch có ống dây, vì sao nhiệt tỏa ra trong mạch lớn hơn năng lượng do nguồn điện cung cấp lúc đó?",
+          "dap_an": [
+            "Vì ống dây trả lại năng lượng từ trường đã tích",
+            "Vì điện trở của mạch tăng lên khi ngắt khóa",
+            "Vì hệ số tự cảm của ống dây tăng lên",
+            "Vì dòng tự cảm chạy ngược chiều dòng chính"
+          ],
+          "giai_thich": "Lúc đóng mạch, một phần điện năng được tích thành năng lượng từ trường $\\tfrac12LI^2$. Lúc ngắt mạch, dòng tự cảm cùng chiều dòng chính, phần năng lượng đã tích được giải phóng và biến thành nhiệt.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 8; slide Bai giang Chuong 4, trang 22"
+        },
+        {
+          "id": "c4-45",
+          "hoi": "Khung dây kín chuyển động đều qua một vùng có từ trường đều như hình dưới. Ở vị trí nào trong khung không có dòng cảm ứng?",
+          "dap_an": [
+            "Chỉ ở vị trí (2)",
+            "Chỉ ở vị trí (1)",
+            "Ở vị trí (1) và (3)",
+            "Không có vị trí nào"
+          ],
+          "giai_thich": "Ở (2) khung nằm trọn trong vùng từ trường đều nên $\\Phi = BS$ không đổi, $\\varepsilon_c = 0$ dù khung vẫn chạy. Ở (1) từ thông đang tăng, ở (3) từ thông đang giảm nên đều có dòng, và hai dòng này ngược chiều nhau.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4 và phần E; bài tập Chương 4, câu 14",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-khung-qua-tu-truong.svg",
+            "chu_thich": "Khung màu cam đi từ trái sang phải, vẽ ở ba vị trí: đang vào, nằm trọn bên trong, đang ra."
+          }
+        },
+        {
+          "id": "c4-46",
+          "hoi": "Thanh khối lượng $m$, dài $\\ell$ trượt không ma sát trên hai ray nối với điện trở $R$ như hình dưới, trong từ trường đều $B$ hướng vào trang. Thanh được đẩy cho vận tốc đầu $v_0$ rồi thả tự do. Vận tốc của thanh theo thời gian là gì?",
+          "dap_an": [
+            "$v = v_0e^{-\\frac{B^2\\ell^2}{mR}t}$",
+            "$v = v_0e^{-\\frac{mR}{B^2\\ell^2}t}$",
+            "$v = v_0\\left(1 - \\frac{B^2\\ell^2}{mR}t\\right)$",
+            "$v = v_0$, vì không có ma sát"
+          ],
+          "giai_thich": "Lực từ $F = BI\\ell = \\dfrac{B^2\\ell^2v}{R}$ cản chuyển động: $m\\dfrac{dv}{dt} = -\\dfrac{B^2\\ell^2}{R}v$, nghiệm là hàm mũ giảm với hệ số $\\dfrac{B^2\\ell^2}{mR}$. Lực giảm dần theo $v$ nên thanh không chậm dần đều.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4 và phần E; bài tập Chương 4, câu 13",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-thanh-hai-ray.svg",
+            "chu_thich": "Thanh màu cam trượt sang phải trên hai ray; dấu × là từ trường hướng vào trang."
+          }
+        },
+        {
+          "id": "c4-47",
+          "hoi": "Đoạn dây thẳng dài $40\\ \\mathrm{cm}$ chuyển động đều $5\\ \\mathrm{m/s}$ vuông góc với đường sức của từ trường đều. Hiệu điện thế hai đầu dây là $0{,}6\\ \\mathrm{V}$. Cảm ứng từ $B$ bằng bao nhiêu?",
+          "dap_an": [
+            "$0{,}3\\ \\mathrm{T}$",
+            "$1{,}2\\ \\mathrm{T}$",
+            "$0{,}003\\ \\mathrm{T}$",
+            "$3{,}33\\ \\mathrm{T}$"
+          ],
+          "giai_thich": "$U = B\\ell v$ nên $B = \\dfrac{0{,}6}{0{,}4 \\cdot 5} = 0{,}3\\ \\mathrm{T}$. Nhân $U\\ell v$ ra $1{,}2$; để $\\ell = 40$ (cm) ra $0{,}003$; lấy ngược $\\ell v/U$ ra $3{,}33$.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4, Bài 8; slide Bai giang Chuong 4, trang 11, 32; bài tập Chương 4, câu 8"
+        },
+        {
+          "id": "c4-48",
+          "hoi": "Solenoid lõi không khí $300$ vòng, dài $25\\ \\mathrm{cm}$, tiết diện $4\\ \\mathrm{cm^2}$. Dòng qua ống giảm với tốc độ $50\\ \\mathrm{A/s}$. Suất điện động tự cảm là bao nhiêu? ($\\mu_0 = 4\\pi \\cdot 10^{-7}\\ \\mathrm{H/m}$)",
+          "dap_an": [
+            "$9{,}05\\ \\mathrm{mV}$",
+            "$0{,}0302\\ \\mathrm{mV}$",
+            "$0{,}0905\\ \\mathrm{mV}$",
+            "$3{,}62\\ \\mathrm{mV}$"
+          ],
+          "giai_thich": "$L = \\mu_0\\dfrac{N^2}{\\ell}S = 4\\pi \\cdot 10^{-7} \\cdot \\dfrac{300^2}{0{,}25} \\cdot 4 \\cdot 10^{-4} \\approx 0{,}181\\ \\mathrm{mH}$, $\\varepsilon_{tc} = -L\\dfrac{di}{dt} = 0{,}181 \\cdot 50 \\approx 9{,}05\\ \\mathrm{mV}$. Dùng $N$ thay $N^2$ ra $0{,}0302\\ \\mathrm{mV}$; để $\\ell = 25$ (cm) ra $0{,}0905\\ \\mathrm{mV}$; $3{,}62$ là lấy $L$ chia cho $50$ rồi nhầm đơn vị.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 6, Ví dụ 4.4; slide Bai giang Chuong 4, trang 15–16"
+        },
+        {
+          "id": "c4-49",
+          "hoi": "Trong quá trình dòng điện tăng dần sau khi đóng khóa mạch $RL$, đại lượng nào giảm dần?",
+          "dap_an": [
+            "Suất điện động tự cảm $|\\varepsilon_{tc}|$",
+            "Năng lượng từ trường trong cuộn cảm",
+            "Hiệu điện thế $Ri$ trên điện trở",
+            "Hằng số thời gian $\\tau_L$ của mạch"
+          ],
+          "giai_thich": "$|\\varepsilon_{tc}| = \\varepsilon e^{-t/\\tau_L}$: lớn nhất ($=\\varepsilon$) lúc $t = 0$ rồi giảm về $0$. Khi đó $i$ tăng nên $Ri$ và $\\tfrac12Li^2$ đều tăng, còn $\\tau_L = L/R$ là hằng số.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 7; slide Bai giang Chuong 4, trang 17–18"
+        },
+        {
+          "id": "c4-50",
+          "hoi": "Ống dây $200$ vòng có dòng $1{,}75\\ \\mathrm{A}$ chạy qua, từ thông qua mỗi vòng là $3{,}7 \\cdot 10^{-4}\\ \\mathrm{Wb}$. Năng lượng từ trường trong ống dây là bao nhiêu?",
+          "dap_an": [
+            "$0{,}0648\\ \\mathrm{J}$",
+            "$3{,}24 \\cdot 10^{-4}\\ \\mathrm{J}$",
+            "$0{,}130\\ \\mathrm{J}$",
+            "$0{,}0370\\ \\mathrm{J}$"
+          ],
+          "giai_thich": "$LI = N\\Phi$ nên $W_m = \\tfrac12LI^2 = \\tfrac12N\\Phi I = 0{,}5 \\cdot 200 \\cdot 3{,}7 \\cdot 10^{-4} \\cdot 1{,}75 \\approx 0{,}0648\\ \\mathrm{J}$. Quên $N$ ra $3{,}24 \\cdot 10^{-4}\\ \\mathrm{J}$; quên $\\tfrac12$ ra $0{,}130\\ \\mathrm{J}$; quên nhân $I$ ra $0{,}0370\\ \\mathrm{J}$.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 8, Bài 21; bài tập Chương 4, câu 21"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "nhom": "Bài giảng",
+      "ten": "Chương 5 - Giao thoa ánh sáng",
+      "cau": [
+        {
+          "id": "c5-01",
+          "hoi": "Ánh sáng đi quãng đường $s$ trong môi trường đồng tính chiết suất $n$. Quang lộ $L$ của đoạn đường đó là gì?",
+          "dap_an": [
+            "$L = ns$",
+            "$L = s/n$",
+            "$L = s$",
+            "$L = n/s$"
+          ],
+          "giai_thich": "Quang lộ là quãng đường ánh sáng đi được trong chân không trong cùng thời gian: $L = ct$. Vì $c = nv$ nên $L = nvt = ns$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 1; slide Bai giang Chuong 5, trang 4"
+        },
+        {
+          "id": "c5-02",
+          "hoi": "Tia sáng đi $2\\ \\mathrm{mm}$ trong không khí ($n = 1$) rồi đi tiếp $3\\ \\mathrm{mm}$ trong thủy tinh ($n = 1{,}5$). Tổng quang lộ là bao nhiêu?",
+          "dap_an": [
+            "$6{,}5\\ \\mathrm{mm}$",
+            "$5\\ \\mathrm{mm}$",
+            "$7{,}5\\ \\mathrm{mm}$",
+            "$4\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "$L = \\sum n_is_i = 1 \\cdot 2 + 1{,}5 \\cdot 3 = 6{,}5\\ \\mathrm{mm}$. $5\\ \\mathrm{mm}$ là quãng đường hình học; $7{,}5\\ \\mathrm{mm}$ là nhân $1{,}5$ cho cả hai đoạn; $4\\ \\mathrm{mm}$ là chia cho $n$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 1; slide Bai giang Chuong 5, trang 5"
+        },
+        {
+          "id": "c5-03",
+          "hoi": "Sóng ánh sáng tại điểm $M$ trễ pha hơn sóng tại nguồn $O$ một lượng bao nhiêu? ($L$ là quang lộ trên đoạn $OM$, $\\lambda$ là bước sóng trong chân không)",
+          "dap_an": [
+            "$\\Delta\\varphi = \\dfrac{2\\pi L}{\\lambda}$",
+            "$\\Delta\\varphi = \\dfrac{\\pi L}{\\lambda}$",
+            "$\\Delta\\varphi = \\dfrac{2\\pi\\lambda}{L}$",
+            "$\\Delta\\varphi = \\dfrac{L}{2\\pi\\lambda}$"
+          ],
+          "giai_thich": "Cứ quang lộ dài thêm một $\\lambda$ thì pha chậm thêm $2\\pi$, nên $\\Delta\\varphi = 2\\pi L/\\lambda$. Kiểm nhanh: thay $L = \\lambda$ phải ra $2\\pi$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 2; slide Bai giang Chuong 5, trang 6"
+        },
+        {
+          "id": "c5-04",
+          "hoi": "Biên độ của một sóng ánh sáng tăng gấp $3$ lần thì cường độ sáng thay đổi thế nào?",
+          "dap_an": [
+            "Tăng $9$ lần",
+            "Tăng $3$ lần",
+            "Tăng $6$ lần",
+            "Tăng $\\sqrt3$ lần"
+          ],
+          "giai_thich": "Cường độ tỉ lệ với bình phương biên độ, $I = ka^2$, nên tăng $3^2 = 9$ lần.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 2; slide Bai giang Chuong 5, trang 7"
+        },
+        {
+          "id": "c5-05",
+          "hoi": "Hai sóng ánh sáng gặp nhau cho giao thoa ổn định khi thỏa điều kiện nào?",
+          "dap_an": [
+            "Cùng tần số và độ lệch pha không đổi theo thời gian",
+            "Cùng biên độ và truyền theo cùng một hướng",
+            "Cùng cường độ và phát ra từ hai đèn giống hệt nhau",
+            "Khác tần số nhưng có cùng pha ban đầu"
+          ],
+          "giai_thich": "Đó là điều kiện của hai sóng kết hợp. Biên độ bằng nhau chỉ làm vân tối tối hẳn chứ không phải điều kiện để có giao thoa. Hai đèn riêng biệt có độ lệch pha thay đổi ngẫu nhiên nên không kết hợp.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 3; slide Bai giang Chuong 5, trang 10–11, 14"
+        },
+        {
+          "id": "c5-06",
+          "hoi": "Hai sóng không kết hợp có cường độ $I_1$, $I_2$ chồng lên nhau. Cường độ trung bình tại một điểm là bao nhiêu?",
+          "dap_an": [
+            "$I_1 + I_2$ tại mọi điểm",
+            "$(\\sqrt{I_1} + \\sqrt{I_2})^2$ tại mọi điểm",
+            "$(\\sqrt{I_1} - \\sqrt{I_2})^2$ tại mọi điểm",
+            "Bằng $0$ tại một số điểm"
+          ],
+          "giai_thich": "Độ lệch pha thay đổi theo thời gian nên trung bình của $\\cos\\Delta\\varphi$ bằng $0$, số hạng giao thoa biến mất, còn $\\bar I = I_1 + I_2$. Không có vân sáng, vân tối.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 3; slide Bai giang Chuong 5, trang 12–13"
+        },
+        {
+          "id": "c5-07",
+          "hoi": "Hai sóng kết hợp cùng pha ban đầu, cùng cường độ $I_1$, gặp nhau tại điểm có hiệu quang lộ $\\Delta L = 2\\lambda$. Cường độ sáng tại đó là bao nhiêu?",
+          "dap_an": [
+            "$4I_1$",
+            "$2I_1$",
+            "$I_1$",
+            "$0$"
+          ],
+          "giai_thich": "$\\Delta L = 2\\lambda$ là số nguyên lần $\\lambda$ nên là cực đại: $I = (\\sqrt{I_1} + \\sqrt{I_1})^2 = 4I_1$. $2I_1$ là khi hai sóng không kết hợp; $0$ là cực tiểu.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 3; slide Bai giang Chuong 5, trang 10, 24"
+        },
+        {
+          "id": "c5-08",
+          "hoi": "Hiệu quang lộ của hai sóng kết hợp cùng pha ban đầu phải bằng bao nhiêu để có giao thoa cực tiểu? ($k$ nguyên)",
+          "dap_an": [
+            "$\\left(k + \\tfrac12\\right)\\lambda$",
+            "$k\\lambda$",
+            "$\\left(k + \\tfrac14\\right)\\lambda$",
+            "$2k\\lambda$"
+          ],
+          "giai_thich": "Cực tiểu khi $\\cos\\Delta\\varphi = -1$, $\\Delta\\varphi = (2k+1)\\pi$, tức $\\Delta L = (k + \\tfrac12)\\lambda$. $k\\lambda$ là cực đại.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 3; slide Bai giang Chuong 5, trang 11"
+        },
+        {
+          "id": "c5-09",
+          "hoi": "Hai sóng kết hợp có cường độ $I_1 = 4I_0$ và $I_2 = I_0$. Tỉ số $I_{max}/I_{min}$ khi giao thoa là bao nhiêu?",
+          "dap_an": [
+            "$9$",
+            "$4$",
+            "$5/3$",
+            "$3$"
+          ],
+          "giai_thich": "$I_{max} = (\\sqrt{4I_0} + \\sqrt{I_0})^2 = 9I_0$, $I_{min} = (\\sqrt{4I_0} - \\sqrt{I_0})^2 = I_0$, tỉ số $9$. $4$ là tỉ số hai cường độ; $5/3$ là lấy $(I_1+I_2)/(I_1-I_2)$; $3$ là tỉ số biên độ, quên bình phương.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 3; slide Bai giang Chuong 5, trang 10–11"
+        },
+        {
+          "id": "c5-10",
+          "hoi": "Nguyên tắc chung để tạo ra hai sóng ánh sáng kết hợp là gì?",
+          "dap_an": [
+            "Tách sóng từ một nguồn thành hai rồi cho gặp lại",
+            "Dùng hai bóng đèn cùng loại đặt cạnh nhau",
+            "Dùng hai nguồn khác màu nhưng cùng cường độ",
+            "Tăng cường độ của một nguồn lên thật lớn"
+          ],
+          "giai_thich": "Hai sóng tách ra từ cùng một nguồn có cùng tần số và độ lệch pha chỉ do hiệu quang lộ quyết định, nên không đổi theo thời gian. Hai khe Young, bản mỏng, nêm, vân Newton đều dùng nguyên tắc này.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 3; slide Bai giang Chuong 5, trang 14"
+        },
+        {
+          "id": "c5-11",
+          "hoi": "Trong thí nghiệm Young, hai khe cách nhau $\\ell$, màn cách khe $D$. Công thức khoảng vân là gì?",
+          "dap_an": [
+            "$i = \\dfrac{\\lambda D}{\\ell}$",
+            "$i = \\dfrac{\\ell D}{\\lambda}$",
+            "$i = \\dfrac{\\lambda\\ell}{D}$",
+            "$i = \\dfrac{\\lambda D}{2\\ell}$"
+          ],
+          "giai_thich": "Vân sáng bậc $k$ có $\\ell y/D = k\\lambda$, tức $y = k\\lambda D/\\ell$. Hai vân liên tiếp cách nhau $i = \\lambda D/\\ell$. $\\lambda D/(2\\ell)$ là khoảng cách từ vân sáng tới vân tối kề nó.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4; slide Bai giang Chuong 5, trang 19"
+        },
+        {
+          "id": "c5-12",
+          "hoi": "Chiếu laser $632{,}8\\ \\mathrm{nm}$ vào hai khe cách nhau $0{,}2\\ \\mathrm{mm}$, màn cách khe $5\\ \\mathrm{m}$. Khoảng cách giữa hai vân sáng liên tiếp là bao nhiêu?",
+          "dap_an": [
+            "$1{,}58\\ \\mathrm{cm}$",
+            "$0{,}79\\ \\mathrm{cm}$",
+            "$3{,}16\\ \\mathrm{cm}$",
+            "$0{,}158\\ \\mathrm{cm}$"
+          ],
+          "giai_thich": "$i = \\dfrac{\\lambda D}{\\ell} = \\dfrac{632{,}8 \\cdot 10^{-9} \\cdot 5}{0{,}2 \\cdot 10^{-3}} = 1{,}58 \\cdot 10^{-2}\\ \\mathrm{m}$. $0{,}79\\ \\mathrm{cm}$ là nửa khoảng vân; $3{,}16\\ \\mathrm{cm}$ là hai khoảng vân; $0{,}158\\ \\mathrm{cm}$ là đổi sai đơn vị.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 và phần D; bài tập Chương 5, bài 1"
+        },
+        {
+          "id": "c5-13",
+          "hoi": "Trong thí nghiệm Young, tăng $D$ lên gấp đôi và giảm khoảng cách hai khe $\\ell$ còn một nửa thì khoảng vân thay đổi thế nào?",
+          "dap_an": [
+            "Tăng $4$ lần",
+            "Tăng $2$ lần",
+            "Không đổi",
+            "Giảm $4$ lần"
+          ],
+          "giai_thich": "$i = \\lambda D/\\ell$ tỉ lệ thuận với $D$ và tỉ lệ nghịch với $\\ell$, nên $i$ tăng $2 \\cdot 2 = 4$ lần.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4; slide Bai giang Chuong 5, trang 19"
+        },
+        {
+          "id": "c5-14",
+          "hoi": "Thí nghiệm Young như hình dưới có $\\ell = 0{,}150\\ \\mathrm{mm}$, $D = 120\\ \\mathrm{cm}$, $\\lambda = 833\\ \\mathrm{nm}$. Tại điểm $P$ có $y = 2{,}00\\ \\mathrm{cm}$ là vân gì?",
+          "dap_an": [
+            "Vân sáng bậc 3",
+            "Vân tối bậc 3",
+            "Vân sáng bậc 2",
+            "Vân tối bậc 4"
+          ],
+          "giai_thich": "$\\Delta L = \\ell\\dfrac{y}{D} = 0{,}150 \\cdot 10^{-3} \\cdot \\dfrac{2}{120} = 2{,}50\\ \\mu\\mathrm{m}$, $\\dfrac{\\Delta L}{\\lambda} = \\dfrac{2500}{833} \\approx 3$: số nguyên nên là vân sáng bậc $3$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4, Ví dụ 1; slide Bai giang Chuong 5, trang 20",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c5-hai-khe-young.svg",
+            "chu_thich": "ℓ: khoảng cách hai khe, D: khoảng cách từ khe tới màn, y: khoảng cách từ P tới vân trung tâm O."
+          }
+        },
+        {
+          "id": "c5-15",
+          "hoi": "Trên màn thí nghiệm Young, hai vân sáng liên tiếp cách nhau $6{,}5\\ \\mathrm{cm}$. Tại vị trí cách vân sáng trung tâm $9{,}8\\ \\mathrm{cm}$ là vân gì?",
+          "dap_an": [
+            "Vân tối bậc 2",
+            "Vân tối bậc 1",
+            "Vân sáng bậc 2",
+            "Vân sáng bậc 1"
+          ],
+          "giai_thich": "$y/i = 9{,}8/6{,}5 \\approx 1{,}5 = k + \\tfrac12$ với $k = 1$, nên là vân tối. Vân tối bậc 1 ứng với $k = 0$, vậy $k = 1$ là vân tối bậc $2$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 và phần D; bài tập Chương 5, bài 3"
+        },
+        {
+          "id": "c5-16",
+          "hoi": "Hai khe Young cách nhau $0{,}320\\ \\mathrm{mm}$, ánh sáng $500\\ \\mathrm{nm}$. Kể cả vân trung tâm, có bao nhiêu vân sáng trong khoảng góc $-45^\\circ < \\theta < +45^\\circ$?",
+          "dap_an": [
+            "$905$",
+            "$904$",
+            "$453$",
+            "$1281$"
+          ],
+          "giai_thich": "$|k| < \\dfrac{\\ell\\sin45^\\circ}{\\lambda} = 452{,}5$ nên $k$ từ $-452$ đến $452$: $2 \\cdot 452 + 1 = 905$ vân. $904$ là quên vân trung tâm; $453$ là chỉ đếm một phía; $1281$ là quên nhân $\\sin45^\\circ$.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 4, Ví dụ 2; slide Bai giang Chuong 5, trang 21"
+        },
+        {
+          "id": "c5-17",
+          "hoi": "Chiếu đồng thời $\\lambda = 400\\ \\mathrm{nm}$ và $\\lambda' = 600\\ \\mathrm{nm}$ vào hai khe Young, $\\ell = 0{,}2\\ \\mathrm{mm}$, $D = 1{,}5\\ \\mathrm{m}$. Vân sáng của hai bức xạ trùng nhau gần vân trung tâm nhất tại đâu?",
+          "dap_an": [
+            "$9\\ \\mathrm{mm}$",
+            "$4{,}5\\ \\mathrm{mm}$",
+            "$3\\ \\mathrm{mm}$",
+            "$18\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "$i = 3\\ \\mathrm{mm}$, $i' = 4{,}5\\ \\mathrm{mm}$. $k \\cdot 400 = k' \\cdot 600$ cho $k/k' = 3/2$, trùng đầu tiên khi $k = 3$, $k' = 2$: $y = 9\\ \\mathrm{mm}$. $3$ và $4{,}5\\ \\mathrm{mm}$ là vân bậc 1 của từng bức xạ; $18\\ \\mathrm{mm}$ là lần trùng thứ hai.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 và phần D; đề cuối kỳ 04/07/2025, ca 1, câu 3.1a"
+        },
+        {
+          "id": "c5-18",
+          "hoi": "Thí nghiệm Young với $\\ell = 0{,}2\\ \\mathrm{mm}$, $D = 1{,}5\\ \\mathrm{m}$. Khoảng cách từ vân sáng bậc 3 của $\\lambda = 400\\ \\mathrm{nm}$ đến vân tối bậc 5 của $\\lambda' = 600\\ \\mathrm{nm}$ ở cùng phía vân trung tâm là bao nhiêu?",
+          "dap_an": [
+            "$11{,}25\\ \\mathrm{mm}$",
+            "$15{,}75\\ \\mathrm{mm}$",
+            "$13{,}5\\ \\mathrm{mm}$",
+            "$4{,}5\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "Vân sáng bậc 3: $3 \\cdot 3 = 9\\ \\mathrm{mm}$. Vân tối bậc 5 ứng với $k = 4$: $4{,}5 \\cdot 4{,}5 = 20{,}25\\ \\mathrm{mm}$. Cách nhau $11{,}25\\ \\mathrm{mm}$. Lấy $k = 5$ cho vân tối ra $15{,}75$; coi là vân sáng bậc 5 ra $13{,}5$; dùng $i$ của $\\lambda$ cho cả hai ra $4{,}5$.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 4 và phần D; đề cuối kỳ 04/07/2025, ca 1, câu 3.1b"
+        },
+        {
+          "id": "c5-19",
+          "hoi": "Hai khe Young cách nhau $1{,}5\\ \\mathrm{mm}$. Vân sáng bậc 5 cách vân trung tâm $2\\ \\mathrm{mm}$; dời màn ra xa thêm $25\\ \\mathrm{cm}$ thì vân này cách vân trung tâm $2{,}5\\ \\mathrm{mm}$. Bước sóng ánh sáng là bao nhiêu?",
+          "dap_an": [
+            "$600\\ \\mathrm{nm}$",
+            "$480\\ \\mathrm{nm}$",
+            "$750\\ \\mathrm{nm}$",
+            "$500\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "$i = 0{,}4\\ \\mathrm{mm}$, $i' = 0{,}5\\ \\mathrm{mm}$. Trừ hai khoảng vân để khử $D$: $\\lambda = \\dfrac{\\ell(i'-i)}{\\Delta D} = \\dfrac{1{,}5 \\cdot 10^{-3} \\cdot 0{,}1 \\cdot 10^{-3}}{0{,}25} = 600\\ \\mathrm{nm}$. Từ đó $D = 1\\ \\mathrm{m}$. Ghép nhầm $i$ với khoảng cách sau khi dời ra $480\\ \\mathrm{nm}$; ghép $i'$ với khoảng cách trước khi dời ra $750\\ \\mathrm{nm}$.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 4 và phần D; đề cuối kỳ 06/2022, câu 3a"
+        },
+        {
+          "id": "c5-20",
+          "hoi": "Hai khe Young cách nhau $0{,}5\\ \\mathrm{mm}$, màn cách khe $3{,}3\\ \\mathrm{m}$, vân sáng đầu tiên cách vân trung tâm $3{,}4\\ \\mathrm{mm}$. Bước sóng ánh sáng là bao nhiêu?",
+          "dap_an": [
+            "$515\\ \\mathrm{nm}$",
+            "$1030\\ \\mathrm{nm}$",
+            "$485\\ \\mathrm{nm}$",
+            "$258\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "$\\lambda = \\dfrac{\\ell y}{D} = \\dfrac{0{,}5 \\cdot 10^{-3} \\cdot 3{,}4 \\cdot 10^{-3}}{3{,}3} \\approx 515\\ \\mathrm{nm}$. $1030\\ \\mathrm{nm}$ là coi đó là vân tối bậc 1; $485\\ \\mathrm{nm}$ là đảo $y$ và $D$; $258\\ \\mathrm{nm}$ là coi là vân sáng bậc 2.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4 và phần D; đề cuối kỳ 04/07/2025, ca 3, câu 3a"
+        },
+        {
+          "id": "c5-21",
+          "hoi": "Nguồn phát hai bước sóng $430\\ \\mathrm{nm}$ và $510\\ \\mathrm{nm}$ chiếu vào hai khe Young cách nhau $0{,}025\\ \\mathrm{mm}$, màn cách khe $1{,}5\\ \\mathrm{m}$. Hai vân sáng bậc 3 của hai bước sóng (cùng phía) cách nhau bao nhiêu?",
+          "dap_an": [
+            "$1{,}44\\ \\mathrm{cm}$",
+            "$0{,}48\\ \\mathrm{cm}$",
+            "$7{,}74\\ \\mathrm{cm}$",
+            "$9{,}18\\ \\mathrm{cm}$"
+          ],
+          "giai_thich": "$\\Delta y = 3(\\lambda_2 - \\lambda_1)\\dfrac{D}{\\ell} = 3 \\cdot 80 \\cdot 10^{-9} \\cdot \\dfrac{1{,}5}{0{,}025 \\cdot 10^{-3}} = 1{,}44\\ \\mathrm{cm}$. $0{,}48\\ \\mathrm{cm}$ là quên nhân bậc 3; $7{,}74$ và $9{,}18\\ \\mathrm{cm}$ là vị trí vân bậc 3 của từng bước sóng.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4, Ví dụ 3; slide Bai giang Chuong 5, trang 22, 42"
+        },
+        {
+          "id": "c5-22",
+          "hoi": "Hình dưới là hệ vân Young trên màn, $O$ là vân sáng trung tâm, khoảng vân $i = 2\\ \\mathrm{mm}$. Khoảng cách $MN$ là bao nhiêu?",
+          "dap_an": [
+            "$3\\ \\mathrm{mm}$",
+            "$4\\ \\mathrm{mm}$",
+            "$2\\ \\mathrm{mm}$",
+            "$7\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "$M$ là vân sáng bậc 2: $y_M = 2i$. $N$ là vân tối bậc 4: $y_N = 3{,}5i$. $MN = 1{,}5i = 3\\ \\mathrm{mm}$. $4\\ \\mathrm{mm}$ là coi vân tối bậc 4 nằm tại $4i$; $7\\ \\mathrm{mm}$ là khoảng cách $ON$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 4; slide Bai giang Chuong 5, trang 19",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c5-he-van.svg",
+            "chu_thich": "Vạch đỏ là vân sáng, vạch đen là vân tối; i là khoảng vân."
+          }
+        },
+        {
+          "id": "c5-23",
+          "hoi": "Cường độ sáng trên màn trong giao thoa hai khe được tính bằng công thức nào? ($\\varphi$ là độ lệch pha, $I_0$ là cường độ cực đại)",
+          "dap_an": [
+            "$I = I_0\\cos^2\\dfrac{\\varphi}{2}$",
+            "$I = I_0\\cos\\varphi$",
+            "$I = I_0\\cos^2\\varphi$",
+            "$I = I_0\\sin^2\\dfrac{\\varphi}{2}$"
+          ],
+          "giai_thich": "Cộng hai sóng được biên độ $2E_0\\cos(\\varphi/2)$, bình phương lên thành $I = I_0\\cos^2(\\varphi/2)$. Kiểm nhanh: $\\varphi = 0$ cho $I_0$, $\\varphi = \\pi$ cho $0$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 5; slide Bai giang Chuong 5, trang 25"
+        },
+        {
+          "id": "c5-24",
+          "hoi": "Cường độ sáng tại điểm $P$ trên màn trong thí nghiệm Young bằng $60\\%$ cường độ cực đại. Độ lệch pha nhỏ nhất giữa hai tia tại $P$ là bao nhiêu?",
+          "dap_an": [
+            "$1{,}37\\ \\mathrm{rad}$",
+            "$0{,}685\\ \\mathrm{rad}$",
+            "$0{,}927\\ \\mathrm{rad}$",
+            "$1{,}85\\ \\mathrm{rad}$"
+          ],
+          "giai_thich": "$\\cos^2\\dfrac{\\varphi}{2} = 0{,}6$ nên $\\dfrac{\\varphi}{2} = \\arccos\\sqrt{0{,}6} = 0{,}685$, $\\varphi = 1{,}37\\ \\mathrm{rad}$. $0{,}685$ là quên nhân $2$; $0{,}927$ là $\\arccos0{,}6$; $1{,}85$ là quên lấy căn.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 5; slide Bai giang Chuong 5, trang 26"
+        },
+        {
+          "id": "c5-25",
+          "hoi": "Tại một điểm trên màn thí nghiệm Young, hiệu quang lộ là $\\lambda/4$. Cường độ sáng tại đó bằng bao nhiêu lần cường độ cực đại $I_0$?",
+          "dap_an": [
+            "$0{,}5$",
+            "$0{,}25$",
+            "$0{,}707$",
+            "$0{,}75$"
+          ],
+          "giai_thich": "$\\varphi = \\dfrac{2\\pi}{\\lambda} \\cdot \\dfrac{\\lambda}{4} = \\dfrac{\\pi}{2}$, $I = I_0\\cos^2\\dfrac{\\pi}{4} = 0{,}5I_0$. $0{,}707$ là $\\cos45^\\circ$ quên bình phương; $0{,}25$ và $0{,}75$ là suy tỉ lệ tuyến tính theo $\\Delta L$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 5; slide Bai giang Chuong 5, trang 24–25"
+        },
+        {
+          "id": "c5-26",
+          "hoi": "Thí nghiệm gương Lloyd cho thấy điều gì?",
+          "dap_an": [
+            "Sóng phản xạ trên gương bị đổi pha một lượng $\\pi$",
+            "Sóng phản xạ trên gương bị đổi pha một lượng $\\pi/2$",
+            "Sóng phản xạ không thể giao thoa với sóng trực tiếp",
+            "Bước sóng ánh sáng giảm đi một nửa khi phản xạ"
+          ],
+          "giai_thich": "Những điểm lý thuyết dự đoán là sáng thì lại tối và ngược lại. Điều đó chỉ giải thích được nếu khi phản xạ pha đổi thêm $\\pi$, tức quang lộ dài thêm $\\lambda/2$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 6; slide Bai giang Chuong 5, trang 27"
+        },
+        {
+          "id": "c5-27",
+          "hoi": "Tia sáng truyền từ môi trường chiết suất $n_1$ tới mặt phân cách với môi trường chiết suất $n_2$. Tia phản xạ bị đổi pha $\\pi$ khi nào?",
+          "dap_an": [
+            "$n_2 > n_1$",
+            "$n_2 < n_1$",
+            "$n_2 = n_1$",
+            "Luôn đổi pha với mọi $n_1$, $n_2$"
+          ],
+          "giai_thich": "Chỉ khi phản xạ trên môi trường có chiết suất lớn hơn môi trường tới thì tia phản xạ mới ngược pha với tia tới. Tia truyền qua thì không bao giờ đổi pha.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 6; slide Bai giang Chuong 5, trang 27–28"
+        },
+        {
+          "id": "c5-28",
+          "hoi": "Lớp $\\mathrm{MgF_2}$ phủ trên thủy tinh như hình dưới. Tia nào bị đổi pha $\\pi$ khi phản xạ?",
+          "dap_an": [
+            "Cả tia 1 và tia 2",
+            "Chỉ tia 1",
+            "Chỉ tia 2",
+            "Không tia nào"
+          ],
+          "giai_thich": "Tia 1: từ không khí ($1$) gặp $\\mathrm{MgF_2}$ ($1{,}38$), chiết suất lớn hơn nên đổi pha. Tia 2: từ $\\mathrm{MgF_2}$ gặp thủy tinh ($1{,}61$), cũng lớn hơn nên đổi pha. Hai lần đổi pha khử nhau, $\\Delta L = 2nt$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 6, 7; slide Bai giang Chuong 5, trang 28, 36; bài tập Chương 5, bài 6",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c5-lop-phu.svg",
+            "chu_thich": "Tia 1 phản xạ ở mặt trên, tia 2 phản xạ ở mặt dưới của lớp phủ (vẽ nghiêng cho dễ nhìn)."
+          }
+        },
+        {
+          "id": "c5-29",
+          "hoi": "Bản mỏng chiết suất $n$, dày $t$ đặt trong không khí, ánh sáng tới vuông góc. Điều kiện để ánh sáng phản xạ mạnh nhất là gì? ($k = 0, 1, 2, \\dots$)",
+          "dap_an": [
+            "$2nt = \\left(k + \\tfrac12\\right)\\lambda$",
+            "$2nt = k\\lambda$",
+            "$2t = \\left(k + \\tfrac12\\right)\\lambda$",
+            "$nt = \\left(k + \\tfrac12\\right)\\lambda$"
+          ],
+          "giai_thich": "Chỉ tia ở mặt trên đổi pha nên $\\Delta L = 2nt - \\lambda/2$. Đặt $\\Delta L = k\\lambda$ được $2nt = (k + \\tfrac12)\\lambda$. $2nt = k\\lambda$ là điều kiện cực tiểu.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 7; slide Bai giang Chuong 5, trang 29"
+        },
+        {
+          "id": "c5-30",
+          "hoi": "Bong bóng xà phòng chiết suất $1{,}33$, dày $115\\ \\mathrm{nm}$ trong không khí. Bước sóng nhìn thấy được phản xạ mạnh nhất là bao nhiêu?",
+          "dap_an": [
+            "$611{,}8\\ \\mathrm{nm}$",
+            "$460\\ \\mathrm{nm}$",
+            "$305{,}9\\ \\mathrm{nm}$",
+            "$520\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "$2nt = (k + \\tfrac12)\\lambda$ nên $\\lambda = \\dfrac{305{,}9}{k + 0{,}5}$. $k = 0$ cho $611{,}8\\ \\mathrm{nm}$; $k = 1$ cho $203{,}9\\ \\mathrm{nm}$, không nhìn thấy. $460\\ \\mathrm{nm}$ là quên chiết suất ($4t$); $305{,}9\\ \\mathrm{nm}$ là dùng nhầm $2nt = \\lambda$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 7, Ví dụ 4; slide Bai giang Chuong 5, trang 30–31"
+        },
+        {
+          "id": "c5-31",
+          "hoi": "Lớp $\\mathrm{MgF_2}$ ($n = 1{,}38$) phủ lên thủy tinh ($n = 1{,}61$). Bề dày nhỏ nhất để ánh sáng $595\\ \\mathrm{nm}$ tới vuông góc có các tia phản xạ triệt tiêu nhau là bao nhiêu?",
+          "dap_an": [
+            "$108\\ \\mathrm{nm}$",
+            "$216\\ \\mathrm{nm}$",
+            "$149\\ \\mathrm{nm}$",
+            "$92{,}4\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "Hai lần đổi pha nên $\\Delta L = 2nt$, triệt tiêu nhỏ nhất khi $2nt = \\lambda/2$: $t = \\dfrac{\\lambda}{4n} = \\dfrac{595}{4 \\cdot 1{,}38} \\approx 108\\ \\mathrm{nm}$. $216\\ \\mathrm{nm}$ là $\\lambda/(2n)$, lúc đó lại phản xạ mạnh; $149\\ \\mathrm{nm}$ là quên $n$; $92{,}4\\ \\mathrm{nm}$ là dùng chiết suất của thủy tinh.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 7 và phần D; bài tập Chương 5, bài 6"
+        },
+        {
+          "id": "c5-32",
+          "hoi": "Lớp mỏng $n = 1{,}5$ trong không khí, ánh sáng tới vuông góc. Ánh sáng phản xạ thiếu $360\\ \\mathrm{nm}$ và $450\\ \\mathrm{nm}$, giữa hai bước sóng này không thiếu bước sóng nào khác. Bề dày lớp mỏng là bao nhiêu?",
+          "dap_an": [
+            "$600\\ \\mathrm{nm}$",
+            "$480\\ \\mathrm{nm}$",
+            "$900\\ \\mathrm{nm}$",
+            "$1200\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "Cực tiểu: $2nt = m_1 \\cdot 360 = m_2 \\cdot 450$ nên $m_1/m_2 = 5/4$, $m_1 = 5$, $m_2 = 4$. $t = \\dfrac{5 \\cdot 360}{2 \\cdot 1{,}5} = 600\\ \\mathrm{nm}$. Lấy nhầm $m_1 = 4$ ra $480\\ \\mathrm{nm}$; quên $n$ ra $900\\ \\mathrm{nm}$; quên số $2$ ra $1200\\ \\mathrm{nm}$.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 7, Ví dụ 5; slide Bai giang Chuong 5, trang 32–33"
+        },
+        {
+          "id": "c5-33",
+          "hoi": "Lớp mỏng $n = 1{,}5$ dày $600\\ \\mathrm{nm}$ trong không khí, chiếu ánh sáng trắng ($380$ đến $760\\ \\mathrm{nm}$) vuông góc. Các bước sóng phản xạ mạnh nhất là gì?",
+          "dap_an": [
+            "$720$; $514{,}3$ và $400\\ \\mathrm{nm}$",
+            "$600$ và $450\\ \\mathrm{nm}$",
+            "$720$ và $514{,}3\\ \\mathrm{nm}$",
+            "$600$; $514{,}3$ và $450\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "$\\lambda = \\dfrac{2nt}{k + 0{,}5} = \\dfrac{1800}{k + 0{,}5}$; $380 \\le \\lambda \\le 760$ cho $1{,}8 \\le k \\le 4{,}2$, tức $k = 2, 3, 4$. $600$ và $450\\ \\mathrm{nm}$ là các bước sóng bị triệt tiêu ($1800/k$).",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 7, Ví dụ 5; slide Bai giang Chuong 5, trang 34–35"
+        },
+        {
+          "id": "c5-34",
+          "hoi": "Lớp rượu ($n = 1{,}36$) trên bản thủy tinh ($n = 1{,}52$), ánh sáng tới vuông góc. Phản xạ cực tiểu với $512\\ \\mathrm{nm}$ và cực đại với $640\\ \\mathrm{nm}$. Bề dày nhỏ nhất của lớp rượu là bao nhiêu?",
+          "dap_an": [
+            "$471\\ \\mathrm{nm}$",
+            "$235\\ \\mathrm{nm}$",
+            "$640\\ \\mathrm{nm}$",
+            "$941\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "Hai lần đổi pha: $2nt = (k_1 + \\tfrac12) \\cdot 512 = k_2 \\cdot 640$, suy ra $\\dfrac{2k_1 + 1}{2k_2} = \\dfrac54$, $k_1 = k_2 = 2$. $t = \\dfrac{1280}{2 \\cdot 1{,}36} \\approx 471\\ \\mathrm{nm}$. Lấy $k_2 = 1$ ra $235\\ \\mathrm{nm}$; quên $n$ ra $640\\ \\mathrm{nm}$; quên số $2$ ra $941\\ \\mathrm{nm}$.",
+          "kho": true,
+          "nguon": "TT Chương 5, phần D, Ôn 2; slide Bai giang Chuong 5, trang 43"
+        },
+        {
+          "id": "c5-35",
+          "hoi": "Lớp polymer dày $500\\ \\mathrm{nm}$, $n = 1{,}47$ phủ trên thủy tinh $n = 1{,}52$, chiếu ánh sáng trắng vuông góc. Người quan sát thấy ánh sáng phản xạ mạnh màu gì? (đỏ $640$–$760$, vàng $570$–$600$, lam $450$–$510$, tím $380$–$440\\ \\mathrm{nm}$)",
+          "dap_an": [
+            "Đỏ và lam",
+            "Vàng và tím",
+            "Đỏ và tím",
+            "Vàng và lam"
+          ],
+          "giai_thich": "Hai lần đổi pha nên cực đại khi $2nt = k\\lambda$, $\\lambda = 1470/k$: $k = 2$ cho $735\\ \\mathrm{nm}$ (đỏ), $k = 3$ cho $490\\ \\mathrm{nm}$ (lam). Vàng ($588\\ \\mathrm{nm}$) và tím ($420\\ \\mathrm{nm}$) là các màu bị triệt tiêu, $\\lambda = 1470/(k + 0{,}5)$.",
+          "kho": true,
+          "nguon": "TT Chương 5, phần D, Ôn 4; slide Bai giang Chuong 5, trang 45–47; đề cuối kỳ 08/2020, câu 4"
+        },
+        {
+          "id": "c5-36",
+          "hoi": "Bản thủy tinh dày $0{,}4\\ \\mu\\mathrm{m}$, $n = 1{,}5$ đặt trong không khí, rọi ánh sáng trắng ($0{,}38$ đến $0{,}76\\ \\mu\\mathrm{m}$) vuông góc. Những bước sóng nào bị triệt tiêu trong ánh sáng phản xạ?",
+          "dap_an": [
+            "$0{,}6$ và $0{,}4\\ \\mu\\mathrm{m}$",
+            "Chỉ $0{,}48\\ \\mu\\mathrm{m}$",
+            "Chỉ $0{,}6\\ \\mu\\mathrm{m}$",
+            "$0{,}48$ và $0{,}4\\ \\mu\\mathrm{m}$"
+          ],
+          "giai_thich": "Một lần đổi pha nên triệt tiêu khi $2nt = k\\lambda$: $\\lambda = 1{,}2/k$, $k = 2$ cho $0{,}6$, $k = 3$ cho $0{,}4\\ \\mu\\mathrm{m}$. $0{,}48\\ \\mu\\mathrm{m}$ ($= 1{,}2/2{,}5$) là bước sóng phản xạ mạnh nhất.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 7 và phần D; đề cuối kỳ 04/07/2025, ca 1, câu 3.2"
+        },
+        {
+          "id": "c5-37",
+          "hoi": "Lớp dầu $n = 1{,}45$ nổi trên mặt nước $n = 1{,}33$. Chiếu ánh sáng trắng vuông góc, $700\\ \\mathrm{nm}$ và $500\\ \\mathrm{nm}$ là hai bước sóng phản xạ mạnh nhất liên tiếp. Bề dày lớp dầu là bao nhiêu?",
+          "dap_an": [
+            "$603\\ \\mathrm{nm}$",
+            "$1207\\ \\mathrm{nm}$",
+            "$875\\ \\mathrm{nm}$",
+            "$302\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "Dầu có chiết suất lớn hơn cả không khí và nước nên chỉ một lần đổi pha: $2nt = (k + \\tfrac12) \\cdot 700 = (k + \\tfrac32) \\cdot 500$, $k = 2$, $2nt = 1750\\ \\mathrm{nm}$, $t \\approx 603\\ \\mathrm{nm}$. $1207\\ \\mathrm{nm}$ là quên số $2$ trong $2nt$; $875\\ \\mathrm{nm}$ là quên $n$; $302\\ \\mathrm{nm}$ là chia $4n$.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 7 và phần D; bài tập Chương 5, bài 14"
+        },
+        {
+          "id": "c5-38",
+          "hoi": "Phủ lên thân máy bay một lớp polymer $n = 1{,}5$ để chống phản xạ sóng radar bước sóng $3\\ \\mathrm{cm}$. Thân máy bay làm bằng vật liệu có chiết suất lớn hơn $1{,}5$. Lớp polymer mỏng nhất dày bao nhiêu?",
+          "dap_an": [
+            "$5\\ \\mathrm{mm}$",
+            "$10\\ \\mathrm{mm}$",
+            "$7{,}5\\ \\mathrm{mm}$",
+            "$15\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "Hai lần đổi pha, triệt tiêu khi $2nt = \\lambda/2$: $t = \\dfrac{\\lambda}{4n} = \\dfrac{30}{4 \\cdot 1{,}5} = 5\\ \\mathrm{mm}$. $10\\ \\mathrm{mm}$ là $\\lambda/(2n)$; $7{,}5\\ \\mathrm{mm}$ là quên $n$; $15\\ \\mathrm{mm}$ là $\\lambda/2$. Lưu ý: đáp số trong file bài tập ghi $5{,}4\\ \\mathrm{mm}$, cần kiểm tra lại.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 7 và phần E (Cần kiểm tra lại); bài tập Chương 5, bài 7"
+        },
+        {
+          "id": "c5-39",
+          "hoi": "Nhìn nêm không khí giữa hai bản thủy tinh bằng ánh sáng phản xạ, tại mép nêm ($t = 0$) thấy gì?",
+          "dap_an": [
+            "Vân tối, vì hiệu quang lộ bằng $\\lambda/2$",
+            "Vân sáng, vì hiệu quang lộ bằng $0$",
+            "Vân sáng, vì hiệu quang lộ bằng $\\lambda$",
+            "Vân tối, vì không có ánh sáng tới đó"
+          ],
+          "giai_thich": "Chỉ tia phản xạ trên bản dưới đổi pha nên $\\Delta L = 2t + \\lambda/2$. Tại $t = 0$ còn $\\Delta L = \\lambda/2$: hai tia ngược pha, vân tối.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 8; slide Bai giang Chuong 5, trang 37"
+        },
+        {
+          "id": "c5-40",
+          "hoi": "Chiếu ánh sáng $700\\ \\mathrm{nm}$ vuông góc lên nêm không khí như hình dưới. Trên mỗi cm (tính từ mép) có $5$ vân tối, không kể vân tối ở mép. Góc nêm $\\alpha$ là bao nhiêu?",
+          "dap_an": [
+            "$1{,}75 \\cdot 10^{-4}\\ \\mathrm{rad}$",
+            "$3{,}5 \\cdot 10^{-4}\\ \\mathrm{rad}$",
+            "$1{,}4 \\cdot 10^{-4}\\ \\mathrm{rad}$",
+            "$3{,}5 \\cdot 10^{-5}\\ \\mathrm{rad}$"
+          ],
+          "giai_thich": "Vân tối bậc 5 ở cách mép $1\\ \\mathrm{cm}$ có bề dày $t_5 = 5\\lambda/2$, nên $\\sin\\alpha = \\dfrac{5 \\cdot 700 \\cdot 10^{-9}}{2 \\cdot 10^{-2}} = 1{,}75 \\cdot 10^{-4}$. Quên chia $2$ ra $3{,}5 \\cdot 10^{-4}$; chỉ tính 4 khoảng ra $1{,}4 \\cdot 10^{-4}$; chỉ lấy một khoảng ra $3{,}5 \\cdot 10^{-5}$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 8, Ví dụ 6; slide Bai giang Chuong 5, trang 38",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c5-nem.svg",
+            "chu_thich": "Hai bản thủy tinh chạm nhau ở mép trái, góc nêm α (vẽ phóng to), t là bề dày lớp không khí."
+          }
+        },
+        {
+          "id": "c5-41",
+          "hoi": "Nêm không khí được chiếu ánh sáng $700\\ \\mathrm{nm}$ vuông góc. Bề dày tại vân sáng bậc 5 lớn hơn bề dày tại vân tối bậc 3 (không kể vân tối ở mép) bao nhiêu?",
+          "dap_an": [
+            "$525\\ \\mathrm{nm}$",
+            "$700\\ \\mathrm{nm}$",
+            "$875\\ \\mathrm{nm}$",
+            "$1050\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "Vân sáng bậc 5 ứng với $k = 4$: $t = 4{,}5 \\cdot 350$. Vân tối bậc 3: $t = 3 \\cdot 350$. Hiệu $1{,}5 \\cdot 350 = 525\\ \\mathrm{nm}$. Lấy vân sáng bậc 5 tại $5\\lambda/2$ ra $700$; lấy $k = 5$ ra $875$; quên chia $2$ ở $\\lambda/2$ ra $1050$.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 8, Ví dụ 6; slide Bai giang Chuong 5, trang 38"
+        },
+        {
+          "id": "c5-42",
+          "hoi": "Nêm không khí được chiếu ánh sáng $700\\ \\mathrm{nm}$ vuông góc. Tại chỗ bề dày $t = 2625\\ \\mathrm{nm}$ quan sát thấy vân gì?",
+          "dap_an": [
+            "Vân sáng bậc 8",
+            "Vân sáng bậc 7",
+            "Vân tối bậc 7",
+            "Vân tối bậc 8"
+          ],
+          "giai_thich": "$\\dfrac{t}{\\lambda/2} = \\dfrac{2625}{350} = 7{,}5 = k + \\tfrac12$ với $k = 7$, nên là vân sáng. Vân sáng bậc 1 ứng với $k = 0$, vậy $k = 7$ là bậc $8$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 8, Ví dụ 6; slide Bai giang Chuong 5, trang 38"
+        },
+        {
+          "id": "c5-43",
+          "hoi": "Hai bản thủy tinh dài $22\\ \\mathrm{cm}$ chạm nhau ở một đầu, đầu kia chêm sợi dây bán kính $0{,}025\\ \\mathrm{mm}$, tạo thành nêm không khí như hình dưới. Chiếu ánh sáng $600\\ \\mathrm{nm}$ vuông góc. Có bao nhiêu vân sáng dọc theo chiều dài hai bản?",
+          "dap_an": [
+            "$167$",
+            "$83$",
+            "$166$",
+            "$333$"
+          ],
+          "giai_thich": "Bề dày lớn nhất bằng đường kính dây: $t_{max} = 0{,}05\\ \\mathrm{mm}$. $(k + \\tfrac12)\\dfrac{\\lambda}{2} \\le t_{max}$ cho $k \\le 166{,}17$, tức $k = 0, 1, \\dots, 166$: $167$ vân. Lấy $t_{max}$ bằng bán kính ra $83$; quên đếm $k = 0$ ra $166$.",
+          "kho": true,
+          "nguon": "TT Chương 5, phần D, Ôn 3; slide Bai giang Chuong 5, trang 44",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c5-nem.svg",
+            "chu_thich": "Hai bản thủy tinh chạm nhau ở mép trái, góc nêm α (vẽ phóng to), t là bề dày lớp không khí."
+          }
+        },
+        {
+          "id": "c5-44",
+          "hoi": "Nêm không khí tạo bởi sợi dây nhỏ chêm giữa hai bản thủy tinh, chiếu ánh sáng $600\\ \\mathrm{nm}$ vuông góc. Quan sát thấy $30$ vân tối, kể cả vân ở mép tiếp xúc, vân cuối nằm ngay tại sợi dây. Đường kính dây là bao nhiêu?",
+          "dap_an": [
+            "$8{,}7\\ \\mu\\mathrm{m}$",
+            "$9{,}0\\ \\mu\\mathrm{m}$",
+            "$17{,}4\\ \\mu\\mathrm{m}$",
+            "$4{,}35\\ \\mu\\mathrm{m}$"
+          ],
+          "giai_thich": "Vân ở mép là $k = 0$ nên vân thứ $30$ có $k = 29$: $d = 29 \\cdot \\dfrac{\\lambda}{2} = 29 \\cdot 300\\ \\mathrm{nm} = 8{,}7\\ \\mu\\mathrm{m}$. Lấy $k = 30$ ra $9{,}0$; quên chia $2$ ra $17{,}4$; $4{,}35$ là bán kính dây.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 8 và phần D; bài tập Chương 5, bài 10"
+        },
+        {
+          "id": "c5-45",
+          "hoi": "Nhìn vân tròn Newton (lớp không khí giữa thấu kính và bản thủy tinh) bằng ánh sáng phản xạ, tâm của hệ vân là gì?",
+          "dap_an": [
+            "Một điểm tối",
+            "Một điểm sáng",
+            "Sáng hay tối tùy bước sóng",
+            "Sáng hay tối tùy bán kính cong"
+          ],
+          "giai_thich": "Tại tâm $t = 0$, $\\Delta L = 2t + \\lambda/2 = \\lambda/2$ với mọi bước sóng và mọi $R$, nên tâm luôn tối. Điều này ngược với hai khe Young, nơi vân trung tâm là vân sáng.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 9; slide Bai giang Chuong 5, trang 39"
+        },
+        {
+          "id": "c5-46",
+          "hoi": "Thấu kính phẳng – lồi bán kính cong $2\\ \\mathrm{m}$ đặt trên bản thủy tinh phẳng như hình dưới, ánh sáng $520\\ \\mathrm{nm}$. Bán kính vân sáng Newton thứ hai là bao nhiêu?",
+          "dap_an": [
+            "$1{,}25\\ \\mathrm{mm}$",
+            "$1{,}44\\ \\mathrm{mm}$",
+            "$1{,}02\\ \\mathrm{mm}$",
+            "$1{,}61\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "Vân sáng thứ hai ứng với $k = 1$: $r = \\sqrt{(1 + \\tfrac12)R\\lambda} = \\sqrt{1{,}5 \\cdot 2 \\cdot 520 \\cdot 10^{-9}} \\approx 1{,}25\\ \\mathrm{mm}$. $1{,}02$ và $1{,}44\\ \\mathrm{mm}$ là vân tối thứ nhất, thứ hai; $1{,}61\\ \\mathrm{mm}$ là dùng $k = 2$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 9, Ví dụ 7; slide Bai giang Chuong 5, trang 40",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c5-newton.svg",
+            "chu_thich": "Thấu kính phẳng – lồi đặt trên bản phẳng; r là bán kính vành thấu kính."
+          }
+        },
+        {
+          "id": "c5-47",
+          "hoi": "Thấu kính phẳng – lồi bán kính vành $r = 5\\ \\mathrm{cm}$ đặt trên bản phẳng như hình dưới, ánh sáng $650\\ \\mathrm{nm}$. Đếm được $55$ vân sáng Newton, vân ngoài cùng nằm đúng mép thấu kính. Bán kính cong $R$ là bao nhiêu?",
+          "dap_an": [
+            "$70{,}6\\ \\mathrm{m}$",
+            "$69{,}9\\ \\mathrm{m}$",
+            "$69{,}3\\ \\mathrm{m}$",
+            "$282\\ \\mathrm{m}$"
+          ],
+          "giai_thich": "Vân sáng thứ $55$ ứng với $k = 54$: $R = \\dfrac{r^2}{(54 + 0{,}5)\\lambda} = \\dfrac{0{,}05^2}{54{,}5 \\cdot 650 \\cdot 10^{-9}} \\approx 70{,}6\\ \\mathrm{m}$. Dùng công thức vân tối $k = 55$ ra $69{,}9$; dùng $k = 55$ cho vân sáng ra $69{,}3$; lấy $r = 10\\ \\mathrm{cm}$ ra $282$.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 9, Ví dụ 8; slide Bai giang Chuong 5, trang 41",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c5-newton.svg",
+            "chu_thich": "Thấu kính phẳng – lồi đặt trên bản phẳng; r là bán kính vành thấu kính."
+          }
+        },
+        {
+          "id": "c5-48",
+          "hoi": "Đổ một chất lỏng vào khoảng không khí của dụng cụ vân Newton thì đường kính vòng thứ 10 giảm từ $1{,}50\\ \\mathrm{cm}$ xuống $1{,}31\\ \\mathrm{cm}$. Chiết suất của chất lỏng là bao nhiêu?",
+          "dap_an": [
+            "$1{,}31$",
+            "$1{,}15$",
+            "$1{,}72$",
+            "$1{,}07$"
+          ],
+          "giai_thich": "Trong chất lỏng $\\lambda$ thành $\\lambda/n$, $r = \\sqrt{kR\\lambda/n}$ nên bán kính giảm $\\sqrt n$ lần: $n = \\left(\\dfrac{1{,}50}{1{,}31}\\right)^2 \\approx 1{,}31$. $1{,}15$ là quên bình phương; $1{,}72$ là lũy thừa 4; $1{,}07$ là lấy căn thay vì bình phương.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 9 và phần D; bài tập Chương 5, bài 9"
+        },
+        {
+          "id": "c5-49",
+          "hoi": "Đi từ tâm ra ngoài, các vân tròn Newton phân bố thế nào?",
+          "dap_an": [
+            "Sít dần, vì bán kính tỉ lệ với $\\sqrt k$",
+            "Cách đều nhau, vì bán kính tỉ lệ với $k$",
+            "Thưa dần, vì bán kính tỉ lệ với $k^2$",
+            "Sít dần, vì bán kính tỉ lệ với $1/k$"
+          ],
+          "giai_thich": "$r_k = \\sqrt{kR\\lambda}$: hiệu $\\sqrt{k+1} - \\sqrt k$ nhỏ dần khi $k$ tăng, nên vân càng ra ngoài càng sít. Vân của nêm không khí thì cách đều vì bề dày tăng đều.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 9; slide Bai giang Chuong 5, trang 39"
+        },
+        {
+          "id": "c5-50",
+          "hoi": "Bán kính vân tối Newton thứ nhất là $1{,}0\\ \\mathrm{mm}$. Bán kính vân tối thứ tư là bao nhiêu?",
+          "dap_an": [
+            "$2{,}0\\ \\mathrm{mm}$",
+            "$4{,}0\\ \\mathrm{mm}$",
+            "$16\\ \\mathrm{mm}$",
+            "$1{,}5\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "$r_k = \\sqrt{kR\\lambda}$ nên $r_4/r_1 = \\sqrt4 = 2$, $r_4 = 2{,}0\\ \\mathrm{mm}$. $4{,}0\\ \\mathrm{mm}$ là coi bán kính tỉ lệ với $k$.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 9; slide Bai giang Chuong 5, trang 39"
         }
       ]
     }

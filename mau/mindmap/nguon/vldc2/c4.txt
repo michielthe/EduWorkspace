@@ -1,0 +1,41 @@
+= Chương 4: Cảm ứng điện từ
+%% \newsavebox\hbA\sbox\hbA{\tikz[x=5mm,y=5mm]{\foreach \x in {0.6,1.5,2.4,4.1}\foreach \y in {0.4,1.4}\node[font=\tiny,gy] at (\x,\y){$\times$};\draw[b1,thick](4.6,0)--(0,0)--(0,1.8)--(4.6,1.8);\draw[b3,line width=1.8pt](3.2,-0.2)--(3.2,2);\draw[rd,->,thick](3.2,0.9)--(4.4,0.9);\node[font=\scriptsize,rd] at (4.75,0.95){$v$};\node[font=\scriptsize] at (-0.35,0.9){$R$};\draw[b2,->,thick](2.95,0.5)--(2.95,1.5);\node[font=\scriptsize,b2] at (2.5,0.9){$I_c$};}}
+%% \newsavebox\hbB\sbox\hbB{\tikz[x=5mm,y=9mm]{\draw[gy,->](0,0)--(5,0);\draw[gy,->](0,0)--(0,1.35);\draw[rd,thick,domain=0:4.6,samples=40]plot(\x,{1-exp(-\x)});\draw[b1,thick,domain=0:4.6,samples=40]plot(\x,{exp(-\x)});\draw[gy,dashed](0,1)--(4.6,1);\node[font=\scriptsize,rd] at (3.4,0.76){đóng};\node[font=\scriptsize,b1] at (3.4,0.24){ngắt};\node[font=\scriptsize] at (-0.3,1){$I$};\node[font=\scriptsize] at (5.2,0.02){$t$};}}
+# A\\Cảm ứng\\điện từ
+## 1. Từ thông
+* $\Phi_m=BS\cos\alpha$, $\alpha$ là góc giữa $\vec B$ và **pháp tuyến**
+- $I_c$ chỉ có khi $\Phi_m$ **đang biến thiên**
+## 2. Lenz
+- $\Phi_m$ tăng: $\vec B'$ **ngược** $\vec B$. $\Phi_m$ giảm: $\vec B'$ **cùng** $\vec B$. Rồi nắm tay phải ra $I_c$
+## 3. Faraday
+* $\varepsilon_c=-N\dfrac{d\Phi_m}{dt}$,\quad $I_c=\dfrac{|\varepsilon_c|}R$
+## 4. Vật dẫn\\chuyển động
+* \haicot{$\varepsilon_c=B\ell v$\\[3pt] $F=\dfrac{B^2\ell^2v}R$ (lực cản)}{\usebox\hbA}
+* Quay: $\frac12B\omega\ell^2$ (thanh),\quad $NBS\omega$ (khung, cực đại)
+* Gần dây thẳng $I$: $\varepsilon_c=\dfrac{\mu_0Iv}{2\pi}\ln\dfrac{b}{a}$ (tích phân theo khoảng cách)
+# B\\Tự cảm
+## 5. Đóng, ngắt
+- Đóng: $i_{tc}$ **ngược** $i_0$. Ngắt: $i_{tc}$ **cùng chiều** $i_0$
+## 6. $\varepsilon_{tc}$ và $L$
+* $\Phi_m=Li$,\quad $\varepsilon_{tc}=-L\dfrac{di}{dt}$,\quad ống dây: $L=\mu_0\dfrac{N^2}{\ell}S$
+## 7. Mạch $RL$
+* \haicot{Đóng: $i=I(1-e^{-t/\tau_L})$\\ Ngắt: $i=Ie^{-t/\tau_L}$\\[2pt] $I=\dfrac\varepsilon R$,\quad $\tau_L=\dfrac LR$}{\usebox\hbB}
+* Cả hai lúc: $|\varepsilon_{tc}|=\varepsilon e^{-t/\tau_L}$
+# C\\Năng lượng
+## 8. Trong ống dây
+* $W_m=\frac12LI^2$;\quad lúc $t$: $\frac12Li^2(t)$
+- $\varepsilon i\,dt=Ri^2dt+Li\,di$: nguồn = nhiệt + tích vào từ trường
+## 9. Mật độ
+* $w_m=\dfrac{B^2}{2\mu_0}$,\quad $W_m=\int w_m\,dV$
+# D\\Đọc thêm
+## 10. Hỗ cảm
+- $\varepsilon_2=-M\,di_1/dt$; hệ số $M$ của hai mạch bằng nhau
+## 11. $RLC$, Foucault
+- $R^2<4L/C$: dao động tắt dần. Lõi ghép lá thép mỏng để giảm dòng Foucault
+# Dễ nhầm
+## Góc
+- Đề cho góc với **mặt phẳng** khung thì dùng $\sin$
+## Số mũ
+- $\tau_L=L/R$, không phải $R/L$; đổi mH, µs về SI
+## Tại $t=\tau_L$
+- Đóng mạch: dòng đạt $63\%$, năng lượng mới đạt $40\%$ (tỉ lệ $i^2$)

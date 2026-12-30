@@ -1,0 +1,37 @@
+= Chương 6: Nhiễu xạ ánh sáng
+%% \newsavebox\hbA\sbox\hbA{\tikz[x=5mm,y=5mm]{\draw[gy](0,0)--(5.4,0);\foreach \a/\b/\c in {0/14/rd,14/24/b3,24/32/rd}{\draw[\c,line width=2.2pt](\a:2.6)arc(\a:\b:2.6);\draw[\c,line width=2.2pt](-\a:2.6)arc(-\a:-\b:2.6);}\foreach \a in {14,24,32}\draw[gy,thin](\a:2.6)--(5.4,0);\node[font=\tiny] at (8:2.2){1};\node[font=\tiny] at (19:2.2){2};\node[font=\tiny] at (28:2.2){3};\node[font=\scriptsize] at (0,0.4){$O$};\node[font=\scriptsize] at (5.5,0.45){$M$};\node[font=\scriptsize] at (1.2,-0.35){$R$};\node[font=\scriptsize] at (3.9,-0.35){$b$};}}
+%% \newsavebox\hbB\sbox\hbB{\tikz[x=5.5mm,y=11mm]{\draw[gy,->](-3.2,0)--(3.4,0);\draw[gy,->](0,0)--(0,1.2);\draw[rd,thick,domain=0.02:3,samples=60]plot(\x,{(sin(180*\x)/(3.14159*\x))^2});\draw[rd,thick,domain=0.02:3,samples=60]plot({-\x},{(sin(180*\x)/(3.14159*\x))^2});\node[font=\tiny] at (1,-0.2){$\frac{\lambda}{a}$};\node[font=\tiny] at (-1,-0.2){$-\frac{\lambda}{a}$};\node[font=\tiny] at (2,-0.2){$\frac{2\lambda}{a}$};\node[font=\tiny,rd] at (1.9,0.22){4,5\%};}}
+# A\\Cơ sở
+## 1. Hiện tượng
+- Ánh sáng **lệch khỏi phương truyền thẳng** khi đi gần vật cản
+- **Fresnel**: sóng cầu (lỗ, đĩa tròn). **Fraunhofer**: sóng phẳng (khe hẹp, cách tử)
+## 2. Huygens\\Fresnel
+- Mỗi điểm ánh sáng tới là một **nguồn thứ cấp** phát sóng cầu; biên độ và pha do nguồn thực gây ra tại đó
+# B\\Fresnel
+## 3. Đới cầu
+* \haicot{$r_k=\sqrt{\dfrac{k\lambda Rb}{R+b}}$\\[3pt] Song song: $r_k=\sqrt{k\lambda b}$}{\usebox\hbA}
+- Các đới diện tích bằng nhau; hai đới kề nhau **ngược pha**
+## 4. Lỗ tròn
+* $I=\left(\dfrac{a_1}2\pm\dfrac{a_n}2\right)^2$:\quad $n$ **lẻ** sáng, $n$ **chẵn** tối
+- Sáng nhất: 1 đới, $I=4I_0$. Tối nhất: 2 đới, $I\approx0$
+## 5. Đĩa tròn
+* $I=\left(\dfrac{a_{m+1}}2\right)^2$: tâm **luôn sáng** (chấm sáng Fresnel)
+# C\\Khe hẹp
+## 6. Vị trí vân
+* **Tối**: $\sin\theta=m\dfrac\lambda a$.\quad **Sáng**: $\sin\theta=(2m+1)\dfrac\lambda{2a}$
+* Trên màn: $y_t=m\dfrac{\lambda D}a$.\quad Vân trung tâm rộng $\dfrac{2\lambda D}a$
++ Số vân tối: $|m|<\dfrac a\lambda$, $N=2m_{max}$
+## 7. Cường độ
+* \haicot{$I=I_{max}\left[\dfrac{\sin(\beta/2)}{\beta/2}\right]^2$\\[4pt] $\beta=\dfrac{2\pi}\lambda a\sin\theta$}{\usebox\hbB}
+- $I_1=0{,}045\,I_{max}$,\quad $I_2=0{,}016\,I_{max}$
+# D\\Cách tử
+## 8. Cách tử
+* $d=\dfrac1n$.\quad **Sáng**: $d\sin\theta=m\lambda$.\quad Tối: $d\sin\theta=(m+\frac12)\lambda$
++ Số cực đại chính: $|m|<\dfrac d\lambda$, $N=2m_{max}+1$;\quad $\lambda_{max}=d$
+# Dễ nhầm
+## Khe và cách tử
+- $a\sin\theta=m\lambda$ là **tối**; $d\sin\theta=m\lambda$ và $\ell\sin\theta=m\lambda$ là **sáng**
+## Lỗ và đĩa
+- Lỗ: tâm sáng hay tối tùy số đới. Đĩa: tâm luôn sáng
+## Đề cho
+- Đường kính thì chia đôi. Khoảng cách nguồn tới màn là $R+b$

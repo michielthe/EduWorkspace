@@ -27,11 +27,6 @@
 - $\varepsilon i\,dt=Ri^2dt+Li\,di$: nguồn = nhiệt + tích vào từ trường
 ## 9. Mật độ
 * $w_m=\dfrac{B^2}{2\mu_0}$,\quad $W_m=\int w_m\,dV$
-# D\\Đọc thêm
-## 10. Hỗ cảm
-- $\varepsilon_2=-M\,di_1/dt$; hệ số $M$ của hai mạch bằng nhau
-## 11. $RLC$, Foucault
-- $R^2<4L/C$: dao động tắt dần. Lõi ghép lá thép mỏng để giảm dòng Foucault
 # Dễ nhầm
 ## Góc
 - Đề cho góc với **mặt phẳng** khung thì dùng $\sin$

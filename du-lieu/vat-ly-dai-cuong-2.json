@@ -1,7 +1,7 @@
 {
   "mon": "Vật lý đại cương 2",
   "ma_mon": "vat-ly-dai-cuong-2",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -1759,32 +1759,6 @@
           "nguon": "TT Chương 4, mục 5; slide Bai giang Chuong 4, trang 13"
         },
         {
-          "id": "c4-19",
-          "hoi": "Ống dây $N_1 = 500$ vòng, dài $75\\ \\mathrm{cm}$, bán kính $3{,}10\\ \\mathrm{cm}$; quấn quanh nó cuộn $N_2 = 10$ vòng. Dòng trong ống thay đổi với tốc độ $200\\ \\mathrm{A/s}$. Độ lớn suất điện động hỗ cảm trong cuộn $N_2$ là bao nhiêu?",
-          "dap_an": [
-            "$5{,}06 \\cdot 10^{-3}\\ \\mathrm{V}$",
-            "$1{,}26 \\cdot 10^{-3}\\ \\mathrm{V}$",
-            "$5{,}06 \\cdot 10^{-4}\\ \\mathrm{V}$",
-            "$5{,}06 \\cdot 10^{-5}\\ \\mathrm{V}$"
-          ],
-          "giai_thich": "$S_1 = \\pi \\cdot 0{,}031^2$, $M = \\mu_0 N_1N_2S_1/\\ell_1 \\approx 2{,}53 \\cdot 10^{-5}\\ \\mathrm{H}$, $|\\varepsilon| = M \\cdot 200 \\approx 5{,}06 \\cdot 10^{-3}\\ \\mathrm{V}$. Coi $3{,}10\\ \\mathrm{cm}$ là đường kính ra $1{,}26 \\cdot 10^{-3}\\ \\mathrm{V}$; quên $N_2$ ra $5{,}06 \\cdot 10^{-4}\\ \\mathrm{V}$; để $\\ell = 75$ (cm) ra $5{,}06 \\cdot 10^{-5}\\ \\mathrm{V}$.",
-          "kho": true,
-          "nguon": "TT Chương 4, mục 10 (Đọc thêm); OpenStax University Physics 2, mục 14.1"
-        },
-        {
-          "id": "c4-20",
-          "hoi": "Hai mạch $C_1$, $C_2$ đặt gần nhau. Giữa hệ số hỗ cảm $M_{12}$ (từ thông qua $C_2$ do dòng $I_1$) và $M_{21}$ có quan hệ gì?",
-          "dap_an": [
-            "$M_{12} = M_{21}$, không phụ thuộc cường độ dòng điện",
-            "$M_{12} = M_{21}$ chỉ khi hai mạch có cùng số vòng",
-            "$M_{12} > M_{21}$ nếu dòng $I_1$ lớn hơn dòng $I_2$",
-            "$M_{12} = -M_{21}$ vì hai sđđ hỗ cảm ngược dấu"
-          ],
-          "giai_thich": "Hệ số hỗ cảm của hai mạch bằng nhau, $M_{12} = M_{21} = M$, và không phụ thuộc cường độ dòng điện; nó chỉ phụ thuộc hình dạng, kích thước, vị trí tương đối và môi trường.",
-          "kho": false,
-          "nguon": "TT Chương 4, mục 10 (Đọc thêm); slide Bai giang Chuong 4, trang 21"
-        },
-        {
           "id": "c4-21",
           "hoi": "Mạch RL có $L = 8\\ \\mathrm{mH}$, $R = 4\\ \\Omega$, $\\varepsilon = 6\\ \\mathrm{V}$. Hằng số thời gian $\\tau$ của mạch là bao nhiêu?",
           "dap_an": [
@@ -1874,45 +1848,6 @@
           "giai_thich": "Dòng không đổi thì $dI/dt = 0$, không có suất điện động tự cảm, cuộn cảm thuần như dây nối nên công suất bằng $0$; toàn bộ công suất pin tỏa trên $R$. Năng lượng từ trường đã tích là $\\tfrac12 LI^2$.",
           "kho": false,
           "nguon": "TT Chương 4, mục 8, Ví dụ 4.7; slide Bai giang Chuong 4, trang 26; bài tập Chương 4, câu 22"
-        },
-        {
-          "id": "c4-28",
-          "hoi": "Tụ điện đã tích điện phóng qua điện trở $R$ và cuộn cảm $L$ mắc nối tiếp. Mạch dao động tắt dần (giả tuần hoàn) khi nào?",
-          "dap_an": [
-            "$R^2 < 4L/C$",
-            "$R^2 > 4L/C$",
-            "$R^2 = 4L/C$",
-            "$R^2 < L/(4C)$"
-          ],
-          "giai_thich": "Phương trình $Lq'' + Rq' + q/C = 0$ có nghiệm phức khi $R^2 < 4L/C$: điện tích dao động với biên độ giảm dần. $R^2 > 4L/C$ là phi tuần hoàn, $R^2 = 4L/C$ là tới hạn.",
-          "kho": false,
-          "nguon": "TT Chương 4, mục 11 (Đọc thêm, có trong bài giảng cũ)"
-        },
-        {
-          "id": "c4-29",
-          "hoi": "Vì sao lõi máy biến thế thường ghép từ nhiều lá thép mỏng cách điện với nhau thay vì một khối thép liền?",
-          "dap_an": [
-            "Để giảm dòng Foucault và nhiệt hao phí trong lõi",
-            "Để tăng dòng Foucault giúp lõi dẫn từ tốt hơn",
-            "Để giảm hệ số tự cảm của cuộn sơ cấp",
-            "Để tăng hiệu ứng da cho dòng điện trong lõi"
-          ],
-          "giai_thich": "Dòng Foucault trong khối thép liền rất lớn, làm nóng lõi và mất năng lượng. Ghép lá mỏng cách điện cắt nhỏ các vòng dòng xoáy, điện trở mỗi vòng lớn nên dòng và nhiệt hao phí nhỏ.",
-          "kho": false,
-          "nguon": "TT Chương 4, mục 11 (Đọc thêm, có trong bài giảng cũ)"
-        },
-        {
-          "id": "c4-30",
-          "hoi": "Hiệu ứng da (hiệu ứng mặt ngoài) là hiện tượng gì?",
-          "dap_an": [
-            "Dòng xoay chiều tần số cao chỉ chạy ở lớp sát mặt ngoài dây",
-            "Dòng một chiều cường độ lớn chủ yếu chạy ở lõi giữa dây dẫn",
-            "Dòng Foucault chỉ xuất hiện ở lớp bề mặt của nam châm",
-            "Điện tích chỉ phân bố ở mặt ngoài vật dẫn tích điện"
-          ],
-          "giai_thich": "Ở tần số cao, dòng Foucault trong dây đẩy dòng điện ra lớp ngoài, phần lõi gần như không dẫn. Vì thế dây cao tần làm bằng ống rỗng hoặc nhiều sợi nhỏ. Điện tích nằm ở mặt ngoài vật dẫn là chuyện tĩnh điện (Chương 2).",
-          "kho": false,
-          "nguon": "TT Chương 4, mục 11 (Đọc thêm, có trong bài giảng cũ)"
         },
         {
           "id": "c4-31",
@@ -2023,7 +1958,7 @@
           ],
           "giai_thich": "$\\varepsilon_{tc} = -L\\dfrac{di}{dt} = \\varepsilon e^{-Rt/L}$, với $\\dfrac{Rt}{L} = \\dfrac{100 \\cdot 50 \\cdot 10^{-6}}{50 \\cdot 10^{-3}} = 0{,}1$, nên $\\varepsilon_{tc} = 120e^{-0{,}1} \\approx 108{,}6\\ \\mathrm{V}$. $11{,}4\\ \\mathrm{V}$ là dùng $1 - e^{-0{,}1}$; $98{,}2\\ \\mathrm{V}$ là nhân đôi số mũ; $120\\ \\mathrm{V}$ chỉ đúng tại $t = 0$.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 7 và phần E; đề cuối kỳ 08/2020, câu 3a"
+          "nguon": "TT Chương 4, mục 7 và phần D; đề cuối kỳ 08/2020, câu 3a"
         },
         {
           "id": "c4-38",
@@ -2036,7 +1971,7 @@
           ],
           "giai_thich": "$i = 1{,}2(1 - e^{-0{,}1}) \\approx 0{,}114\\ \\mathrm{A}$, $W_m = \\tfrac12Li^2 = 0{,}5 \\cdot 0{,}05 \\cdot 0{,}114^2 \\approx 3{,}26 \\cdot 10^{-4}\\ \\mathrm{J}$. $36\\ \\mathrm{mJ}$ là năng lượng cực đại $\\tfrac12LI^2$; $29{,}5\\ \\mathrm{mJ}$ là dùng nhầm $i$ của lúc ngắt mạch; $2{,}86\\ \\mathrm{mJ}$ là quên bình phương $i$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 8 và phần E; đề cuối kỳ 08/2020, câu 3b"
+          "nguon": "TT Chương 4, mục 8 và phần D; đề cuối kỳ 08/2020, câu 3b"
         },
         {
           "id": "c4-39",
@@ -2049,7 +1984,7 @@
           ],
           "giai_thich": "$i = 1{,}6e^{-0{,}1} \\approx 1{,}448\\ \\mathrm{A}$, $W_m = \\tfrac12 \\cdot 0{,}025 \\cdot 1{,}448^2 \\approx 26{,}2\\ \\mathrm{mJ}$. $32\\ \\mathrm{mJ}$ là năng lượng lúc vừa ngắt; $5{,}8\\ \\mathrm{mJ}$ là phần đã giải phóng ($32 - 26{,}2$); $29{,}0\\ \\mathrm{mJ}$ là chỉ nhân $e^{-0{,}1}$ một lần, quên năng lượng tỉ lệ $i^2$.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 8 và phần E, Bài ôn 6; slide Bai giang Chuong 4, trang 38–39"
+          "nguon": "TT Chương 4, mục 8 và phần D, Bài ôn 6; slide Bai giang Chuong 4, trang 38–39"
         },
         {
           "id": "c4-40",
@@ -2062,7 +1997,7 @@
           ],
           "giai_thich": "$\\varepsilon_0 = NSB_0\\omega = 40 \\cdot 0{,}02 \\cdot 1 \\cdot 25 = 20\\ \\mathrm{V}$, $I_{max} = 20/10 = 2\\ \\mathrm{A}$. Quên $N$ ra $0{,}05\\ \\mathrm{A}$; quên nhân $\\omega = 25$ khi đạo hàm ra $0{,}08\\ \\mathrm{A}$; $1{,}41\\ \\mathrm{A}$ là giá trị hiệu dụng.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 3 và phần E; đề cuối kỳ 04/07/2025, ca 3, câu 2"
+          "nguon": "TT Chương 4, mục 3 và phần D; đề cuối kỳ 04/07/2025, ca 3, câu 2"
         },
         {
           "id": "c4-41",
@@ -2075,7 +2010,7 @@
           ],
           "giai_thich": "$\\varepsilon_0 = B_0a^2\\omega = 0{,}1 \\cdot 0{,}01 \\cdot 150 = 0{,}15\\ \\mathrm{V}$, $I_{max} = 0{,}15/10 = 15\\ \\mathrm{mA}$. Quên $\\omega$ ra $0{,}1\\ \\mathrm{mA}$; quên chia $R$ ra số $150$; chia $\\sqrt2$ ra $10{,}6\\ \\mathrm{mA}$ là giá trị hiệu dụng.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 3 và phần E; đề cuối kỳ 04/07/2025, ca 1, câu 2"
+          "nguon": "TT Chương 4, mục 3 và phần D; đề cuối kỳ 04/07/2025, ca 1, câu 2"
         },
         {
           "id": "c4-42",
@@ -2088,7 +2023,7 @@
           ],
           "giai_thich": "Góc $30^\\circ$ là góc với mặt phẳng nên góc với pháp tuyến là $60^\\circ$: $\\Phi = BS\\cos60^\\circ = BS\\sin30^\\circ = 5 \\cdot 10^{-4}\\ \\mathrm{Wb}$. $8{,}66 \\cdot 10^{-4}$ là dùng $\\cos30^\\circ$; $10^{-3}$ chỉ đúng khi $\\vec B$ vuông góc mặt phẳng; $0$ khi $\\vec B$ song song mặt phẳng.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 1 và phần E; đề cuối kỳ 04/07/2025, ca 1, câu 1.2"
+          "nguon": "TT Chương 4, mục 1 và phần D; đề cuối kỳ 04/07/2025, ca 1, câu 1.2"
         },
         {
           "id": "c4-43",
@@ -2127,7 +2062,7 @@
           ],
           "giai_thich": "Ở (2) khung nằm trọn trong vùng từ trường đều nên $\\Phi = BS$ không đổi, $\\varepsilon_c = 0$ dù khung vẫn chạy. Ở (1) từ thông đang tăng, ở (3) từ thông đang giảm nên đều có dòng, và hai dòng này ngược chiều nhau.",
           "kho": false,
-          "nguon": "TT Chương 4, mục 4 và phần E; bài tập Chương 4, câu 14",
+          "nguon": "TT Chương 4, mục 4 và phần D; bài tập Chương 4, câu 14",
           "hinh": {
             "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-khung-qua-tu-truong.svg",
             "chu_thich": "Khung màu cam đi từ trái sang phải, vẽ ở ba vị trí: đang vào, nằm trọn bên trong, đang ra."
@@ -2144,7 +2079,7 @@
           ],
           "giai_thich": "Lực từ $F = BI\\ell = \\dfrac{B^2\\ell^2v}{R}$ cản chuyển động: $m\\dfrac{dv}{dt} = -\\dfrac{B^2\\ell^2}{R}v$, nghiệm là hàm mũ giảm với hệ số $\\dfrac{B^2\\ell^2}{mR}$. Lực giảm dần theo $v$ nên thanh không chậm dần đều.",
           "kho": true,
-          "nguon": "TT Chương 4, mục 4 và phần E; bài tập Chương 4, câu 13",
+          "nguon": "TT Chương 4, mục 4 và phần D; bài tập Chương 4, câu 13",
           "hinh": {
             "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c4-thanh-hai-ray.svg",
             "chu_thich": "Thanh màu cam trượt sang phải trên hai ray; dấu × là từ trường hướng vào trang."
@@ -2886,6 +2821,734 @@
           "giai_thich": "$r_k = \\sqrt{kR\\lambda}$ nên $r_4/r_1 = \\sqrt4 = 2$, $r_4 = 2{,}0\\ \\mathrm{mm}$. $4{,}0\\ \\mathrm{mm}$ là coi bán kính tỉ lệ với $k$.",
           "kho": false,
           "nguon": "TT Chương 5, mục 9; slide Bai giang Chuong 5, trang 39"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "nhom": "Bài giảng",
+      "ten": "Chương 6 - Nhiễu xạ ánh sáng",
+      "cau": [
+        {
+          "id": "c6-01",
+          "hoi": "Nhiễu xạ ánh sáng là hiện tượng gì?",
+          "dap_an": [
+            "Ánh sáng lệch khỏi phương truyền thẳng khi đi gần vật cản",
+            "Ánh sáng đổi phương khi qua mặt phân cách hai môi trường",
+            "Ánh sáng trắng tách thành nhiều màu khi qua lăng kính",
+            "Ánh sáng bị hắt trở lại khi gặp mặt phân cách"
+          ],
+          "giai_thich": "Nhiễu xạ là sự lệch khỏi phương truyền thẳng khi ánh sáng đi gần các vật cản như mép khe, lỗ, đĩa. Đổi phương qua mặt phân cách là khúc xạ, tách màu là tán sắc, hắt trở lại là phản xạ.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Bai giang Chuong 6, trang 4"
+        },
+        {
+          "id": "c6-02",
+          "hoi": "Nhiễu xạ Fresnel và nhiễu xạ Fraunhofer khác nhau ở điểm nào?",
+          "dap_an": [
+            "Fresnel gây bởi sóng cầu, Fraunhofer gây bởi sóng phẳng",
+            "Fresnel gây bởi sóng phẳng, Fraunhofer gây bởi sóng cầu",
+            "Fresnel dùng ánh sáng trắng, Fraunhofer dùng ánh sáng đơn sắc",
+            "Fresnel xảy ra với khe hẹp, Fraunhofer xảy ra với đĩa tròn"
+          ],
+          "giai_thich": "Phân loại theo dạng sóng tới: sóng cầu là Fresnel, sóng phẳng (chùm song song) là Fraunhofer. Trong bài, lỗ tròn và đĩa tròn xét theo Fresnel, khe hẹp xét theo Fraunhofer.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Bai giang Chuong 6, trang 4"
+        },
+        {
+          "id": "c6-03",
+          "hoi": "Vùng sáng nhất ở chính giữa nền nhiễu xạ qua khe hẹp gọi là gì?",
+          "dap_an": [
+            "Cực đại chính giữa",
+            "Cực đại thứ cấp",
+            "Cực tiểu nhiễu xạ",
+            "Đới cầu thứ nhất"
+          ],
+          "giai_thich": "Chính giữa nền nhiễu xạ sáng nhất, gọi là cực đại chính giữa. Các vùng sáng yếu hơn ở hai bên là cực đại thứ cấp, vùng tối là cực tiểu nhiễu xạ.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Bai giang Chuong 6, trang 3"
+        },
+        {
+          "id": "c6-04",
+          "hoi": "Ánh sáng tán xạ ra mọi hướng về phía trước sau khi qua khe hẹp khi nào?",
+          "dap_an": [
+            "Bước sóng lớn hơn hay bằng bề rộng khe",
+            "Bước sóng rất nhỏ so với bề rộng khe",
+            "Khe đặt rất gần màn quan sát",
+            "Ánh sáng tới là ánh sáng trắng"
+          ],
+          "giai_thich": "Khi bước sóng lớn hơn hay bằng bề rộng khe thì ánh sáng tỏa ra mọi hướng về phía trước. Khe càng rộng so với bước sóng thì ánh sáng càng gần như truyền thẳng.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 1; slide Bai giang Chuong 6, trang 3"
+        },
+        {
+          "id": "c6-05",
+          "hoi": "Theo nguyên lý Huygens – Fresnel, mỗi điểm mà ánh sáng truyền đến trở thành gì?",
+          "dap_an": [
+            "Nguồn sáng thứ cấp phát sóng cầu về phía trước",
+            "Nguồn sáng thứ cấp phát sóng phẳng về phía trước",
+            "Một điểm hấp thụ toàn bộ năng lượng của sóng",
+            "Nguồn sáng thứ cấp phát sóng cầu về phía sau"
+          ],
+          "giai_thich": "Nội dung thứ nhất của nguyên lý: bất kì điểm nào ánh sáng truyền đến đều trở thành nguồn sáng thứ cấp, phát sóng cầu về phía trước nó.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 2; slide Bai giang Chuong 6, trang 5"
+        },
+        {
+          "id": "c6-06",
+          "hoi": "Biên độ và pha của nguồn thứ cấp trong nguyên lý Huygens – Fresnel được xác định thế nào?",
+          "dap_an": [
+            "Là biên độ và pha do nguồn thực gây ra tại chỗ đó",
+            "Bằng đúng biên độ và pha của nguồn thực",
+            "Như nhau tại mọi điểm trong không gian",
+            "Chọn tùy ý vì chỉ là nguồn tưởng tượng"
+          ],
+          "giai_thich": "Nội dung thứ hai của nguyên lý: biên độ và pha của nguồn thứ cấp là biên độ và pha của nguồn thực gây ra tại vị trí nguồn thứ cấp, tức đã tính độ trễ pha khi truyền tới đó.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 2; slide Bai giang Chuong 6, trang 5"
+        },
+        {
+          "id": "c6-07",
+          "hoi": "Nguồn $O$ có dao động sáng $E = a\\cos\\omega t$. Ánh sáng đi quang lộ $L_1$ tới điểm $A$ trên mặt kín $(S)$, rồi đi quang lộ $L_2$ tới $M$. Dao động do phần tử $dS$ tại $A$ gửi tới $M$ có pha là gì?",
+          "dap_an": [
+            "$\\omega t - \\dfrac{2\\pi(L_1 + L_2)}{\\lambda}$",
+            "$\\omega t - \\dfrac{2\\pi(L_1 - L_2)}{\\lambda}$",
+            "$\\omega t + \\dfrac{2\\pi(L_1 + L_2)}{\\lambda}$",
+            "$\\omega t - \\dfrac{2\\pi L_2}{\\lambda}$"
+          ],
+          "giai_thich": "Sóng trễ pha $2\\pi L/\\lambda$ với $L$ là tổng quang lộ đã đi. Từ $O$ tới $A$ rồi tới $M$ thì tổng quang lộ là $L_1 + L_2$. Chỉ lấy $L_2$ là quên phần trễ pha từ nguồn tới $A$.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 2; slide Bai giang Chuong 6, trang 6"
+        },
+        {
+          "id": "c6-08",
+          "hoi": "Hai đới cầu Fresnel kề nhau gửi tới $M$ hai dao động có quan hệ gì?",
+          "dap_an": [
+            "Ngược pha, vì đường đi hơn kém $\\lambda/2$",
+            "Cùng pha, vì đường đi hơn kém $\\lambda$",
+            "Vuông pha, vì đường đi hơn kém $\\lambda/4$",
+            "Cùng pha, vì đường đi bằng nhau"
+          ],
+          "giai_thich": "Các mặt cầu tâm $M$ chia đới có bán kính $b, b + \\lambda/2, b + 2\\cdot\\lambda/2, \\dots$ nên hai đới kề nhau có đường đi hơn kém $\\lambda/2$, ứng với lệch pha $\\pi$: ngược pha.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Bai giang Chuong 6, trang 9, 11"
+        },
+        {
+          "id": "c6-09",
+          "hoi": "Diện tích của các đới cầu Fresnel trên cùng một mặt sóng bán kính $R$, cách điểm quan sát $M$ đoạn $b$, có đặc điểm gì?",
+          "dap_an": [
+            "Bằng nhau, đều bằng $\\dfrac{\\pi\\lambda Rb}{R + b}$",
+            "Tăng tỉ lệ với số thứ tự $k$ của đới",
+            "Giảm dần khi số thứ tự $k$ tăng",
+            "Bằng nhau, đều bằng $\\dfrac{\\pi\\lambda(R + b)}{Rb}$"
+          ],
+          "giai_thich": "Diện tích chỏm cầu tới đới thứ $k$ là $S_k = k\\dfrac{\\pi\\lambda Rb}{R + b}$, tỉ lệ với $k$, nên mỗi đới có cùng diện tích $\\Delta S = \\dfrac{\\pi\\lambda Rb}{R + b}$. Biểu thức có $R + b$ ở tử không đúng đơn vị diện tích.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Bai giang Chuong 6, trang 10"
+        },
+        {
+          "id": "c6-10",
+          "hoi": "Bán kính đới cầu Fresnel thứ $k$ được tính bằng công thức nào?",
+          "dap_an": [
+            "$r_k = \\sqrt{\\dfrac{k\\lambda Rb}{R + b}}$",
+            "$r_k = \\dfrac{k\\lambda Rb}{R + b}$",
+            "$r_k = \\sqrt{\\dfrac{k\\lambda(R + b)}{Rb}}$",
+            "$r_k = \\sqrt{\\dfrac{k\\lambda Rb}{2(R + b)}}$"
+          ],
+          "giai_thich": "Từ $h_k = \\dfrac{k\\lambda b}{2(R + b)}$ và $r_k \\approx \\sqrt{2Rh_k}$ suy ra $r_k = \\sqrt{\\dfrac{k\\lambda Rb}{R + b}}$. Kiểm tra đơn vị: $\\lambda Rb/(R + b)$ có đơn vị mét vuông nên phải lấy căn.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Bai giang Chuong 6, trang 10"
+        },
+        {
+          "id": "c6-11",
+          "hoi": "Bán kính đới cầu Fresnel thứ $1$ là $0{,}5\\ \\mathrm{mm}$. Bán kính đới thứ $4$ (cùng $\\lambda$, $R$, $b$) là bao nhiêu?",
+          "dap_an": [
+            "$1{,}0\\ \\mathrm{mm}$",
+            "$2{,}0\\ \\mathrm{mm}$",
+            "$8{,}0\\ \\mathrm{mm}$",
+            "$0{,}71\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "$r_k$ tỉ lệ với $\\sqrt k$ nên $r_4 = \\sqrt4\\,r_1 = 2 \\cdot 0{,}5 = 1{,}0\\ \\mathrm{mm}$. $2{,}0\\ \\mathrm{mm}$ là coi $r$ tỉ lệ với $k$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 3; slide Bai giang Chuong 6, trang 10"
+        },
+        {
+          "id": "c6-12",
+          "hoi": "Lỗ tròn chứa $n$ đới cầu Fresnel. Biên độ sóng tại tâm $M$ của nền nhiễu xạ là gì?",
+          "dap_an": [
+            "$\\dfrac{a_1}{2} \\pm \\dfrac{a_n}{2}$, dấu $+$ khi $n$ lẻ",
+            "$\\dfrac{a_1}{2} \\pm \\dfrac{a_n}{2}$, dấu $+$ khi $n$ chẵn",
+            "$a_1 \\pm a_n$, dấu $+$ khi $n$ lẻ",
+            "$\\dfrac{a_1}{2} + \\dfrac{a_n}{2}$ với mọi $n$"
+          ],
+          "giai_thich": "$a_M = a_1 - a_2 + a_3 - \\dots \\pm a_n$, coi mỗi $a_k$ bằng trung bình cộng hai số bên cạnh thì còn $\\dfrac{a_1}{2} \\pm \\dfrac{a_n}{2}$. Thử nhanh: $n = 1$ phải ra $a_1$, vậy $n$ lẻ dùng dấu cộng.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4; slide Bai giang Chuong 6, trang 11"
+        },
+        {
+          "id": "c6-13",
+          "hoi": "Tâm của nền nhiễu xạ Fresnel qua lỗ tròn là điểm sáng khi nào?",
+          "dap_an": [
+            "Lỗ chứa số lẻ đới cầu Fresnel",
+            "Lỗ chứa số chẵn đới cầu Fresnel",
+            "Với mọi bán kính của lỗ",
+            "Chỉ khi lỗ có bán kính rất lớn"
+          ],
+          "giai_thich": "Số lẻ đới: $I = \\left(\\dfrac{a_1}{2} + \\dfrac{a_n}{2}\\right)^2 > I_0$, tâm sáng. Số chẵn đới thì các đới triệt tiêu từng cặp, tâm tối. Tâm luôn sáng là trường hợp đĩa tròn.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4; slide Bai giang Chuong 6, trang 12"
+        },
+        {
+          "id": "c6-14",
+          "hoi": "Tâm nền nhiễu xạ qua lỗ tròn sáng nhất khi lỗ chứa mấy đới cầu Fresnel, và cường độ gấp mấy lần cường độ $I_0$ khi không có màn chắn?",
+          "dap_an": [
+            "$1$ đới, gấp $4$ lần",
+            "$1$ đới, gấp $2$ lần",
+            "$2$ đới, gấp $4$ lần",
+            "$3$ đới, gấp $9$ lần"
+          ],
+          "giai_thich": "Với $1$ đới, $a_M = a_1$ nên $I = a_1^2$. Không có màn chắn thì $I_0 = a_1^2/4$. Tỉ số bằng $4$. Gấp $2$ là tỉ số biên độ, chưa bình phương.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 4 và phần E, bài 3; slide Bai giang Chuong 6, trang 12; bài tập Chương 6, bài 3"
+        },
+        {
+          "id": "c6-15",
+          "hoi": "Lỗ tròn được mở rộng rất lớn (coi như không có màn chắn). Cường độ sáng tại $M$ là bao nhiêu, với $a_1$ là biên độ do đới thứ nhất gửi tới?",
+          "dap_an": [
+            "$\\dfrac{a_1^2}{4}$",
+            "$a_1^2$",
+            "$\\dfrac{a_1^2}{2}$",
+            "$4a_1^2$"
+          ],
+          "giai_thich": "Khi $n$ rất lớn, $a_n \\to 0$ nên $a_M = \\dfrac{a_1}{2}$ và $I_0 = \\dfrac{a_1^2}{4}$. $a_1^2$ là cường độ khi lỗ chỉ chứa một đới.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4; slide Bai giang Chuong 6, trang 12"
+        },
+        {
+          "id": "c6-16",
+          "hoi": "Chiếu ánh sáng $\\lambda = 0{,}5\\ \\mu\\mathrm{m}$ vào lỗ tròn như hình dưới, $R = b = 2\\ \\mathrm{m}$. Bán kính lỗ bằng bao nhiêu để tâm nền nhiễu xạ tối nhất?",
+          "dap_an": [
+            "$1{,}0\\ \\mathrm{mm}$",
+            "$0{,}71\\ \\mathrm{mm}$",
+            "$1{,}4\\ \\mathrm{mm}$",
+            "$2{,}0\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "Tối nhất khi lỗ chứa đúng $2$ đới: $r = \\sqrt{\\dfrac{2\\lambda Rb}{R + b}} = \\sqrt{\\dfrac{2 \\cdot 0{,}5 \\cdot 10^{-6} \\cdot 4}{4}} = 10^{-3}\\ \\mathrm{m}$. $0{,}71\\ \\mathrm{mm}$ là $1$ đới (sáng nhất); $1{,}4\\ \\mathrm{mm}$ là $4$ đới; $2{,}0\\ \\mathrm{mm}$ là lấy đường kính.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4, Ví dụ 2.1; slide Bai giang Chuong 6, trang 13",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c6-lo-tron.svg",
+            "chu_thich": "O là nguồn sáng, r là bán kính lỗ tròn, R là khoảng cách từ nguồn tới lỗ, b là khoảng cách từ lỗ tới màn."
+          }
+        },
+        {
+          "id": "c6-17",
+          "hoi": "Màn đặt cách nguồn sáng ($\\lambda = 0{,}5\\ \\mu\\mathrm{m}$) $2\\ \\mathrm{m}$. Chính giữa màn và nguồn là lỗ tròn đường kính $0{,}2\\ \\mathrm{cm}$. Lỗ chứa mấy đới cầu Fresnel, tâm nền nhiễu xạ sáng hay tối?",
+          "dap_an": [
+            "$4$ đới, tâm tối",
+            "$4$ đới, tâm sáng",
+            "$16$ đới, tâm tối",
+            "$2$ đới, tâm tối"
+          ],
+          "giai_thich": "$R = b = 1\\ \\mathrm{m}$, $r = 1\\ \\mathrm{mm}$: $k = \\dfrac{r^2(R + b)}{\\lambda Rb} = \\dfrac{10^{-6} \\cdot 2}{0{,}5 \\cdot 10^{-6}} = 4$, số chẵn nên tâm tối. Lấy nhầm đường kính làm bán kính ra $16$; bỏ quên nhân $(R + b)$ ra $2$.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 4, Ví dụ 2.2; slide Bai giang Chuong 6, trang 14"
+        },
+        {
+          "id": "c6-18",
+          "hoi": "Nguồn điểm $\\lambda = 0{,}5\\ \\mu\\mathrm{m}$ đặt trước lỗ tròn như hình dưới, $R = 1\\ \\mathrm{m}$, $r = 1\\ \\mathrm{mm}$. Phải đặt màn cách lỗ đoạn $b$ bao nhiêu để lỗ chứa $3$ đới cầu Fresnel?",
+          "dap_an": [
+            "$2{,}0\\ \\mathrm{m}$",
+            "$0{,}67\\ \\mathrm{m}$",
+            "$1{,}0\\ \\mathrm{m}$",
+            "$3{,}0\\ \\mathrm{m}$"
+          ],
+          "giai_thich": "$r^2(R + b) = 3\\lambda Rb \\Rightarrow b = \\dfrac{r^2R}{3\\lambda R - r^2} = \\dfrac{10^{-6}}{1{,}5 \\cdot 10^{-6} - 10^{-6}} = 2\\ \\mathrm{m}$. $0{,}67\\ \\mathrm{m}$ là dùng công thức chùm song song $r^2 = 3\\lambda b$.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 4, Ví dụ 2.3; slide Bai giang Chuong 6, trang 15; bài tập Chương 6, bài 1",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c6-lo-tron.svg",
+            "chu_thich": "O là nguồn sáng, r là bán kính lỗ tròn, R là khoảng cách từ nguồn tới lỗ, b là khoảng cách từ lỗ tới màn."
+          }
+        },
+        {
+          "id": "c6-19",
+          "hoi": "Màn chắn có lỗ tròn bán kính $r$ thay đổi được, cách nguồn $100\\ \\mathrm{cm}$ và cách màn quan sát $125\\ \\mathrm{cm}$. Tâm nền nhiễu xạ sáng cực đại khi $r_1 = 1\\ \\mathrm{mm}$, lần kế tiếp khi $r_2 = 1{,}29\\ \\mathrm{mm}$. Bước sóng ánh sáng là bao nhiêu?",
+          "dap_an": [
+            "$598\\ \\mathrm{nm}$",
+            "$1195\\ \\mathrm{nm}$",
+            "$266\\ \\mathrm{nm}$",
+            "$76\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "Hai cực đại kế tiếp ứng với hai số lẻ liên tiếp, hơn nhau $2$ đới: $r_2^2 - r_1^2 = \\dfrac{2\\lambda Rb}{R + b}$, suy ra $\\lambda = 598\\ \\mathrm{nm}$. Coi hơn nhau $1$ đới ra $1195\\ \\mathrm{nm}$; quên nhân $(R + b)$ ra $266\\ \\mathrm{nm}$; bình phương của hiệu $r_2 - r_1$ ra $76\\ \\mathrm{nm}$.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 4 và phần E, Ôn 6; slide Bai giang Chuong 6, trang 38; bài tập Chương 6, bài 2"
+        },
+        {
+          "id": "c6-20",
+          "hoi": "Chùm sáng song song bước sóng $\\lambda$ tới vuông góc với lỗ tròn. Điểm $P$ trên trục, cách lỗ đoạn $D$. Bán kính lỗ để $P$ sáng nhất và tối nhất lần lượt là gì?",
+          "dap_an": [
+            "$\\sqrt{\\lambda D}$ và $\\sqrt{2\\lambda D}$",
+            "$\\sqrt{2\\lambda D}$ và $\\sqrt{\\lambda D}$",
+            "$\\lambda D$ và $2\\lambda D$",
+            "$\\sqrt{\\lambda D}$ và $2\\sqrt{\\lambda D}$"
+          ],
+          "giai_thich": "Chùm song song thì $R \\to \\infty$, $r_k = \\sqrt{k\\lambda D}$. Sáng nhất ứng với $1$ đới, tối nhất ứng với $2$ đới. $2\\sqrt{\\lambda D}$ là bán kính của $4$ đới: tối nhưng không phải tối nhất.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 3, 4 và phần E, bài 3; bài tập Chương 6, bài 3"
+        },
+        {
+          "id": "c6-21",
+          "hoi": "Chùm sáng song song $500\\ \\mathrm{nm}$ tới vuông góc màn chắn có lỗ bán kính $0{,}5\\ \\mathrm{mm}$. Phải đặt màn quan sát cách lỗ xa nhất bao nhiêu để tâm là điểm sáng nhất?",
+          "dap_an": [
+            "$0{,}50\\ \\mathrm{m}$",
+            "$0{,}25\\ \\mathrm{m}$",
+            "$1{,}0\\ \\mathrm{m}$",
+            "$2{,}0\\ \\mathrm{m}$"
+          ],
+          "giai_thich": "Màn càng xa thì lỗ chứa càng ít đới, xa nhất ứng với $1$ đới: $D = \\dfrac{r^2}{\\lambda} = \\dfrac{0{,}25 \\cdot 10^{-6}}{5 \\cdot 10^{-7}} = 0{,}5\\ \\mathrm{m}$. $0{,}25\\ \\mathrm{m}$ là $2$ đới (tối); $2{,}0\\ \\mathrm{m}$ là thế đường kính vào chỗ bán kính.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 4 và phần E, bài 4; bài tập Chương 6, bài 4"
+        },
+        {
+          "id": "c6-22",
+          "hoi": "Chiếu sáng một đĩa tròn nhỏ chắn sáng như hình dưới. Tại tâm $M$ của nền nhiễu xạ trên màn thấy gì?",
+          "dap_an": [
+            "Luôn là một điểm sáng",
+            "Luôn là một điểm tối",
+            "Sáng hay tối tùy số đới bị chắn",
+            "Sáng chỉ khi đĩa chắn số lẻ đới"
+          ],
+          "giai_thich": "Đĩa chắn $m$ đới đầu thì $a_M = \\dfrac{a_{m+1}}{2}$, luôn khác $0$, nên $M$ luôn sáng: chấm sáng Fresnel. Sáng tối tùy số đới là trường hợp lỗ tròn.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 5; slide Bai giang Chuong 6, trang 16, 17",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c6-dia-tron.svg",
+            "chu_thich": "O là nguồn sáng, M là điểm trên màn nằm trên trục của đĩa."
+          }
+        },
+        {
+          "id": "c6-23",
+          "hoi": "Đĩa tròn chắn hết $m$ đới cầu Fresnel đầu tiên. Cường độ sáng tại tâm $M$ là gì?",
+          "dap_an": [
+            "$\\left(\\dfrac{a_{m+1}}{2}\\right)^2$",
+            "$\\left(\\dfrac{a_m}{2}\\right)^2$",
+            "$\\left(\\dfrac{a_1}{2} - \\dfrac{a_m}{2}\\right)^2$",
+            "$a_{m+1}^2$"
+          ],
+          "giai_thich": "Chỉ còn các đới $m+1, m+2, \\dots$ gửi tới $M$. Số hạng cuối coi như bằng $0$ nên $a_M = \\dfrac{a_{m+1}}{2}$. Biểu thức có $a_1$ và $a_m$ là của lỗ tròn chứa $m$ đới ($m$ chẵn).",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 5; slide Bai giang Chuong 6, trang 17"
+        },
+        {
+          "id": "c6-24",
+          "hoi": "Chùm song song tới lỗ tròn có bán kính đúng bằng đới cầu Fresnel thứ nhất, cường độ tại $P$ trên trục là $I_1$. Thay màn chắn bằng một đĩa tròn cùng bán kính đó thì cường độ tại $P$ xấp xỉ bao nhiêu?",
+          "dap_an": [
+            "$\\dfrac{I_1}{4}$",
+            "$0$",
+            "$I_1$",
+            "$\\dfrac{I_1}{2}$"
+          ],
+          "giai_thich": "Lỗ chứa $1$ đới: $I_1 = a_1^2$. Đĩa chắn đới $1$: $I' = \\left(\\dfrac{a_2}{2}\\right)^2 \\approx \\dfrac{a_1^2}{4} = \\dfrac{I_1}{4}$, bằng cường độ khi không có vật cản. Tâm sau đĩa tròn không bao giờ tối.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 5 và phần E, bài 3; bài tập Chương 6, bài 3"
+        },
+        {
+          "id": "c6-25",
+          "hoi": "Trong nhiễu xạ Fraunhofer qua khe rộng $a$, khe được chia thành $n = \\dfrac{2a\\sin\\theta}{\\lambda}$ dải. Điểm $M$ là cực tiểu khi nào?",
+          "dap_an": [
+            "$n$ chẵn, các dải triệt tiêu nhau từng cặp",
+            "$n$ lẻ, còn dư một dải không bị triệt tiêu",
+            "$n$ chẵn, các dải tăng cường nhau từng cặp",
+            "$n = 0$, vì không có dải nào gửi sáng tới"
+          ],
+          "giai_thich": "Hai dải kề nhau gửi tới $M$ hai dao động ngược pha nên triệt tiêu. $n = 2m$ thì triệt tiêu hết: tối. $n = 2m + 1$ thì còn dư một dải: sáng. $\\theta = 0$ là cực đại chính giữa.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Bai giang Chuong 6, trang 19, 20"
+        },
+        {
+          "id": "c6-26",
+          "hoi": "Vị trí các vân tối trong nền nhiễu xạ qua một khe hẹp bề rộng $a$ thỏa điều kiện nào?",
+          "dap_an": [
+            "$\\sin\\theta = m\\dfrac{\\lambda}{a}$, $m = \\pm1, \\pm2, \\dots$",
+            "$\\sin\\theta = (2m + 1)\\dfrac{\\lambda}{2a}$, $m = 1, \\pm2, \\dots$",
+            "$\\sin\\theta = m\\dfrac{\\lambda}{a}$, $m = 0, \\pm1, \\pm2, \\dots$",
+            "$\\sin\\theta = m\\dfrac{\\lambda}{2a}$, $m = \\pm1, \\pm2, \\dots$"
+          ],
+          "giai_thich": "Vân tối: $n = \\dfrac{2a\\sin\\theta}{\\lambda} = 2m$ nên $\\sin\\theta = m\\dfrac{\\lambda}{a}$ với $m \\ne 0$, vì $m = 0$ là cực đại chính giữa. Dạng $(2m + 1)\\dfrac{\\lambda}{2a}$ là vân sáng.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Bai giang Chuong 6, trang 20"
+        },
+        {
+          "id": "c6-27",
+          "hoi": "So với các vân sáng khác trong nền nhiễu xạ qua một khe hẹp, vân sáng trung tâm rộng thế nào?",
+          "dap_an": [
+            "Gấp đôi",
+            "Bằng nhau",
+            "Gấp bốn",
+            "Bằng một nửa"
+          ],
+          "giai_thich": "Vân trung tâm nằm giữa hai vân tối bậc $\\pm1$ nên rộng $\\dfrac{2\\lambda D}{a}$. Vân sáng khác nằm giữa hai vân tối liên tiếp nên rộng $\\dfrac{\\lambda D}{a}$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6; slide Bai giang Chuong 6, trang 21"
+        },
+        {
+          "id": "c6-28",
+          "hoi": "Hình dưới là phân bố cường độ sáng trên màn khi ánh sáng bước sóng $\\lambda$ qua khe rộng $a$. Tại điểm $P$, $\\sin\\theta$ bằng bao nhiêu?",
+          "dap_an": [
+            "$\\dfrac{\\lambda}{a}$",
+            "$\\dfrac{\\lambda}{2a}$",
+            "$\\dfrac{3\\lambda}{2a}$",
+            "$\\dfrac{2\\lambda}{a}$"
+          ],
+          "giai_thich": "$P$ là chỗ cường độ bằng $0$ đầu tiên, tức vân tối bậc $1$: $\\sin\\theta = \\dfrac{\\lambda}{a}$. $\\dfrac{3\\lambda}{2a}$ là vân sáng bậc $1$, $\\dfrac{2\\lambda}{a}$ là vân tối bậc $2$ (điểm $Q$).",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6, 7; slide Bai giang Chuong 6, trang 21",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c6-cuong-do.svg",
+            "chu_thich": "Cường độ sáng I trên màn theo sin θ khi ánh sáng qua một khe hẹp."
+          }
+        },
+        {
+          "id": "c6-29",
+          "hoi": "Trong hình dưới (phân bố cường độ sáng qua một khe rộng $a$), điểm $N$ là vân gì và nằm ở $|\\sin\\theta|$ bằng bao nhiêu?",
+          "dap_an": [
+            "Vân sáng bậc $1$, $\\dfrac{3\\lambda}{2a}$",
+            "Vân sáng bậc $1$, $\\dfrac{\\lambda}{a}$",
+            "Vân sáng bậc $2$, $\\dfrac{5\\lambda}{2a}$",
+            "Vân tối bậc $1$, $\\dfrac{\\lambda}{a}$"
+          ],
+          "giai_thich": "$N$ là đỉnh phụ đầu tiên kề vân trung tâm: vân sáng bậc $1$, $|\\sin\\theta| = (2 \\cdot 1 + 1)\\dfrac{\\lambda}{2a} = \\dfrac{3\\lambda}{2a}$, nằm giữa vân tối bậc $1$ và bậc $2$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6, 7; slide Bai giang Chuong 6, trang 20, 21",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c6-cuong-do.svg",
+            "chu_thich": "Cường độ sáng I trên màn theo sin θ khi ánh sáng qua một khe hẹp."
+          }
+        },
+        {
+          "id": "c6-30",
+          "hoi": "Ánh sáng $580\\ \\mathrm{nm}$ tới khe hẹp rộng $a = 0{,}3\\ \\mathrm{mm}$, màn cách khe $D = 2\\ \\mathrm{m}$ như hình dưới. Vân tối bậc nhất cách tâm màn bao nhiêu?",
+          "dap_an": [
+            "$3{,}87\\ \\mathrm{mm}$",
+            "$1{,}93\\ \\mathrm{mm}$",
+            "$7{,}73\\ \\mathrm{mm}$",
+            "$5{,}80\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "$y_{t,1} = \\dfrac{\\lambda D}{a} = \\dfrac{580 \\cdot 10^{-9} \\cdot 2}{0{,}3 \\cdot 10^{-3}} \\approx 3{,}87\\ \\mathrm{mm}$. $7{,}73\\ \\mathrm{mm}$ là bề rộng vân trung tâm; $5{,}80\\ \\mathrm{mm}$ là vị trí vân sáng bậc $1$; $1{,}93\\ \\mathrm{mm}$ là chia thêm cho $2$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6, Ví dụ 2.4; slide Bai giang Chuong 6, trang 22; đề cuối kỳ 04/07/2025, ca 3, câu 4a",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c6-khe-hep.svg",
+            "chu_thich": "a: bề rộng khe, D: khoảng cách từ khe tới màn, θ: góc nhiễu xạ, y: khoảng cách từ P tới tâm màn."
+          }
+        },
+        {
+          "id": "c6-31",
+          "hoi": "Laser $632{,}8\\ \\mathrm{nm}$ chiếu vuông góc vào khe rộng $0{,}3\\ \\mathrm{mm}$, màn cách khe $1\\ \\mathrm{m}$. Bề rộng vân sáng trung tâm là bao nhiêu?",
+          "dap_an": [
+            "$4{,}22\\ \\mathrm{mm}$",
+            "$2{,}11\\ \\mathrm{mm}$",
+            "$8{,}44\\ \\mathrm{mm}$",
+            "$6{,}33\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "$\\Delta y = \\dfrac{2\\lambda D}{a} = 2 \\cdot 2{,}11 = 4{,}22\\ \\mathrm{mm}$. $2{,}11\\ \\mathrm{mm}$ mới là khoảng cách từ tâm tới vân tối bậc $1$, tức nửa bề rộng.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6 và phần E, Ôn 1; slide Bai giang Chuong 6, trang 35"
+        },
+        {
+          "id": "c6-32",
+          "hoi": "Laser $632{,}8\\ \\mathrm{nm}$ chiếu vuông góc vào khe rộng $0{,}3\\ \\mathrm{mm}$, màn cách khe $1\\ \\mathrm{m}$. Khoảng cách từ cực tiểu bậc $3$ đến cực đại bậc $10$ ở cùng một phía là bao nhiêu?",
+          "dap_an": [
+            "$15{,}8\\ \\mathrm{mm}$",
+            "$14{,}8\\ \\mathrm{mm}$",
+            "$22{,}1\\ \\mathrm{mm}$",
+            "$28{,}5\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "$\\Delta y = \\left(\\dfrac{2 \\cdot 10 + 1}{2} - 3\\right)\\dfrac{\\lambda D}{a} = 7{,}5 \\cdot 2{,}11 = 15{,}8\\ \\mathrm{mm}$. $14{,}8$ là coi cực đại bậc $10$ ở $10\\lambda D/a$; $22{,}1$ là quên trừ; $28{,}5$ là hai phía. Lưu ý: slide ghi $8{,}5\\lambda D/a = 17{,}9\\ \\mathrm{mm}$, cần kiểm tra lại.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 6 và phần E, Ôn 1; slide Bai giang Chuong 6, trang 35"
+        },
+        {
+          "id": "c6-33",
+          "hoi": "Ánh sáng $580\\ \\mathrm{nm}$ tới khe hẹp rộng $0{,}3\\ \\mathrm{mm}$. Có thể có tối đa bao nhiêu vân tối trên màn?",
+          "dap_an": [
+            "$1034$",
+            "$517$",
+            "$1035$",
+            "$2068$"
+          ],
+          "giai_thich": "$|\\sin\\theta| < 1$ cho $|m| < \\dfrac{a}{\\lambda} = 517{,}2$, nên $m_{max} = 517$ và $N = 2 \\cdot 517 = 1034$. $517$ là đếm một phía; $1035$ là đếm nhầm cả $m = 0$, chỗ đó là vân sáng trung tâm.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6, Ví dụ 2.4; slide Bai giang Chuong 6, trang 22"
+        },
+        {
+          "id": "c6-34",
+          "hoi": "Chiếu ánh sáng $0{,}6\\ \\mu\\mathrm{m}$ vuông góc tới khe hẹp rộng $0{,}2\\ \\mathrm{mm}$. Có bao nhiêu cực tiểu nhiễu xạ quan sát được trên màn?",
+          "dap_an": [
+            "$666$",
+            "$333$",
+            "$667$",
+            "$668$"
+          ],
+          "giai_thich": "$|m| < \\dfrac{a}{\\lambda} = \\dfrac{0{,}2 \\cdot 10^{-3}}{0{,}6 \\cdot 10^{-6}} = 333{,}3$ nên $m_{max} = 333$, $N = 2 \\cdot 333 = 666$. $667$ là đếm nhầm $m = 0$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6 và phần E; đề cuối kỳ 04/07/2025, ca 1, câu 4b"
+        },
+        {
+          "id": "c6-35",
+          "hoi": "Khe rộng $2{,}1 \\cdot 10^{-6}\\ \\mathrm{m}$ được chiếu ánh sáng $430\\ \\mathrm{nm}$. Góc nhiễu xạ của vân tối bậc hai là bao nhiêu?",
+          "dap_an": [
+            "$24{,}2^\\circ$",
+            "$11{,}8^\\circ$",
+            "$30{,}8^\\circ$",
+            "$37{,}9^\\circ$"
+          ],
+          "giai_thich": "$\\sin\\theta_t = 2\\dfrac{\\lambda}{a} = 2 \\cdot \\dfrac{0{,}43}{2{,}1} = 0{,}410 \\Rightarrow \\theta_t = 24{,}2^\\circ$. $11{,}8^\\circ$ là vân tối bậc $1$; $30{,}8^\\circ$ là vân sáng bậc $2$; $37{,}9^\\circ$ là vân tối bậc $3$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6, Ví dụ 2.5; slide Bai giang Chuong 6, trang 23"
+        },
+        {
+          "id": "c6-36",
+          "hoi": "Khe rộng $2{,}1 \\cdot 10^{-6}\\ \\mathrm{m}$ được chiếu ánh sáng $430\\ \\mathrm{nm}$. Góc nhiễu xạ của vân sáng bậc hai là bao nhiêu?",
+          "dap_an": [
+            "$30{,}8^\\circ$",
+            "$24{,}2^\\circ$",
+            "$17{,}9^\\circ$",
+            "$37{,}9^\\circ$"
+          ],
+          "giai_thich": "$\\sin\\theta_s = (2 \\cdot 2 + 1)\\dfrac{\\lambda}{2a} = 5 \\cdot \\dfrac{0{,}43}{4{,}2} = 0{,}512 \\Rightarrow \\theta_s = 30{,}8^\\circ$. $17{,}9^\\circ$ là vân sáng bậc $1$; $24{,}2^\\circ$ và $37{,}9^\\circ$ là vân tối bậc $2$ và $3$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6, Ví dụ 2.5; slide Bai giang Chuong 6, trang 23"
+        },
+        {
+          "id": "c6-37",
+          "hoi": "Khe rộng $2{,}1\\ \\mu\\mathrm{m}$ được chiếu ánh sáng $430\\ \\mathrm{nm}$. Đếm vân sáng trên màn theo cách của bài giảng, lấy mọi $m$ nguyên thỏa $-1 < (2m + 1)\\dfrac{\\lambda}{2a} < 1$, thì được bao nhiêu vân?",
+          "dap_an": [
+            "$10$",
+            "$8$",
+            "$5$",
+            "$12$"
+          ],
+          "giai_thich": "$-5{,}38 < m < 4{,}38$ nên $m = -5, \\dots, 4$: có $10$ giá trị, đúng đáp số slide. Lưu ý, cần kiểm tra lại: $m = 0$ và $m = -1$ cùng nằm trong vân trung tâm nên đếm theo hình phân bố cường độ chỉ có $9$ vân. $8$ là số vân tối.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 6, Ví dụ 2.5; slide Bai giang Chuong 6, trang 24"
+        },
+        {
+          "id": "c6-38",
+          "hoi": "Ánh sáng $675\\ \\mathrm{nm}$ qua khe hẹp rộng $1{,}8 \\cdot 10^{-4}\\ \\mathrm{m}$. Góc nhiễu xạ ứng với vân tối bậc nhất là bao nhiêu?",
+          "dap_an": [
+            "$0{,}21^\\circ$",
+            "$0{,}43^\\circ$",
+            "$0{,}11^\\circ$",
+            "$0{,}0038^\\circ$"
+          ],
+          "giai_thich": "$\\sin\\theta = \\dfrac{\\lambda}{a} = 3{,}75 \\cdot 10^{-3} \\Rightarrow \\theta = 0{,}21^\\circ$. $0{,}0038$ là góc tính bằng rad, chưa đổi ra độ; $0{,}43^\\circ$ là góc giữa hai vân tối bậc nhất ở hai phía.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6 và phần E, Ôn 2; slide Bai giang Chuong 6, trang 36"
+        },
+        {
+          "id": "c6-39",
+          "hoi": "Chiếu đồng thời hai ánh sáng $632\\ \\mathrm{nm}$ và $474\\ \\mathrm{nm}$ vào khe rộng $7{,}15 \\cdot 10^{-5}\\ \\mathrm{m}$, màn cách khe $1{,}2\\ \\mathrm{m}$. Chỗ trùng nhau gần tâm nhất của hai vân tối cách tâm bao nhiêu?",
+          "dap_an": [
+            "$3{,}18\\ \\mathrm{cm}$",
+            "$4{,}24\\ \\mathrm{cm}$",
+            "$2{,}39\\ \\mathrm{cm}$",
+            "$12{,}7\\ \\mathrm{cm}$"
+          ],
+          "giai_thich": "$m \\cdot 632 = m' \\cdot 474 \\Rightarrow m/m' = 3/4$: vân tối bậc $3$ của $632\\ \\mathrm{nm}$ trùng bậc $4$ của $474\\ \\mathrm{nm}$. $y = 3 \\cdot \\dfrac{632 \\cdot 10^{-9} \\cdot 1{,}2}{7{,}15 \\cdot 10^{-5}} = 3{,}18\\ \\mathrm{cm}$. Gán ngược bậc ra $4{,}24$ hoặc $2{,}39$.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 6 và phần E, Ôn 3; slide Bai giang Chuong 6, trang 37"
+        },
+        {
+          "id": "c6-40",
+          "hoi": "Chiếu ánh sáng $555{,}53\\ \\mathrm{nm}$ vào khe rộng $0{,}25\\ \\mathrm{mm}$, màn cách khe $1{,}5\\ \\mathrm{m}$. Tại điểm cách cực đại chính giữa $1{,}5\\ \\mathrm{cm}$ là vân gì?",
+          "dap_an": [
+            "Vân sáng bậc 4",
+            "Vân tối bậc 4",
+            "Vân sáng bậc 5",
+            "Vân tối bậc 5"
+          ],
+          "giai_thich": "$\\dfrac{\\lambda D}{a} = 3{,}333\\ \\mathrm{mm}$ và $\\dfrac{15}{3{,}333} = 4{,}5 = 4 + \\tfrac12$. Dạng $m + \\tfrac12$ là vân sáng, $m = 4$. Với một khe, số nguyên mới là vân tối, ngược với hai khe Young.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 6 và phần E; đề cuối kỳ 08/2020, câu 5a"
+        },
+        {
+          "id": "c6-41",
+          "hoi": "Chùm sáng song song $680\\ \\mathrm{nm}$ tới khe hẹp rộng $0{,}5\\ \\mathrm{mm}$, màn cách khe $1{,}2\\ \\mathrm{m}$. Bề rộng của cực đại nhiễu xạ bậc $1$ là bao nhiêu?",
+          "dap_an": [
+            "$1{,}63\\ \\mathrm{mm}$",
+            "$3{,}26\\ \\mathrm{mm}$",
+            "$0{,}82\\ \\mathrm{mm}$",
+            "$2{,}45\\ \\mathrm{mm}$"
+          ],
+          "giai_thich": "Cực đại bậc $1$ nằm giữa vân tối bậc $1$ và bậc $2$ nên rộng $\\dfrac{\\lambda D}{a} = 1{,}63\\ \\mathrm{mm}$. $3{,}26\\ \\mathrm{mm}$ là bề rộng cực đại chính giữa; $2{,}45\\ \\mathrm{mm}$ là vị trí của cực đại bậc $1$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6 và phần E; đề cuối kỳ 06/2022, câu 4a"
+        },
+        {
+          "id": "c6-42",
+          "hoi": "Chùm sáng song song $680\\ \\mathrm{nm}$ tới khe hẹp rộng $0{,}5\\ \\mathrm{mm}$. Trong vùng góc nhiễu xạ $-10^\\circ < \\theta < 10^\\circ$ có bao nhiêu cực tiểu nhiễu xạ?",
+          "dap_an": [
+            "$254$",
+            "$127$",
+            "$255$",
+            "$1470$"
+          ],
+          "giai_thich": "$|m| < \\dfrac{a\\sin10^\\circ}{\\lambda} = 127{,}7$ nên $m_{max} = 127$, $N = 2 \\cdot 127 = 254$. $255$ là đếm nhầm $m = 0$; $1470$ là đếm trên toàn màn ($|\\sin\\theta| < 1$).",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 6 và phần E; đề cuối kỳ 06/2022, câu 4b"
+        },
+        {
+          "id": "c6-43",
+          "hoi": "Vân sáng trung tâm rộng $1{,}2\\ \\mathrm{cm}$ khi khe rộng $3{,}2 \\cdot 10^{-5}\\ \\mathrm{m}$. Thay khe khác, giữ nguyên bước sóng và khoảng cách tới màn, vân trung tâm rộng $1{,}9\\ \\mathrm{cm}$. Khe thứ hai rộng bao nhiêu?",
+          "dap_an": [
+            "$2{,}0 \\cdot 10^{-5}\\ \\mathrm{m}$",
+            "$5{,}1 \\cdot 10^{-5}\\ \\mathrm{m}$",
+            "$2{,}5 \\cdot 10^{-5}\\ \\mathrm{m}$",
+            "$1{,}0 \\cdot 10^{-5}\\ \\mathrm{m}$"
+          ],
+          "giai_thich": "$\\Delta y = \\dfrac{2\\lambda D}{a}$ nên $a\\,\\Delta y$ không đổi: $a_2 = 3{,}2 \\cdot 10^{-5} \\cdot \\dfrac{1{,}2}{1{,}9} = 2{,}0 \\cdot 10^{-5}\\ \\mathrm{m}$. Vân rộng hơn thì khe phải hẹp hơn, nên $5{,}1 \\cdot 10^{-5}$ là lập ngược tỉ số.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6 và phần E, bài 7; bài tập Chương 6, bài 7"
+        },
+        {
+          "id": "c6-44",
+          "hoi": "Ánh sáng $510\\ \\mathrm{nm}$ qua khe hẹp, màn cách khe $0{,}6\\ \\mathrm{m}$, vân sáng trung tâm rộng $0{,}05\\ \\mathrm{m}$. Bề rộng khe là bao nhiêu?",
+          "dap_an": [
+            "$12{,}2\\ \\mu\\mathrm{m}$",
+            "$6{,}1\\ \\mu\\mathrm{m}$",
+            "$24{,}5\\ \\mu\\mathrm{m}$",
+            "$1{,}2\\ \\mu\\mathrm{m}$"
+          ],
+          "giai_thich": "$a = \\dfrac{2\\lambda D}{\\Delta y} = \\dfrac{2 \\cdot 510 \\cdot 10^{-9} \\cdot 0{,}6}{0{,}05} = 1{,}22 \\cdot 10^{-5}\\ \\mathrm{m}$. Quên hệ số $2$ ra $6{,}1\\ \\mu\\mathrm{m}$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 6 và phần E, bài 8; bài tập Chương 6, bài 8"
+        },
+        {
+          "id": "c6-45",
+          "hoi": "Cường độ sáng trong nền nhiễu xạ qua một khe rộng $a$ được tính bằng công thức nào, với $\\beta = \\dfrac{2\\pi}{\\lambda}a\\sin\\theta$?",
+          "dap_an": [
+            "$I = I_{max}\\left[\\dfrac{\\sin(\\beta/2)}{\\beta/2}\\right]^2$",
+            "$I = I_{max}\\cos^2\\dfrac{\\beta}{2}$",
+            "$I = I_{max}\\dfrac{\\sin(\\beta/2)}{\\beta/2}$",
+            "$I = I_{max}\\left[\\dfrac{\\sin\\beta}{\\beta}\\right]^2$"
+          ],
+          "giai_thich": "Điện trường tổng hợp $E_R = E_0\\dfrac{\\sin(\\beta/2)}{\\beta/2}$, cường độ tỉ lệ với bình phương điện trường. $\\cos^2$ là của giao thoa hai khe. $\\beta$ là độ lệch pha giữa tia ở đỉnh và ở đáy khe.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 7; slide Bai giang Chuong 6, trang 26, 27"
+        },
+        {
+          "id": "c6-46",
+          "hoi": "Tỉ số cường độ của cực đại nhiễu xạ thứ nhất so với cực đại trung tâm (một khe hẹp) xấp xỉ bao nhiêu?",
+          "dap_an": [
+            "$0{,}045$",
+            "$0{,}016$",
+            "$0{,}21$",
+            "$0{,}41$"
+          ],
+          "giai_thich": "Tại cực đại thứ nhất $\\beta/2 = 3\\pi/2$ nên $\\dfrac{I_1}{I_{max}} = \\left(\\dfrac{1}{3\\pi/2}\\right)^2 = 0{,}045$. $0{,}016$ là cực đại thứ hai; $0{,}21$ là quên bình phương; $0{,}41$ là thế $\\beta/2 = \\pi/2$.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 7; slide Bai giang Chuong 6, trang 28"
+        },
+        {
+          "id": "c6-47",
+          "hoi": "Vị trí các vân sáng (cực đại chính) của cách tử nhiễu xạ như hình dưới thỏa điều kiện nào?",
+          "dap_an": [
+            "$d\\sin\\theta = m\\lambda$",
+            "$d\\sin\\theta = \\left(m + \\tfrac12\\right)\\lambda$",
+            "$d\\sin\\theta = m\\dfrac{\\lambda}{2}$",
+            "$d\\cos\\theta = m\\lambda$"
+          ],
+          "giai_thich": "Hai khe liên tiếp có hiệu đường đi $d\\sin\\theta$. Sáng khi hiệu này bằng số nguyên lần bước sóng. Dễ nhầm với một khe rộng $a$: ở đó $a\\sin\\theta = m\\lambda$ lại là vân tối.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8; slide Bai giang Chuong 6, trang 31",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c6-cach-tu.svg",
+            "chu_thich": "d: khoảng cách giữa hai khe liên tiếp, θ: góc nhiễu xạ."
+          }
+        },
+        {
+          "id": "c6-48",
+          "hoi": "Laser $632{,}8\\ \\mathrm{nm}$ chiếu vuông góc vào cách tử $6000$ khe/cm như hình dưới. Vân sáng bậc hai ở góc bao nhiêu?",
+          "dap_an": [
+            "$49{,}4^\\circ$",
+            "$22{,}3^\\circ$",
+            "$44{,}6^\\circ$",
+            "$34{,}7^\\circ$"
+          ],
+          "giai_thich": "$d = \\dfrac{1}{6000}\\ \\mathrm{cm} = 1667\\ \\mathrm{nm}$, $\\sin\\theta_2 = \\dfrac{2 \\cdot 632{,}8}{1667} = 0{,}759 \\Rightarrow \\theta_2 = 49{,}4^\\circ$. $22{,}3^\\circ$ là bậc $1$; $44{,}6^\\circ$ là nhân đôi góc thay vì nhân đôi $\\sin$; $34{,}7^\\circ$ là vân tối $m = 1$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8, Ví dụ 2.7; slide Bai giang Chuong 6, trang 32",
+          "hinh": {
+            "file": "hinh/cau-hoi/vat-ly-dai-cuong-2/c6-cach-tu.svg",
+            "chu_thich": "d: khoảng cách giữa hai khe liên tiếp, θ: góc nhiễu xạ."
+          }
+        },
+        {
+          "id": "c6-49",
+          "hoi": "Cách tử cho vân sáng bậc hai của ánh sáng $495\\ \\mathrm{nm}$ tại góc $9{,}34^\\circ$. Cách tử có bao nhiêu vạch trên mỗi cm?",
+          "dap_an": [
+            "$1640$",
+            "$3280$",
+            "$820$",
+            "$6100$"
+          ],
+          "giai_thich": "$d = \\dfrac{2\\lambda}{\\sin\\theta} = \\dfrac{2 \\cdot 495\\ \\mathrm{nm}}{0{,}1623} = 6{,}10 \\cdot 10^{-4}\\ \\mathrm{cm}$, $n = \\dfrac1d \\approx 1640$ vạch/cm. Quên bậc $2$ ra $3280$; $6100$ là giá trị $d$ tính bằng nm, chưa nghịch đảo.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8, Ví dụ 2.8; slide Bai giang Chuong 6, trang 33"
+        },
+        {
+          "id": "c6-50",
+          "hoi": "Cách tử có khoảng cách hai vạch liên tiếp $d = 2\\ \\mu\\mathrm{m}$, dùng ánh sáng $0{,}589\\ \\mu\\mathrm{m}$. Có tối đa bao nhiêu vạch cực đại chính?",
+          "dap_an": [
+            "$7$",
+            "$6$",
+            "$3$",
+            "$8$"
+          ],
+          "giai_thich": "$|m| < \\dfrac{d}{\\lambda} = 3{,}4$ nên $m_{max} = 3$ và $N = 2 \\cdot 3 + 1 = 7$, có kể vân $m = 0$. $6$ là quên vân chính giữa; $3$ là đếm một phía.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8, Ví dụ 2.9; slide Bai giang Chuong 6, trang 34"
+        },
+        {
+          "id": "c6-51",
+          "hoi": "Với cách tử có khoảng cách hai vạch liên tiếp $d$, bước sóng lớn nhất còn cho được cực đại chính bậc $1$ là bao nhiêu?",
+          "dap_an": [
+            "$\\lambda = d$",
+            "$\\lambda = 2d$",
+            "$\\lambda = \\dfrac{d}{2}$",
+            "$\\lambda = \\dfrac{1}{d}$"
+          ],
+          "giai_thich": "$\\lambda = \\dfrac{d\\sin\\theta}{m}$ lớn nhất khi $\\sin\\theta = 1$ và $m = 1$, vậy $\\lambda_{max} = d$. Ví dụ $d = 2\\ \\mu\\mathrm{m}$ thì $\\lambda_{max} = 2\\ \\mu\\mathrm{m}$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8, Ví dụ 2.9; slide Bai giang Chuong 6, trang 34"
+        },
+        {
+          "id": "c6-52",
+          "hoi": "Cách tử cho vân sáng của ánh sáng $420\\ \\mathrm{nm}$ ở góc $26^\\circ$. Một ánh sáng khác cho vân sáng cùng bậc ở góc $41^\\circ$. Bước sóng của ánh sáng đó là bao nhiêu?",
+          "dap_an": [
+            "$628{,}5\\ \\mathrm{nm}$",
+            "$662\\ \\mathrm{nm}$",
+            "$281\\ \\mathrm{nm}$",
+            "$749\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "Cùng $d$, cùng $m$: $\\dfrac{\\lambda_2}{\\lambda_1} = \\dfrac{\\sin41^\\circ}{\\sin26^\\circ}$ nên $\\lambda_2 = 628{,}5\\ \\mathrm{nm}$. $662$ là lấy tỉ số hai góc; $281$ là lập ngược tỉ số; $749$ là dùng $\\tan$ thay cho $\\sin$.",
+          "kho": false,
+          "nguon": "TT Chương 6, mục 8 và phần E, Ôn 4; slide Bai giang Chuong 6, trang 38"
+        },
+        {
+          "id": "c6-53",
+          "hoi": "Cách tử $2604$ vạch/cm có cực đại chính ở góc $30^\\circ$. Chiếu chùm sáng có bước sóng từ $410$ đến $660\\ \\mathrm{nm}$. Những bước sóng nào tạo ra cực đại này?",
+          "dap_an": [
+            "$640\\ \\mathrm{nm}$ và $480\\ \\mathrm{nm}$",
+            "$960\\ \\mathrm{nm}$ và $640\\ \\mathrm{nm}$",
+            "$480\\ \\mathrm{nm}$ và $384\\ \\mathrm{nm}$",
+            "Chỉ $640\\ \\mathrm{nm}$"
+          ],
+          "giai_thich": "$d = \\dfrac{1}{2604}\\ \\mathrm{cm} = 3840\\ \\mathrm{nm}$, $\\lambda = \\dfrac{d\\sin30^\\circ}{m} = \\dfrac{1920}{m}$. Trong khoảng cho phép chỉ có $m = 3$ ($640$) và $m = 4$ ($480$). $m = 2$ ra $960$, $m = 5$ ra $384$, đều nằm ngoài.",
+          "kho": true,
+          "nguon": "TT Chương 6, mục 8 và phần E, Ôn 5; slide Bai giang Chuong 6, trang 38"
         }
       ]
     }

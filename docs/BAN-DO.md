@@ -1,18 +1,18 @@
 # Bản đồ code của web
 
-Dựng từ commit `af92bce 2027-01-02 Merge remote-tracking branch 'origin/main' into claude/project-thread-4ogfnd`. Số sau dấu `:` là số dòng. File này do `lam-moi-graph.py` tạo, đừng sửa tay.
+Dựng từ commit `20238e8 2027-01-02 Hình cho câu hỏi OOP, nút Xáo trộn rõ bật tắt, số lần làm mỗi chương (#70)` và phần đang sửa chưa commit. Số sau dấu `:` là số dòng. File này do `lam-moi-graph.py` tạo, đừng sửa tay.
 
 ## Trang
 
 | Địa chỉ | Hàm vẽ |
 |---|---|
-| `#hom-nay` | `homNayView` app.js:2520 |
-| `#trang-chu` | `home` app.js:548 |
-| `#trac-nghiem` | `quizRoute` app.js:928 |
-| `#toeic` | `quizRoute` app.js:928 |
-| `#tai-lieu` | `docs` app.js:2407 |
-| `#so-on-tap` | `notebook` app.js:2842 |
-| `#lich-su` | `historyView` app.js:2944 |
+| `#hom-nay` | `homNayView` app.js:2551 |
+| `#trang-chu` | `home` app.js:556 |
+| `#trac-nghiem` | `quizRoute` app.js:936 |
+| `#toeic` | `quizRoute` app.js:936 |
+| `#tai-lieu` | `docs` app.js:2426 |
+| `#so-on-tap` | `notebook` app.js:2873 |
+| `#lich-su` | `historyView` app.js:2975 |
 
 ## Các phần của app.js
 
@@ -21,28 +21,28 @@ Dựng từ commit `af92bce 2027-01-02 Merge remote-tracking branch 'origin/main
 | 30-298 | Tiện ích |
 | 299-332 | Hộp thoại và thông báo |
 | 333-355 | Sổ ôn tập: câu đã lưu và số lần sai |
-| 356-425 | Ôn hôm nay: hẹn ngày ôn lại từng câu |
-| 426-457 | Lịch sử làm bài |
-| 458-475 | Điều hướng |
-| 476-533 | Quay lại từng tầng |
-| 534-926 | TRANG CHỦ |
-| 927-975 | TRẮC NGHIỆM |
-| 976-1140 | KỲ HỌC |
-| 1141-1236 | Phiên làm bài |
-| 1237-1303 | TOEIC |
-| 1304-1710 | ĐỀ THI THỬ TOEIC |
-| 1711-1895 | Luyện nói, viết |
-| 1896-2032 | THI THỬ |
-| 2033-2079 | Đồng hồ: đếm thời gian làm bài, và đếm ngược khi thi thật |
-| 2080-2404 | Màn làm bài |
-| 2405-2439 | TÀI LIỆU |
-| 2440-2839 | HÔM NAY |
-| 2840-2941 | SỔ ÔN TẬP |
-| 2942-2974 | LỊCH SỬ |
-| 2975-2984 | Phím tắt khi làm bài |
-| 2985-3009 | Sáng / tối |
-| 3010-3027 | Ngăn kéo menu bên trái |
-| 3028-3111 | Tài khoản và đồng bộ |
+| 356-433 | Ôn hôm nay: hẹn ngày ôn lại từng câu |
+| 434-465 | Lịch sử làm bài |
+| 466-483 | Điều hướng |
+| 484-541 | Quay lại từng tầng |
+| 542-934 | TRANG CHỦ |
+| 935-983 | TRẮC NGHIỆM |
+| 984-1149 | KỲ HỌC |
+| 1150-1245 | Phiên làm bài |
+| 1246-1321 | TOEIC |
+| 1322-1728 | ĐỀ THI THỬ TOEIC |
+| 1729-1913 | Luyện nói, viết |
+| 1914-2051 | THI THỬ |
+| 2052-2098 | Đồng hồ: đếm thời gian làm bài, và đếm ngược khi thi thật |
+| 2099-2423 | Màn làm bài |
+| 2424-2458 | TÀI LIỆU |
+| 2459-2870 | HÔM NAY |
+| 2871-2972 | SỔ ÔN TẬP |
+| 2973-3005 | LỊCH SỬ |
+| 3006-3015 | Phím tắt khi làm bài |
+| 3016-3040 | Sáng / tối |
+| 3041-3058 | Ngăn kéo menu bên trái |
+| 3059-3151 | Tài khoản và đồng bộ |
 
 ## Các phần của dong-bo.js
 
@@ -118,37 +118,37 @@ Mọi khóa có tiền tố `hoc-tap:v1:`. `*` là phần ghép thêm (mã môn,
 
 | Khóa | Khi đồng bộ | Hàm đọc | Hàm ghi |
 |---|---|---|---|
-| `diem:*` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | tState:1267, tinhHinh:2479 | validProgress:1181, xongLuyen:2340 |
+| `diem:*` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | diemChuong:1276, tinhHinh:2499 | validProgress:1190, xongLuyen:2359 |
 | `dong-bo:*` | chỉ trên máy này | - | DongBo.dangXuat:178 |
 | `dong-bo:chu` | chỉ trên máy này | chu:72 | nhoChu:73 |
-| `dong-bo:may` | chỉ trên máy này | maMay:2446 | maMay:2446 |
+| `dong-bo:may` | chỉ trên máy này | maMay:2465 | maMay:2465 |
 | `dong-bo:moc` | chỉ trên máy này | motLuot:87 | chay:123, motLuot:101 |
 | `dong-bo:t` | chỉ trên máy này | lucSua:83 | lucSua:83 |
-| `giao-dien` | chỉ trên máy này | app.js:2997 | app.js:3003 |
-| `hoc:bo` | đồng bộ, gộp 2 tầng | boChuong:2826, chonMon:1032, moLich:2693, tinh:2566, tinhHinh:2474 | boChuong:2828, chonMon:1040, ghi:2795 |
-| `hoc:cai-dat` | đồng bộ, gộp 1 tầng | caiDat:2462 | caiDat:2463 |
-| `hoc:ky` | đồng bộ, gộp 1 tầng | cacKy:1062, chonMon:1031, daHoc:2460, kyHoc:981 | chonMon:1043 |
-| `hoc:ngay` | đồng bộ, gộp 3 tầng | cauNgay:2453, daHoc:2460, demCau:2448, kyHoc:987, tongKet:1052 | demCau:2449 |
-| `hoc:thi` | đồng bộ, gộp 1 tầng | chonMon:1032, daHoc:2460, kyHoc:981, moLich:2693, ngayThi:2459, tinh:2566 | chonMon:1040, ghi:2795 |
-| `lich-su` | đồng bộ, nối hai danh sách | cauNgay:2456, daHoc:2460, historyView:2947, kyHoc:987, logHistory:431, macDinh:2583, phutCau:2468, soLan:442, tongKet:1056 | logHistory:435 |
-| `luyen:*` | đồng bộ, gộp 1 tầng | pracAll:1262 | pracSave:1263 |
-| `on-nho:*` | đồng bộ, gộp 1 tầng | chapters:1102, denHan:369, henOn:363, onHomNay:389, tinhHinh:2474 | henOn:365, onHomNay:391 |
-| `phan-hom-nay` | chỉ trên máy này | tinh:2566 | tinh:2572 |
+| `giao-dien` | chỉ trên máy này | app.js:3028 | app.js:3034 |
+| `hoc:bo` | đồng bộ, gộp 2 tầng | boChuong:2857, chonMon:1040, dauPhan:2539, examSetup:1980, moLich:2724, soHomNay:377, tinhHinh:2494 | boChuong:2859, chonMon:1049, ghi:2826 |
+| `hoc:cai-dat` | đồng bộ, gộp 1 tầng | caiDat:2482 | caiDat:2483 |
+| `hoc:ky` | đồng bộ, gộp 1 tầng | cacKy:1071, chonMon:1039, daHoc:2480, kyHoc:989 | chonMon:1052 |
+| `hoc:ngay` | đồng bộ, gộp 3 tầng | cauNgay:2474, daHoc:2480, demCau:2469, kyHoc:995, tongKet:1061 | demCau:2470 |
+| `hoc:thi` | đồng bộ, gộp 1 tầng | chonMon:1040, daHoc:2480, dauPhan:2539, kyHoc:989, moLich:2724, ngayThi:2479 | chonMon:1049, ghi:2826 |
+| `lich-su` | đồng bộ, nối hai danh sách | cauNgay:2476, daHoc:2480, historyView:2978, kyHoc:995, logHistory:439, macDinh:2614, phutCau:2488, soLan:450, tongKet:1065 | logHistory:443 |
+| `luyen:*` | đồng bộ, gộp 1 tầng | pracAll:1271 | pracSave:1272 |
+| `on-nho:*` | đồng bộ, gộp 1 tầng | chapters:1111, denHan:369, diemChuong:1276, henOn:363, onHomNay:397, tinhHinh:2494 | henOn:365, onHomNay:399 |
+| `phan-hom-nay` | chỉ trên máy này | soHomNay:377, tinh:2597 | tinh:2603 |
 | `so-on-tap:luu` | đồng bộ, gộp 2 tầng | savedAll:336 | setSaved:343 |
-| `so-on-tap:sai` | đồng bộ, gộp 2 tầng | statsAll:337 | onHomNay:391, recordAnswer:352, tick:2924 |
-| `thi-cai-dat:*` | chỉ trên máy này | examSetup:1959, results:2391 | startExam:1930 |
-| `thi-thu:*` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | examProgress:1193, luuBai:1151 | examSetup:2026, go:2019, luuBai:1151, submitExam:2315, xongLuyen:2339 |
-| `tien-do:*` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | luuBai:1151, tinhHinh:2479, validProgress:1167 | luuBai:1151, resumeView:1224, submitExam:2315, validProgress:1182, xongLuyen:2339 |
+| `so-on-tap:sai` | đồng bộ, gộp 2 tầng | statsAll:337 | onHomNay:399, recordAnswer:352, tick:2955 |
+| `thi-cai-dat:*` | chỉ trên máy này | examSetup:1977, results:2410 | startExam:1948 |
+| `thi-thu:*` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | examProgress:1202, luuBai:1160 | examSetup:2045, go:2038, luuBai:1160, submitExam:2334, xongLuyen:2358 |
+| `tien-do:*` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | luuBai:1160, tinhHinh:2499, validProgress:1176 | luuBai:1160, resumeView:1233, submitExam:2334, validProgress:1191, xongLuyen:2358 |
 | `toc-do-nghe` | chỉ trên máy này | audioRate:125 | app.js:161 |
-| `toeic:de-kq` | đồng bộ, gộp 1 tầng | deCham:1495, deDiemText:1349, deKetQua:1516, deView:1365, deYeu:1329 | deCham:1506 |
-| `toeic:de-lam` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | deLam:1315, deRun:1406, luuBai:1151 | deCham:1506, deView:1384, luuBai:1151 |
-| `toeic:gan-day` | chỉ trên máy này | toeicHome:1289 | tRemember:1250 |
-| `toeic:phan:*` | chỉ trên máy này | toeicSubject:1564 | toeicSubject:1589 |
-| `toeic:tu-vung` | chỉ trên máy này | vocabView:1677 | paint:1701 |
-| `tu-nho:*` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | vocabView:1678 | paint:1705 |
-| `xao-tron` | chỉ trên máy này | nutXao:283, start:1888, startRetryList:1947 | noiXao:285 |
+| `toeic:de-kq` | đồng bộ, gộp 1 tầng | deCham:1513, deDiemText:1367, deKetQua:1534, deView:1383, deYeu:1347 | deCham:1524 |
+| `toeic:de-lam` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | deLam:1333, deRun:1424, luuBai:1160 | deCham:1524, deView:1402, luuBai:1160 |
+| `toeic:gan-day` | chỉ trên máy này | toeicHome:1307 | tRemember:1259 |
+| `toeic:phan:*` | chỉ trên máy này | toeicSubject:1582 | toeicSubject:1607 |
+| `toeic:tu-vung` | chỉ trên máy này | vocabView:1695 | paint:1719 |
+| `tu-nho:*` | đồng bộ, cả khóa là một khối, máy sửa sau thắng | vocabView:1696 | paint:1723 |
+| `xao-tron` | chỉ trên máy này | nutXao:283, start:1906, startRetryList:1965 | noiXao:285 |
 
-Chỗ gọi với khóa tính lúc chạy, không đoán được: `giao-dien/app.js:1044 store(k)`.
+Chỗ gọi với khóa tính lúc chạy, không đoán được: `giao-dien/app.js:1053 store(k)`.
 
 ## app.js gọi sang file khác
 
@@ -175,4 +175,4 @@ Chỗ gọi với khóa tính lúc chạy, không đoán được: `giao-dien/ap
 
 ## Hàm được nhiều nơi gọi nhất (sửa là ảnh hưởng rộng)
 
-`esc` (77), `load` (46), `store` (28), `render` (27), `top` (26), `findSubject` (25), `bold` (20), `monMau` (19), `khuOf` (18), `getSubject` (16), `khuOfCode` (14), `chapShort` (14), `hinhMon` (12), `renderQuiz` (12), `ngayThang` (12), `chapPos` (12), `homNay` (11), `taiRoi` (11), `chapLabel` (11), `save` (11)
+`esc` (77), `load` (48), `store` (28), `render` (27), `top` (26), `findSubject` (25), `bold` (20), `monMau` (19), `khuOf` (18), `getSubject` (16), `khuOfCode` (14), `homNay` (14), `chapShort` (14), `hinhMon` (12), `renderQuiz` (12), `ngayThang` (12), `chapPos` (12), `taiRoi` (11), `chapLabel` (11), `save` (11)

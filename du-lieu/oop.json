@@ -1,7 +1,7 @@
 {
   "mon": "OOP",
   "ma_mon": "oop",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -420,20 +420,24 @@
         },
         {
           "id": "c2-12",
-          "hoi": "Class diagram của class Car trong slide gồm mấy ngăn, xếp từ trên xuống thế nào?",
+          "hoi": "Trong class diagram của class Car ở hình, các ngăn 1, 2, 3 lần lượt là gì?",
           "dap_an": [
-            "3 ngăn: Name, Attributes, Operations",
-            "3 ngăn: Name, Operations, Attributes",
-            "2 ngăn: Attributes và Operations",
-            "4 ngăn: Name, Attributes, Operations, Visibility"
+            "Name, Attributes, Operations",
+            "Name, Operations, Attributes",
+            "Visibility, Attributes, Operations",
+            "Name, Attributes, Visibility"
           ],
-          "giai_thich": "Hình trong slide có 3 ngăn xếp từ trên xuống: Name, Attributes, Operations. Visibility không phải ngăn riêng mà là ký hiệu ở đầu từng dòng.",
+          "giai_thich": "Class diagram có 3 ngăn xếp từ trên xuống: Name (Car), Attributes (make, model, year), Operations (start, stop, drive). Visibility không phải ngăn riêng mà là ký hiệu +, - ở đầu từng dòng.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 2, mục 5 (Class Diagram)"
+          "nguon": "Tóm tắt Chương 2, mục 5 (Class Diagram)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c2-car-3-ngan.svg",
+            "chu_thich": "Các ngăn của class Car được đánh số từ trên xuống."
+          }
         },
         {
           "id": "c2-13",
-          "hoi": "Dòng '- year: int' trong ngăn Attributes của class diagram có nghĩa là gì?",
+          "hoi": "Trong class diagram ở hình, dòng '- year: int' có nghĩa là gì?",
           "dap_an": [
             "Thuộc tính private tên year, kiểu int",
             "Thuộc tính public tên year, kiểu int",
@@ -442,7 +446,11 @@
           ],
           "giai_thich": "Dấu - là private, tiếp theo là tên, rồi dấu hai chấm và kiểu: year có kiểu int. Public sẽ dùng dấu +. Phương thức nằm ở ngăn Operations và có cặp ngoặc.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 2, mục 5 (Class Diagram)"
+          "nguon": "Tóm tắt Chương 2, mục 5 (Class Diagram)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c2-car.svg",
+            "chu_thich": "Class diagram của class Car."
+          }
         },
         {
           "id": "c2-14",
@@ -459,16 +467,20 @@
         },
         {
           "id": "c2-15",
-          "hoi": "Trong ví dụ Fraction minh họa black box của slide, những thành viên nào để public?",
+          "hoi": "Theo class diagram của Fraction ở hình, từ main() gọi được những thành viên nào?",
           "dap_an": [
             "Các method add() và reduce()",
             "Hai attribute num và denom",
             "Cả num, denom và add()",
             "Chỉ method reduce()"
           ],
-          "giai_thich": "Slide để num và denom là private (dữ liệu bên trong), chỉ công khai add() và reduce().",
+          "giai_thich": "Dấu + là public nên add() và reduce() gọi được từ main(). Hai dòng num và denom có dấu - là private, dữ liệu được giấu bên trong. Đây là ví dụ black box của slide.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 2, mục 4 (Scope và quyền truy cập)"
+          "nguon": "Tóm tắt Chương 2, mục 4 (Scope và quyền truy cập)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c2-fraction.svg",
+            "chu_thich": "Class diagram của class Fraction."
+          }
         },
         {
           "id": "c2-16",
@@ -804,7 +816,7 @@
         },
         {
           "id": "c3-11",
-          "hoi": "Trong destructor của class Array giữ mảng cấp phát bằng new int[length], câu lệnh nào đúng để giải phóng?",
+          "hoi": "Object arr của class Array giữ mảng cấp phát bằng new int[length] như hình. Trong destructor, câu lệnh nào giải phóng đúng vùng nhớ này?",
           "dap_an": [
             "delete[] this->data;",
             "delete this->data;",
@@ -813,11 +825,15 @@
           ],
           "giai_thich": "Slide dùng delete[] this->data; để giải phóng mảng cấp phát bằng new[]. delete không có [] chỉ dành cho một đối tượng, delete[] this sai đối tượng bị giải phóng.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 3, mục 2 (Destructor)"
+          "nguon": "Tóm tắt Chương 3, mục 2 (Destructor)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c3-array-heap.svg",
+            "chu_thich": "Mũi tên là địa chỉ mà con trỏ data đang giữ."
+          }
         },
         {
           "id": "c3-12",
-          "hoi": "Thành viên static của class có đặc điểm nào?",
+          "hoi": "Hình vẽ bộ nhớ sau khi tạo ba object Fraction, với count là thành viên static. Thành viên static có đặc điểm nào?",
           "dap_an": [
             "Thuộc về class, dùng chung cho mọi object và chỉ có một bản trong bộ nhớ",
             "Thuộc về từng object, mỗi object có một bản riêng được tạo cùng lúc với object",
@@ -826,7 +842,11 @@
           ],
           "giai_thich": "Slide: static member thuộc về class, dùng chung cho mọi object, attribute static chỉ có một bản trong bộ nhớ.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 3, mục 3 (Static Members)"
+          "nguon": "Tóm tắt Chương 3, mục 3 (Static Members)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c3-static-count.svg",
+            "chu_thich": "Mỗi object có num, denom riêng; ô màu là count."
+          }
         },
         {
           "id": "c3-13",
@@ -1025,7 +1045,7 @@
         },
         {
           "id": "c3-28",
-          "hoi": "Class Array giữ con trỏ data cấp phát bằng new int[length], nhưng destructor được viết rỗng: ~Array() { }. Điều gì xảy ra khi một object Array ra khỏi scope?",
+          "hoi": "Object arr của class Array giữ mảng cấp phát bằng new int[length] như hình, nhưng destructor được viết rỗng: ~Array() { }. Điều gì xảy ra khi arr ra khỏi scope?",
           "dap_an": [
             "Vùng nhớ của mảng không được giải phóng, gây rò rỉ bộ nhớ (memory leak)",
             "Compiler tự động gọi delete[] cho con trỏ data nên bộ nhớ vẫn được giải phóng",
@@ -1034,7 +1054,11 @@
           ],
           "giai_thich": "Destructor dùng để dọn tài nguyên như bộ nhớ cấp phát động. Nếu không gọi delete[] cho data thì vùng nhớ mảng không được trả lại. Compiler chỉ giải phóng bản thân con trỏ, không giải phóng vùng nhớ mà nó trỏ tới.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 3, mục 2 (Destructor)"
+          "nguon": "Tóm tắt Chương 3, mục 2 (Destructor)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c3-array-heap.svg",
+            "chu_thich": "Mũi tên là địa chỉ mà con trỏ data đang giữ."
+          }
         },
         {
           "id": "c3-29",
@@ -1162,16 +1186,20 @@
         },
         {
           "id": "c4-08",
-          "hoi": "Assignment operator ngầm định do C++ cung cấp có hành vi nào?",
+          "hoi": "Class Array giữ con trỏ data và không tự viết toán tử gán. Sau lệnh b = a; bộ nhớ trông như hình nào?",
           "dap_an": [
-            "Thực hiện shallow copy các thuộc tính từ object này sang object kia",
-            "Thực hiện deep copy và tự giải phóng vùng nhớ động của object bị gán",
-            "Chỉ sao chép các thuộc tính kiểu con trỏ và bỏ qua các thuộc tính còn lại",
-            "Không sao chép gì và để nguyên giá trị của object bị gán"
+            "Hình 1, vì toán tử gán ngầm định là shallow copy",
+            "Hình 1, vì toán tử gán ngầm định là deep copy",
+            "Hình 2, vì toán tử gán ngầm định là deep copy",
+            "Hình 2, vì toán tử gán ngầm định là shallow copy"
           ],
-          "giai_thich": "Slide: assignment operator ngầm định thực hiện shallow copy; tự overload để tránh vấn đề của shallow copy.",
+          "giai_thich": "Assignment operator ngầm định chép từng thuộc tính, với data thì chỉ chép địa chỉ, nên hai object cùng trỏ vào một mảng (hình 1, shallow copy). Muốn được như hình 2 (deep copy) phải tự overload toán tử gán để cấp phát mảng mới rồi chép từng phần tử.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 4, mục 2 (Toán tử gán và Copy Constructor)"
+          "nguon": "Tóm tắt Chương 4, mục 2 (Toán tử gán và Copy Constructor)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c4-hai-kieu-sao-chep.svg",
+            "chu_thich": "Mũi tên là địa chỉ mà con trỏ data của a và b đang giữ."
+          }
         },
         {
           "id": "c4-09",
@@ -1458,6 +1486,23 @@
           "giai_thich": "Slide ghi không thể tạo toán tử mới và không đổi độ ưu tiên hay tính kết hợp, nên phát biểu về tự tạo toán tử @ là sai. Ba phát biểu còn lại đều đúng theo slide.",
           "kho": true,
           "nguon": "Tóm tắt Chương 4, mục 1 (Operator Function)"
+        },
+        {
+          "id": "c4-31",
+          "hoi": "Class Array chỉ tự viết destructor để delete[] data. Sau lệnh Array b = a; bộ nhớ như hình. Điều gì xảy ra khi cả a và b ra khỏi scope?",
+          "dap_an": [
+            "Một vùng nhớ bị delete[] hai lần, dễ lỗi khi chạy",
+            "Chỉ a giải phóng vùng nhớ, còn b tự biết để bỏ qua",
+            "Không object nào giải phóng nên vùng nhớ bị rò rỉ",
+            "Compiler báo lỗi vì hai con trỏ trỏ vào cùng một mảng"
+          ],
+          "giai_thich": "Hai object cùng giữ một địa chỉ, mỗi object chạy destructor một lần nên cùng một vùng nhớ bị delete[] hai lần (double free), hành vi không xác định. Vì vậy The Big Three Rule yêu cầu viết cả copy constructor và assignment operator.",
+          "kho": true,
+          "nguon": "Tóm tắt Chương 4, mục 5 (The Big Three Rule)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c4-dung-chung-vung-nho.svg",
+            "chu_thich": "Mũi tên là địa chỉ mà con trỏ data của a và b đang giữ."
+          }
         }
       ]
     },
@@ -1507,7 +1552,7 @@
         },
         {
           "id": "c5-04",
-          "hoi": "Ký hiệu # đứng trước tên một thành viên trong class diagram có nghĩa là gì?",
+          "hoi": "Trong class diagram ở hình, ký hiệu # đứng trước specialty có nghĩa là gì?",
           "dap_an": [
             "protected",
             "public",
@@ -1516,11 +1561,15 @@
           ],
           "giai_thich": "Ba ký hiệu trong slide: + là public, # là protected, - là private. Slide không dùng khái niệm package cho ký hiệu truy cập.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 2 (Class, Attribute, Operation)"
+          "nguon": "Tóm tắt Chương 5, mục 2 (Class, Attribute, Operation)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-doctor.svg",
+            "chu_thich": "Class diagram của class Doctor."
+          }
         },
         {
           "id": "c5-05",
-          "hoi": "Dòng '#specialty: String' trong class Doctor có nghĩa là gì?",
+          "hoi": "Đọc class diagram ở hình: dòng '# specialty: String' của class Doctor cho biết điều gì?",
           "dap_an": [
             "Attribute protected tên specialty, kiểu String",
             "Attribute public tên specialty, kiểu String",
@@ -1529,11 +1578,15 @@
           ],
           "giai_thich": "Dấu # là protected, tiếp theo là tên attribute specialty và kiểu String sau dấu hai chấm. Operation có cặp ngoặc tròn, và public dùng dấu +.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 2 (Class, Attribute, Operation)"
+          "nguon": "Tóm tắt Chương 5, mục 2 (Class, Attribute, Operation)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-doctor.svg",
+            "chu_thich": "Class diagram của class Doctor."
+          }
         },
         {
           "id": "c5-06",
-          "hoi": "Dòng '+calcSalary(year: int): float' trong class diagram có nghĩa là gì?",
+          "hoi": "Đọc class diagram ở hình: dòng '+ calcSalary(year: int): float' của class Employee có nghĩa là gì?",
           "dap_an": [
             "Operation public tên calcSalary, nhận tham số year kiểu int, trả về float",
             "Operation private tên calcSalary, nhận tham số int, trả về year kiểu float",
@@ -1542,20 +1595,28 @@
           ],
           "giai_thich": "Dấu + là public, calcSalary là tên operation, trong ngoặc là tham số year: int, và sau dấu hai chấm là kiểu trả về float.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 2 (Class, Attribute, Operation)"
+          "nguon": "Tóm tắt Chương 5, mục 2 (Class, Attribute, Operation)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-employee.svg",
+            "chu_thich": "Class diagram của class Employee."
+          }
         },
         {
           "id": "c5-07",
-          "hoi": "Interface trong class diagram có thể được ký hiệu bằng cách nào?",
+          "hoi": "Trong class diagram, ký hiệu hình tròn có tên như hình dưới biểu diễn thành phần nào, và còn cách viết nào khác?",
           "dap_an": [
-            "Hình tròn có tên, hoặc class có stereotype <<interface>>",
-            "Hình thoi rỗng có tên, hoặc class có tagged value {interface}",
-            "Hình tam giác rỗng có tên, hoặc class có constraint {interface}",
-            "Hình chữ nhật nét đứt có tên, hoặc class với dấu # trước tên"
+            "Interface, cách khác là class có stereotype <<interface>>",
+            "Abstract class, cách khác là class có stereotype <<abstract>>",
+            "Object, cách khác là class có tên gạch chân",
+            "Package, cách khác là class có constraint {package}"
           ],
           "giai_thich": "Slide ghi interface là một hình tròn có tên, hoặc một class có stereotype <<interface>>, ví dụ <<interface>> Diagnosis.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 3 (Interface)"
+          "nguon": "Tóm tắt Chương 5, mục 3 (Interface)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-hinh-tron.svg",
+            "chu_thich": "Ký hiệu có tên Diagnosis trong sơ đồ bệnh viện."
+          }
         },
         {
           "id": "c5-08",
@@ -1572,46 +1633,58 @@
         },
         {
           "id": "c5-09",
-          "hoi": "Quan hệ dependency được vẽ bằng ký hiệu nào trong slide?",
+          "hoi": "Trong bốn ký hiệu ở hình, ký hiệu nào là quan hệ dependency?",
           "dap_an": [
-            "Mũi tên nét đứt",
-            "Đường nét liền kèm tam giác rỗng",
-            "Đường nét liền có hình thoi đặc",
-            "Đường nét liền không có mũi tên"
+            "Ký hiệu 3",
+            "Ký hiệu 1",
+            "Ký hiệu 2",
+            "Ký hiệu 4"
           ],
-          "giai_thich": "Hình trong slide vẽ dependency (Patient uses Prescription) bằng mũi tên nét đứt. Tam giác rỗng là generalization, hình thoi đặc là composition, đường nét liền là association.",
+          "giai_thich": "Dependency là mũi tên nét đứt (3), ví dụ Patient uses Prescription. Ký hiệu 1 có tam giác rỗng là generalization, 2 có hình thoi đặc là composition, 4 có hình thoi rỗng là aggregation.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)"
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-bon-ky-hieu.svg",
+            "chu_thich": "Bốn kiểu đường nối giữa hai class trong class diagram."
+          }
         },
         {
           "id": "c5-10",
-          "hoi": "Quan hệ generalization được vẽ thế nào, và mũi tên chỉ về đâu?",
+          "hoi": "Trong bốn ký hiệu ở hình, ký hiệu nào là generalization, và đầu có ký hiệu nằm ở phía class nào?",
           "dap_an": [
-            "Đường có tam giác rỗng, chỉ về superclass",
-            "Đường có tam giác rỗng, chỉ về subclass",
-            "Mũi tên nét đứt, chỉ về superclass",
-            "Đường nét liền không mũi tên, nối superclass với subclass"
+            "Ký hiệu 1, tam giác nằm ở phía superclass",
+            "Ký hiệu 1, tam giác nằm ở phía subclass",
+            "Ký hiệu 3, mũi tên nằm ở phía superclass",
+            "Ký hiệu 2, hình thoi nằm ở phía superclass"
           ],
-          "giai_thich": "Trong ví dụ Doctor, Nurse, Clerk và Employee, tam giác rỗng nằm ở phía class tổng quát (superclass) Employee. Nét đứt dành cho dependency, đường liền thường là association.",
+          "giai_thich": "Generalization là đường liền có tam giác rỗng, tam giác chỉ về class tổng quát (superclass), ví dụ Doctor chỉ về Employee. Ký hiệu 3 là dependency, ký hiệu 2 là composition.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)"
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-bon-ky-hieu.svg",
+            "chu_thich": "Bốn kiểu đường nối giữa hai class trong class diagram."
+          }
         },
         {
           "id": "c5-11",
-          "hoi": "Association được mô tả thế nào trong slide?",
+          "hoi": "Đường nối giữa Person và Company trong hình là quan hệ gì, và quan hệ đó mô tả điều gì?",
           "dap_an": [
-            "Quan hệ nối object của class này với object của class kia, có thể có tên và vai trò",
-            "Quan hệ giữa class tổng quát và class cụ thể hơn, như superclass và subclass",
-            "Quan hệ trong đó một class chỉ dùng class kia làm tham số của một operation",
-            "Quan hệ trong đó bộ phận bị hủy ngay khi toàn thể chứa nó bị hủy đi"
+            "Association: nối object của hai class, có thể có tên và vai trò",
+            "Generalization: nối class tổng quát với class cụ thể hơn nó",
+            "Dependency: một class chỉ dùng class kia làm tham số của operation",
+            "Composition: bộ phận chỉ thuộc về một toàn thể"
           ],
-          "giai_thich": "Association nối object của các class, thường một object giữ các object của class kia; có thể có tên (works for) và vai trò (employee, employer). Đáp án về superclass là generalization, đáp án về tham số là dependency, đáp án về bị hủy cùng lúc mô tả composition.",
+          "giai_thich": "Đường nét liền không có tam giác hay hình thoi là association. Ở đây tên quan hệ là works for, vai trò hai đầu là employee và employer. Generalization có tam giác rỗng, dependency là nét đứt, composition có hình thoi đặc.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)"
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-person-company.svg",
+            "chu_thich": "Chữ ở giữa là tên quan hệ, chữ nhỏ ở hai đầu là vai trò."
+          }
         },
         {
           "id": "c5-12",
-          "hoi": "Hình thoi đặc ở đầu toàn thể (như University ◆ Faculty) biểu thị quan hệ nào?",
+          "hoi": "Quan hệ giữa University và Faculty trong hình là quan hệ nào?",
           "dap_an": [
             "Composition",
             "Aggregation",
@@ -1620,20 +1693,28 @@
           ],
           "giai_thich": "Hình thoi đặc là composition, nơi bộ phận chỉ thuộc một toàn thể. Aggregation dùng hình thoi rỗng.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)"
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-university-faculty.svg",
+            "chu_thich": "Số ở hai đầu đường nối là multiplicity."
+          }
         },
         {
           "id": "c5-13",
-          "hoi": "Multiplicity (như 1..* hay 0..*) cho biết điều gì?",
+          "hoi": "Trong hình, 0..* ghi ở đầu Patient cho biết điều gì?",
           "dap_an": [
-            "Số object có thể được nối với nhau qua một association",
-            "Số class con tối đa có thể kế thừa từ một class cha",
-            "Số operation tối đa mà một class được phép khai báo",
-            "Số lần một class được phép gọi class khác trong dependency"
+            "Một Hospital có thể nối với 0 hoặc nhiều Patient",
+            "Một Patient có thể nối với 0 hoặc nhiều Hospital",
+            "Hospital có thể có 0 hoặc nhiều class con là Patient",
+            "Patient có thể có 0 hoặc nhiều operation"
           ],
-          "giai_thich": "Multiplicity cho biết có bao nhiêu object có thể được nối ở hai đầu của một association.",
+          "giai_thich": "Multiplicity cho biết số object được nối qua một association. Số ghi ở đầu nào là số object của class ở đầu đó: một Hospital nối với 0..* Patient, còn 1..* ở đầu Hospital nghĩa là mỗi Patient nối với ít nhất một Hospital.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)"
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-hospital-patient.svg",
+            "chu_thich": "Số ở hai đầu đường nối là multiplicity."
+          }
         },
         {
           "id": "c5-14",
@@ -1650,7 +1731,7 @@
         },
         {
           "id": "c5-15",
-          "hoi": "Trong slide, {default = \"Staff\"} gắn với attribute title và {age > 0} gắn với class Person thuộc những cơ chế mở rộng nào?",
+          "hoi": "Trong hình, {age > 0} ghi ở class Person và {default = \"Staff\"} ghi ở attribute title thuộc những cơ chế mở rộng nào?",
           "dap_an": [
             "{default = \"Staff\"} là tagged value; {age > 0} là constraint",
             "{default = \"Staff\"} là constraint; {age > 0} là tagged value",
@@ -1659,24 +1740,32 @@
           ],
           "giai_thich": "Tagged value có dạng {tagname = value}, dùng để đặt giá trị mặc định hay phạm vi. Constraint là văn bản bất kỳ trong ngoặc nhọn thêm luật cho phần tử, như {age > 0}. Stereotype thì nằm trong << >>.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 5, mục 5 (Common Mechanisms)"
+          "nguon": "Tóm tắt Chương 5, mục 5 (Common Mechanisms)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-person-employee.svg",
+            "chu_thich": "Phần trong ngoặc nhọn là ghi chú mở rộng."
+          }
         },
         {
           "id": "c5-16",
-          "hoi": "Trong ví dụ của slide, quan hệ University-Faculty và quan hệ Faculty-Lecturer là quan hệ nào?",
+          "hoi": "Trong hình, University - Faculty và Faculty - Lecturer lần lượt là những quan hệ nào?",
           "dap_an": [
-            "University-Faculty là composition (hình thoi đặc); Faculty-Lecturer là aggregation (hình thoi rỗng)",
-            "University-Faculty là aggregation (hình thoi rỗng); Faculty-Lecturer là composition (hình thoi đặc)",
-            "Cả hai đều là composition, vì cả hai đều có hình thoi ở đầu toàn thể",
-            "Cả hai đều là aggregation, vì Faculty và Lecturer đều là bộ phận của một toàn thể"
+            "Composition, rồi aggregation",
+            "Aggregation, rồi composition",
+            "Cả hai là composition",
+            "Cả hai là aggregation"
           ],
-          "giai_thich": "Slide vẽ University ◆ Faculty là composition (bộ phận thuộc đúng một toàn thể) và Faculty ◇ Lecturer là aggregation. Hình thoi đặc hay rỗng mới quyết định loại quan hệ, không chỉ có hay không có hình thoi.",
+          "giai_thich": "Hình thoi đặc ở University là composition: Faculty chỉ thuộc một University. Hình thoi rỗng ở Faculty là aggregation: Lecturer là bộ phận nhưng có thể thuộc nơi khác. Hình thoi luôn nằm ở phía toàn thể.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)"
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-university.svg",
+            "chu_thich": "Chú ý hình thoi ở đầu mỗi đường nối."
+          }
         },
         {
           "id": "c5-17",
-          "hoi": "Theo slide, trường hợp nào hai class có quan hệ dependency?",
+          "hoi": "Patient và Prescription trong hình có quan hệ dependency. Theo slide, quan hệ này có khi nào?",
           "dap_an": [
             "Operation của class này gọi operation của class kia, hoặc class kia được dùng làm tham số",
             "Object của class này luôn giữ các object của class kia làm thuộc tính suốt vòng đời",
@@ -1685,7 +1774,11 @@
           ],
           "giai_thich": "Slide ví dụ dependency khi một operation gọi operation của class khác, hoặc một class dùng class khác làm tham số. Giữ object làm thuộc tính là association, phiên bản cụ thể hơn là generalization, sống cùng vòng đời là composition.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)"
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-patient-prescription.svg",
+            "chu_thich": "Patient dùng (uses) Prescription."
+          }
         },
         {
           "id": "c5-18",
@@ -1702,7 +1795,7 @@
         },
         {
           "id": "c5-19",
-          "hoi": "Trong sơ đồ bệnh viện, Doctor, Nurse và Clerk nối tới Employee, Employee và Patient nối tới Person, đều bằng tam giác rỗng. Phát biểu nào đúng?",
+          "hoi": "Dựa vào sơ đồ hệ thống bệnh viện ở hình, phát biểu nào đúng?",
           "dap_an": [
             "Doctor, Nurse, Clerk là subclass của Employee; Employee và Patient là subclass của Person",
             "Employee là subclass của Doctor, Nurse, Clerk; Person là subclass của Employee và Patient",
@@ -1711,7 +1804,11 @@
           ],
           "giai_thich": "Tam giác rỗng là generalization và chỉ về superclass, nên Employee là superclass của Doctor, Nurse, Clerk, và Person là superclass của Employee và Patient. Đáp án về association và dependency dùng sai ký hiệu.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)"
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-benh-vien.svg",
+            "chu_thich": "Một phần sơ đồ lớp của hệ thống bệnh viện."
+          }
         },
         {
           "id": "c5-20",
@@ -1725,6 +1822,74 @@
           "giai_thich": "Slide: xác định responsibility của từng abstraction rồi cung cấp attribute và operation để thực hiện. Slide cũng khuyên không xác định mọi thứ cùng lúc mà chỉ giữ những phần quan trọng.",
           "kho": true,
           "nguon": "Tóm tắt Chương 5, mục 6 (Mẹo vẽ class diagram)"
+        },
+        {
+          "id": "c5-21",
+          "hoi": "Hình nào vẽ đúng class diagram của đoạn code sau?\n\nclass Engine { };\nclass Car {\n    Engine engine;\n};",
+          "dap_an": [
+            "Hình 2",
+            "Hình 1",
+            "Hình 3",
+            "Hình 4"
+          ],
+          "giai_thich": "Car giữ một object Engine làm thành viên và Engine đó sống cùng Car, nên là composition: hình thoi đặc ở phía toàn thể Car (hình 2). Hình 1 nói Engine kế thừa Car, hình 4 nói Car kế thừa Engine, hình 3 là Engine phụ thuộc vào Car.",
+          "kho": true,
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-chon-so-do.svg",
+            "chu_thich": "Bốn cách nối Car với Engine."
+          }
+        },
+        {
+          "id": "c5-22",
+          "hoi": "Dòng khai báo nào ứng với class Dog trong hình?",
+          "dap_an": [
+            "class Dog : public Animal { public: void talk(); };",
+            "class Animal : public Dog { public: void talk(); };",
+            "class Dog { Animal name; public: void talk(); };",
+            "class Dog { public: void talk(Animal a); };"
+          ],
+          "giai_thich": "Tam giác rỗng chỉ về Animal nên Animal là superclass và Dog kế thừa Animal. Đáp án có thành viên kiểu Animal là association hoặc composition, đáp án có tham số kiểu Animal là dependency.",
+          "kho": false,
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-animal-dog.svg",
+            "chu_thich": "Sơ đồ lớp của Animal và Dog."
+          }
+        },
+        {
+          "id": "c5-23",
+          "hoi": "Khai báo C++ nào ứng đúng với class diagram ở hình?",
+          "dap_an": [
+            "class Employee { string title; float baseSalary; public: float calcSalary(int year); };",
+            "class Employee { public: string title; float baseSalary; float calcSalary(int year); };",
+            "class Employee { string title; float baseSalary; float calcSalary(int year); };",
+            "class Employee { string title; float baseSalary; public: int calcSalary(float year); };"
+          ],
+          "giai_thich": "Dấu - nên title và baseSalary là private (mặc định của class), dấu + nên calcSalary là public. Tham số year kiểu int, trả về float. Các đáp án còn lại sai quyền truy cập hoặc đảo kiểu tham số với kiểu trả về.",
+          "kho": false,
+          "nguon": "Tóm tắt Chương 5, mục 2 (Class, Attribute, Operation)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-employee.svg",
+            "chu_thich": "Class diagram của class Employee."
+          }
+        },
+        {
+          "id": "c5-24",
+          "hoi": "Đọc multiplicity và ký hiệu trong hình, phát biểu nào đúng?",
+          "dap_an": [
+            "Mỗi University có ít nhất một Faculty, mỗi Faculty thuộc đúng một University",
+            "Mỗi Faculty có ít nhất một University, mỗi University thuộc đúng một Faculty",
+            "Mỗi University có thể không có Faculty nào, mỗi Faculty thuộc một University",
+            "Mỗi University có ít nhất một Faculty, mỗi Faculty thuộc nhiều University"
+          ],
+          "giai_thich": "1..* ở đầu Faculty nghĩa là một University nối với một hoặc nhiều Faculty, 1 ở đầu University nghĩa là mỗi Faculty thuộc đúng một University. Điều này khớp với composition: bộ phận chỉ thuộc một toàn thể.",
+          "kho": true,
+          "nguon": "Tóm tắt Chương 5, mục 4 (Các quan hệ)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c5-university-faculty.svg",
+            "chu_thich": "Số ở hai đầu đường nối là multiplicity."
+          }
         }
       ]
     },
@@ -1800,7 +1965,7 @@
         },
         {
           "id": "c6-06",
-          "hoi": "Với kế thừa protected, thành viên public của lớp cha trở thành gì trong lớp con?",
+          "hoi": "Trong hình, pub là thành viên public của Base. Ở ProtectedDerived (kế thừa protected), pub trở thành gì?",
           "dap_an": [
             "protected",
             "public",
@@ -1809,11 +1974,15 @@
           ],
           "giai_thich": "Theo bảng truy cập: thành viên public của cha, qua kế thừa protected, trở thành protected trong lớp con.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)"
+          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c6-ba-kieu-ke-thua.svg",
+            "chu_thich": "Dấu +, #, - là public, protected, private. Chữ màu là kiểu kế thừa."
+          }
         },
         {
           "id": "c6-07",
-          "hoi": "Với kế thừa private, thành viên protected của lớp cha trở thành gì trong lớp con?",
+          "hoi": "Trong hình, prot là thành viên protected của Base. Ở PrivateDerived (kế thừa private), prot trở thành gì?",
           "dap_an": [
             "private",
             "public",
@@ -1822,24 +1991,32 @@
           ],
           "giai_thich": "Theo bảng truy cập: thành viên protected của cha, qua kế thừa private, trở thành private trong lớp con.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)"
+          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c6-ba-kieu-ke-thua.svg",
+            "chu_thich": "Dấu +, #, - là public, protected, private. Chữ màu là kiểu kế thừa."
+          }
         },
         {
           "id": "c6-08",
-          "hoi": "Thành viên private của lớp cha ở lớp con là gì, bất kể kiểu kế thừa?",
+          "hoi": "Trong hình, priv là thành viên private của Base. Ở cả ba lớp con, priv trở thành gì?",
           "dap_an": [
             "Inaccessible (không truy cập được)",
             "private",
             "protected",
-            "public khi kế thừa public"
+            "Giữ nguyên ở PublicDerived, private ở hai lớp còn lại"
           ],
           "giai_thich": "Bảng truy cập của slide ghi inaccessible cho thành viên private ở cả ba kiểu kế thừa.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)"
+          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c6-ba-kieu-ke-thua.svg",
+            "chu_thich": "Dấu +, #, - là public, protected, private. Chữ màu là kiểu kế thừa."
+          }
         },
         {
           "id": "c6-09",
-          "hoi": "Với kế thừa public, thành viên public của lớp cha trở thành gì trong lớp con?",
+          "hoi": "Trong hình, pub là thành viên public của Base. Ở PublicDerived (kế thừa public), pub trở thành gì?",
           "dap_an": [
             "public",
             "protected",
@@ -1848,7 +2025,11 @@
           ],
           "giai_thich": "Kế thừa public giữ nguyên phạm vi: public vẫn là public, protected vẫn là protected.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)"
+          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c6-ba-kieu-ke-thua.svg",
+            "chu_thich": "Dấu +, #, - là public, protected, private. Chữ màu là kiểu kế thừa."
+          }
         },
         {
           "id": "c6-10",
@@ -1930,7 +2111,7 @@
         },
         {
           "id": "c6-16",
-          "hoi": "Student có một Address (HAS-A) được cài đặt thế nào trong C++ theo slide?",
+          "hoi": "Trong hình, Student có một Address (HAS-A). Quan hệ này được cài đặt thế nào trong C++?",
           "dap_an": [
             "Khai báo thành viên kiểu Address trong class Student, ví dụ Address addr;",
             "Cho Student kế thừa từ Address, ví dụ class Student : public Address {};",
@@ -1939,7 +2120,11 @@
           ],
           "giai_thich": "HAS-A cài đặt bằng thành viên: Address addr bên trong Student. Kế thừa dùng cho IS-A, và Student không phải là một loại Address.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 6, mục 5 (IS-A và HAS-A)"
+          "nguon": "Tóm tắt Chương 6, mục 5 (IS-A và HAS-A)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c6-student-address.svg",
+            "chu_thich": "Hình thoi nằm ở phía class chứa."
+          }
         },
         {
           "id": "c6-17",
@@ -2060,12 +2245,12 @@
         },
         {
           "id": "c6-26",
-          "hoi": "Lớp ProtectedDerived kế thừa protected từ Base (có pub, prot, priv). Trong một method của ProtectedDerived, những lệnh gán nào gây lỗi biên dịch?",
+          "hoi": "Trong đoạn code sau, những lệnh gán nào gây lỗi biên dịch?\n\nclass Base {\npublic:    int pub;\nprotected: int prot;\nprivate:   int priv;\n};\nclass ProtectedDerived : protected Base {\npublic:\n    void access() {\n        pub = 1;\n        prot = 2;\n        priv = 3;\n    }\n};",
           "dap_an": [
-            "Chỉ lệnh gán priv = 3",
-            "Hai lệnh gán pub = 1 và priv = 3",
-            "Cả ba lệnh gán pub = 1, prot = 2 và priv = 3",
-            "Hai lệnh gán prot = 2 và priv = 3"
+            "Chỉ lệnh priv = 3",
+            "Hai lệnh pub = 1 và priv = 3",
+            "Cả ba lệnh",
+            "Hai lệnh prot = 2 và priv = 3"
           ],
           "giai_thich": "Kế thừa protected làm pub và prot thành protected trong lớp con, nên truy cập được từ bên trong lớp con. priv là private của Base nên inaccessible. Slide chỉ nêu đề; đáp án suy ra từ bảng và đã kiểm tra bằng g++.",
           "kho": true,
@@ -2073,7 +2258,7 @@
         },
         {
           "id": "c6-27",
-          "hoi": "Cho p1 thuộc PublicDerived, p2 thuộc ProtectedDerived, p3 thuộc PrivateDerived (cùng kế thừa Base có thành viên public pub). Trong main(), những lệnh gán pub = 10 nào hợp lệ?",
+          "hoi": "Ba lớp con trong hình kế thừa Base theo ba kiểu. Trong main() dưới đây, những lệnh gán nào hợp lệ?\n\nint main() {\n    PublicDerived p1;    p1.pub = 10;\n    ProtectedDerived p2; p2.pub = 10;\n    PrivateDerived p3;   p3.pub = 10;\n}",
           "dap_an": [
             "Chỉ lệnh trên p1",
             "Lệnh trên p1 và p2",
@@ -2082,7 +2267,11 @@
           ],
           "giai_thich": "Chỉ kế thừa public giữ pub là public, nên p1.pub truy cập được từ main(). Kế thừa protected và private biến pub thành protected và private, p2.pub và p3.pub báo lỗi. Slide chỉ nêu đề; đáp án đã kiểm tra bằng g++.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)"
+          "nguon": "Tóm tắt Chương 6, mục 3 (Quyền truy cập trong kế thừa)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c6-ba-kieu-ke-thua.svg",
+            "chu_thich": "Dấu +, #, - là public, protected, private. Chữ màu là kiểu kế thừa."
+          }
         },
         {
           "id": "c6-28",
@@ -2099,20 +2288,24 @@
         },
         {
           "id": "c6-29",
-          "hoi": "Thiết kế nào phù hợp với quan hệ IS-A và HAS-A của slide?",
+          "hoi": "Hình nào thiết kế đúng quan hệ IS-A và HAS-A giữa Car, ElectricCar và Engine?",
           "dap_an": [
-            "ElectricCar kế thừa Car (IS-A), và Car có thành viên kiểu Engine (HAS-A)",
-            "Car kế thừa Engine (IS-A), và ElectricCar có thành viên kiểu Car (HAS-A)",
-            "ElectricCar có thành viên kiểu Car (HAS-A), và Car kế thừa Engine (IS-A)",
-            "Car có thành viên kiểu ElectricCar (HAS-A), và Engine kế thừa Car (IS-A)"
+            "Hình 1",
+            "Hình 2",
+            "Hình 3",
+            "Hình 4"
           ],
-          "giai_thich": "Một ElectricCar là một loại Car nên dùng kế thừa; một Car có một Engine nên dùng thành viên. Các thiết kế còn lại đảo hoặc dùng nhầm kế thừa cho quan hệ HAS-A.",
+          "giai_thich": "ElectricCar là một loại Car nên kế thừa Car (IS-A), Car có một Engine nên giữ Engine làm thành viên (HAS-A): hình 1. Hình 2 cho Car kế thừa Engine, hình 3 cho Car là một loại ElectricCar, hình 4 cho Engine là một loại Car, đều sai nghĩa.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 6, mục 5 (IS-A và HAS-A)"
+          "nguon": "Tóm tắt Chương 6, mục 5 (IS-A và HAS-A)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c6-bon-thiet-ke.svg",
+            "chu_thich": "Tam giác rỗng chỉ về lớp cha, hình thoi nằm ở phía class chứa."
+          }
         },
         {
           "id": "c6-30",
-          "hoi": "Class A có test() và class B kế thừa public từ A, trong B chỉ có thêm void test(int). Mối quan hệ giữa test(int) của B và test() của A là gì?",
+          "hoi": "Trong hình, B kế thừa public từ A. Mối quan hệ giữa test(int) của B và test() của A là gì?",
           "dap_an": [
             "Không phải override vì signature khác; test(int) của B che các test của A",
             "Là override vì có cùng tên, và cả hai cùng gọi được từ object B",
@@ -2121,7 +2314,11 @@
           ],
           "giai_thich": "Override yêu cầu cùng signature, còn test() không tham số khác test(int). Theo slide, khi lớp dẫn xuất định nghĩa test(int), nó che các overload còn lại của lớp cha nên object B không còn gọi được test() nếu không dùng using.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 6, mục 4 (Method Overriding)"
+          "nguon": "Tóm tắt Chương 6, mục 4 (Method Overriding)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c6-a-b-test.svg",
+            "chu_thich": "B kế thừa public từ A."
+          }
         }
       ]
     },
@@ -2275,16 +2472,20 @@
         },
         {
           "id": "c7-12",
-          "hoi": "Destructor của lớp dẫn xuất Derived (có thêm thuộc tính con trỏ y) cần giải phóng những gì?",
+          "hoi": "Object d của lớp Derived giữ hai vùng nhớ động như hình. Destructor ~Derived() cần giải phóng những gì?",
           "dap_an": [
-            "Chỉ giải phóng thuộc tính mới y; phần của lớp cha do destructor lớp cha lo",
-            "Giải phóng cả y và các thuộc tính con trỏ của lớp cha bằng cách gọi delete",
-            "Chỉ gọi destructor lớp cha, vì thuộc tính y được giải phóng tự động",
-            "Không cần làm gì vì destructor mặc định đã giải phóng mọi vùng nhớ động"
+            "Chỉ vùng của y, còn vùng của x do ~Base() lo",
+            "Cả hai vùng, bằng cách delete[] x và delete[] y",
+            "Chỉ vùng của x, còn vùng của y được giải phóng tự động",
+            "Không vùng nào, destructor mặc định đã giải phóng cả hai"
           ],
-          "giai_thich": "Slide: destructor của Derived giải phóng các thuộc tính mới (dispose new attributes), còn ~Base() lo phần của lớp cha. Destructor mặc định không giải phóng vùng nhớ động.",
+          "giai_thich": "Slide: destructor của Derived giải phóng các thuộc tính mới (dispose new attributes), sau đó ~Base() tự chạy và lo phần của lớp cha. Nếu ~Derived() xóa luôn x thì x bị giải phóng hai lần. Destructor mặc định không giải phóng vùng nhớ động.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 7, mục 3 (The Big Three trong kế thừa)"
+          "nguon": "Tóm tắt Chương 7, mục 3 (The Big Three trong kế thừa)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c7-derived-hai-vung.svg",
+            "chu_thich": "x khai báo ở Base, y khai báo ở Derived. Mũi tên là địa chỉ con trỏ đang giữ."
+          }
         },
         {
           "id": "c7-13",
@@ -2529,20 +2730,24 @@
       "cau": [
         {
           "id": "c8-01",
-          "hoi": "Object slicing là gì?",
+          "hoi": "Dog kế thừa Animal. Hình vẽ bộ nhớ sau lệnh Animal a = d; với d là một Dog. Hiện tượng trong hình là gì?",
           "dap_an": [
-            "Gán object lớp dẫn xuất cho biến lớp cơ sở nên phần thuộc tính và method thêm bị cắt bỏ",
-            "Gán con trỏ lớp dẫn xuất cho con trỏ lớp cơ sở nên con trỏ bị mất địa chỉ ban đầu",
-            "Chia một object lớn thành nhiều object nhỏ để lưu vào các biến lớp cơ sở khác nhau",
-            "Xóa các phương thức private của lớp cơ sở khỏi object lớp dẫn xuất khi kế thừa"
+            "Object slicing: phần riêng của Dog bị cắt bỏ khi gán cho biến kiểu Animal",
+            "Shallow copy: a và d dùng chung một vùng nhớ nên a không có breed",
+            "Dynamic binding: lúc chạy a mới được nhận thêm breed từ d",
+            "Hiding: breed vẫn nằm trong a nhưng không truy cập được"
           ],
-          "giai_thich": "Slicing xảy ra khi gán object lớp dẫn xuất cho biến (không phải con trỏ hay tham chiếu) của lớp cơ sở, ví dụ Animal a = d;. Phần mở rộng của lớp dẫn xuất bị cắt bỏ.",
+          "giai_thich": "Slicing xảy ra khi gán object lớp dẫn xuất cho biến (không phải con trỏ hay tham chiếu) của lớp cơ sở. Biến a chỉ có chỗ cho phần Animal nên thuộc tính thêm của Dog (breed) và method thêm bị cắt bỏ.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 8, mục 1 (Object Slicing, con trỏ và tham chiếu lớp cha)"
+          "nguon": "Tóm tắt Chương 8, mục 1 (Object Slicing, con trỏ và tham chiếu lớp cha)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c8-slicing.svg",
+            "chu_thich": "Trái là object d, phải là biến a sau lệnh gán."
+          }
         },
         {
           "id": "c8-02",
-          "hoi": "Con trỏ của lớp cơ sở có thể trỏ tới object của lớp dẫn xuất không?",
+          "hoi": "Con trỏ kiểu Animal* có thể trỏ tới object của lớp dẫn xuất Dog như trong hình không?",
           "dap_an": [
             "Có, ví dụ Animal* pA = &d; hoặc pA = new Dog();",
             "Không, con trỏ chỉ được trỏ tới object đúng kiểu mà nó được khai báo",
@@ -2551,7 +2756,11 @@
           ],
           "giai_thich": "Slide Base Class Pointer: con trỏ lớp cơ sở có thể trỏ tới object lớp dẫn xuất, cả khi lấy địa chỉ (&d) lẫn khi cấp phát bằng new.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 8, mục 1 (Object Slicing, con trỏ và tham chiếu lớp cha)"
+          "nguon": "Tóm tắt Chương 8, mục 1 (Object Slicing, con trỏ và tham chiếu lớp cha)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c8-pA-dog.svg",
+            "chu_thich": "Mũi tên là địa chỉ mà pA đang giữ."
+          }
         },
         {
           "id": "c8-03",
@@ -2698,7 +2907,7 @@
         },
         {
           "id": "c8-14",
-          "hoi": "Lớp dẫn xuất không override pure virtual function của lớp cơ sở thì lớp dẫn xuất đó là gì?",
+          "hoi": "Trong hình, Animal có pure virtual function talk(), còn Dog kế thừa Animal nhưng không override talk(). Dog là class như thế nào?",
           "dap_an": [
             "Vẫn là abstract class, vì hàm đó vẫn là pure virtual",
             "Là class thường và hàm đó nhận một cài đặt mặc định rỗng",
@@ -2707,7 +2916,11 @@
           ],
           "giai_thich": "Slide: pure virtual function không được override ở lớp dẫn xuất vẫn là pure virtual, nên lớp dẫn xuất cũng là abstract class. Lỗi chỉ xuất hiện khi tạo object của nó.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 8, mục 4 (Pure virtual function và Abstract class)"
+          "nguon": "Tóm tắt Chương 8, mục 4 (Pure virtual function và Abstract class)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c8-dog-thieu-talk.svg",
+            "chu_thich": "Chữ nghiêng là phần abstract."
+          }
         },
         {
           "id": "c8-15",
@@ -2776,7 +2989,7 @@
         },
         {
           "id": "c8-20",
-          "hoi": "Theo bài 7.1, Engineer có base 1000, overtime 10 giờ, bonus_rate 50; Manager có base 2000, team 5 người, bonus_rate 100. Tổng lương của hai nhân viên là bao nhiêu?",
+          "hoi": "Lương mỗi loại nhân viên tính theo công thức trong hình. Engineer có base 1000, time 10, bonus_rate 50. Manager có base 2000, size 5, bonus_rate 100. Tổng lương của hai người là bao nhiêu?",
           "dap_an": [
             "4000",
             "3015",
@@ -2785,11 +2998,15 @@
           ],
           "giai_thich": "Engineer: base + time * bonus_rate = 1000 + 10 * 50 = 1500. Manager: base + size * bonus_rate = 2000 + 5 * 100 = 2500. Tổng = 1500 + 2500 = 4000. Đáp án 3015 cộng thẳng time và size, đáp án 3500 bỏ qua thưởng của Manager.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 8, mục 6 (Bài tập trong slide)"
+          "nguon": "Tóm tắt Chương 8, mục 6 (Bài tập trong slide)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c8-nhan-vien.svg",
+            "chu_thich": "Công thức getSalary() của từng lớp con ghi dưới lớp đó."
+          }
         },
         {
           "id": "c8-21",
-          "hoi": "Trong bài 7.1, vòng lặp gọi empList[i]->describeWork(), với empList là một vector các con trỏ Employee* chứa cả Engineer và Manager, có tác dụng gì?",
+          "hoi": "describeWork() là virtual function của Employee. Với empList như hình, vòng lặp gọi empList[i]->describeWork() có tác dụng gì?",
           "dap_an": [
             "Mỗi phần tử gọi đúng phiên bản của Engineer hay Manager nhờ virtual và dynamic binding",
             "Luôn gọi phiên bản của Employee vì phần tử có kiểu con trỏ Employee*, không đổi theo object",
@@ -2798,7 +3015,11 @@
           ],
           "giai_thich": "Con trỏ Employee* trỏ tới object lớp dẫn xuất, và nếu describeWork() là virtual thì dynamic binding chọn phiên bản theo kiểu thật của từng object. Nếu quên virtual thì mới luôn gọi bản của Employee.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 8, mục 6 (Bài tập trong slide)"
+          "nguon": "Tóm tắt Chương 8, mục 6 (Bài tập trong slide)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c8-emplist.svg",
+            "chu_thich": "Mỗi phần tử là một con trỏ Employee* trỏ tới một object."
+          }
         },
         {
           "id": "c8-22",
@@ -2978,16 +3199,20 @@
         },
         {
           "id": "c9-05",
-          "hoi": "Singleton nhằm đảm bảo điều gì?",
+          "hoi": "Class Config trong hình được thiết kế theo pattern nào, và pattern đó đảm bảo điều gì?",
           "dap_an": [
-            "Class chỉ có một instance và có điểm truy cập toàn cục tới instance đó",
-            "Class chỉ có đúng một phương thức và không thể được kế thừa",
-            "Mọi object của class luôn có cùng giá trị thuộc tính ban đầu",
-            "Class chỉ được tạo object bên trong một class khác cùng tên"
+            "Singleton: class chỉ có một instance và có điểm truy cập toàn cục tới instance đó",
+            "Prototype: mọi object của class đều được tạo bằng cách sao chép một object có sẵn",
+            "Factory Method: việc chọn kiểu object cần tạo được giao cho các lớp con",
+            "Adapter: class chuyển interface của Client sang dạng khác"
           ],
-          "giai_thich": "Intent của Singleton: đảm bảo class chỉ có một instance, đồng thời cung cấp điểm truy cập toàn cục tới instance đó.",
+          "giai_thich": "Dấu hiệu nhận ra Singleton: attribute instance là static (gạch chân) có kiểu chính class đó, constructor Config() là private, và getInstance() là static public để bên ngoài lấy instance duy nhất.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 9, mục 2 (Singleton)"
+          "nguon": "Tóm tắt Chương 9, mục 2 (Singleton)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-singleton.svg",
+            "chu_thich": "Dòng gạch chân là thành viên static."
+          }
         },
         {
           "id": "c9-06",
@@ -3069,7 +3294,7 @@
         },
         {
           "id": "c9-12",
-          "hoi": "Trong Composite, vai trò Leaf là gì?",
+          "hoi": "Trong sơ đồ Composite ở hình, vai trò của Leaf là gì?",
           "dap_an": [
             "Phần tử đơn, không chứa phần tử con nào",
             "Phần tử chứa danh sách các Component con",
@@ -3078,11 +3303,15 @@
           ],
           "giai_thich": "Leaf là phần tử đơn không có con (vd Product). Phần tử chứa con là Composite (vd Box). Interface chung là Component.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 9, mục 3 (Composite)"
+          "nguon": "Tóm tắt Chương 9, mục 3 (Composite)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-composite-an.svg",
+            "chu_thich": "children là danh sách phần tử con, dấu * là nhiều phần tử."
+          }
         },
         {
           "id": "c9-13",
-          "hoi": "Trong sơ đồ Composite, lớp nào có addComponent() và removeComponent()?",
+          "hoi": "Sơ đồ Composite trong hình còn thiếu addComponent() và removeComponent(). Hai operation này thuộc lớp nào?",
           "dap_an": [
             "Composite, vì nó giữ danh sách các Component con",
             "Leaf, vì nó là phần tử cuối cùng của cây",
@@ -3091,7 +3320,11 @@
           ],
           "giai_thich": "Chỉ Composite chứa children nên có các thao tác addComponent, removeComponent, getComponent. Leaf không có con nên không cần.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 9, mục 3 (Composite)"
+          "nguon": "Tóm tắt Chương 9, mục 3 (Composite)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-composite-an.svg",
+            "chu_thich": "children là danh sách phần tử con, dấu * là nhiều phần tử."
+          }
         },
         {
           "id": "c9-14",
@@ -3108,7 +3341,7 @@
         },
         {
           "id": "c9-15",
-          "hoi": "Hàm CreateAnimal(type) trong slide trả về kiểu nào?",
+          "hoi": "Hàm CreateAnimal(type) của AnimalFactory trong hình tạo ra Dog, Cat hoặc Duck. Kiểu trả về (dấu ?) là gì?",
           "dap_an": [
             "IAnimal, tức interface chung của Cat, Dog, Duck",
             "AnimalType, tức kiểu liệt kê dùng làm tham số",
@@ -3117,20 +3350,28 @@
           ],
           "giai_thich": "CreateAnimal nhận AnimalType và trả về IAnimal, gán bằng new Cat(), new Dog() hoặc new Duck() trong switch. Client chỉ làm việc qua interface chung.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 9, mục 4 (Factory Method)"
+          "nguon": "Tóm tắt Chương 9, mục 4 (Factory Method)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-factory.svg",
+            "chu_thich": "Ba class cài đặt interface IAnimal. Dòng gạch chân là static."
+          }
         },
         {
           "id": "c9-16",
-          "hoi": "Prototype là pattern giải quyết vấn đề nào?",
+          "hoi": "Sơ đồ trong hình là pattern nào, và pattern đó giải quyết vấn đề gì?",
           "dap_an": [
-            "Tạo bản sao y hệt của một object mà code không phụ thuộc vào class của nó",
-            "Chỉ cho phép tạo một object duy nhất cho toàn bộ chương trình",
-            "Biểu diễn quan hệ cha con giữa các object dưới dạng cây",
-            "Chuyển dữ liệu XML thành JSON để thư viện khác đọc được"
+            "Prototype: tạo bản sao của một object mà không phụ thuộc vào class của nó",
+            "Singleton: chỉ cho phép tạo một object duy nhất cho toàn chương trình",
+            "Composite: biểu diễn các object dưới dạng cây cha con",
+            "Adapter: giúp hai interface không tương thích làm việc với nhau"
           ],
-          "giai_thich": "Intent của Prototype: lets you copy existing objects without making your code dependent on their classes.",
+          "giai_thich": "Dấu hiệu là clone() khai báo ở Shape và được Rectangle, Circle cài đặt: Application chỉ gọi clone() qua Shape nên sao chép được object mà không cần biết class thật của nó.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 9, mục 5 (Prototype)"
+          "nguon": "Tóm tắt Chương 9, mục 5 (Prototype)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-prototype.svg",
+            "chu_thich": "Chữ nghiêng là phần abstract."
+          }
         },
         {
           "id": "c9-17",
@@ -3147,7 +3388,7 @@
         },
         {
           "id": "c9-18",
-          "hoi": "Adapter pattern có ý định gì?",
+          "hoi": "Trong sơ đồ ở hình, lớp Adapter giải quyết vấn đề gì?",
           "dap_an": [
             "Cho phép các object có interface không tương thích làm việc cùng nhau",
             "Cho phép chỉ một object duy nhất tồn tại trong chương trình",
@@ -3156,7 +3397,11 @@
           ],
           "giai_thich": "Adapter là structural pattern cho phép objects with incompatible interfaces collaborate bằng một object trung gian chuyển đổi interface.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 9, mục 6 (Adapter)"
+          "nguon": "Tóm tắt Chương 9, mục 6 (Adapter)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-adapter.svg",
+            "chu_thich": "Client chỉ biết Target. Chữ nghiêng là phần abstract."
+          }
         },
         {
           "id": "c9-19",
@@ -3186,7 +3431,7 @@
         },
         {
           "id": "c9-21",
-          "hoi": "Trong Composite, Component đóng vai trò gì?",
+          "hoi": "Trong sơ đồ Composite ở hình, Component đóng vai trò gì?",
           "dap_an": [
             "Interface chung mà phần tử đơn và phần tử chứa đều cài đặt",
             "Lớp chỉ chứa các phần tử con và không có thao tác nào khác",
@@ -3195,7 +3440,11 @@
           ],
           "giai_thich": "Component là interface chung (vd khai báo phương thức tính tổng giá). Leaf và Composite cùng cài đặt nó nên client xử lý đồng nhất.",
           "kho": false,
-          "nguon": "Tóm tắt Chương 9, mục 3 (Composite)"
+          "nguon": "Tóm tắt Chương 9, mục 3 (Composite)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-composite-an.svg",
+            "chu_thich": "children là danh sách phần tử con, dấu * là nhiều phần tử."
+          }
         },
         {
           "id": "c9-22",
@@ -3290,7 +3539,7 @@
         },
         {
           "id": "c9-29",
-          "hoi": "Ứng dụng cần dùng một thư viện vẽ biểu đồ chỉ nhận JSON, trong khi nguồn dữ liệu trả về XML và không thể sửa thư viện. Pattern phù hợp nhất là gì?",
+          "hoi": "Nguồn dữ liệu trả về XML, còn thư viện vẽ biểu đồ chỉ nhận JSON và không thể sửa. Khối ? trong hình nên làm theo pattern nào?",
           "dap_an": [
             "Adapter, để một object trung gian đổi XML sang JSON rồi chuyển cho thư viện",
             "Prototype, để sao chép dữ liệu XML thành nhiều bản rồi gửi cho thư viện",
@@ -3299,11 +3548,15 @@
           ],
           "giai_thich": "Hai interface không tương thích mà không sửa được thì dùng Adapter. Prototype chỉ sao chép, Composite tổ chức cây, Singleton giới hạn số instance, cả ba đều không đổi định dạng dữ liệu.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 9, mục 6 (Adapter)"
+          "nguon": "Tóm tắt Chương 9, mục 6 (Adapter)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-xml-json.svg",
+            "chu_thich": "Mũi tên là hướng đi của dữ liệu."
+          }
         },
         {
           "id": "c9-30",
-          "hoi": "Disk dung lượng 100KB chứa: File 10KB, Shortcut, và Folder gồm File 20KB cùng một Shortcut. Biết Shortcut chiếm 1KB, Folder bằng tổng nội dung. getFreeSpace() của Disk là bao nhiêu?",
+          "hoi": "Disk dung lượng 100KB chứa các phần tử như hình, kích thước Folder bằng tổng nội dung bên trong. getFreeSpace() của Disk là bao nhiêu?",
           "dap_an": [
             "68KB",
             "69KB",
@@ -3312,7 +3565,11 @@
           ],
           "giai_thich": "Folder = 20 + 1 = 21KB. Phần đã dùng của Disk = File 10 + Shortcut 1 + Folder 21 = 32KB. Dung lượng trống = 100 - 32 = 68KB. Cách giải này dùng Composite: Folder là Composite, File và Shortcut là Leaf.",
           "kho": true,
-          "nguon": "Tóm tắt Chương 9, mục 7 (Exercise 8.1: hệ thống file)"
+          "nguon": "Tóm tắt Chương 9, mục 7 (Exercise 8.1: hệ thống file)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c9-cay-thu-muc.svg",
+            "chu_thich": "Nối từ trên xuống là quan hệ chứa."
+          }
         }
       ]
     },
@@ -3710,6 +3967,23 @@
           "giai_thich": "File a tạo xong nên khi unwinding destructor của a chạy (close). File b có constructor ném lỗi nên chưa hoàn tất và destructor của b không chạy. Đúng một close. Kết quả: open ok open bad close caught.",
           "kho": true,
           "nguon": "Tóm tắt Chương 10, mục 5 (Vấn đề: rò rỉ tài nguyên và RAII)"
+        },
+        {
+          "id": "c10-31",
+          "hoi": "Hàm main() gọi f(), f() gọi g(), và g() ném throw 5 như hình. Ngoại lệ được bắt ở đâu?",
+          "dap_an": [
+            "Ở main(), vì catch (char) của f() không khớp kiểu int",
+            "Ở f(), vì đó là tầng gọi gần g() nhất",
+            "Ở g(), vì nơi ném ngoại lệ phải tự bắt",
+            "Không nơi nào bắt được, chương trình bị terminate"
+          ],
+          "giai_thich": "Stack unwinding đi ngược các tầng gọi hàm: g() không có try nên thoát, f() chỉ có catch (char) không khớp với int nên thoát tiếp, tới main() thì catch (int) khớp. Ngoại lệ không tự đổi int sang char khi so khớp catch.",
+          "kho": true,
+          "nguon": "Tóm tắt Chương 10, mục 4 (Ném lại, stack unwinding, đặc tả throw)",
+          "hinh": {
+            "file": "hinh/cau-hoi/oop/c10-ba-tang-goi.svg",
+            "chu_thich": "Mỗi khung là một tầng gọi hàm; bên phải là catch của tầng đó."
+          }
         }
       ]
     }

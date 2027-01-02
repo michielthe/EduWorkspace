@@ -15,9 +15,9 @@
   var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>';
   var SPEAK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
   var PDF_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h4"/></svg>';
-  var TOI = '<svg class="lui" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 5.500L16 12l-6.500 6.500"/></svg>';
+  var TOI = '<svg class="lui" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 5.500L16 12l-6.5 6.5"/></svg>';
   var DUNG = '<svg class="dung-am" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/></svg>';
-  var PLAY = '<svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.500-6.500z"/></svg>';
+  var PLAY = '<svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.500-6.5z"/></svg>';
   var THUNG_RAC = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V4.500h4V7M7 7l1 12.500h8L17 7M10.500 11v5M13.500 11v5"/></svg>';
   var LUI = '<svg class="lui" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>';
   var main = document.getElementById("noi-dung");
@@ -278,6 +278,11 @@
   /* Vòng tiến độ quanh số chương: pt = phần trăm */
   function vong(chu, pt, them) { return '<span class="vong' + (String(chu).length > 3 ? " dai" : "") + (them || "") + '" style="--p:' + Math.round(pt || 0) + '"><b>' + esc(chu) + "</b></span>"; }
   function nutTaiLieu(t, lop, chu) { return '<a class="' + lop + '" href="' + esc(t.file) + '" target="_blank" rel="noopener" title="' + esc(t.ten) + '">' + PDF_ICON + "<span>" + (chu || esc(t.loai || "Tài liệu")) + "</span></a>"; }
+  /* Nút Xáo trộn: bật thì tô đầy màu môn. Gọi noiXao() sau khi vẽ trang. */
+  function nutXao() {
+    return '<label class="xao" for="xao-tron"><input type="checkbox" role="switch" id="xao-tron"' + (load("xao-tron") === true ? " checked" : "") + '><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c4.5 0 6.5 10 11 10H21M3 17h3.5c1.7 0 3-1.4 4.1-3.2M13.4 10.2C14.5 8.4 15.8 7 17.5 7H21M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>Xáo trộn<span class="switch" aria-hidden="true"></span></label>';
+  }
+  function noiXao() { var b = document.getElementById("xao-tron"); if (b) b.addEventListener("change", function () { store("xao-tron", b.checked); }); }
   /* Ô chương: số lớn, tên, nền đầy dần theo tiến độ (pt = phần trăm); nut = phần bên cạnh (Tóm tắt, Làm bài). o = { so, ten, pt, trang, sub, attr, href, tat, nut } */
   function oChuong(o) {
     var the = o.href ? "a" : "button";
@@ -428,6 +433,26 @@
       che_do: s.onTap ? "on-tap" : s.retry ? "lai-sai" : s.kind === "thi" ? (s.mode === "that" ? "thi-that" : "thi-luyen") : "chuong",
       dung: right, tong: total, giay: Math.round((s.ms || 0) / 1000) });
     store("lich-su", h.slice(0, HISTORY_MAX));
+  }
+
+  /* { lan, t } của từng chương đã làm trọn, khóa là tên chương. Không tính làm lại câu sai, Ôn hôm nay, thi thử.
+     shortcut: đếm trong Lịch sử nên chỉ thấy HISTORY_MAX lượt gần nhất và mất khi đổi tên chương; cần đếm đủ thì lưu số lần vào "diem:". */
+  function soLan(ma) {
+    var o = {};
+    (load("lich-su") || []).forEach(function (r) {
+      if (r.ma !== ma || r.che_do !== "chuong") return;
+      var x = o[r.ten] = o[r.ten] || { lan: 0, t: 0 };
+      x.lan++; x.t = Math.max(x.t, r.t);
+    });
+    return o;
+  }
+  /* Nhãn số lần làm trọn và lần cuối ("3 lần", "5 ngày trước"); x = soLan(ma)[tên chương], chưa làm trọn lần nào thì để trống */
+  function nhanLan(x) {
+    return x ? '<span class="lan"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' + x.lan + " lần</b> " + cachDay(x.t) + "</span>" : "";
+  }
+  function cachDay(t) {
+    var n = homNay() - ngaySo(new Date(t));
+    return n < 1 ? "mới hôm nay" : n === 1 ? "mới hôm qua" : n < 30 ? n + " ngày trước" : n < 365 ? Math.floor(n / 30) + " tháng trước" : "hơn 1 năm trước";
   }
 
   /* ---------- Điều hướng ---------- */
@@ -1068,22 +1093,22 @@
     render('<p class="loading">Đang tải câu hỏi...</p>', "loading");
     taiRoi(getSubject(m), function (d) {
       if (khu === "toeic") return toeicSubject(m, d);
-      var shuffleOn = load("xao-tron") === true, groups = [];
+      var groups = [];
       d.chuong.forEach(function (ch) {
         var g = groups.filter(function (x) { return x.name === ch.nhom; })[0];
         if (!g) { g = { name: ch.nhom || "Khác", items: [] }; groups.push(g); }
         g.items.push(ch);
       });
-      var ex = examProgress(d), nOn = denHan(ma).length, lich = load("on-nho:" + ma) || {};
+      var ex = examProgress(d), nOn = denHan(ma).length, lich = load("on-nho:" + ma) || {}, lan = soLan(ma);
       /* Chương nên làm bây giờ: đang làm dở, không có thì chương đầu tiên chưa làm */
       var toi = d.chuong.filter(function (c) { return tState(d, c).prog; })[0] || d.chuong.filter(function (c) { return c.cau.length && !tState(d, c).last; })[0];
       var h = '<div class="crumbs"><button class="link-btn" id="ve-mon">' + LUI + 'Tất cả môn</button></div><header class="dau' + (toi ? " gon" : "") + '" style="--c:' + monMau(m) + '">' + (toi ? "" : hinhMon(m))
         + "<h1>" + esc(d.mon) + '</h1><span class="po-sub">' + tienDo(d) + '</span><div class="dau-nut"><button class="btn' + (toi ? "" : " primary") + '" id="thi-thu">' + (ex ? "Làm tiếp bài thi" : "Thi thử") + "</button>"
         + (nOn ? '<button class="btn" id="on-nay">Ôn hôm nay: ' + nOn + " câu</button>" : "")
-        + '<label class="toggle" for="xao-tron"><input type="checkbox" id="xao-tron"' + (shuffleOn ? " checked" : "") + '><span class="switch" aria-hidden="true"></span>Xáo câu hỏi</label></div></header>';
+        + nutXao() + "</div></header>";
       if (toi) {
         var dang = tState(d, toi).prog;
-        h += '<section class="tiep" style="--c:' + monMau(m) + '">' + hinhMon(m) + '<b class="oc-so' + (chapLabel(toi, chapPos(d, toi)).length > 2 ? " dai" : "") + '" aria-hidden="true">' + esc(chapLabel(toi, chapPos(d, toi))) + "</b><div><h2>" + esc(chapShort(toi)) + "</h2><p>" + (dang ? "Đang ở câu " + (dang.cur + 1) + "/" + dang.ids.length : toi.cau.length + " câu")
+        h += '<section class="tiep" style="--c:' + monMau(m) + '">' + hinhMon(m) + '<b class="oc-so' + (chapLabel(toi, chapPos(d, toi)).length > 2 ? " dai" : "") + '" aria-hidden="true">' + esc(chapLabel(toi, chapPos(d, toi))) + "</b><div><h2>" + esc(chapShort(toi)) + "</h2><p>" + (dang ? "Đang ở câu " + (dang.cur + 1) + "/" + dang.ids.length : toi.cau.length + " câu") + nhanLan(lan[toi.ten])
           + '</p><div class="tiep-nut"><button class="btn" id="hoc-tiep">' + PLAY + (dang ? "Làm tiếp" : "Bắt đầu") + "</button>" + docsOfChapter(m, toi.id).slice(0, 1).map(function (t) { return nutTaiLieu(t, "btn phu", "Đọc tóm tắt"); }).join("") + "</div></div></section>";
       }
       groups.forEach(function (g) {
@@ -1093,7 +1118,7 @@
           var le = s.prog || s.last ? 0 : ch.cau.filter(function (q) { return lich[q.id]; }).length;   /* làm trong lượt Ôn hôm nay */
           h += oChuong({ so: chapLabel(ch, chapPos(d, ch)), ten: chapShort(ch), attr: 'data-ch="' + esc(ch.id) + '" title="' + esc(ch.ten + (n ? ", " + n + " câu" : "")) + '"', tat: !n, trang: s.prog || le ? "do" : s.last ? "xong" : "",
             pt: s.prog ? done * 100 / s.prog.ids.length : s.last ? s.last.dung * 100 / s.last.tong : le * 100 / (n || 1),
-            sub: !n ? "Chưa có câu hỏi" : s.prog ? "Câu " + (s.prog.cur + 1) + "/" + s.prog.ids.length : s.last ? "Đúng " + s.last.dung + "/" + s.last.tong : le ? "Đã làm " + le + "/" + n : n + " câu",
+            sub: !n ? "Chưa có câu hỏi" : "<span>" + (s.prog ? "Câu " + (s.prog.cur + 1) + "/" + s.prog.ids.length : s.last ? "Đúng " + s.last.dung + "/" + s.last.tong : le ? "Đã làm " + le + "/" + n : n + " câu") + "</span>" + nhanLan(lan[ch.ten]),
             nut: docsOfChapter(m, ch.id).map(function (t) { return nutTaiLieu(t, "oc-ben to"); }).join("") });
         });
         h += "</div></section>";
@@ -1102,7 +1127,7 @@
       document.getElementById("ve-mon").onclick = function () { subjectsView(khu); top(); };
       document.getElementById("thi-thu").onclick = function () { examSetup(ma); top(); };
       if (nOn) document.getElementById("on-nay").onclick = function () { onHomNay(ma); };
-      document.getElementById("xao-tron").addEventListener("change", function (e) { store("xao-tron", e.target.checked); });
+      noiXao();
       if (toi) document.getElementById("hoc-tiep").onclick = function () { lamTiep(d, toi); top(); };
       main.querySelectorAll("[data-ch]").forEach(function (b) {
         b.addEventListener("click", function () { openChapter(d, findChapter(d, b.getAttribute("data-ch"))); top(); });
@@ -1189,7 +1214,7 @@
     var done = p.picks.filter(function (x) { return x !== null; }).length;
     var h = '<div class="crumbs"><button class="link-btn" id="ve-chuong">' + LUI + esc(d.mon) + "</button><span>/</span><span>" + esc(chapShort(ch)) + "</span></div>"
       + '<section class="dau" style="--c:' + monMau(findSubject(d.ma_mon)) + '">' + hinhMon(findSubject(d.ma_mon)) + "<h1>" + esc(chapShort(ch)) + "</h1>"
-      + "<p>" + (p.retry ? "Đang làm lại câu sai, tới câu " : "Đang ở câu ") + (p.cur + 1) + "/" + p.ids.length + "</p>"
+      + "<p>" + (p.retry ? "Đang làm lại câu sai, tới câu " : "Đang ở câu ") + (p.cur + 1) + "/" + p.ids.length + nhanLan(soLan(d.ma_mon)[ch.ten]) + "</p>"
       + '<span class="meter prog"><i style="width:' + (done * 100 / p.ids.length) + '%"></i></span>'
       + '<div class="dau-nut"><button class="btn primary" id="lam-tiep">' + PLAY + "Làm tiếp</button>"
       + '<button class="btn" id="lam-lai">Làm lại từ đầu</button></div></section>';
@@ -1546,20 +1571,21 @@
         return { on: i === cur, html: "<span>" + (/^Part/.test(t.ma) ? esc(t.ma) + ". " : "") + esc(t.ten) + "</span><small>" + (done ? done + "/" : "") + x.items.length + "</small>" };
       }))
       + '<section class="tw-main"><h2>' + esc(info.ten) + '</h2><div class="ocs">';
+    var lan = soLan(ma);
     p.items.forEach(function (ch) {
       var s = tState(d, ch), n = ch.cau.length, meta, go;
       if (s.bt) { meta = s.btDone ? "Đã luyện " + s.btDone + "/" + s.bt : s.bt + " bài luyện"; go = ch.bai_tap[0].kieu === "viet" ? "Luyện viết" : "Luyện nói"; }
-      else { meta = s.prog ? '<span class="resume">Câu ' + (s.prog.cur + 1) + "/" + s.prog.ids.length + "</span>" : s.last ? "Đúng " + s.last.dung + "/" + s.last.tong : n + " câu"; go = s.prog ? "Làm tiếp" : "Làm bài"; }
+      else { meta = s.prog ? '<span class="resume">Câu ' + (s.prog.cur + 1) + "/" + s.prog.ids.length + "</span>" : s.last ? "Đúng " + s.last.dung + "/" + s.last.tong : n + " câu"; meta = "<span>" + meta + "</span>" + nhanLan(lan[ch.ten]); go = s.prog ? "Làm tiếp" : "Làm bài"; }
       h += oChuong({ so: chapLabel(ch, chapPos(d, ch)), ten: chapShort(ch), attr: 'data-bai="' + esc(ch.id) + '"', trang: s.state, sub: meta,
         pt: s.last ? s.last.dung * 100 / s.last.tong : s.bt ? s.btDone * 100 / s.bt : s.prog ? s.prog.cur * 100 / s.prog.ids.length : 0,
         nut: n || s.bt ? '<button class="oc-ben" data-go="' + esc(ch.id) + '">' + PLAY + "<span>" + go + "</span></button>" : "" });
     });
     h += "</div>"
-      + (nQ ? '<label class="tw-mix" for="xao-tron"><input type="checkbox" id="xao-tron"' + (load("xao-tron") === true ? " checked" : "") + '> Xáo câu hỏi</label>' : "") + "</section></div>";
+      + (nQ ? nutXao() : "") + "</section></div>";
     render(h, "toeic:" + ma);
     document.getElementById("ve-mon").onclick = function () { toeicHome(); top(); };
     var b = document.getElementById("thi-thu"); if (b) b.onclick = function () { examSetup(ma); top(); };
-    b = document.getElementById("xao-tron"); if (b) b.addEventListener("change", function (e) { store("xao-tron", e.target.checked); });
+    noiXao();
     wireRail(function (i) { store("toeic:phan:" + ma, i); toeicSubject(m, d); });
     main.querySelectorAll("[data-bai]").forEach(function (x) { x.addEventListener("click", function () { lessonView(d, findChapter(d, x.getAttribute("data-bai"))); top(); }); });
     main.querySelectorAll("[data-go]").forEach(function (x) {
@@ -2097,7 +2123,7 @@
     var h = '<div class="quiz-top"><button class="btn q-ve" id="ve-chuong">' + LUI + '<span>Các ' + unitOf(s.d.ma_mon) + '<span class="an-dt"> ' + esc(s.d.mon) + "</span></span></button>"
       + '<button class="link-btn" id="nop-bai">Nộp bài</button></div>'
       + '<div class="quiz-side"><div class="quiz-head"><div class="stack"><h2>' + esc(s.title) + "</h2>"
-      + '<div class="counter" id="counter">' + counterText() + "</div></div>" + (ex ? timerHTML() : streakHTML()) + "</div>"
+      + '<div class="counter" id="counter">' + counterText() + "</div>" + (s.kind === "chuong" && !s.retry ? nhanLan(soLan(s.d.ma_mon)[s.ch.ten]) : "") + "</div>" + (ex ? timerHTML() : streakHTML()) + "</div>"
       + '<div class="q-map" id="q-map"><div class="route" id="route"><div class="route-inner">';
     s.items.forEach(function (x, i) {
       h += '<button class="' + hopClass(x, i) + '" data-i="' + i + '"' + (x.q.kho ? ' title="Câu khó"' : "") + ' aria-label="Câu ' + (i + 1) + (x.q.kho ? ", câu khó" : "") + '"></button>';

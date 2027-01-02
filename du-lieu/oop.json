@@ -1,7 +1,7 @@
 {
   "mon": "OOP",
   "ma_mon": "oop",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -1149,14 +1149,14 @@
         },
         {
           "id": "c4-07",
-          "hoi": "Có thể overload toán tử + thành toán tử một ngôi (chỉ một toán hạng) không?",
+          "hoi": "Có thể overload toán tử / thành toán tử một ngôi (chỉ một toán hạng) không?",
           "dap_an": [
             "Không, vì không được thay đổi số toán hạng của toán tử",
             "Có, nếu overload bằng member function thì số toán hạng do người viết quyết định",
             "Có, nếu có thêm từ khóa unary ngay sau từ khóa operator",
-            "Không, vì toán tử + không phải toán tử overload được trong C++"
+            "Không, vì toán tử / không phải toán tử overload được trong C++"
           ],
-          "giai_thich": "Slide ghi không được đổi số toán hạng của toán tử. Hơn nữa không có từ khóa unary trong cú pháp, và toán tử + overload được cho kiểu người dùng.",
+          "giai_thich": "Không được đổi số toán hạng của toán tử: / chỉ có dạng hai ngôi. Dấu + và - thì khác, C++ có sẵn cả dạng một ngôi lẫn hai ngôi nên overload được cả hai. Cú pháp không có từ khóa unary.",
           "kho": false,
           "nguon": "Tóm tắt Chương 4, mục 1 (Operator Function)"
         },

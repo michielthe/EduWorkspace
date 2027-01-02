@@ -1,7 +1,7 @@
 {
   "mon": "Mạng máy tính",
   "ma_mon": "mang-may-tinh",
-  "phien_ban": 10,
+  "phien_ban": 11,
   "chuong": [
     {
       "id": "c1",
@@ -19,7 +19,7 @@
           ],
           "giai_thich": "Định nghĩa trong slide chỉ cần hai ý: các máy nối với nhau qua phương tiện truyền dẫn, và mục đích là liên lạc, chia sẻ tài nguyên. Mạng không bắt buộc có máy chủ trung tâm, không bắt buộc cùng hệ điều hành, và cũng không cần đi qua Internet (một LAN nhỏ vẫn là mạng máy tính).",
           "kho": false,
-          "nguon": "Chương 1, mục 1 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 1; slide-vi 01"
         },
         {
           "id": "c1-02",
@@ -32,7 +32,7 @@
           ],
           "giai_thich": "Internet là \"network of networks\": rất nhiều mạng của các tổ chức, ISP khác nhau nối lại, truy cập được toàn cầu. Đáp án \"WAN lớn nhất do một tổ chức quốc tế sở hữu\" sai vì Internet không thuộc sở hữu của tổ chức nào. Đáp án \"tập hợp các máy chủ web và email\" sai vì Internet không chỉ gồm máy chủ. Đáp án \"mạng nội bộ mở rộng cho người ngoài vào sau khi chứng thực\" là định nghĩa của Extranet.",
           "kho": false,
-          "nguon": "Chương 1, mục 1 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 1; slide-vi 01"
         },
         {
           "id": "c1-03",
@@ -45,7 +45,7 @@
           ],
           "giai_thich": "Slide lấy Viettel, FPT làm ví dụ cho Local ISP (Tier 3). Ví dụ Tier 1 là AT&T, Sprint; Tier 2 là ISP khu vực. VNIX không phải ISP mà là điểm trao đổi lưu lượng nơi các ISP Việt Nam nối với nhau.",
           "kho": false,
-          "nguon": "Chương 1, mục 1, bảng cấu trúc ISP (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 5; slide-vi 01"
         },
         {
           "id": "c1-04",
@@ -58,7 +58,7 @@
           ],
           "giai_thich": "Tier 2 là ISP theo vùng, mua kết nối từ Tier 1. Phạm vi quốc gia/quốc tế là Tier 1; cấp kết nối cho người dùng cuối là Local ISP. Chiều mua bán là Tier 2 mua từ Tier 1, không phải ngược lại.",
           "kho": false,
-          "nguon": "Chương 1, mục 1, bảng cấu trúc ISP (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 5; slide-vi 01"
         },
         {
           "id": "c1-05",
@@ -71,7 +71,7 @@
           ],
           "giai_thich": "Slide ghi: reliable (đáng tin cậy), fair (công bằng), efficient (hiệu quả). Bảo mật và toàn vẹn là các mục tiêu an ninh mạng, không phải ba tính chất được nêu ở phần chức năng trao đổi thông tin.",
           "kho": false,
-          "nguon": "Chương 1, mục 1, bảng chức năng của mạng (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 1; slide-vi 01"
         },
         {
           "id": "c1-06",
@@ -84,7 +84,7 @@
           ],
           "giai_thich": "Slide liệt kê bốn trường hợp: hỏng, mất, trùng lặp, sai thứ tự. Nghe lén, giả mạo là vấn đề an ninh; nghẽn và chọn đường là chức năng khác (tự tìm đường tối ưu); nén và mã hóa không nằm trong danh sách này.",
           "kho": false,
-          "nguon": "Chương 1, mục 1, bảng chức năng của mạng (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 1; slide-vi 01"
         },
         {
           "id": "c1-07",
@@ -97,7 +97,7 @@
           ],
           "giai_thich": "LAN có phạm vi nhỏ (phòng máy, tòa nhà, công ty), thuộc một tổ chức, nhanh, ít lỗi và rẻ. Phạm vi thành phố là MAN. LAN không đắt và không chậm.",
           "kho": false,
-          "nguon": "Chương 1, mục 2, bảng phân loại (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 2; slide-vi 01"
         },
         {
           "id": "c1-08",
@@ -110,7 +110,7 @@
           ],
           "giai_thich": "MAN ghép nhiều LAN trong phạm vi quận, huyện, thành phố và kém LAN ở cả tốc độ, độ lỗi, chi phí. Phạm vi quốc gia/châu lục là WAN. Trong một tòa nhà vẫn là LAN.",
           "kho": false,
-          "nguon": "Chương 1, mục 2, bảng phân loại (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 2; slide-vi 01"
         },
         {
           "id": "c1-09",
@@ -123,7 +123,7 @@
           ],
           "giai_thich": "Intranet chỉ dùng nội bộ một đơn vị. Extranet mở cho bên ngoài nhưng bắt buộc chứng thực. Cho bên ngoài vào tự do là đặc điểm của Internet. Không có chuyện bỏ tường lửa.",
           "kho": false,
-          "nguon": "Chương 1, mục 2, bảng phân loại (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 2; slide-vi 01"
         },
         {
           "id": "c1-10",
@@ -136,7 +136,7 @@
           ],
           "giai_thich": "Slide chia mạng không dây thành hai kiểu: Infrastructure (đi qua access point) và Ad-hoc (máy nối trực tiếp với nhau). Ba phương án sai đều có access point hoặc router trung gian, tức là kiểu Infrastructure.",
           "kho": false,
-          "nguon": "Chương 1, mục 2, bảng phân loại (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 2; slide-vi 01"
         },
         {
           "id": "c1-11",
@@ -149,46 +149,7 @@
           ],
           "giai_thich": "Mốc 1960s trong slide: Leonard Kleinrock phát minh chuyển mạch gói. J.C.R. Licklider (MIT) là người có ý tưởng đầu tiên về một mạng máy tính như thư viện hiện đại. Hai tên còn lại không có trong slide.",
           "kho": false,
-          "nguon": "Chương 1, mục 2, các mốc lịch sử (slide-vi 01)"
-        },
-        {
-          "id": "c1-12",
-          "hoi": "Ngày 21/11/1969, ARPANET nối hai nơi đầu tiên nào?",
-          "dap_an": [
-            "ĐH California Los Angeles và Viện nghiên cứu Stanford",
-            "Viện công nghệ MIT và Viện nghiên cứu Stanford",
-            "ĐH California Los Angeles và Viện công nghệ MIT",
-            "ĐH California Berkeley và Viện nghiên cứu Stanford"
-          ],
-          "giai_thich": "Theo slide, hai nút đầu tiên của ARPANET là ĐH California Los Angeles (UCLA) và Viện nghiên cứu Stanford. MIT chỉ xuất hiện khi nhắc nơi làm việc của Licklider. Berkeley là cơ sở khác của ĐH California.",
-          "kho": true,
-          "nguon": "Chương 1, mục 2, các mốc lịch sử (slide-vi 01)"
-        },
-        {
-          "id": "c1-13",
-          "hoi": "Theo slide, ARPANET và NSFNET đóng cửa lần lượt vào năm nào?",
-          "dap_an": [
-            "ARPANET năm 1990, NSFNET năm 1995",
-            "ARPANET năm 1995, NSFNET năm 1990",
-            "ARPANET năm 1983, NSFNET năm 1990",
-            "ARPANET năm 1990, NSFNET năm 2000"
-          ],
-          "giai_thich": "Mốc 1990s: ARPANET đóng năm 1990, NSFNET đóng năm 1995, Internet bùng nổ với email, web, ICQ, P2P. Hãy nhớ ARPANET (cũ hơn) đóng trước.",
-          "kho": true,
-          "nguon": "Chương 1, mục 2, các mốc lịch sử (slide-vi 01)"
-        },
-        {
-          "id": "c1-14",
-          "hoi": "Ý tưởng đầu tiên của J.C.R. Licklider (MIT) về mạng máy tính là gì?",
-          "dap_an": [
-            "Một mạng các máy tính nối bằng đường truyền băng rộng, đóng vai trò như thư viện hiện đại",
-            "Một mạng chia dữ liệu thành các gói nhỏ để nhiều người dùng chung một đường truyền",
-            "Một mạng quân sự nối các trung tâm chỉ huy, vẫn hoạt động khi một nút bị phá hủy",
-            "Một mạng các máy tính nối bằng đường dây điện thoại sẵn có, đóng vai trò như bưu điện"
-          ],
-          "giai_thich": "Slide ghi Licklider hình dung mạng máy tính nối bằng đường truyền băng rộng, như một thư viện hiện đại. Chia dữ liệu thành gói là ý của chuyển mạch gói (Kleinrock). Hai phương án còn lại không có trong slide.",
-          "kho": true,
-          "nguon": "Chương 1, mục 2, các mốc lịch sử (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 9; slide-vi 01"
         },
         {
           "id": "c1-15",
@@ -201,7 +162,7 @@
           ],
           "giai_thich": "Anycast: 1 → một nút bất kỳ trong nhóm. Gửi cho cả nhóm là Multicast; gửi cho mọi nút trong vùng mạng là Broadcast; gửi cho đúng một nút xác định là Unicast.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.1 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 2; slide-vi 01"
         },
         {
           "id": "c1-16",
@@ -214,7 +175,7 @@
           ],
           "giai_thich": "Multicast: 1 → một nhóm. Broadcast gửi cho tất cả nút trong vùng mạng, rộng hơn một nhóm. Anycast chỉ tới một nút trong nhóm. Unicast là 1 → 1.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.1 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 2; slide-vi 01"
         },
         {
           "id": "c1-17",
@@ -227,7 +188,7 @@
           ],
           "giai_thich": "Giao thức là thỏa thuận chung gồm: định dạng dữ liệu (syntax, semantic), thứ tự gửi nhận, và hành động sau mỗi thông điệp. Loại cáp, tốc độ, hệ điều hành, thuật toán mã hóa không phải phần bắt buộc của định nghĩa giao thức.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.2 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 1; slide-vi 01"
         },
         {
           "id": "c1-18",
@@ -240,7 +201,7 @@
           ],
           "giai_thich": "Với TCP, phải có kết nối trước: máy khách gửi yêu cầu kết nối, máy chủ trả lời kết nối, rồi mới gửi yêu cầu lấy file và nhận file. Các phương án còn lại đòi file trước khi kết nối được xác nhận.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.2 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 1; slide-vi 01"
         },
         {
           "id": "c1-19",
@@ -253,7 +214,7 @@
           ],
           "giai_thich": "Băng thông là lượng thông tin tối đa truyền được trên một kết nối trong một đơn vị thời gian (lý tưởng). Thông lượng là băng thông thực tế đạt được, thường nhỏ hơn nhiều. Cả hai cùng đơn vị bit/s và dùng cho mọi loại mạng.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.3 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-20",
@@ -266,7 +227,7 @@
           ],
           "giai_thich": "Slide nêu thông lượng bị ảnh hưởng bởi: thiết bị liên mạng, topology, số người dùng, máy của người dùng và server. Độ dài tên miền không có trong danh sách và không làm thay đổi tốc độ truyền dữ liệu.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.3 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-21",
@@ -279,7 +240,7 @@
           ],
           "giai_thich": "Tổng độ trễ là tổng bốn thành phần: xử lý, hàng đợi, truyền, lan truyền. Không nhân và không lấy max. Dproc thường rất nhỏ nhưng vẫn là một thành phần trong công thức.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-22",
@@ -292,7 +253,7 @@
           ],
           "giai_thich": "Dtrans = L/R (L: độ dài gói tính bằng bit, R: băng thông), là thời gian đẩy hết cả gói ra đường truyền. Thời gian một bit đi hết đường là Dprop = d/c. Các phương án sai ghép nhầm ý nghĩa và công thức của hai loại trễ này.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-23",
@@ -305,7 +266,7 @@
           ],
           "giai_thich": "Dprop = d/c: d là chiều dài đường truyền, c là tốc độ lan truyền (khoảng 2×10^8 đến 3×10^8 m/s). Kích thước gói và băng thông quyết định Dtrans. Hàng đợi quyết định Dqueue. Dprop không phụ thuộc kích thước gói.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-24",
@@ -318,7 +279,7 @@
           ],
           "giai_thich": "Dproc là thời gian nút xử lý gói: đọc header, kiểm lỗi bit, quyết định cổng ra. Slide ghi nó thường rất nhỏ. Dqueue là thời gian chờ, Dtrans là thời gian đẩy gói lên dây, Dprop là thời gian bit đi hết đường.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-25",
@@ -331,7 +292,7 @@
           ],
           "giai_thich": "Dqueue là thời gian gói chờ để được đưa lên đường truyền, phụ thuộc vào số gói đến trước. Chiều dài và tốc độ lan truyền thuộc Dprop. Xử lý header thuộc Dproc.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-26",
@@ -344,7 +305,7 @@
           ],
           "giai_thich": "Dtrans = L/R = (500 × 8 bit) / (10 × 10^6 bps) = 4000 / 10^7 = 0,0004 s. Đáp án 0,00005 s là quên đổi byte ra bit (500/10^7). 0,004 s là sai một bậc khi đổi Mbps. 0,0032 s là nhân 8 hai lần.",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4, câu ôn tập 4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-27",
@@ -357,11 +318,11 @@
           ],
           "giai_thich": "Dprop = d/c = (2000 × 10^3 m) / (2 × 10^8 m/s) = 2×10^6 / 2×10^8 = 0,01 s. Đáp án 0,00001 s là quên đổi km ra m (2000 / 2×10^8). Hai đáp án còn lại lệch một bậc 10 do đổi đơn vị sai.",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4, câu ôn tập 5 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-28",
-          "hoi": "Ví dụ slide: gói 1000 byte, băng thông 100 Mbps. Dtrans bằng bao nhiêu?",
+          "hoi": "Gói 1000 byte được đẩy lên đường truyền 100 Mbps. Trễ truyền Dtrans bằng bao nhiêu?",
           "dap_an": [
             "0,00008 s",
             "0,00001 s",
@@ -370,24 +331,24 @@
           ],
           "giai_thich": "Dtrans = (1000 × 8) / (100 × 10^6) = 8000 / 10^8 = 0,00008 s (80 µs). 0,00001 s là quên nhân 8. 0,0008 s và 0,08 s là sai bậc khi đổi Mbps sang bps.",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4, ví dụ slide 26 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-29",
-          "hoi": "Ví dụ slide: A cách B 100 km, tốc độ lan truyền 360.000 km/h. Dprop bằng bao nhiêu?",
+          "hoi": "A cách B 100 km, tốc độ lan truyền 360.000 km/h. Trễ lan truyền Dprop bằng bao nhiêu?",
           "dap_an": [
             "1 s",
             "0,1 s",
             "3,6 s",
             "0,00028 s"
           ],
-          "giai_thich": "Đổi 360.000 km/h ÷ 3600 = 100 km/s. Dprop = 100 km / 100 km/s = 1 s. 3,6 s là chia cho 100.000 mà quên đổi giờ ra giây đúng cách. 0,00028 s là lấy 100/360.000 (giữ đơn vị giờ) rồi coi như giây.",
+          "giai_thich": "Đổi 360.000 km/h ÷ 3600 = 100 km/s. Dprop = 100 km / 100 km/s = 1 s. 0,00028 s là lấy 100/360.000 (đơn vị giờ) rồi coi như giây. 0,1 s và 3,6 s là đổi đơn vị sai.",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4, ví dụ slide 26 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-30",
-          "hoi": "Cùng ví dụ slide (xử lý 0,01 s, hàng đợi rỗng, Dtrans 0,00008 s, Dprop 1 s), tổng thời gian gửi 1 gói từ A đến B là bao nhiêu?",
+          "hoi": "Gửi một gói từ A đến B: xử lý 0,01 s, hàng đợi rỗng, trễ truyền 0,00008 s, trễ lan truyền 1 s. Tổng thời gian là bao nhiêu?",
           "dap_an": [
             "≈ 1,01008 s",
             "≈ 1,00008 s",
@@ -396,11 +357,11 @@
           ],
           "giai_thich": "D = Dproc + Dqueue + Dtrans + Dprop = 0,01 + 0 + 0,00008 + 1 = 1,01008 s. Bỏ Dproc sẽ ra 1,00008 s. Bỏ Dtrans ra đúng 1,01 s. Quên Dprop ra 0,01008 s.",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4, ví dụ slide 26 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-31",
-          "hoi": "Cùng ví dụ (Dproc 0,01 s, tốc độ lan truyền 100 km/s), tại thời điểm t = 0,1 s thì bit đầu tiên của gói đang ở đâu?",
+          "hoi": "Nút A xử lý gói mất 0,01 s rồi mới đẩy lên đường truyền, tín hiệu lan truyền 100 km/s, B cách A 100 km. Lúc t = 0,1 s (tính từ khi A bắt đầu xử lý), bit đầu tiên ở đâu?",
           "dap_an": [
             "Cách A khoảng 9 km",
             "Cách A khoảng 10 km",
@@ -409,7 +370,7 @@
           ],
           "giai_thich": "Bit đầu chỉ rời A sau 0,01 s xử lý, nên đến t = 0,1 s nó đã đi (0,1 − 0,01) × 100 = 9 km. Đáp án 10 km là quên trừ thời gian xử lý. 1 km là lấy nhầm 0,01 × 100. Bit đã rời A từ lúc 0,01 s.",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4, ví dụ slide 26 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-32",
@@ -422,7 +383,7 @@
           ],
           "giai_thich": "Dtrans = L/R = (1500 × 8) / 10^9 = 12.000 / 10^9 = 1,2×10^-5 s = 12 µs. 1,5 µs là quên đổi byte ra bit. 120 µs và 12 ms là sai bậc khi đổi Gbps (1 Gbps = 10^9 bps).",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4, công thức Dtrans (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-33",
@@ -435,7 +396,7 @@
           ],
           "giai_thich": "Dprop = d/c tỉ lệ với chiều dài d nên tăng gấp đôi. Dtrans = L/R chỉ phụ thuộc kích thước gói và băng thông, không phụ thuộc chiều dài đường, nên giữ nguyên. Đây là chỗ hay nhầm giữa hai loại trễ.",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4 và lỗi thường gặp (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-34",
@@ -448,7 +409,7 @@
           ],
           "giai_thich": "tracert liệt kê từng chặng; trong slide có 3 chặng, mỗi chặng đo 3 lần. ping chỉ đo thời gian phản hồi tới đích. ipconfig xem cấu hình IP. nslookup tra tên miền.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.4, đọc kết quả lệnh (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-35",
@@ -461,7 +422,7 @@
           ],
           "giai_thich": "pathping = ping + tracert, chạy thêm khoảng 75 giây để thống kê tỉ lệ mất gói và RTT ở từng chặng. Nó không đo băng thông tối đa, không in MAC, không tìm đường ngắn nhất.",
           "kho": true,
-          "nguon": "Chương 1, mục 3.4, đọc kết quả lệnh (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 6; slide-vi 01"
         },
         {
           "id": "c1-36",
@@ -474,7 +435,7 @@
           ],
           "giai_thich": "Firewall kiểm soát dữ liệu cả hai chiều theo Access Policy (cho phép hoặc chặn HTTP, SMTP, DNS...). Đứng giữa để chuyển tiếp kết nối là Proxy. Mã hóa và lưu đệm trang web không phải chức năng được slide gán cho firewall.",
           "kho": false,
-          "nguon": "Chương 1, mục 3.5 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 8; slide-vi 01"
         },
         {
           "id": "c1-37",
@@ -487,7 +448,7 @@
           ],
           "giai_thich": "Sniffing là nghe lén: card mạng ở chế độ promiscuous đọc và ghi lại mọi gói đi qua (kể cả mật khẩu) trên môi trường quảng bá như Ethernet dùng chung hay không dây. Chèn gói nguồn giả là IP spoofing. Lưu lượng rác từ nhiều máy là DoS/botnet. Sniffing chỉ đọc, không gửi lại gói.",
           "kho": false,
-          "nguon": "Chương 1, an ninh mạng (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 1, mục 8; slide-en Chapter 1"
         },
         {
           "id": "c1-38",
@@ -500,7 +461,7 @@
           ],
           "giai_thich": "Slide-en mô tả DoS: chọn mục tiêu, xâm nhập nhiều máy để tạo botnet, rồi cùng gửi gói tới mục tiêu làm quá tải server hoặc băng thông. Mục đích là người dùng hợp lệ không truy cập được, không phải đánh cắp dữ liệu hay đòi tiền chuộc.",
           "kho": false,
-          "nguon": "Chương 1, an ninh mạng (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 1, mục 8; slide-en Chapter 1"
         },
         {
           "id": "c1-39",
@@ -513,7 +474,7 @@
           ],
           "giai_thich": "Chuyển mạch mạch thiết lập đường trước và giữ riêng tài nguyên nên không nghẽn. Dùng tài nguyên vừa đủ và không cần đặt trước là ưu điểm của chuyển mạch gói. Chuyển mạch mạch lại lãng phí băng thông khi dữ liệu rời rạc.",
           "kho": false,
-          "nguon": "Chương 1, mục 4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 4; slide-vi 01"
         },
         {
           "id": "c1-40",
@@ -526,7 +487,7 @@
           ],
           "giai_thich": "Nhược điểm của chuyển mạch mạch là lãng phí băng thông; cách khắc phục là ghép nhiều cuộc gọi trên một đường: FDMA chia tần số, TDMA chia thời gian. Chia thành gói là chuyển mạch gói. FDMA/TDMA không dùng để sửa lỗi hay chia theo IP.",
           "kho": false,
-          "nguon": "Chương 1, mục 4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 4; slide-vi 01"
         },
         {
           "id": "c1-41",
@@ -539,7 +500,7 @@
           ],
           "giai_thich": "Chuyển mạch gói có thể nghẽn và tốn thêm header. Lãng phí băng thông là nhược điểm của chuyển mạch mạch. Chuyển mạch gói không cần đặt trước, và mỗi gói dùng toàn bộ băng thông khi truyền.",
           "kho": false,
-          "nguon": "Chương 1, mục 4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 4; slide-vi 01"
         },
         {
           "id": "c1-42",
@@ -552,7 +513,7 @@
           ],
           "giai_thich": "Slide lấy mạng điện thoại PSTN làm ví dụ chuyển mạch mạch (thiết lập đường cho mỗi cuộc gọi), còn mạng máy tính và Internet là ví dụ chuyển mạch gói.",
           "kho": false,
-          "nguon": "Chương 1, mục 4 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 4; slide-vi 01"
         },
         {
           "id": "c1-43",
@@ -565,7 +526,7 @@
           ],
           "giai_thich": "Star nối mọi nút vào một nút trung tâm nên nút trung tâm hỏng thì cả mạng hỏng (nhưng một máy thường hỏng thì không sao). Bus và Ring không có nút trung tâm. Mesh có độ dự phòng cao.",
           "kho": false,
-          "nguon": "Chương 1, mục 5 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 7; slide-vi 01"
         },
         {
           "id": "c1-44",
@@ -578,7 +539,7 @@
           ],
           "giai_thich": "Bus: một đường truyền chung, có terminator ở hai đầu; tiết kiệm cáp, rẻ, đơn giản nhưng chậm khi lưu lượng cao, khó cô lập lỗi, đứt cáp ảnh hưởng nhiều người. Vòng kín là Ring; nút trung tâm là Star.",
           "kho": false,
-          "nguon": "Chương 1, mục 5 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 7; slide-vi 01"
         },
         {
           "id": "c1-45",
@@ -591,7 +552,7 @@
           ],
           "giai_thich": "Ring: các nút nối thành vòng kín, ưu điểm là truy cập công bằng và hiệu năng đều. Nhược điểm: một máy hỏng ảnh hưởng cả mạng, khó tìm lỗi. Bus chậm khi lưu lượng cao; Star mạnh ở quản lý tập trung; Mesh mạnh ở dự phòng.",
           "kho": false,
-          "nguon": "Chương 1, mục 5 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 7; slide-vi 01"
         },
         {
           "id": "c1-46",
@@ -604,7 +565,7 @@
           ],
           "giai_thich": "Mesh: một nút nối với nhiều nút (toàn phần hoặc bán phần), nên dự phòng và tin cậy cao, dễ xử lý sự cố, nhưng đắt vì tốn cáp. Đáp án \"tiết kiệm cáp, khó cô lập lỗi khi đứt cáp\" là đặc điểm của Bus. Đáp án \"quản lý tập trung, nút trung tâm là điểm hỏng\" là của Star. Đáp án \"truy cập công bằng, một máy hỏng ảnh hưởng cả mạng\" là của Ring.",
           "kho": false,
-          "nguon": "Chương 1, mục 5 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 7; slide-vi 01"
         },
         {
           "id": "c1-47",
@@ -617,7 +578,7 @@
           ],
           "giai_thich": "Đồ hình vật lý: đường truyền thật được bố trí ra sao. Đồ hình logic: đường mà dữ liệu thật sự đi. Đáp án nói \"logic là cách bố trí đường truyền thật, vật lý là đường dữ liệu đi\" đã đảo hai khái niệm. Đáp án gắn logic với không dây, vật lý với có dây là sai vì hai khái niệm này áp dụng cho mọi loại mạng.",
           "kho": true,
-          "nguon": "Chương 1, mục 5 (slide-vi 01)"
+          "nguon": "TT Chương 1, mục 7; slide-vi 01"
         },
         {
           "id": "c1-48",
@@ -630,20 +591,7 @@
           ],
           "giai_thich": "DSL tận dụng dây điện thoại tới DSLAM và dành riêng cho từng thuê bao. HFC (cáp) dùng FDM, các nhà dùng chung đường truy cập tới headend. Đáp án nói \"HFC dành riêng, DSL dùng chung\" đã đảo ngược hai công nghệ. Đáp án nói DSL dùng cáp quang tới tận nhà là sai vì DSL dùng dây điện thoại. Đáp án nói cả hai đối xứng là sai vì cả hai đều bất đối xứng (tải xuống nhanh hơn tải lên).",
           "kho": true,
-          "nguon": "Chương 1, mạng truy cập (bổ sung slide-en Chapter 1)"
-        },
-        {
-          "id": "c1-49",
-          "hoi": "Theo slide-en, tốc độ tải xuống của truy cập cáp HFC nằm trong khoảng nào?",
-          "dap_an": [
-            "Khoảng 40 Mbps đến 1,2 Gbps",
-            "Khoảng 24 Mbps đến 52 Mbps",
-            "Khoảng 30 Mbps đến 100 Mbps",
-            "Khoảng 3,5 Mbps đến 16 Mbps"
-          ],
-          "giai_thich": "HFC: tải xuống khoảng 40 Mbps đến 1,2 Gbps, tải lên 30 đến 100 Mbps. DSL: tải xuống 24 đến 52 Mbps, tải lên 3,5 đến 16 Mbps. Các phương án sai là các con số khác trong cùng slide, dễ lẫn.",
-          "kho": true,
-          "nguon": "Chương 1, mạng truy cập (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 1, mục 3; slide-en Chapter 1"
         },
         {
           "id": "c1-50",
@@ -656,7 +604,189 @@
           ],
           "giai_thich": "Guided: tín hiệu đi trong vật liệu rắn (đồng, quang, đồng trục). Unguided: lan tự do, ví dụ sóng radio. \"Guided\" nói về môi trường vật lý, không liên quan tới việc router chọn đường. Cáp quang vẫn là guided.",
           "kho": false,
-          "nguon": "Chương 1, liên kết vật lý (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 1, mục 3; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-51",
+          "hoi": "Forwarding (chuyển tiếp) khác routing (định tuyến) ở điểm nào?",
+          "dap_an": [
+            "Forwarding đưa gói từ cổng vào sang cổng ra của một router; routing tìm cả đường đi",
+            "Forwarding tìm cả đường đi từ nguồn tới đích; routing đưa gói qua một router",
+            "Forwarding chỉ có ở switch tầng 2; routing chỉ có ở máy đầu cuối của người dùng",
+            "Forwarding gửi lại các gói bị mất; routing sắp xếp các gói theo đúng thứ tự gửi"
+          ],
+          "giai_thich": "Forwarding là việc cục bộ trong một router, tra forwarding table. Routing là việc toàn cục, dùng thuật toán định tuyến để chọn đường từ nguồn tới đích. Thuật toán định tuyến tạo ra nội dung của bảng chuyển tiếp.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 4; slide-vi 01; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-52",
+          "hoi": "Cơ chế store-and-forward của router nghĩa là gì?",
+          "dap_an": [
+            "Router phải nhận đủ cả gói rồi mới bắt đầu gửi gói sang link kế tiếp",
+            "Router vừa nhận bit đầu tiên của gói là gửi ngay bit đó sang link kế tiếp",
+            "Router lưu một bản sao của mọi gói để gửi lại khi bên nhận báo mất gói",
+            "Router gom nhiều gói nhỏ thành một gói lớn rồi mới gửi sang link kế tiếp"
+          ],
+          "giai_thich": "Store-and-forward: nhận trọn gói, kiểm tra và chọn cổng ra, rồi mới phát. Vì vậy mỗi link trên đường đều tốn thêm L/R giây. Router không giữ bản sao để gửi lại và không gộp các gói.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 4; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-53",
+          "hoi": "Gói L = 10 Kb (10.000 bit) đi từ nguồn qua một router tới đích, hai link đều 100 Mbps. Bỏ qua trễ lan truyền, xử lý và hàng đợi. Gói tới đích sau bao lâu?",
+          "dap_an": [
+            "0,2 ms",
+            "0,1 ms",
+            "0,4 ms",
+            "2 ms"
+          ],
+          "giai_thich": "Mỗi link tốn L/R = 10.000 / 10^8 = 0,0001 s = 0,1 ms. Router store-and-forward nên phải nhận hết rồi mới gửi tiếp: 2 × 0,1 = 0,2 ms. 0,1 ms là chỉ tính một link.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 4; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-54",
+          "hoi": "Link 1 Gbps, mỗi người dùng cần 100 Mbps lúc hoạt động và chỉ hoạt động 10% thời gian. Chuyển mạch mạch phục vụ tối đa bao nhiêu người, và vì sao chuyển mạch gói phục vụ được nhiều hơn?",
+          "dap_an": [
+            "10 người; vì hiếm khi quá 10 người cùng hoạt động một lúc",
+            "100 người; vì chuyển mạch gói nén dữ liệu trước khi gửi đi",
+            "10 người; vì chuyển mạch gói tăng băng thông của link lên",
+            "35 người; vì mỗi người được giữ riêng một khe thời gian"
+          ],
+          "giai_thich": "Chuyển mạch mạch phải giữ riêng 100 Mbps cho mỗi người: 1000 / 100 = 10 người. Với chuyển mạch gói, cho 35 người thì xác suất hơn 10 người cùng hoạt động chỉ khoảng 0,0004 nên vẫn ổn. Băng thông của link không đổi.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 4; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-55",
+          "hoi": "Đoàn 10 xe chạy 100 km/h, trạm thu phí mất 12 giây cho mỗi xe, trạm kế tiếp cách 100 km. Từ lúc đoàn xếp hàng ở trạm 1, sau bao lâu cả đoàn đứng trước trạm 2?",
+          "dap_an": [
+            "62 phút",
+            "60 phút",
+            "72 phút",
+            "120 phút"
+          ],
+          "giai_thich": "Cho cả đoàn qua trạm: 10 × 12 giây = 2 phút (giống trễ truyền). Xe cuối chạy 100 km hết 60 phút (giống trễ lan truyền). Tổng 62 phút. 60 phút là quên thời gian qua trạm.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 6; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-56",
+          "hoi": "Cường độ lưu lượng (traffic intensity) La/R tiến gần tới 1 thì điều gì xảy ra ở router?",
+          "dap_an": [
+            "Trễ hàng đợi trung bình tăng vọt lên rất lớn",
+            "Trễ lan truyền trên đường truyền tăng gấp đôi",
+            "Trễ hàng đợi trung bình giảm gần về bằng không",
+            "Băng thông R của đường truyền tự động tăng theo"
+          ],
+          "giai_thich": "La là số bit đến mỗi giây, R là số bit gửi đi được mỗi giây. La/R gần 0 thì hàng đợi ngắn, tiến tới 1 thì trễ hàng đợi tăng vọt, lớn hơn 1 thì bit đến nhiều hơn sức phục vụ. Trễ lan truyền chỉ phụ thuộc khoảng cách.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 6; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-57",
+          "hoi": "Link 10 Mbps, trung bình mỗi giây có 800 gói tới, mỗi gói 10.000 bit. Cường độ lưu lượng La/R bằng bao nhiêu và có nghĩa gì?",
+          "dap_an": [
+            "0,8: link còn theo kịp nhưng hàng đợi đã đáng kể",
+            "1,25: bit đến nhiều hơn sức gửi, trễ tăng vô hạn",
+            "0,08: link gần như rảnh, hầu như không có hàng đợi",
+            "8: link quá tải nặng, phần lớn các gói sẽ bị bỏ"
+          ],
+          "giai_thich": "La/R = 10.000 × 800 / 10^7 = 8.000.000 / 10.000.000 = 0,8. Nhỏ hơn 1 nên link theo kịp, nhưng đã khá gần 1 nên có hàng đợi. 1,25 là lấy ngược R/La.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 6; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-58",
+          "hoi": "Gói tin bị mất (packet loss) ở router chủ yếu do nguyên nhân nào?",
+          "dap_an": [
+            "Gói tới khi bộ đệm của hàng đợi đã đầy",
+            "Gói đi trên đường truyền quá dài và quá chậm",
+            "Gói có địa chỉ đích nằm ở một mạng khác",
+            "Gói có kích thước nhỏ hơn mức tối thiểu"
+          ],
+          "giai_thich": "Hàng đợi trước mỗi link có bộ đệm hữu hạn. Gói tới lúc bộ đệm đầy thì bị bỏ. Gói mất có thể được nút trước hoặc máy nguồn gửi lại, hoặc không ai gửi lại. Đường dài chỉ làm tăng trễ lan truyền.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 6; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-59",
+          "hoi": "10 kết nối chia đều một link lõi 50 Mbps. Với mỗi kết nối, link phía server 20 Mbps và link phía client 8 Mbps. Thông lượng đầu cuối của mỗi kết nối là bao nhiêu?",
+          "dap_an": [
+            "5 Mbps",
+            "8 Mbps",
+            "20 Mbps",
+            "50 Mbps"
+          ],
+          "giai_thich": "Mỗi kết nối được min(Rs, Rc, R/10) = min(20, 8, 50/10) = 5 Mbps. Nút cổ chai ở đây là link lõi chia sẻ. 8 Mbps chỉ đúng khi link lõi không bị chia.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 6; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-60",
+          "hoi": "IXP (Internet exchange point) dùng để làm gì?",
+          "dap_an": [
+            "Nơi nhiều ISP gặp nhau để nối mạng và trao đổi lưu lượng",
+            "Nơi người dùng cuối đăng ký tên miền và xin địa chỉ IP",
+            "Nơi lưu bản sao video để phục vụ người xem ở gần đó hơn",
+            "Nơi đặt các root DNS server của từng quốc gia trên thế giới"
+          ],
+          "giai_thich": "IXP là điểm trao đổi để các ISP nối với nhau. Ngoài ra hai ISP có thể nối thẳng bằng peering link. Đăng ký tên miền là việc của registrar, lưu bản sao video là việc của CDN.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 5; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-61",
+          "hoi": "Vì sao các công ty như Google xây mạng riêng (content provider network)?",
+          "dap_an": [
+            "Nối các data center và đi vòng qua tier-1, tới gần người dùng",
+            "Thay thế các access ISP để bán kết nối thẳng cho từng hộ",
+            "Được phép dùng chuyển mạch mạch thay cho chuyển mạch gói",
+            "Cấp phát địa chỉ IP và tên miền cho các ISP ở cấp thấp hơn"
+          ],
+          "giai_thich": "Mạng của nhà cung cấp nội dung nối các data center với Internet, thường đi vòng qua tier-1 và regional ISP để đưa dịch vụ tới gần người dùng. Người dùng cuối vẫn nối vào qua access ISP.",
+          "kho": true,
+          "nguon": "TT Chương 1, mục 5; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-62",
+          "hoi": "Cáp quang có ưu điểm nào so với cáp đồng?",
+          "dap_an": [
+            "Tốc độ rất cao, tỉ lệ lỗi thấp, không bị nhiễu điện từ",
+            "Chỉ cần một trạm gốc là phủ sóng được cho cả tòa nhà",
+            "Tận dụng được đường dây điện thoại có sẵn trong nhà",
+            "Cho nhiều nhà dùng chung một đường truyền tới headend"
+          ],
+          "giai_thich": "Cáp quang mang xung ánh sáng nên không bị nhiễu điện từ, lỗi ít, repeater đặt được xa nhau. Dùng dây điện thoại có sẵn là DSL, dùng chung đường tới headend là cáp HFC, trạm gốc là mạng không dây.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 3; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-63",
+          "hoi": "IP spoofing là kiểu tấn công nào?",
+          "dap_an": [
+            "Gửi gói tin có địa chỉ nguồn giả để mạo danh máy khác",
+            "Đọc và ghi lại mọi gói tin đi qua trên mạng dùng chung",
+            "Dồn lưu lượng rác để máy chủ không phục vụ được ai nữa",
+            "Đoán mật khẩu của người dùng bằng cách thử lần lượt"
+          ],
+          "giai_thich": "Spoofing là giả mạo địa chỉ nguồn. Đọc lén gói là packet sniffing. Dồn lưu lượng rác là DoS.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 8; slide-en Chapter 1"
+        },
+        {
+          "id": "c1-64",
+          "hoi": "traceroute tìm ra router thứ i trên đường đi bằng cách nào?",
+          "dap_an": [
+            "Gửi các gói có TTL bằng i, router thứ i bỏ gói và báo lại",
+            "Hỏi DNS server về tên của từng router trên đường đi tới đích",
+            "Yêu cầu máy đích gửi lại danh sách các router mà gói đã qua",
+            "Gửi gói broadcast để mọi router ở cách i chặng cùng trả lời"
+          ],
+          "giai_thich": "Gói dò có TTL = i sẽ hết TTL đúng ở router thứ i. Router đó bỏ gói và gửi thông báo về, máy nguồn đo được thời gian đi và về. Mỗi chặng gửi 3 gói dò. Cơ chế TTL và ICMP học kỹ ở chương 7.",
+          "kho": false,
+          "nguon": "TT Chương 1, mục 6; slide-en Chapter 1"
         }
       ]
     },
@@ -676,7 +806,7 @@
           ],
           "giai_thich": "Slide chia địa chỉ mạng thành hai loại: vật lý (do nhà sản xuất gắn, ví dụ MAC) và logic (do người dùng đặt, ví dụ IP). Đáp án nói \"vật lý do người quản trị đặt, logic do nhà sản xuất gắn\" đã đảo ngược. Đáp án nói \"vật lý dài 4 byte, logic dài 6 byte\" cũng đảo, vì MAC dài 6 byte còn IPv4 dài 4 byte. Đáp án nói vật lý dùng trên Internet, logic chỉ dùng trong LAN là sai, vì IP mới là địa chỉ dùng trên Internet.",
           "kho": false,
-          "nguon": "Chương 2, mục 1 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 1; slide-vi 02"
         },
         {
           "id": "c2-02",
@@ -689,7 +819,7 @@
           ],
           "giai_thich": "MAC là địa chỉ tầng 2, dài 6 byte (48 bit). IPv4 là địa chỉ tầng 3, dài 4 byte (32 bit). Các phương án sai ghép lẫn tầng và kích thước của hai loại địa chỉ.",
           "kho": false,
-          "nguon": "Chương 2, mục 1, bảng MAC và IP (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 1; slide-vi 02"
         },
         {
           "id": "c2-03",
@@ -702,7 +832,7 @@
           ],
           "giai_thich": "3 byte đầu là OUI do IEEE cấp cho nhà sản xuất; 3 byte sau do nhà sản xuất đặt cho từng card. NetID/HostID là cấu trúc của địa chỉ IP, không phải MAC.",
           "kho": false,
-          "nguon": "Chương 2, mục 1, bảng MAC và IP (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 1; slide-vi 02"
         },
         {
           "id": "c2-04",
@@ -715,7 +845,7 @@
           ],
           "giai_thich": "3 byte đầu (00-01-0C) là OUI do IEEE cấp cho nhà sản xuất. 3 byte sau (2A-1F-2C) là phần nhà sản xuất tự đặt cho từng card. Hai phương án còn lại chia sai ranh giới 3 byte | 3 byte.",
           "kho": false,
-          "nguon": "Chương 2, mục 1, ví dụ MAC (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 1; slide-vi 02"
         },
         {
           "id": "c2-05",
@@ -728,7 +858,7 @@
           ],
           "giai_thich": "IPv4 dài 32 bit = 4 octet, mỗi octet viết thập phân, cách nhau dấu chấm; gồm NetID (đường mạng) và HostID (máy trong mạng). 48 bit với OUI là MAC. 128 bit là IPv6.",
           "kho": false,
-          "nguon": "Chương 2, mục 2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 2; slide-vi 02"
         },
         {
           "id": "c2-06",
@@ -741,7 +871,7 @@
           ],
           "giai_thich": "10101100 = 128+32+8+4 = 172; 00011101 = 16+8+4+1 = 29; 00000001 = 1; 00001010 = 8+2 = 10. Kết quả 172.29.1.10 (ví dụ trong slide). Các phương án sai lệch một bit ở một octet.",
           "kho": false,
-          "nguon": "Chương 2, mục 2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 2; slide-vi 02"
         },
         {
           "id": "c2-07",
@@ -754,7 +884,7 @@
           ],
           "giai_thich": "Subnet mask dài 4 byte: các bit thuộc NetID bằng 1, thuộc HostID bằng 0. Nhờ vậy IP AND mask giữ lại NetID và xóa HostID về 0.",
           "kho": false,
-          "nguon": "Chương 2, mục 3.1 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 2; slide-vi 02"
         },
         {
           "id": "c2-08",
@@ -767,7 +897,7 @@
           ],
           "giai_thich": "Số sau dấu / là số bit 1 liên tiếp của mask. /18 = 8+8+2 → 255.255.192.0 (octet thứ ba bật 2 bit = 128+64 = 192). Đây chính là ví dụ slide dùng để minh họa hai cách viết mask.",
           "kho": false,
-          "nguon": "Chương 2, mục 3.1 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 2; slide-vi 02"
         },
         {
           "id": "c2-09",
@@ -780,7 +910,7 @@
           ],
           "giai_thich": "Cộng các trọng số từ trái: 128 + 64 + 32 = 224. 192 là bật 2 bit, 240 là bật 4 bit. 7 là bật 3 bit bên phải (00000111), sai vì mask luôn bật từ trái.",
           "kho": false,
-          "nguon": "Chương 2, mục 2, bảng giá trị octet (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 2; slide-vi 02"
         },
         {
           "id": "c2-10",
@@ -793,7 +923,7 @@
           ],
           "giai_thich": "Net address = IP AND mask: giữ NetID, xóa HostID về 0. Đáp án \"bật các bit HostID lên 1\" là cách tính broadcast, không phải net address. Đáp án \"xóa NetID, giữ HostID\" lại cho ra phần host. Đáp án \"lấy IP trừ mask theo từng octet\" sai vì phép tính đúng là AND theo bit, không phải phép trừ thập phân.",
           "kho": false,
-          "nguon": "Chương 2, mục 3.2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-11",
@@ -806,7 +936,7 @@
           ],
           "giai_thich": "Broadcast: giữ NetID, bật toàn bộ HostID lên 1. Xóa HostID về 0 là net address. Net address + 1 là địa chỉ host đầu tiên. Với 192.168.1.2/24, broadcast là 192.168.1.255, không phải 255.255.255.255.",
           "kho": false,
-          "nguon": "Chương 2, mục 3.2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-12",
@@ -819,7 +949,7 @@
           ],
           "giai_thich": "Với /24, ba octet đầu là NetID. 192.168.1.2 và 192.168.1.200 cùng net 192.168.1.0. Các cặp còn lại khác nhau ở một trong ba octet đầu nên khác mạng (ví dụ 192.168.1.0 và 192.168.2.0).",
           "kho": false,
-          "nguon": "Chương 2, mục 3.2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-13",
@@ -832,7 +962,7 @@
           ],
           "giai_thich": "m là số bit HostID nên có 2^m tổ hợp, nhưng tổ hợp toàn 0 (net address) và toàn 1 (broadcast) không gán cho máy. Router và DNS server vẫn là host bình thường. Loopback nằm ở 127.x, không thuộc mỗi đường mạng.",
           "kho": false,
-          "nguon": "Chương 2, mục 3.2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-14",
@@ -845,7 +975,7 @@
           ],
           "giai_thich": "m = 32 − 16 = 16 bit host, số host = 2^16 − 2 = 65.534. 65.536 là quên trừ 2. 254 là của /24. 16.777.214 là của /8.",
           "kho": false,
-          "nguon": "Chương 2, mục 3.2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-15",
@@ -858,7 +988,7 @@
           ],
           "giai_thich": "Octet đầu 172 nằm trong 128-191 nên là lớp B, mask mặc định 255.255.0.0, net address 172.29.0.0. 172.29.7.0 là kết quả nếu dùng nhầm mask /24 của lớp C.",
           "kho": false,
-          "nguon": "Chương 2, mục 3, làm mẫu slide 15-16 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 4; slide-vi 02"
         },
         {
           "id": "c2-16",
@@ -871,7 +1001,7 @@
           ],
           "giai_thich": "Net 172.29.0.0/16: host đầu = net + 1 = 172.29.0.1, host cuối = broadcast − 1 = 172.29.255.254, broadcast 172.29.255.255. Đáp án có dải host từ 172.29.0.0 đến 172.29.255.255 sai vì đã tính cả địa chỉ mạng và broadcast vào dải host. Đáp án có dải 172.29.7.1 đến 172.29.7.254 sai vì dùng nhầm mask /24. Đáp án có broadcast 255.255.255.255 sai vì broadcast của mạng này là 172.29.255.255.",
           "kho": false,
-          "nguon": "Chương 2, mục 3, làm mẫu slide 15-16 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 4; slide-vi 02"
         },
         {
           "id": "c2-17",
@@ -884,7 +1014,7 @@
           ],
           "giai_thich": "Lớp A: bit 0, 1-126, /8. Lớp B: bit 10, 128-191, /16. Lớp C: bit 110, 192-223, /24. Đáp án \"bit đầu 10, octet đầu 128-191, mask 255.255.255.0\" đúng bit đầu và dải octet nhưng sai mask, vì 255.255.255.0 là mask mặc định của lớp C. Hai đáp án còn lại mô tả lớp A và lớp C.",
           "kho": false,
-          "nguon": "Chương 2, mục 4, bảng phân lớp (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 4; slide-vi 02"
         },
         {
           "id": "c2-18",
@@ -897,7 +1027,7 @@
           ],
           "giai_thich": "Lớp D (bit đầu 1110, 224-239) dùng cho multicast. Lớp E (1111, 240-255) là dự trữ. Loopback là 127.x. Cả D và E đều không có mask mặc định.",
           "kho": false,
-          "nguon": "Chương 2, mục 4, bảng phân lớp (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 4; slide-vi 02"
         },
         {
           "id": "c2-19",
@@ -910,7 +1040,7 @@
           ],
           "giai_thich": "Octet đầu 10 nằm trong 1-126 nên là lớp A, mask mặc định 255.0.0.0 (/8): 1 octet NetID, 3 octet HostID.",
           "kho": false,
-          "nguon": "Chương 2, mục 4, bảng phân lớp và câu ôn tập 6 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 4; slide-vi 02"
         },
         {
           "id": "c2-20",
@@ -923,7 +1053,7 @@
           ],
           "giai_thich": "Slide: public (địa chỉ thật) dùng trên Internet; private (địa chỉ ảo) dùng cho LAN bên trong tổ chức. Đáp án nói \"public cho LAN nội bộ, private dùng trên Internet\" đã đảo ngược. Đáp án nói public do nhà sản xuất gắn, private do người quản trị đặt là nhầm với cách phân biệt MAC và IP. Đáp án chia public/private theo lớp A, B, C, D, E cũng không đúng với slide.",
           "kho": false,
-          "nguon": "Chương 2, mục 4 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 4; slide-vi 02"
         },
         {
           "id": "c2-21",
@@ -936,7 +1066,7 @@
           ],
           "giai_thich": "127.0.0.0 đến 127.255.255.255 là dải loopback, trỏ về chính máy mình. Đó cũng là lý do lớp A trong slide chỉ tính octet đầu 1-126.",
           "kho": false,
-          "nguon": "Chương 2, mục 4 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 4; slide-vi 02"
         },
         {
           "id": "c2-22",
@@ -949,7 +1079,7 @@
           ],
           "giai_thich": "Chia subnet nhằm giảm số nút mỗi mạng (tăng thông lượng), tăng bảo mật, dễ quản trị bảo trì, tránh lãng phí IP. Chia subnet mượn bit HostID nên làm giảm số host mỗi subnet, không làm tăng.",
           "kho": false,
-          "nguon": "Chương 2, mục 5 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-23",
@@ -962,7 +1092,7 @@
           ],
           "giai_thich": "Quy tắc trong slide: mượn n bit thì được 2^n subnet. Phép trừ 2 chỉ áp dụng cho số host (bỏ net và broadcast), không áp dụng cho số subnet ở đây.",
           "kho": false,
-          "nguon": "Chương 2, mục 5 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-24",
@@ -975,7 +1105,7 @@
           ],
           "giai_thich": "Cần 2^n ≥ 6 → n = 3 (2^3 = 8). Mask mới = 24 + 3 = /27. Mượn 2 bit chỉ được 4 subnet. Mượn 6 bit là nhầm số subnet với số bit. /21 là trừ đi thay vì cộng thêm.",
           "kho": false,
-          "nguon": "Chương 2, mục 5 và câu ôn tập 5 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-25",
@@ -988,11 +1118,11 @@
           ],
           "giai_thich": "/20 = 8 + 8 + 4: octet thứ ba bật 4 bit = 128+64+32+16 = 240 → 255.255.240.0. 255.255.224.0 là /19 (bật 3 bit), 255.255.248.0 là /21 (bật 5 bit). 255.255.255.240 là /28, tức là bật 4 bit ở octet cuối chứ không phải octet thứ ba.",
           "kho": false,
-          "nguon": "Chương 2, mục 2 và câu ôn tập 2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 2; slide-vi 02"
         },
         {
           "id": "c2-26",
-          "hoi": "Ví dụ 1 của slide: chia 172.29.0.0/16 cho 10 subnet (3 × 100, 4 × 254, 3 × 500 máy). Mượn bao nhiêu bit, mỗi subnet bao nhiêu host?",
+          "hoi": "Cần chia 172.29.0.0/16 thành 10 subnet bằng nhau, subnet lớn nhất có 500 máy. Mượn ít bit nhất là bao nhiêu, mỗi subnet có bao nhiêu host?",
           "dap_an": [
             "Mượn 4 bit, mask /20, mỗi subnet 4094 host",
             "Mượn 3 bit, mask /19, mỗi subnet 8190 host",
@@ -1001,11 +1131,11 @@
           ],
           "giai_thich": "Cần ít nhất 10 subnet: 2^4 = 16 ≥ 10 nên mượn 4 bit, mask /20 = 255.255.240.0. Còn 12 bit host: 2^12 − 2 = 4094, đủ cho 500 máy. 3 bit chỉ được 8 subnet. 4096 là quên trừ 2.",
           "kho": true,
-          "nguon": "Chương 2, mục 5, ví dụ 1 slide 24-25 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-27",
-          "hoi": "Trong ví dụ 1 (172.29.0.0/16 chia thành các subnet /20), subnet thứ tư là gì?",
+          "hoi": "Chia 172.29.0.0/16 thành các subnet /20. Subnet thứ tư (tính từ 172.29.0.0) có net address là gì?",
           "dap_an": [
             "172.29.48.0",
             "172.29.64.0",
@@ -1014,11 +1144,11 @@
           ],
           "giai_thich": "Mỗi subnet /20 cách nhau 16 ở octet thứ ba: 172.29.0.0, 172.29.16.0, 172.29.32.0, 172.29.48.0. Subnet thứ tư là 172.29.48.0. 172.29.32.0 là subnet thứ ba; 172.29.64.0 là thứ năm.",
           "kho": true,
-          "nguon": "Chương 2, mục 5, ví dụ 1 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-28",
-          "hoi": "Trong ví dụ 1, subnet đầu tiên 172.29.0.0/20 có broadcast là gì?",
+          "hoi": "Subnet 172.29.0.0/20 có địa chỉ broadcast là gì?",
           "dap_an": [
             "172.29.15.255",
             "172.29.16.255",
@@ -1027,7 +1157,7 @@
           ],
           "giai_thich": "Subnet kế tiếp bắt đầu ở 172.29.16.0, nên broadcast của subnet đầu là địa chỉ ngay trước đó: 172.29.15.255. Dải host .0.1 đến .15.254. 172.29.0.255 là nhầm với /24.",
           "kho": true,
-          "nguon": "Chương 2, mục 5, ví dụ 1 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-29",
@@ -1040,11 +1170,11 @@
           ],
           "giai_thich": "Cần 2^m − 2 ≥ 30 → m = 5 (30 host vừa khít), mask = 32 − 5 = /27. /26 vẫn đủ nhưng phí. /28 chỉ có 14 host. 32 host là quên trừ 2.",
           "kho": false,
-          "nguon": "Chương 2, mục 5, ví dụ 2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-30",
-          "hoi": "Theo bảng phân bổ cho 192.168.1.0/24 (2 subnet 60 máy, 3 subnet 30 máy), subnet 192.168.1.160/27 có dải host và broadcast là gì?",
+          "hoi": "Subnet 192.168.1.160/27 có dải host và broadcast là gì?",
           "dap_an": [
             "Host .161 đến .190; broadcast .191",
             "Host .161 đến .222; broadcast .223",
@@ -1053,7 +1183,7 @@
           ],
           "giai_thich": "/27 có khối 32 địa chỉ: .160 đến .191. Host hợp lệ .161 đến .190, broadcast .191. Đáp án \"host .161 đến .222, broadcast .223\" sai vì dùng nhầm khối /26 (64 địa chỉ). Đáp án \"host .160 đến .191\" sai vì tính cả địa chỉ mạng và broadcast vào dải host. Đáp án \"host .129 đến .158, broadcast .159\" là của subnet .128/27.",
           "kho": true,
-          "nguon": "Chương 2, mục 5, bảng phân bổ tự tính (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-31",
@@ -1066,7 +1196,7 @@
           ],
           "giai_thich": "Subnet có số máy khác nhau thì dùng mask khác nhau (VLSM) và xếp từ lớn đến nhỏ để khối không bị chồng lấn. Một mask chung theo subnet nhỏ thì không đủ chỗ cho subnet lớn. Mask mặc định thì không chia được gì.",
           "kho": false,
-          "nguon": "Chương 2, mục 6 và lỗi thường gặp (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 7; slide-vi 02"
         },
         {
           "id": "c2-32",
@@ -1079,7 +1209,7 @@
           ],
           "giai_thich": "Cần 2^m − 2 ≥ 1000 → m = 10 (1022 host), mask = 32 − 10 = /22. /23 chỉ có 510 host, không đủ. 1024 là quên trừ 2. /21 vẫn đủ nhưng lãng phí gấp đôi.",
           "kho": true,
-          "nguon": "Chương 2, mục 6, bài tập slide 29-30 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 7; slide-vi 02"
         },
         {
           "id": "c2-33",
@@ -1092,7 +1222,7 @@
           ],
           "giai_thich": "Khối /19 còn 13 bit host. 17 subnet cần 2^n ≥ 17 → n = 5 (4 bit chỉ được 16). Còn 13 − 5 = 8 bit host → 2^8 − 2 = 254 host, không đủ 1000. Vì vậy phải dùng VLSM.",
           "kho": true,
-          "nguon": "Chương 2, mục 6, bài tập slide 29-30 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 7; slide-vi 02"
         },
         {
           "id": "c2-34",
@@ -1105,7 +1235,7 @@
           ],
           "giai_thich": "/25: octet cuối có 1 bit NetID (128). 130 = 1000 0010, AND 1000 0000 = 128 → net 192.168.1.128, broadcast 192.168.1.255. 192.168.1.0 là net của nửa đầu (.0 đến .127).",
           "kho": true,
-          "nguon": "Chương 2, câu ôn tập 3 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-35",
@@ -1118,7 +1248,7 @@
           ],
           "giai_thich": "/19 = 255.255.224.0, octet thứ ba bật 3 bit. 77 = 0100 1101, AND 1110 0000 = 0100 0000 = 64 → net 172.16.64.0. 172.16.77.0 là dùng nhầm /24; 96 và 32 là các ranh giới khối /19 lân cận.",
           "kho": true,
-          "nguon": "Chương 2, mục 3.2 và mục 6 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-36",
@@ -1131,7 +1261,7 @@
           ],
           "giai_thich": "Net 172.16.64.0/19, mỗi khối /19 rộng 32 ở octet thứ ba (64 đến 95). Broadcast = 172.16.95.255. 172.16.77.255 là dùng nhầm /24; 172.16.255.255 là broadcast của /16.",
           "kho": true,
-          "nguon": "Chương 2, mục 3.2 và mục 6 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-37",
@@ -1144,7 +1274,7 @@
           ],
           "giai_thich": "Khối /20 rộng 16 ở octet thứ ba: 16 đến 31 là khối 172.29.16.0. Cả 20 và 30 đều nằm trong 16-31 nên cùng mạng. Khác octet thứ ba không đủ để kết luận khác mạng khi mask không phải /24.",
           "kho": true,
-          "nguon": "Chương 2, mục 3.2 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-38",
@@ -1157,7 +1287,7 @@
           ],
           "giai_thich": "m = 32 − 23 = 9 bit host, 2^9 − 2 = 510. 512 là quên trừ 2. 254 là của /24, 1022 là của /22.",
           "kho": false,
-          "nguon": "Chương 2, mục 6, công thức host (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-39",
@@ -1170,7 +1300,7 @@
           ],
           "giai_thich": "Slide-en: subnet gồm các interface truy cập được nhau mà không qua router; các máy cùng subnet có chung các bit đầu (subnet part). Cách xác định: tách mọi interface khỏi host/router, mỗi \"đảo\" cô lập là một subnet. Vị trí địa lý hay hãng sản xuất không quyết định subnet.",
           "kho": false,
-          "nguon": "Chương 2, subnet và CIDR (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 5; slide-en Chapter 4"
         },
         {
           "id": "c2-40",
@@ -1183,7 +1313,7 @@
           ],
           "giai_thich": "Interface là điểm nối giữa host/router với đường truyền vật lý. Router thường có nhiều interface, host thường có một hoặc hai. Mỗi interface có địa chỉ IP riêng.",
           "kho": false,
-          "nguon": "Chương 2, subnet và CIDR (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 5; slide-en Chapter 4"
         },
         {
           "id": "c2-41",
@@ -1196,7 +1326,7 @@
           ],
           "giai_thich": "CIDR cho phần subnet độ dài bất kỳ, viết a.b.c.d/x với x là số bit phần subnet, không theo lớp. Giới hạn x = 8/16/24 chính là cách phân lớp cũ. Cấp IP tự động là DHCP, dịch địa chỉ là NAT.",
           "kho": false,
-          "nguon": "Chương 2, subnet và CIDR (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 5; slide-en Chapter 4"
         },
         {
           "id": "c2-42",
@@ -1209,7 +1339,7 @@
           ],
           "giai_thich": "Mỗi khối /23 rộng 2 ở octet thứ ba: 16, 18, 20, 22, 24, 26, 28, 30. Tổ chức thứ tư là 200.23.22.0/23. 200.23.19.0 không phải ranh giới /23 hợp lệ (số lẻ). 20 là tổ chức thứ ba.",
           "kho": true,
-          "nguon": "Chương 2, cấp phát khối địa chỉ (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 8; slide-en Chapter 4"
         },
         {
           "id": "c2-43",
@@ -1222,7 +1352,7 @@
           ],
           "giai_thich": "Khối /20 kéo dài từ 200.23.16.0 đến 200.23.31.255. Tám khối /23 bắt đầu ở 16, 18, ..., 30, nên khối cuối là 200.23.30.0/23 (chứa .30 và .31). 32 đã nằm ngoài khối /20.",
           "kho": true,
-          "nguon": "Chương 2, cấp phát khối địa chỉ (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 8; slide-en Chapter 4"
         },
         {
           "id": "c2-44",
@@ -1235,7 +1365,7 @@
           ],
           "giai_thich": "Nhờ địa chỉ phân cấp, ISP chỉ cần quảng bá một dòng (ví dụ 200.23.16.0/20) cho cả 8 tổ chức, bảng định tuyến gọn hơn. Aggregation gộp route, không gộp gói và không phân tải ngẫu nhiên.",
           "kho": false,
-          "nguon": "Chương 2, route aggregation (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 8; slide-en Chapter 4"
         },
         {
           "id": "c2-45",
@@ -1248,7 +1378,7 @@
           ],
           "giai_thich": "Cả hai dòng đều khớp với 200.23.18.5, nhưng router chọn dòng có tiền tố dài hơn (cụ thể hơn), tức /23 của ISP mới. Khối bao trùm rộng hơn hay quảng bá trước không được ưu tiên.",
           "kho": true,
-          "nguon": "Chương 2, route aggregation (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 8; slide-en Chapter 4"
         },
         {
           "id": "c2-46",
@@ -1261,7 +1391,7 @@
           ],
           "giai_thich": "Slide-en: ICANN cấp địa chỉ qua 5 regional registry. IEEE cấp OUI cho MAC. Con số 13 dễ nhầm với 13 root name server của DNS.",
           "kho": true,
-          "nguon": "Chương 2, cấp phát địa chỉ (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 8; slide-en Chapter 4"
         },
         {
           "id": "c2-47",
@@ -1274,7 +1404,7 @@
           ],
           "giai_thich": "Slide-en: khối IPv4 cuối cùng cấp cho registry năm 2011; NAT giúp giảm áp lực cạn địa chỉ; IPv6 dùng 128 bit. 64 bit và năm 2001 là các chi tiết sai dễ lẫn.",
           "kho": true,
-          "nguon": "Chương 2, cấp phát địa chỉ (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 2, mục 8; slide-en Chapter 4"
         },
         {
           "id": "c2-48",
@@ -1287,7 +1417,7 @@
           ],
           "giai_thich": "Net address phải xóa toàn bộ HostID về 0, không chỉ octet có bit mượn. Ví dụ /19 thì octet cuối cũng thuộc HostID và phải về 0. Quên trừ 2 là một lỗi khác trong bảng lỗi thường gặp.",
           "kho": false,
-          "nguon": "Chương 2, lỗi thường gặp (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
         },
         {
           "id": "c2-49",
@@ -1300,7 +1430,7 @@
           ],
           "giai_thich": "Slide hướng dẫn lên kế hoạch: xác định số subnet cần chia và số máy mỗi subnet, rồi chọn số bit mượn vừa đủ cho cả hai yêu cầu. Số router, MAC hay số server không quyết định số bit mượn.",
           "kho": false,
-          "nguon": "Chương 2, mục 5 (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         },
         {
           "id": "c2-50",
@@ -1313,7 +1443,85 @@
           ],
           "giai_thich": "Chia subnet mượn các bit đầu của HostID làm NetID nên mask mới dài hơn mask mặc định (ví dụ lớp B /16 thành /20). Mask mặc định chỉ là điểm khởi đầu. Đáp án \"dài hơn vì mượn bit từ NetID sang HostID\" nói ngược chiều mượn bit. Đáp án \"ngắn hơn\" và \"giữ nguyên\" đều sai vì mượn bit luôn làm mask dài thêm.",
           "kho": false,
-          "nguon": "Chương 2, mục 5 và lỗi thường gặp (slide-vi 02)"
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
+        },
+        {
+          "id": "c2-51",
+          "hoi": "Ba router nối với nhau thành hình tam giác bằng ba đường nối điểm-điểm, mỗi router còn nối một LAN riêng. Có tất cả bao nhiêu subnet?",
+          "dap_an": [
+            "6",
+            "3",
+            "4",
+            "9"
+          ],
+          "giai_thich": "Ba LAN là 3 subnet. Mỗi dây nối hai router cũng là một subnet vì hai interface hai đầu tới được nhau mà không qua router khác: thêm 3. Tổng 6. Ra 3 là do quên các dây nối.",
+          "kho": true,
+          "nguon": "TT Chương 2, mục 5; slide-en Chapter 4"
+        },
+        {
+          "id": "c2-52",
+          "hoi": "Một router có 4 cổng đang dùng, mỗi cổng nối một mạng khác nhau. Router cần bao nhiêu địa chỉ IP?",
+          "dap_an": [
+            "4, mỗi interface một địa chỉ",
+            "1, chung cho cả router",
+            "5, gồm 4 cổng và chính router",
+            "0, router chỉ cần địa chỉ MAC"
+          ],
+          "giai_thich": "Địa chỉ IP gắn với interface, không gắn với cả máy. Router có nhiều interface nên có nhiều địa chỉ IP, mỗi địa chỉ thuộc mạng mà cổng đó nối vào.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục 1; slide-en Chapter 4"
+        },
+        {
+          "id": "c2-53",
+          "hoi": "Địa chỉ nào sau đây là địa chỉ private?",
+          "dap_an": [
+            "172.20.5.1",
+            "172.32.5.1",
+            "192.169.5.1",
+            "11.0.5.1"
+          ],
+          "giai_thich": "Ba dải private: 10.0.0.0/8, 172.16.0.0/12 (172.16 đến 172.31) và 192.168.0.0/16. 172.20 nằm trong dải thứ hai. 172.32, 192.169 và 11.0 đều nằm ngoài.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục 4; slide-en Chapter 4"
+        },
+        {
+          "id": "c2-54",
+          "hoi": "Máy A có địa chỉ 10.5.77.9/21. Net address và broadcast của mạng này là gì?",
+          "dap_an": [
+            "10.5.72.0 và 10.5.79.255",
+            "10.5.77.0 và 10.5.77.255",
+            "10.5.64.0 và 10.5.79.255",
+            "10.5.72.0 và 10.5.80.255"
+          ],
+          "giai_thich": "/21 có 5 bit mạng ở octet thứ ba nên mask là 248, bước nhảy 256 - 248 = 8. Bội của 8 lớn nhất không vượt 77 là 72. Mạng kế tiếp là 80 nên broadcast là 10.5.79.255. 10.5.64.0 là tính nhầm với /20.",
+          "kho": true,
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
+        },
+        {
+          "id": "c2-55",
+          "hoi": "Máy A 192.168.1.70 và máy B 192.168.1.130 cùng dùng mask /26. A muốn gửi gói cho B thì sao?",
+          "dap_an": [
+            "Khác mạng, gói phải đi qua router",
+            "Cùng mạng, A gửi thẳng cho B",
+            "Khác mạng, A gửi broadcast tới B",
+            "Cùng mạng, gói phải qua DHCP server"
+          ],
+          "giai_thich": "/26 có bước nhảy 64: các mạng .0, .64, .128, .192. Máy .70 thuộc mạng .64, máy .130 thuộc mạng .128. Khác mạng nên phải gửi qua router.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục 3; slide-vi 02"
+        },
+        {
+          "id": "c2-56",
+          "hoi": "Một LAN có 62 máy tính và 1 cổng router, tất cả đều cần IP. Mask nào vừa đủ?",
+          "dap_an": [
+            "/25, vì cần 63 địa chỉ mà /26 chỉ có 62",
+            "/26, vì 64 địa chỉ là đủ cho 63 thiết bị",
+            "/27, vì mỗi máy chỉ cần một nửa địa chỉ",
+            "/24, vì không được dùng mask dài hơn /24"
+          ],
+          "giai_thich": "Cổng router cũng cần một địa chỉ, tổng 63. /26 có 2^6 - 2 = 62 địa chỉ hợp lệ, thiếu một. /25 có 126, là khối nhỏ nhất vừa đủ.",
+          "kho": false,
+          "nguon": "TT Chương 2, mục 6; slide-vi 02"
         }
       ]
     },
@@ -1333,7 +1541,7 @@
           ],
           "giai_thich": "Mỗi máy vào mạng cần IP, subnet mask, default gateway và DNS server; cấu hình tay tốn công, dễ nhầm, nhất là mạng lớn hay máy di chuyển. DHCP cấp phát động. Đổi tên thành IP là việc của DNS; dịch địa chỉ là NAT; gửi lại dữ liệu là việc của TCP.",
           "kho": false,
-          "nguon": "Chương 3, mục 1 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 1; slide-vi 03A"
         },
         {
           "id": "c3-02",
@@ -1346,7 +1554,7 @@
           ],
           "giai_thich": "DHCP chạy trên UDP: server 67, client 68. Hay nhầm đảo hai port. Port 53 là của DNS.",
           "kho": false,
-          "nguon": "Chương 3, mục 1 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 1; slide-vi 03A"
         },
         {
           "id": "c3-03",
@@ -1359,7 +1567,7 @@
           ],
           "giai_thich": "Slide ghi DHCP có tiền thân là BOOTP. ARP dùng để tìm MAC từ IP, ICMP dùng cho thông báo lỗi và ping, PPP là giao thức liên kết điểm-điểm.",
           "kho": false,
-          "nguon": "Chương 3, mục 1 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 1; slide-vi 03A"
         },
         {
           "id": "c3-04",
@@ -1372,7 +1580,7 @@
           ],
           "giai_thich": "DORA: client đi tìm server (Discover), server đề nghị IP (Offer), client yêu cầu địa chỉ được đề nghị (Request), server xác nhận (Ack). Client không thể Request trước khi nhận Offer.",
           "kho": false,
-          "nguon": "Chương 3, mục 1, quá trình DORA (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 2; slide-vi 03A"
         },
         {
           "id": "c3-05",
@@ -1385,7 +1593,7 @@
           ],
           "giai_thich": "Ở bước Discover, client biết MAC của mình nhưng chưa có IP và chưa biết server ở đâu, nên phải broadcast để tìm. Đây là lỗi thường gặp trong phần ôn tập.",
           "kho": false,
-          "nguon": "Chương 3, mục 1 và lỗi thường gặp (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 2; slide-vi 03A"
         },
         {
           "id": "c3-06",
@@ -1398,7 +1606,7 @@
           ],
           "giai_thich": "DHCPOFFER do server gửi (UDP broadcast), đề nghị một IP cùng subnet mask và thời hạn thuê. Xác nhận kèm gateway, DNS là DHCPACK. Client chấp nhận địa chỉ được đề nghị là DHCPREQUEST.",
           "kho": false,
-          "nguon": "Chương 3, mục 1, quá trình DORA (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 2; slide-vi 03A"
         },
         {
           "id": "c3-07",
@@ -1411,7 +1619,7 @@
           ],
           "giai_thich": "DHCPACK là bước server xác nhận, kèm IP, subnet mask, lease time, địa chỉ DHCP server, default gateway, DNS server. Các phương án sai trộn thêm thông tin không có trong slide như bảng định tuyến, MAC của router.",
           "kho": false,
-          "nguon": "Chương 3, mục 1, quá trình DORA (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 2; slide-vi 03A"
         },
         {
           "id": "c3-08",
@@ -1424,7 +1632,7 @@
           ],
           "giai_thich": "DHCPNAK do server gửi khi từ chối địa chỉ client yêu cầu. DHCPRELEASE do client gửi khi trả lại địa chỉ. Đáp án nói \"NAK do client từ chối, RELEASE do server thu hồi\" đã đảo người gửi của cả hai thông điệp. Đáp án nói RELEASE là để xin gia hạn là sai, vì xin gia hạn dùng DHCPREQUEST.",
           "kho": false,
-          "nguon": "Chương 3, mục 1 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 2; slide-vi 03A"
         },
         {
           "id": "c3-09",
@@ -1437,7 +1645,7 @@
           ],
           "giai_thich": "ipconfig /release trả IP đang dùng; /renew xin cấp IP mới; /all xem cấu hình IP. /flushdns không nằm trong bảng lệnh của slide.",
           "kho": false,
-          "nguon": "Chương 3, mục 1, lệnh trên Windows (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 3; slide-vi 03A"
         },
         {
           "id": "c3-10",
@@ -1450,7 +1658,7 @@
           ],
           "giai_thich": "ipconfig /renew xin cấp IP mới. /release là trả địa chỉ, /all là xem thông tin. Không có tùy chọn /request trong bảng lệnh của slide (dễ nhầm với tên thông điệp DHCPREQUEST).",
           "kho": false,
-          "nguon": "Chương 3, mục 1, lệnh trên Windows (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 3; slide-vi 03A"
         },
         {
           "id": "c3-11",
@@ -1463,7 +1671,7 @@
           ],
           "giai_thich": "Slide 12: Initializing (khởi đầu) → Selecting (chọn offer) → Requesting (gửi request) → Bound (đã có địa chỉ). Thứ tự này khớp với DORA: Discover lúc Initializing, nhận Offer lúc Selecting, gửi Request lúc Requesting, nhận Ack thì Bound.",
           "kho": false,
-          "nguon": "Chương 3, mục 1, sơ đồ trạng thái slide 12 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 3; slide-vi 03A"
         },
         {
           "id": "c3-12",
@@ -1476,7 +1684,7 @@
           ],
           "giai_thich": "Khi dùng được 50% lease, client sang Renewing và gửi DHCPREQUEST. Nếu không được, đến 87,5% thì sang Rebinding. 100% là lúc hết hạn, client quay về Initializing.",
           "kho": false,
-          "nguon": "Chương 3, mục 1, sơ đồ trạng thái (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 3; slide-vi 03A"
         },
         {
           "id": "c3-13",
@@ -1489,7 +1697,7 @@
           ],
           "giai_thich": "Mốc 87,5%: Rebinding, gửi DHCPREQUEST tìm bất kỳ server nào (không chỉ server cũ). Renewing là ở mốc 50%. Quay về Initializing chỉ khi hết hạn mà vẫn không được.",
           "kho": false,
-          "nguon": "Chương 3, mục 1, sơ đồ trạng thái (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 3; slide-vi 03A"
         },
         {
           "id": "c3-14",
@@ -1502,7 +1710,7 @@
           ],
           "giai_thich": "Renewing ở 50%: 0,5 × 8 = 4 ngày. Rebinding ở 87,5%: 0,875 × 8 = 7 ngày. 6 ngày là lấy nhầm 75%. 2 ngày là lấy 25%.",
           "kho": true,
-          "nguon": "Chương 3, mục 1, sơ đồ trạng thái (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 3; slide-vi 03A"
         },
         {
           "id": "c3-15",
@@ -1515,7 +1723,7 @@
           ],
           "giai_thich": "Theo sơ đồ slide 12, gửi DHCPRELEASE đưa client về Initializing, giống như khi lease hết hạn mà không gia hạn được. Rebinding là trạng thái gia hạn ở mốc 87,5%; Requesting và Selecting là các bước xin địa chỉ, không phải để trả địa chỉ.",
           "kho": true,
-          "nguon": "Chương 3, mục 1, sơ đồ trạng thái (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 3; slide-vi 03A"
         },
         {
           "id": "c3-16",
@@ -1528,7 +1736,7 @@
           ],
           "giai_thich": "Hops (1 byte): client đặt 0, dùng cho relay agent. Ghép yêu cầu với trả lời là việc của Xid. Giới hạn số router đi qua là TTL trong header IP, không phải trường Hops của DHCP.",
           "kho": false,
-          "nguon": "Chương 3, định dạng thông điệp slide 13-14 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 4; slide-vi 03A"
         },
         {
           "id": "c3-17",
@@ -1541,7 +1749,7 @@
           ],
           "giai_thich": "Xid dài 4 byte, là transaction ID giúp ghép yêu cầu với trả lời. Địa chỉ client khi renew là Ciaddr (4 byte). Loại thông điệp là Op (1 byte).",
           "kho": true,
-          "nguon": "Chương 3, định dạng thông điệp slide 13-14 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 4; slide-vi 03A"
         },
         {
           "id": "c3-18",
@@ -1554,7 +1762,7 @@
           ],
           "giai_thich": "Chaddr chứa địa chỉ vật lý của client, trường dài 16 byte theo bảng định dạng của slide. Ciaddr là địa chỉ IP của client khi renew. Siaddr là địa chỉ server kế tiếp.",
           "kho": true,
-          "nguon": "Chương 3, định dạng thông điệp slide 13-14 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 4; slide-vi 03A"
         },
         {
           "id": "c3-19",
@@ -1567,7 +1775,7 @@
           ],
           "giai_thich": "Theo slide: Siaddr là địa chỉ server kế tiếp, Giaddr là địa chỉ relay agent, Ciaddr là địa chỉ client khi renew. Chữ \"g\" dễ khiến nhầm với default gateway, nhưng slide ghi là relay agent.",
           "kho": true,
-          "nguon": "Chương 3, định dạng thông điệp slide 13-14 (slide-vi 03A)"
+          "nguon": "TT Chương 3, mục 4; slide-vi 03A"
         },
         {
           "id": "c3-20",
@@ -1580,7 +1788,7 @@
           ],
           "giai_thich": "Slide-en: Discover và Offer là tùy chọn; client đã từng có địa chỉ và muốn dùng lại có thể gửi thẳng Request. Ở cùng subnet vẫn phải Discover vì client chưa biết server.",
           "kho": true,
-          "nguon": "Chương 3, DHCP trong thực tế (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 3, mục 2; slide-en Chapter 4"
         },
         {
           "id": "c3-21",
@@ -1593,7 +1801,7 @@
           ],
           "giai_thich": "DHCP nằm trên UDP, UDP nằm trong IP, IP nằm trong khung Ethernet; khung gửi broadcast với MAC đích FFFFFFFFFFFF. Đáp án \"đóng trong IP, trong UDP\" đã đảo thứ tự lồng nhau của UDP và IP. Đáp án dùng TCP sai vì DHCP không dùng TCP. Đáp án gửi unicast tới DNS server sai vì client chưa biết địa chỉ server nên phải broadcast.",
           "kho": true,
-          "nguon": "Chương 3, DHCP trong thực tế (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 3, mục 2; slide-en Chapter 4"
         },
         {
           "id": "c3-22",
@@ -1606,7 +1814,7 @@
           ],
           "giai_thich": "Slide-en: DHCP server thường nằm sẵn trong router, phục vụ mọi subnet router nối tới, và trả nhiều hơn IP: địa chỉ first-hop router, tên và IP DNS server, subnet mask.",
           "kho": false,
-          "nguon": "Chương 3, DHCP trong thực tế (bổ sung slide-en Chapter 4)"
+          "nguon": "TT Chương 3, mục 1; slide-en Chapter 4"
         },
         {
           "id": "c3-23",
@@ -1619,7 +1827,7 @@
           ],
           "giai_thich": "DNS dùng UDP port 53 cho truy vấn (nhanh, nhẹ) và TCP cho cập nhật thông tin giữa các server (zone transfer). 67/68 là port của DHCP.",
           "kho": false,
-          "nguon": "Chương 3, mục 2 (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 5; slide-vi 03B"
         },
         {
           "id": "c3-24",
@@ -1632,20 +1840,7 @@
           ],
           "giai_thich": "Thời xưa ánh xạ được lưu bằng file hosts.txt. Ngày nay là cơ sở dữ liệu phân tán và phân cấp do các name server giữ. Bảng ARP ánh xạ IP sang MAC, không phải tên sang IP.",
           "kho": false,
-          "nguon": "Chương 3, mục 2 (slide-vi 03B)"
-        },
-        {
-          "id": "c3-25",
-          "hoi": "Trong không gian tên miền, nhóm TLD nào gồm .gov, .mil, .edu theo slide?",
-          "dap_an": [
-            "Nhóm Mỹ",
-            "Nhóm chung",
-            "Nhóm quốc tế",
-            "Nhóm mã quốc gia"
-          ],
-          "giai_thich": "Slide chia TLD: mã quốc gia (.vn, .uk, .fr), nhóm chung (.com, .net, .org), nhóm quốc tế (.int), nhóm Mỹ (.gov, .mil, .edu). .int là nhóm quốc tế, dễ nhầm.",
-          "kho": true,
-          "nguon": "Chương 3, mục 2, cấu trúc không gian tên (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 5; slide-vi 03B"
         },
         {
           "id": "c3-26",
@@ -1658,7 +1853,7 @@
           ],
           "giai_thich": "FQDN là tên đầy đủ: hostname + domain name + \".\", ví dụ www.cntt.khtn.edu.vn. (dấu chấm cuối là Root). Không chứa địa chỉ IP.",
           "kho": false,
-          "nguon": "Chương 3, mục 2, bảng thuật ngữ (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 6; slide-vi 03B"
         },
         {
           "id": "c3-27",
@@ -1671,7 +1866,7 @@
           ],
           "giai_thich": "Zone là vùng domain theo ranh giới quản lý, có Primary, Secondary, Stub zone. Một nhánh trong name space là Domain. Tập mọi tên miền là Name space. Tên đầy đủ là FQDN.",
           "kho": false,
-          "nguon": "Chương 3, mục 2, bảng thuật ngữ (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 6; slide-vi 03B"
         },
         {
           "id": "c3-28",
@@ -1684,7 +1879,7 @@
           ],
           "giai_thich": "Resource record có dạng (name, value, type, ttl). Ý nghĩa của name và value thay đổi theo type (A, CNAME, NS, MX...). TTL cho biết bản ghi được cache bao lâu.",
           "kho": false,
-          "nguon": "Chương 3, mục 2, resource record (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 8; slide-vi 03B"
         },
         {
           "id": "c3-29",
@@ -1697,7 +1892,7 @@
           ],
           "giai_thich": "A: name là hostname, value là IP. Đổi IP thành tên là PTR. Tên phụ là CNAME. Server nhận mail là MX.",
           "kho": false,
-          "nguon": "Chương 3, mục 2, resource record (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 8; slide-vi 03B"
         },
         {
           "id": "c3-30",
@@ -1710,7 +1905,7 @@
           ],
           "giai_thich": "CNAME có name là tên phụ (alias), value là tên thật, không chứa IP. Muốn có IP thì phải tra tiếp bản ghi A của tên thật. Phân giải ngược là PTR; trỏ về name server là NS.",
           "kho": false,
-          "nguon": "Chương 3, mục 2 và lỗi thường gặp (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 8; slide-vi 03B"
         },
         {
           "id": "c3-31",
@@ -1723,7 +1918,7 @@
           ],
           "giai_thich": "MX dùng để định tuyến thư: name là tên miền, value là server nhận mail. NS chỉ name server quản lý zone. PTR đổi IP thành tên. SOA chứa thông tin cho toàn zone.",
           "kho": false,
-          "nguon": "Chương 3, mục 2, resource record (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 8; slide-vi 03B"
         },
         {
           "id": "c3-32",
@@ -1736,7 +1931,7 @@
           ],
           "giai_thich": "NS: name là tên miền, value là name server của miền đó. SOA: thông tin cho toàn zone. Đáp án nói \"NS chứa thông tin toàn zone, SOA chỉ name server\" đã đảo ngược hai bản ghi. Đổi tên thành IP là bản ghi A, chỉ server nhận mail là MX, lưu tên phụ là CNAME.",
           "kho": false,
-          "nguon": "Chương 3, mục 2, resource record (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 8; slide-vi 03B"
         },
         {
           "id": "c3-33",
@@ -1749,7 +1944,7 @@
           ],
           "giai_thich": "Phân giải ngược dùng nhánh in-addr.arpa và viết ngược các octet: 148.154.233.130.in-addr.arpa. Đáp án 130.233.154.148.in-addr.arpa giữ nguyên thứ tự octet, đây là lỗi hay gặp. Đáp án kết thúc bằng .arpa.in-addr và đáp án bắt đầu bằng in-addr.arpa đều sai thứ tự nhãn, vì in-addr.arpa phải đứng ở cuối.",
           "kho": true,
-          "nguon": "Chương 3, mục 2, phân giải ngược (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 8; slide-vi 03B"
         },
         {
           "id": "c3-34",
@@ -1762,7 +1957,7 @@
           ],
           "giai_thich": "Slide-en liệt kê bốn lý do: single point of failure, lưu lượng khổng lồ, cơ sở dữ liệu ở xa, khó bảo trì. Các phương án khác là lý do bịa, không có trong slide.",
           "kho": false,
-          "nguon": "Chương 3, DNS phân tán (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 3, mục 5; slide-en Chapter 2"
         },
         {
           "id": "c3-35",
@@ -1775,7 +1970,7 @@
           ],
           "giai_thich": "Slide-en: 13 \"server\" root logic do ICANN quản lý, mỗi cái nhân bản nhiều lần. Con số 5 dễ nhầm với 5 regional registry cấp địa chỉ IP (chương 2).",
           "kho": true,
-          "nguon": "Chương 3, root name server (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 3, mục 6; slide-en Chapter 2"
         },
         {
           "id": "c3-36",
@@ -1788,7 +1983,7 @@
           ],
           "giai_thich": "Local DNS server không thuộc phân cấp chặt chẽ, đóng vai trò proxy. Điểm liên hệ cuối cùng là root. Phụ trách .com, .org... là TLD server. Giữ ánh xạ chính thức là authoritative server.",
           "kho": false,
-          "nguon": "Chương 3, root, TLD, local (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 3, mục 6; slide-en Chapter 2"
         },
         {
           "id": "c3-37",
@@ -1801,7 +1996,7 @@
           ],
           "giai_thich": "Thông điệp DNS: truy vấn và trả lời cùng định dạng; header có 16 bit identification, trả lời dùng lại số của truy vấn để ghép cặp. Truy vấn đệ quy được đánh dấu bằng cờ recursion desired, không phải bằng trường identification.",
           "kho": true,
-          "nguon": "Chương 3, thông điệp DNS (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 3, mục 8; slide-en Chapter 2"
         },
         {
           "id": "c3-38",
@@ -1814,7 +2009,7 @@
           ],
           "giai_thich": "Slide-en: đăng ký với registrar, cung cấp tên và IP của authoritative server; registrar nhập NS và A vào TLD server. Sau đó tổ chức tự tạo bản ghi A (website), MX (mail) trên server của mình.",
           "kho": true,
-          "nguon": "Chương 3, đăng ký tên miền (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 3, mục 8; slide-en Chapter 2"
         },
         {
           "id": "c3-39",
@@ -1827,7 +2022,7 @@
           ],
           "giai_thich": "DNS poisoning thuộc nhóm chuyển hướng (man-in-the-middle): gửi trả lời giả để server lưu cache. Làm quá tải root/TLD là DDoS. Hai phương án còn lại không phải nội dung của slide.",
           "kho": false,
-          "nguon": "Chương 3, bảo mật DNS (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 3, mục 10; slide-en Chapter 2"
         },
         {
           "id": "c3-40",
@@ -1840,7 +2035,7 @@
           ],
           "giai_thich": "Slide-en ghi tấn công DDoS vào root hoặc TLD, và TLD nguy hiểm hơn. Dễ chọn root vì root nằm trên cùng phân cấp, nhưng slide ghi rõ TLD nguy hiểm hơn.",
           "kho": true,
-          "nguon": "Chương 3, bảo mật DNS (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 3, mục 10; slide-en Chapter 2"
         },
         {
           "id": "c3-41",
@@ -1853,7 +2048,7 @@
           ],
           "giai_thich": "Iterated: \"nói những gì mình biết\", server trả địa chỉ name server gần nhất, máy hỏi tự đi tiếp. Recursive: \"tôi sẽ tìm cho bạn\", server trả kết quả cuối. Đáp án nói \"iterated tự tìm kết quả cuối, recursive chỉ trả name server gần nhất\" đã đảo ngược hai cách. Hai kiểu truy vấn không khác nhau ở chỗ dùng UDP hay TCP, và iterated cũng không chỉ hỏi root một lần.",
           "kho": false,
-          "nguon": "Chương 3, mục 3 (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 7; slide-vi 03B"
         },
         {
           "id": "c3-42",
@@ -1866,7 +2061,7 @@
           ],
           "giai_thich": "Với recursive, server được hỏi phải tự làm hết rồi trả kết quả cuối, nên gánh nặng dồn lên server, tầng trên dễ quá tải. Với iterated, máy hỏi tự đi hỏi tiếp từng server.",
           "kho": false,
-          "nguon": "Chương 3, mục 3 (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 7; slide-vi 03B"
         },
         {
           "id": "c3-43",
@@ -1879,7 +2074,7 @@
           ],
           "giai_thich": "Authoritative quản lý tên miền đang phân giải, cho câu trả lời cuối cùng. Non-authoritative không quản lý, có đáp án nhờ cache hoặc forwarder. Phân loại này không liên quan kiểu truy vấn.",
           "kho": false,
-          "nguon": "Chương 3, mục 3 (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 6; slide-vi 03B"
         },
         {
           "id": "c3-44",
@@ -1892,33 +2087,7 @@
           ],
           "giai_thich": "Caching lưu tạm kết quả để giảm thời gian truy vấn và lưu lượng mạng; mỗi dòng có TTL, hết thì xóa. Slide-en lưu ý cache có thể lỗi thời nếu IP đổi mà TTL chưa hết. Cache làm giảm, không tăng lưu lượng.",
           "kho": false,
-          "nguon": "Chương 3, mục 3 (slide-vi 03B)"
-        },
-        {
-          "id": "c3-45",
-          "hoi": "Trong ví dụ triển khai DNS của công ty, tên mail.hcm.company.com.vn (CNAME) trỏ về đâu?",
-          "dap_an": [
-            "www.hcm.company.com.vn",
-            "ftp.hcm.company.com.vn",
-            "172.29.100.4",
-            "dc.hcm.company.com.vn"
-          ],
-          "giai_thich": "Zone hcm có A: ftp 172.29.100.3, www 172.29.100.4, dc 172.29.100.5; CNAME: mail → www.hcm.company.com.vn. CNAME trỏ về tên thật, không trỏ về IP, nên 172.29.100.4 (IP của www) là sai dù cuối cùng cùng máy.",
-          "kho": false,
-          "nguon": "Chương 3, mục 4, ví dụ triển khai (slide-vi 03B)"
-        },
-        {
-          "id": "c3-46",
-          "hoi": "Trong ví dụ của slide, subdomain hanoi có bản ghi CNAME nào?",
-          "dap_an": [
-            "www → ftp.hanoi.company.com.vn",
-            "ftp → www.hanoi.company.com.vn",
-            "mail → www.hanoi.company.com.vn",
-            "www → www.hcm.company.com.vn"
-          ],
-          "giai_thich": "Subdomain hanoi có A: ftp 172.30.10.3 và CNAME: www → ftp.hanoi.company.com.vn. Ngược với hcm, ở hanoi tên thật là ftp, www là tên phụ. mail → www là bản ghi của hcm.",
-          "kho": true,
-          "nguon": "Chương 3, mục 4, ví dụ triển khai (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 7; slide-vi 03B"
         },
         {
           "id": "c3-47",
@@ -1931,7 +2100,7 @@
           ],
           "giai_thich": "Forwarder: server không tự hỏi nhiều server ngoài zone mà chuyển cho server khác lo. Giao quyền subdomain là delegation. Chỉ chuyển một số miền là conditional forwarder.",
           "kho": false,
-          "nguon": "Chương 3, mục 4 (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 9; slide-vi 03B"
         },
         {
           "id": "c3-48",
@@ -1944,11 +2113,11 @@
           ],
           "giai_thich": "Conditional forwarder cấu hình theo điều kiện: chỉ một số miền (ví dụ .vn) được chuyển cho một server, còn lại giải quyết bình thường. Chuyển mọi truy vấn ngoài zone là forwarder thường. Giao quyền subdomain là delegation.",
           "kho": false,
-          "nguon": "Chương 3, mục 4 (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 9; slide-vi 03B"
         },
         {
           "id": "c3-49",
-          "hoi": "Trong ví dụ công ty, vì sao cần delegation cho chi nhánh Hà Nội?",
+          "hoi": "Công ty có DNS server ở TP.HCM quản lý zone company.com.vn, chi nhánh ở Hà Nội. Vì sao nên delegation (ủy thác) subdomain hanoi cho một server ở Hà Nội?",
           "dap_an": [
             "Client Hà Nội hỏi tên miền chi nhánh nhưng truy vấn chạy về TP.HCM, độ trễ cao",
             "Server TP.HCM tốn băng thông khi tự hỏi các server ngoài zone company.com.vn",
@@ -1957,20 +2126,189 @@
           ],
           "giai_thich": "Vấn đề: client Hà Nội hỏi tên miền chi nhánh Hà Nội nhưng truy vấn lại chạy về TP.HCM, độ trễ cao. Giải pháp: đặt DNS server ở Hà Nội quản lý zone hanoi.company.com.vn, server company.com.vn ủy thác subdomain hanoi cho nó. Tốn băng thông ngoài zone là lý do dùng forwarder.",
           "kho": false,
-          "nguon": "Chương 3, mục 4 (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 9; slide-vi 03B"
         },
         {
-          "id": "c3-50",
-          "hoi": "Sau khi delegation, zone company.com.vn tại TP.HCM chứa những gì?",
+          "id": "c3-51",
+          "hoi": "Thông điệp DHCP DISCOVER có địa chỉ IP nguồn và đích là gì?",
           "dap_an": [
-            "3 bản ghi A và 1 CNAME của hcm, cùng một mục delegation trỏ về server Hà Nội",
-            "3 bản ghi A và 1 CNAME của hcm, cùng bản ghi A ftp và CNAME www của hanoi",
-            "Chỉ một mục delegation trỏ về server Hà Nội, các bản ghi hcm chuyển sang zone khác",
-            "1 bản ghi A ftp và 1 CNAME www của hanoi, cùng mục delegation trỏ về TP.HCM"
+            "Nguồn 0.0.0.0, đích 255.255.255.255",
+            "Nguồn 255.255.255.255, đích 0.0.0.0",
+            "Nguồn 127.0.0.1, đích là IP của server",
+            "Nguồn 0.0.0.0, đích là IP của gateway"
           ],
-          "giai_thich": "Sau delegation, TP.HCM giữ 3 A (ftp, www, dc) và 1 CNAME (mail) của hcm, cộng mục delegation trỏ về server Hà Nội. Bản ghi A ftp và CNAME www của hanoi nằm ở zone hanoi.company.com.vn tại Hà Nội.",
+          "giai_thich": "Client chưa có địa chỉ nên ghi nguồn 0.0.0.0, và chưa biết server ở đâu nên gửi tới địa chỉ broadcast 255.255.255.255, từ port 68 tới port 67.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục 2; slide-en Chapter 4"
+        },
+        {
+          "id": "c3-52",
+          "hoi": "Trong mạng có hai DHCP server cùng gửi Offer. Vì sao client vẫn gửi DHCP REQUEST kiểu broadcast?",
+          "dap_an": [
+            "Để cả hai server biết client nhận đề nghị của server nào",
+            "Để hai server cùng cấp cho client hai địa chỉ IP khác nhau",
+            "Để các máy khác trong mạng biết địa chỉ MAC của client",
+            "Để router chuyển gói Request này ra ngoài Internet"
+          ],
+          "giai_thich": "Request broadcast báo cho mọi server: server được chọn sẽ gửi Ack, server còn lại thu hồi đề nghị của mình. Lúc này client cũng chưa được dùng IP mới nên nguồn vẫn là 0.0.0.0. Router mặc định không chuyển broadcast ra ngoài.",
           "kho": true,
-          "nguon": "Chương 3, mục 4 (slide-vi 03B)"
+          "nguon": "TT Chương 3, mục 2; slide-en Chapter 4"
+        },
+        {
+          "id": "c3-53",
+          "hoi": "Trong gói DHCP OFFER, địa chỉ IP mà server đề nghị cho client nằm ở trường nào?",
+          "dap_an": [
+            "yiaddr",
+            "ciaddr",
+            "giaddr",
+            "chaddr"
+          ],
+          "giai_thich": "yiaddr (\"your\" IP address) là địa chỉ cấp cho client. ciaddr là IP client đang có, giaddr là IP của relay agent, chaddr là địa chỉ MAC của client.",
+          "kho": true,
+          "nguon": "TT Chương 3, mục 4; slide-en Chapter 4"
+        },
+        {
+          "id": "c3-54",
+          "hoi": "Trường transaction ID trong các thông điệp DHCP dùng để làm gì?",
+          "dap_an": [
+            "Ghép câu trả lời của server với đúng yêu cầu của client",
+            "Mã hóa địa chỉ IP để máy khác không đọc trộm được",
+            "Đếm số router mà thông điệp DHCP đã đi qua trên đường",
+            "Cho biết client được thuê địa chỉ IP trong bao lâu"
+          ],
+          "giai_thich": "Nhiều client có thể xin IP cùng lúc và các gói đều là broadcast, nên client nhìn transaction ID để biết gói nào trả lời cho mình. Số chặng là trường hops, thời gian thuê là lease time.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục 2; slide-en Chapter 4"
+        },
+        {
+          "id": "c3-55",
+          "hoi": "Ngoài việc đổi tên sang địa chỉ IP, DNS còn cung cấp dịch vụ nào?",
+          "dap_an": [
+            "Bí danh cho máy và mail server, phân tải giữa nhiều server",
+            "Mã hóa nội dung trang web và xác thực người dùng đăng nhập",
+            "Cấp địa chỉ IP động và thông báo default gateway cho máy",
+            "Lưu bản sao trang web để trả lời nhanh hơn cho trình duyệt"
+          ],
+          "giai_thich": "DNS có host aliasing, mail server aliasing và load distribution (một tên ứng với nhiều IP). Cấp IP động là DHCP, lưu bản sao trang web là web cache.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục 5; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-56",
+          "hoi": "Host hỏi IP của www.amazon.com, chưa có gì trong cache. Theo cách iterated, root DNS server trả lại điều gì?",
+          "dap_an": [
+            "Địa chỉ của TLD server phụ trách .com",
+            "Địa chỉ IP của chính www.amazon.com",
+            "Địa chỉ của local DNS server gần nhất",
+            "Thông báo lỗi vì root không biết tên này"
+          ],
+          "giai_thich": "Root chỉ đường tới .com TLD server. TLD server chỉ tới authoritative server của amazon.com, server này mới trả IP của www.amazon.com.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục 7; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-57",
+          "hoi": "Local DNS server phân giải iterated cho một tên như gaia.cs.umass.edu, cache trống, lần lượt hỏi root, TLD và authoritative. Tính cả host hỏi local, có tất cả bao nhiêu thông điệp DNS?",
+          "dap_an": [
+            "8",
+            "4",
+            "6",
+            "3"
+          ],
+          "giai_thich": "Host và local: 1 hỏi, 1 trả lời. Local với root, TLD, authoritative: mỗi nơi 1 hỏi, 1 trả lời. Tổng (1 + 3) × 2 = 8 thông điệp. 6 là quên cặp giữa host và local.",
+          "kho": true,
+          "nguon": "TT Chương 3, mục 7; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-58",
+          "hoi": "Vì sao root DNS server ít khi bị hỏi tới?",
+          "dap_an": [
+            "Local DNS server thường đã cache địa chỉ các TLD server",
+            "Root chỉ trả lời các câu hỏi được gửi bằng giao thức TCP",
+            "Mỗi host đều giữ sẵn một bản sao đầy đủ của toàn bộ DNS",
+            "Truy vấn nào cũng kết thúc ngay ở authoritative server"
+          ],
+          "giai_thich": "Địa chỉ của TLD server được lưu trong cache của local DNS server, nên phần lớn truy vấn bắt đầu thẳng từ TLD. Không host nào giữ cả cơ sở dữ liệu DNS.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục 7; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-59",
+          "hoi": "Bản ghi (foo.com, dns1.foo.com, NS) có ý nghĩa gì?",
+          "dap_an": [
+            "dns1.foo.com là authoritative server của miền foo.com",
+            "dns1.foo.com là tên bí danh của máy chủ foo.com",
+            "foo.com nhận thư điện tử qua máy dns1.foo.com",
+            "foo.com có địa chỉ IP được lưu trong dns1.foo.com"
+          ],
+          "giai_thich": "Loại NS có name là miền, value là tên authoritative name server của miền. Bí danh dùng CNAME, nhận thư dùng MX, địa chỉ IP nằm trong bản ghi A.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục 8; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-60",
+          "hoi": "Công ty mới đăng ký miền networkutopia.com. Bản ghi A cho www và bản ghi MX cho mail được tạo ở đâu?",
+          "dap_an": [
+            "Trên authoritative server của chính công ty",
+            "Trên TLD server .com do registrar chèn vào",
+            "Trên root server do ICANN chèn vào giúp",
+            "Trên local DNS server của từng người dùng"
+          ],
+          "giai_thich": "Registrar chỉ chèn hai bản ghi NS và A của authoritative server vào TLD server .com. Các bản ghi của từng máy trong miền do công ty tự tạo trên authoritative server của mình.",
+          "kho": true,
+          "nguon": "TT Chương 3, mục 8; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-61",
+          "hoi": "Một web server đổi địa chỉ IP, bản ghi A cũ có TTL 2 ngày. Điều gì có thể xảy ra?",
+          "dap_an": [
+            "Nhiều nơi vẫn nhận IP cũ cho tới khi cache hết TTL",
+            "Mọi local DNS server lập tức được báo về địa chỉ IP mới",
+            "Tên miền ngừng hoạt động đúng 2 ngày ở mọi nơi",
+            "Root server tự cập nhật rồi phát bản ghi mới đi khắp nơi"
+          ],
+          "giai_thich": "DNS cache có thể lỗi thời. Nơi nào đã lưu bản ghi cũ thì còn dùng tới khi hết TTL. Nơi chưa lưu sẽ hỏi authoritative server và nhận IP mới ngay, nên không phải mọi nơi đều hỏng.",
+          "kho": true,
+          "nguon": "TT Chương 3, mục 7; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-62",
+          "hoi": "Câu hỏi (query) và câu trả lời (reply) của DNS có định dạng thông điệp thế nào?",
+          "dap_an": [
+            "Cùng một định dạng, phân biệt bằng cờ trong header",
+            "Hai định dạng khác nhau, reply có thêm phần trailer",
+            "Query dùng chữ ASCII, reply dùng dữ liệu nhị phân",
+            "Query không có header, reply có header dài 12 byte"
+          ],
+          "giai_thich": "Query và reply dùng chung định dạng: header có identification 16 bit và các cờ (query hay reply, recursion desired, recursion available, reply is authoritative), sau đó là questions, answers, authority, additional.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục 8; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-63",
+          "hoi": "DNSSEC giúp chống DNS poisoning bằng cách nào?",
+          "dap_an": [
+            "Xác thực nguồn và bảo đảm toàn vẹn của thông điệp DNS",
+            "Chặn mọi truy vấn DNS đi từ bên ngoài vào trong mạng",
+            "Nhân bản root server ra nhiều nơi khác nhau trên thế giới",
+            "Chuyển toàn bộ truy vấn DNS từ UDP sang dùng TCP"
+          ],
+          "giai_thich": "DNS poisoning bơm câu trả lời giả vào cache. DNSSEC cho phép kiểm tra câu trả lời có đúng từ nguồn thật và có bị sửa không. Nhân bản root là cách chịu đựng DDoS.",
+          "kho": false,
+          "nguon": "TT Chương 3, mục 10; slide-en Chapter 2"
+        },
+        {
+          "id": "c3-64",
+          "hoi": "Kẻ tấn công gửi nhiều truy vấn DNS với địa chỉ IP nguồn giả là IP của nạn nhân. Kết quả là gì?",
+          "dap_an": [
+            "Các câu trả lời lớn hơn dồn về nạn nhân, làm nó quá tải",
+            "Nạn nhân bị chuyển hướng sang một trang web giả mạo",
+            "Cache của DNS server lưu địa chỉ sai của nạn nhân",
+            "Nạn nhân mất quyền quản lý tên miền mình đang dùng"
+          ],
+          "giai_thich": "Đây là DDoS lợi dụng DNS (amplification): server trả lời về địa chỉ nguồn, tức là nạn nhân, mà câu trả lời lớn hơn câu hỏi. Chuyển hướng người dùng và cache sai là DNS poisoning.",
+          "kho": true,
+          "nguon": "TT Chương 3, mục 10; slide-en Chapter 2"
         }
       ]
     },
@@ -1990,7 +2328,7 @@
           ],
           "giai_thich": "Mạng là một chồng các lớp: lớp N phục vụ lớp ngay trên (N+1) và dựa vào dịch vụ của lớp ngay dưới (N−1). Lớp N chỉ \"nói chuyện\" với lớp N cùng cấp ở máy bên kia, không phải lớp N+1.",
           "kho": false,
-          "nguon": "Chương 4, mục 1 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 1; slide-vi 04"
         },
         {
           "id": "c4-02",
@@ -2003,7 +2341,7 @@
           ],
           "giai_thich": "Giao thức là thỏa thuận giữa hai lớp cùng cấp ở hai máy (ví dụ triết gia chỉ nói chuyện với triết gia, thông dịch với thông dịch). Hai lớp kề nhau trên cùng máy quan hệ theo kiểu cung cấp và sử dụng dịch vụ, không phải giao thức ngang hàng.",
           "kho": false,
-          "nguon": "Chương 4, mục 1 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 1; slide-vi 04"
         },
         {
           "id": "c4-03",
@@ -2016,7 +2354,7 @@
           ],
           "giai_thich": "Slide nêu: mỗi lớp một chức năng, giảm độ phức tạp, dễ quản lý, mở rộng, phát triển, đơn giản; slide-en thêm tính module hóa (đổi một tầng không ảnh hưởng phần còn lại). Tăng tốc độ nhờ xử lý song song không phải lợi ích được nêu.",
           "kho": false,
-          "nguon": "Chương 4, mục 1 (slide-vi 04, bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 1; slide-vi 04; slide-en Chapter 1"
         },
         {
           "id": "c4-04",
@@ -2029,7 +2367,7 @@
           ],
           "giai_thich": "Slide giải thích: các hãng có kiến trúc riêng như SNA, DECNET, ARPANET, không giao tiếp được với nhau, nên cần một mô hình chuẩn. Các phương án khác là lý do bịa, không có trong slide.",
           "kho": false,
-          "nguon": "Chương 4, mục 1 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 1; slide-vi 04"
         },
         {
           "id": "c4-05",
@@ -2042,7 +2380,7 @@
           ],
           "giai_thich": "Ví dụ hàng không: mua vé, gửi hành lý, lên cổng, cất cánh, định tuyến máy bay, rồi ngược lại ở nơi đến. Mỗi tầng làm việc nội bộ của mình và dựa trên dịch vụ tầng dưới; tầng này không cần biết chi tiết tầng khác.",
           "kho": false,
-          "nguon": "Chương 4, layering (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 1; slide-en Chapter 1"
         },
         {
           "id": "c4-06",
@@ -2055,7 +2393,7 @@
           ],
           "giai_thich": "OSI do ISO đề xuất năm 1977, công bố lần đầu năm 1984. Năm 1974 là năm Cerf và Kahn định nghĩa TCP/IP, dễ nhầm.",
           "kho": true,
-          "nguon": "Chương 4, mục 2 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-07",
@@ -2068,7 +2406,7 @@
           ],
           "giai_thich": "Câu nhớ: All People Seem To Need Data Processing (tầng 7 → 1). Đáp án có \"Session, Presentation\" đã đảo hai tầng này. Đáp án có \"Network, Transport\" đã đảo Transport và Network. Đáp án bắt đầu bằng Physical là thứ tự từ tầng 1 lên tầng 7, ngược với câu hỏi.",
           "kho": false,
-          "nguon": "Chương 4, mục 2 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-08",
@@ -2081,7 +2419,7 @@
           ],
           "giai_thich": "Session (tầng 5) quản lý các phiên của ứng dụng. Presentation lo cách biểu diễn dữ liệu, Transport truyền end-to-end, Application cung cấp dịch vụ mạng cho người dùng.",
           "kho": false,
-          "nguon": "Chương 4, mục 2, bảng 7 tầng (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-09",
@@ -2094,7 +2432,7 @@
           ],
           "giai_thich": "Presentation lo định dạng, mã hóa, nén dữ liệu. Session quản lý phiên. Application cung cấp dịch vụ cho người dùng. Data link truyền giữa hai nút kề nhau.",
           "kho": false,
-          "nguon": "Chương 4, mục 2, bảng 7 tầng (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-10",
@@ -2107,7 +2445,7 @@
           ],
           "giai_thich": "Transport truyền end-to-end (giữa hai tiến trình đầu cuối), Network truyền host-to-host và tìm đường, Data link truyền link-to-link (giữa hai nút kề nhau). Đây là chỗ hay nhầm trong bảng lỗi thường gặp.",
           "kho": true,
-          "nguon": "Chương 4, mục 2 và lỗi thường gặp (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-11",
@@ -2120,7 +2458,7 @@
           ],
           "giai_thich": "Theo bảng 7 tầng, Network truyền dữ liệu host-to-host và tìm đường. Transport lo end-to-end, Data link lo giữa hai nút kề nhau, Physical truyền bit.",
           "kho": false,
-          "nguon": "Chương 4, mục 2, bảng 7 tầng (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-12",
@@ -2133,7 +2471,7 @@
           ],
           "giai_thich": "Transport: Segment; Network: Packet; Data link: Frame; Physical: Bits; ba tầng trên: Data. Các phương án sai hoán đổi vị trí của các PDU này.",
           "kho": false,
-          "nguon": "Chương 4, mục 2, bảng 7 tầng (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-13",
@@ -2146,7 +2484,7 @@
           ],
           "giai_thich": "Tầng Physical truyền dữ liệu nhị phân qua môi trường, PDU là Bits. Frame là của Data link. Data là của ba tầng trên. \"Signal\" không phải tên PDU trong bảng.",
           "kho": false,
-          "nguon": "Chương 4, mục 2, bảng 7 tầng (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-14",
@@ -2159,7 +2497,7 @@
           ],
           "giai_thich": "Ba tầng trên (Application, Presentation, Session) thuộc nhóm ứng dụng và cùng có PDU là Data. Transport đã là Segment.",
           "kho": false,
-          "nguon": "Chương 4, mục 2, bảng 7 tầng (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-15",
@@ -2172,7 +2510,7 @@
           ],
           "giai_thich": "Slide: 3 tầng trên (Application, Presentation, Session) thuộc nhóm ứng dụng; 4 tầng dưới (Transport, Network, Data link, Physical) lo luồng dữ liệu. Transport thuộc nhóm dưới.",
           "kho": true,
-          "nguon": "Chương 4, mục 2 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-16",
@@ -2185,7 +2523,7 @@
           ],
           "giai_thich": "TCP/IP do Cerf và Kahn định nghĩa năm 1974. 1977 là năm ISO đề xuất OSI. Kleinrock gắn với chuyển mạch gói và ARPANET 1969 (chương 1).",
           "kho": false,
-          "nguon": "Chương 4, mục 3 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 3; slide-vi 04"
         },
         {
           "id": "c4-17",
@@ -2198,7 +2536,7 @@
           ],
           "giai_thich": "TCP/IP gồm Application, Transport, Internet, Host to Network (Network Interface). Đáp án có Session sai vì TCP/IP không có tầng Session riêng. Đáp án \"Application, Transport, Network, Data link\" lấy tên tầng của OSI. Đáp án kết thúc bằng Physical sai vì Physical đã được gộp vào Host to Network.",
           "kho": false,
-          "nguon": "Chương 4, mục 3 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 3; slide-vi 04"
         },
         {
           "id": "c4-18",
@@ -2211,7 +2549,7 @@
           ],
           "giai_thich": "Ba tầng Application, Presentation, Session của OSI tương ứng với một tầng Application của TCP/IP. Slide-en cũng nói nếu cần các chức năng đó thì ứng dụng tự làm.",
           "kho": false,
-          "nguon": "Chương 4, mục 3, bảng đối chiếu (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 3; slide-vi 04"
         },
         {
           "id": "c4-19",
@@ -2224,20 +2562,20 @@
           ],
           "giai_thich": "Data link và Physical của OSI gộp thành Host to Network (Network Interface) trong TCP/IP, gồm SLIP, PPP và phần cứng, driver LAN, WLAN, WAN. \"Physical Link (Hardware Layer)\" không phải tên tầng trong mô hình TCP/IP của slide.",
           "kho": false,
-          "nguon": "Chương 4, mục 3, bảng đối chiếu (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 3; slide-vi 04"
         },
         {
           "id": "c4-20",
-          "hoi": "Theo bảng giao thức của slide, ARP và ICMP thuộc tầng nào của TCP/IP?",
+          "hoi": "ICMP thuộc tầng nào của mô hình TCP/IP?",
           "dap_an": [
             "Internet",
             "Transport",
             "Application",
             "Host to Network"
           ],
-          "giai_thich": "Slide 20 xếp IP, ICMP, ARP, RARP, IPsec, NAT và các giao thức định tuyến (RIP, OSPF, BGP) vào tầng Internet. Dễ nhầm ARP sang Host to Network vì nó liên quan địa chỉ MAC, nhưng theo bảng của slide thì ARP ở tầng Internet.",
-          "kho": true,
-          "nguon": "Chương 4, mục 3, bảng giao thức slide 20 (slide-vi 04)"
+          "giai_thich": "Slide xếp ICMP cùng IP, IPsec, NAT và các giao thức định tuyến (RIP, OSPF, BGP) vào tầng Internet. ICMP được đặt trong gói IP nhưng không phải giao thức transport, vì nó không phục vụ tiến trình ứng dụng.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 3; slide-vi 04"
         },
         {
           "id": "c4-21",
@@ -2250,7 +2588,7 @@
           ],
           "giai_thich": "Tầng Application gồm DNS, DHCP, BOOTP, SNMP, FTP, TFTP, HTTP, SMTP, POP/IMAP, NFS, Telnet. ICMP ở tầng Internet, UDP ở Transport, PPP ở Host to Network; mỗi phương án sai lẫn một giao thức khác tầng.",
           "kho": true,
-          "nguon": "Chương 4, mục 3, bảng giao thức slide 20 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 3; slide-vi 04"
         },
         {
           "id": "c4-22",
@@ -2263,7 +2601,7 @@
           ],
           "giai_thich": "Slide 20 xếp các giao thức định tuyến (RIP, OSPF, BGP...) vào tầng Internet, cùng với IP. Slide-en cũng ghi tầng network gồm IP và các giao thức định tuyến.",
           "kho": true,
-          "nguon": "Chương 4, mục 3, bảng giao thức slide 20 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 3; slide-vi 04"
         },
         {
           "id": "c4-23",
@@ -2276,7 +2614,7 @@
           ],
           "giai_thich": "TCP/IP là đặc tả một chồng giao thức, mô hình thực sự chạy trên Internet. OSI là khung sườn mô tả, chủ yếu dùng để học và tham chiếu.",
           "kho": false,
-          "nguon": "Chương 4, mục 3 và lỗi thường gặp (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 3; slide-vi 04"
         },
         {
           "id": "c4-24",
@@ -2289,7 +2627,7 @@
           ],
           "giai_thich": "Slide-en dùng chồng 5 tầng: application, transport, network, link, physical. Mô hình 4 tầng là cách chia của slide-vi cho TCP/IP. 7 tầng là OSI.",
           "kho": true,
-          "nguon": "Chương 4, hai tầng thiếu trong chồng Internet (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 3; slide-en Chapter 1"
         },
         {
           "id": "c4-25",
@@ -2302,7 +2640,7 @@
           ],
           "giai_thich": "Presentation (mã hóa, nén, quy ước riêng) và Session (đồng bộ, điểm kiểm tra, khôi phục) không có trong chồng Internet; nếu cần, ứng dụng tự làm.",
           "kho": false,
-          "nguon": "Chương 4, hai tầng thiếu (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 3; slide-en Chapter 1"
         },
         {
           "id": "c4-26",
@@ -2315,7 +2653,7 @@
           ],
           "giai_thich": "Slide-en: Session lo đồng bộ, checkpoint, khôi phục trao đổi dữ liệu. Mã hóa, nén là Presentation. Gắn port là Transport. Tìm đường là Network.",
           "kho": true,
-          "nguon": "Chương 4, hai tầng thiếu (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 3; slide-en Chapter 1"
         },
         {
           "id": "c4-27",
@@ -2328,7 +2666,7 @@
           ],
           "giai_thich": "Slide-en: application (HTTP, IMAP, SMTP, DNS), transport (TCP, UDP), network (IP, định tuyến), link (Ethernet, 802.11 WiFi, PPP), physical (bit trên đường truyền).",
           "kho": false,
-          "nguon": "Chương 4, giao thức theo tầng (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 3; slide-en Chapter 1"
         },
         {
           "id": "c4-28",
@@ -2341,7 +2679,7 @@
           ],
           "giai_thich": "Đóng gói: ở máy gửi, mỗi tầng thêm thông tin giao thức (header, đôi khi trailer) vào dữ liệu nhận từ tầng trên rồi chuyển xuống. Bóc header và chuyển lên là phân rã, diễn ra ở máy nhận.",
           "kho": false,
-          "nguon": "Chương 4, mục 4 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 4; slide-vi 04"
         },
         {
           "id": "c4-29",
@@ -2354,7 +2692,7 @@
           ],
           "giai_thich": "Đóng gói đi từ trên xuống: Transport thêm TCP header, Network thêm IP header, Data link thêm LLC/MAC header và FCS, Physical chuyển thành bit. Các phương án sai đảo thứ tự các tầng.",
           "kho": false,
-          "nguon": "Chương 4, mục 4 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 4; slide-vi 04"
         },
         {
           "id": "c4-30",
@@ -2367,7 +2705,7 @@
           ],
           "giai_thich": "Data link gắn frame header (LLC, MAC) và FCS ở cuối (trailer). Đây là tầng duy nhất trong ví dụ có cả header lẫn trailer. TCP header thuộc Transport, IP header thuộc Network.",
           "kho": true,
-          "nguon": "Chương 4, mục 4, bảng đóng gói (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 4; slide-vi 04"
         },
         {
           "id": "c4-31",
@@ -2380,7 +2718,7 @@
           ],
           "giai_thich": "Phân rã ngược với đóng gói: ở máy nhận, mỗi tầng bóc header của chính tầng mình rồi chuyển lên. Không có tầng nào bóc hộ header của tầng khác.",
           "kho": false,
-          "nguon": "Chương 4, mục 4 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 4; slide-vi 04"
         },
         {
           "id": "c4-32",
@@ -2393,7 +2731,7 @@
           ],
           "giai_thich": "M là message; transport tạo segment [Ht | M]; network tạo datagram [Hn | Ht | M]; link tạo frame [Hl | Hn | Ht | M]. Header tầng dưới luôn nằm ngoài cùng (bên trái), vì được gắn sau cùng.",
           "kho": true,
-          "nguon": "Chương 4, đóng gói đầu cuối (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 4; slide-en Chapter 1"
         },
         {
           "id": "c4-33",
@@ -2406,7 +2744,7 @@
           ],
           "giai_thich": "Network gắn Hn vào segment [Ht | M] để thành datagram [Hn | Ht | M]. Frame là kết quả của tầng link. Segment là kết quả của tầng transport.",
           "kho": false,
-          "nguon": "Chương 4, đóng gói đầu cuối (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 4; slide-en Chapter 1"
         },
         {
           "id": "c4-34",
@@ -2419,7 +2757,7 @@
           ],
           "giai_thich": "Switch làm việc ở tầng link nên chỉ xử lý đến Hl; router làm việc ở tầng network nên xử lý đến Hn. Chỉ hai máy đầu cuối mới đi lên tầng transport và application.",
           "kho": true,
-          "nguon": "Chương 4, đóng gói đầu cuối (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 5; slide-en Chapter 1"
         },
         {
           "id": "c4-35",
@@ -2432,7 +2770,7 @@
           ],
           "giai_thich": "Trên đường đi, switch dừng ở tầng link, router dừng ở tầng network. Chỉ hai máy đầu cuối có đủ cả 5 tầng, đi lên tới transport và application.",
           "kho": false,
-          "nguon": "Chương 4, đóng gói đầu cuối (bổ sung slide-en Chapter 1)"
+          "nguon": "TT Chương 4, mục 5; slide-en Chapter 1"
         },
         {
           "id": "c4-36",
@@ -2445,7 +2783,7 @@
           ],
           "giai_thich": "Header tầng dưới được gắn sau cùng nên nằm ngoài cùng: Ethernet (frame) → IP (packet) → TCP (segment) → HTTP (data). Đáp án bắt đầu bằng HTTP là thứ tự từ trong ra ngoài. Đáp án đặt TCP trước IP và đáp án đặt IP ngoài Ethernet đều sai thứ tự đóng gói.",
           "kho": false,
-          "nguon": "Chương 4, thực hành gợi ý và mục 4 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 5; slide-vi 04"
         },
         {
           "id": "c4-37",
@@ -2458,20 +2796,7 @@
           ],
           "giai_thich": "TCP/UDP header được gắn ở tầng Transport, kết quả gọi là segment. IP header gắn ở tầng Network. Đây là một lỗi thường gặp trong phần ôn tập.",
           "kho": false,
-          "nguon": "Chương 4, lỗi thường gặp (slide-vi 04)"
-        },
-        {
-          "id": "c4-38",
-          "hoi": "Slide minh họa phân tầng bằng hai ví dụ đời thường nào?",
-          "dap_an": [
-            "Triết gia - thông dịch - thư ký, và dịch vụ bưu điện",
-            "Triết gia - thông dịch - thư ký, và dịch vụ hàng không",
-            "Dịch vụ bưu điện, và dây chuyền sản xuất ô tô",
-            "Dịch vụ hàng không, và hệ thống thư viện hiện đại"
-          ],
-          "giai_thich": "Slide-vi dùng hai ví dụ: triết gia - thông dịch - thư ký và dịch vụ bưu điện. Ví dụ hàng không là của slide-en. Thư viện hiện đại là ý tưởng của Licklider (chương 1).",
-          "kho": true,
-          "nguon": "Chương 4, mục 1 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 4; slide-vi 04"
         },
         {
           "id": "c4-39",
@@ -2484,7 +2809,7 @@
           ],
           "giai_thich": "OSI là khung sườn (mô hình tham chiếu) mô tả cách thông tin di chuyển trên mạng, gồm 7 tầng. Chồng giao thức thực sự chạy trên Internet là TCP/IP. SNA mới là kiến trúc riêng của một hãng.",
           "kho": false,
-          "nguon": "Chương 4, mục 2 (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
         },
         {
           "id": "c4-40",
@@ -2497,7 +2822,150 @@
           ],
           "giai_thich": "Theo bảng 7 tầng, Application cung cấp dịch vụ mạng cho người dùng. Quản lý phiên là Session; định dạng, mã hóa, nén là Presentation; end-to-end là Transport.",
           "kho": false,
-          "nguon": "Chương 4, mục 2, bảng 7 tầng (slide-vi 04)"
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
+        },
+        {
+          "id": "c4-41",
+          "hoi": "Một message 1000 byte đi qua TCP (header 20 byte), IP (header 20 byte) rồi Ethernet (header và trailer tổng 18 byte). Frame dài bao nhiêu byte?",
+          "dap_an": [
+            "1058",
+            "1040",
+            "1018",
+            "1038"
+          ],
+          "giai_thich": "Mỗi tầng thêm phần của mình: 1000 + 20 + 20 + 18 = 1058 byte. 1040 là độ dài datagram, 1018 là quên cả TCP và IP, 1038 là quên một header 20 byte.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-42",
+          "hoi": "Khi đóng gói, header nằm ngoài cùng của khối dữ liệu trên đường truyền là của tầng nào?",
+          "dap_an": [
+            "Tầng link",
+            "Tầng network",
+            "Tầng transport",
+            "Tầng application"
+          ],
+          "giai_thich": "Dữ liệu đi từ trên xuống, tầng càng thấp thêm header càng muộn nên header của tầng link nằm ngoài cùng, rồi tới network, transport, cuối cùng là message.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-43",
+          "hoi": "Địa chỉ nào nằm trong header Ht, Hn và Hl theo đúng thứ tự?",
+          "dap_an": [
+            "Số port, địa chỉ IP, địa chỉ MAC",
+            "Địa chỉ IP, số port, địa chỉ MAC",
+            "Địa chỉ MAC, địa chỉ IP, số port",
+            "Số port, địa chỉ MAC, địa chỉ IP"
+          ],
+          "giai_thich": "Ht của tầng transport mang port để tới đúng tiến trình. Hn của tầng network mang IP để tới đúng host. Hl của tầng link mang MAC để tới nút kề.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 4; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-44",
+          "hoi": "Một trường đổi mạng dây sang WiFi. Vì sao không phải viết lại trình duyệt web?",
+          "dap_an": [
+            "Chỉ tầng link và physical đổi, các tầng trên không bị ảnh hưởng",
+            "Trình duyệt tự nhận ra WiFi và chuyển sang giao thức khác",
+            "WiFi dùng chung loại frame và loại sóng với mạng dây Ethernet",
+            "Router viết lại nội dung trang web cho hợp với mạng WiFi"
+          ],
+          "giai_thich": "Đó là lợi ích của modularization: thay cách làm bên trong một tầng mà giữ nguyên dịch vụ cung cấp lên trên thì các tầng khác không đổi.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 1; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-45",
+          "hoi": "Thiết bị nào đọc được địa chỉ IP đích trong gói để chọn đường đi?",
+          "dap_an": [
+            "Router",
+            "Switch tầng 2",
+            "Hub",
+            "Repeater"
+          ],
+          "giai_thich": "Router xử lý tới tầng network nên đọc header IP. Switch tầng 2 chỉ đọc tới địa chỉ MAC trong frame. Hub và repeater chỉ lặp lại tín hiệu ở tầng vật lý.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 5; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-46",
+          "hoi": "Gói đi từ máy A, qua 2 switch và 1 router, tới máy B. Không tính A, những nút nào đọc header IP của gói?",
+          "dap_an": [
+            "Router và máy B",
+            "Chỉ có máy B",
+            "Cả 2 switch và router",
+            "2 switch, router và máy B"
+          ],
+          "giai_thich": "Switch chỉ xử lý tới tầng link. Router xử lý tới tầng network nên đọc IP đích. Máy B là đầu cuối, đi lên đủ mọi tầng nên cũng đọc header IP.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 5; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-47",
+          "hoi": "Khi router chuyển một datagram sang link kế tiếp, phần nào được tạo mới?",
+          "dap_an": [
+            "Header và trailer của frame tầng link",
+            "Header của segment ở tầng transport",
+            "Dữ liệu message của tầng ứng dụng",
+            "Cả header IP và header TCP của gói"
+          ],
+          "giai_thich": "Router bóc frame cũ, xem IP đích, rồi đóng datagram vào frame mới cho link kế tiếp, nên địa chỉ MAC đổi theo từng chặng. Segment và message bên trong được giữ nguyên.",
+          "kho": true,
+          "nguon": "TT Chương 4, mục 5; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-48",
+          "hoi": "DHCP và DNS thuộc tầng nào trong mô hình TCP/IP?",
+          "dap_an": [
+            "Application",
+            "Internet",
+            "Transport",
+            "Host to Network"
+          ],
+          "giai_thich": "Cả hai đều là giao thức tầng ứng dụng, chạy trên UDP (DNS dùng thêm TCP cho zone transfer). Chúng hỗ trợ cho địa chỉ IP nhưng không nằm ở tầng Internet.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 3; slide-vi 04; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-49",
+          "hoi": "Trong OSI, hai tầng nào KHÔNG có trong chồng giao thức Internet?",
+          "dap_an": [
+            "Presentation và Session",
+            "Transport và Session",
+            "Presentation và Data link",
+            "Application và Physical"
+          ],
+          "giai_thich": "Chồng Internet không có Presentation (mã hóa, nén) và Session (đồng bộ, khôi phục). Ứng dụng nào cần thì tự làm.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 2; slide-en Chapter 1"
+        },
+        {
+          "id": "c4-50",
+          "hoi": "Tầng nào truyền dữ liệu giữa hai nút kề nhau trên cùng một liên kết?",
+          "dap_an": [
+            "Data link",
+            "Network",
+            "Transport",
+            "Session"
+          ],
+          "giai_thich": "Data link lo truyền link-to-link giữa hai nút kề nhau. Network đưa gói từ nguồn tới đích qua nhiều router. Transport nối hai tiến trình đầu cuối.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 2; slide-vi 04"
+        },
+        {
+          "id": "c4-51",
+          "hoi": "Tại máy nhận, tầng transport làm gì với segment vừa tới?",
+          "dap_an": [
+            "Đọc và bóc header transport, rồi đưa message lên tầng ứng dụng",
+            "Thêm header transport mới, rồi chuyển segment xuống tầng mạng",
+            "Đọc địa chỉ MAC để quyết định có nhận segment này hay không",
+            "Đổi địa chỉ IP đích rồi gửi segment tới router ở chặng kế tiếp"
+          ],
+          "giai_thich": "Bên nhận phân rã từ dưới lên, mỗi tầng chỉ đọc và bóc header của tầng cùng cấp bên gửi. Thêm header là việc của bên gửi, địa chỉ MAC là việc của tầng link.",
+          "kho": false,
+          "nguon": "TT Chương 4, mục 4; slide-en Chapter 1"
         }
       ]
     },
@@ -2517,7 +2985,7 @@
           ],
           "giai_thich": "Process là chương trình đang chạy trên máy, có thể có nhiều thread (tiểu trình). Chương trình chưa chạy thì chưa là process. Kết nối giữa hai chương trình là việc của socket.",
           "kho": false,
-          "nguon": "Chương 5, mục 1 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 1; slide-vi 05"
         },
         {
           "id": "c5-02",
@@ -2530,7 +2998,7 @@
           ],
           "giai_thich": "Trên cùng một máy, process liên lạc qua hệ điều hành (chia sẻ bộ nhớ hoặc truyền thông điệp). Trên hai máy khác nhau thì phải truyền dữ liệu qua mạng, ví dụ socket, named pipe.",
           "kho": false,
-          "nguon": "Chương 5, mục 1 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 1; slide-vi 05"
         },
         {
           "id": "c5-03",
@@ -2543,7 +3011,7 @@
           ],
           "giai_thich": "Địa chỉ process = IP + port: IP xác định máy, port xác định process trên máy đó. Chỉ có IP là chưa đủ vì một máy chạy nhiều process. MAC không dùng để định danh process.",
           "kho": false,
-          "nguon": "Chương 5, mục 1 và lỗi thường gặp (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 1; slide-vi 05"
         },
         {
           "id": "c5-04",
@@ -2556,7 +3024,7 @@
           ],
           "giai_thich": "Phân loại port: 0..1023 là port chuẩn; 1024..49151 là port cố định đăng ký trước; phần còn lại là port linh động. Không có dải riêng cho UDP.",
           "kho": false,
-          "nguon": "Chương 5, mục 1 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 1; slide-vi 05"
         },
         {
           "id": "c5-05",
@@ -2569,7 +3037,7 @@
           ],
           "giai_thich": "8080 nằm trong 1024..49151 nên là port cố định đăng ký trước. 50000 lớn hơn 49151 nên thuộc phần còn lại, là port linh động. Mốc hay nhầm là 49151, không phải 65535.",
           "kho": true,
-          "nguon": "Chương 5, mục 1 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 1; slide-vi 05"
         },
         {
           "id": "c5-06",
@@ -2582,7 +3050,7 @@
           ],
           "giai_thich": "Slide ghi giao thức tầng ứng dụng do người xây dựng ứng dụng định nghĩa. Hệ điều hành cung cấp socket, còn nội dung và quy tắc trao đổi là của ứng dụng.",
           "kho": false,
-          "nguon": "Chương 5, mục 1 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 1; slide-vi 05"
         },
         {
           "id": "c5-07",
@@ -2595,7 +3063,7 @@
           ],
           "giai_thich": "Slide-en: loại thông điệp (request, response), cú pháp (các trường, cách phân tách), ngữ nghĩa (ý nghĩa các trường), quy tắc khi nào/làm sao gửi và trả lời. Đường đi, cửa sổ, MAC thuộc các tầng dưới.",
           "kho": false,
-          "nguon": "Chương 5, mục 1 (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 1; slide-en Chapter 2"
         },
         {
           "id": "c5-08",
@@ -2608,7 +3076,7 @@
           ],
           "giai_thich": "HTTP và SMTP là giao thức mở, định nghĩa trong RFC. Skype là ví dụ giao thức độc quyền.",
           "kho": false,
-          "nguon": "Chương 5, mục 1 (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 1; slide-en Chapter 2"
         },
         {
           "id": "c5-09",
@@ -2621,7 +3089,7 @@
           ],
           "giai_thich": "TCP/UDP thuần không mã hóa. TLS chạy ở tầng ứng dụng, thêm mã hóa, toàn vẹn dữ liệu và xác thực đầu cuối. TLS không thay thế TCP và không chọn đường.",
           "kho": true,
-          "nguon": "Chương 5, mục 1 (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 3; slide-en Chapter 2"
         },
         {
           "id": "c5-10",
@@ -2634,7 +3102,7 @@
           ],
           "giai_thich": "Client-server: server luôn \"sống\", có địa chỉ cố định; client có thể dùng IP động; hai client không liên lạc trực tiếp; dễ quản lý. Đáp án \"mỗi máy vừa là server vừa là client, liên lạc trực tiếp\" mô tả P2P. Đáp án cho server địa chỉ động và đáp án nói server chỉ hoạt động khi có client đều trái với đặc điểm server luôn sống, địa chỉ cố định.",
           "kho": false,
-          "nguon": "Chương 5, mục 2 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 2; slide-vi 05"
         },
         {
           "id": "c5-11",
@@ -2647,7 +3115,7 @@
           ],
           "giai_thich": "P2P: mỗi máy vừa là server vừa là client, các peer liên lạc trực tiếp, dùng địa chỉ động, khó quản lý. Ví dụ Skype, BitTorrent.",
           "kho": false,
-          "nguon": "Chương 5, mục 2 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 2; slide-vi 05"
         },
         {
           "id": "c5-12",
@@ -2660,7 +3128,7 @@
           ],
           "giai_thich": "Slide: ví dụ client-server là web (Apache, IIS và trình duyệt), FTP; ví dụ P2P là Skype, BitTorrent.",
           "kho": false,
-          "nguon": "Chương 5, mục 2 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 2; slide-vi 05"
         },
         {
           "id": "c5-13",
@@ -2673,7 +3141,7 @@
           ],
           "giai_thich": "Dc-s có thành phần N·F/us: server phải gửi N bản file nên thời gian tăng tuyến tính theo N. P2P thì tự mở rộng vì mỗi peer đóng góp thêm năng lực upload.",
           "kho": false,
-          "nguon": "Chương 5, thời gian phân phối file (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 9; slide-en Chapter 2"
         },
         {
           "id": "c5-14",
@@ -2686,7 +3154,7 @@
           ],
           "giai_thich": "Trong công thức DP2P có mẫu số us + Σui: mỗi peer thêm vào làm tăng tổng năng lực upload, nên thời gian không tăng tuyến tính như client-server.",
           "kho": true,
-          "nguon": "Chương 5, thời gian phân phối file (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 9; slide-en Chapter 2"
         },
         {
           "id": "c5-15",
@@ -2699,20 +3167,7 @@
           ],
           "giai_thich": "Slide-en: tracker theo dõi các peer; torrent là nhóm peer trao đổi chunk. Peer mới có 0 chunk, đăng ký với tracker để lấy danh sách peer. Đáp án nói \"tracker là nhóm peer trao đổi chunk, torrent theo dõi peer\" đã đảo hai khái niệm. Tracker không lưu file để phát, và cũng không chọn chunk hiếm nhất (đó là việc của từng peer).",
           "kho": false,
-          "nguon": "Chương 5, BitTorrent (bổ sung slide-en Chapter 2)"
-        },
-        {
-          "id": "c5-16",
-          "hoi": "Trong BitTorrent, file được chia thành các chunk kích thước bao nhiêu theo slide-en?",
-          "dap_an": [
-            "256 Kb",
-            "512 Kb",
-            "64 Kb",
-            "1 Mb"
-          ],
-          "giai_thich": "Slide-en ghi file chia thành chunk 256 Kb. Các con số khác là kích thước dễ đoán nhầm.",
-          "kho": true,
-          "nguon": "Chương 5, BitTorrent (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 9; slide-en Chapter 2"
         },
         {
           "id": "c5-17",
@@ -2725,7 +3180,7 @@
           ],
           "giai_thich": "Nguyên tắc xin chunk là rarest first: chunk ít peer có nhất được xin trước, để chunk hiếm không bị mất khi peer rời đi (churn).",
           "kho": false,
-          "nguon": "Chương 5, BitTorrent (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 9; slide-en Chapter 2"
         },
         {
           "id": "c5-18",
@@ -2738,7 +3193,7 @@
           ],
           "giai_thich": "Tit-for-tat: gửi cho 4 peer đang gửi cho mình nhanh nhất, xét lại mỗi 10 s; các peer khác bị choked. Mốc 30 s là chu kỳ optimistically unchoke, dễ nhầm với 10 s.",
           "kho": true,
-          "nguon": "Chương 5, BitTorrent (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 9; slide-en Chapter 2"
         },
         {
           "id": "c5-19",
@@ -2751,7 +3206,7 @@
           ],
           "giai_thich": "Mỗi 30 s peer chọn ngẫu nhiên một peer (đang bị choked) để gửi chunk. Nhờ vậy peer mới có cơ hội nhận dữ liệu và có thể trở thành một trong 4 peer \"đối tác\" tốt nhất.",
           "kho": true,
-          "nguon": "Chương 5, BitTorrent (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 9; slide-en Chapter 2"
         },
         {
           "id": "c5-20",
@@ -2764,7 +3219,7 @@
           ],
           "giai_thich": "Slide-en: churn là việc peer có thể đến và đi bất kỳ lúc nào. Peer mới có 0 chunk là trạng thái lúc vừa tham gia, không phải churn.",
           "kho": false,
-          "nguon": "Chương 5, BitTorrent (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 9; slide-en Chapter 2"
         },
         {
           "id": "c5-21",
@@ -2777,7 +3232,7 @@
           ],
           "giai_thich": "Bốn yêu cầu: truyền dữ liệu đáng tin cậy, thời gian (độ trễ), băng thông, bảo mật dữ liệu. Định tuyến và địa chỉ IP là việc của tầng network.",
           "kho": false,
-          "nguon": "Chương 5, mục 3 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 3; slide-vi 05"
         },
         {
           "id": "c5-22",
@@ -2790,7 +3245,7 @@
           ],
           "giai_thich": "TCP cần thiết lập kết nối, truyền tin cậy, chậm hơn vì có kiểm soát. UDP không kết nối, không handshake, có thể mất hoặc sai thứ tự, nhưng nhanh hơn.",
           "kho": false,
-          "nguon": "Chương 5, mục 3 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 3; slide-vi 05"
         },
         {
           "id": "c5-23",
@@ -2803,7 +3258,7 @@
           ],
           "giai_thich": "Non-persistent: mỗi object mở một kết nối TCP riêng, tốn khoảng 2·RTT + thời gian truyền cho mỗi object. Persistent: server giữ kết nối mở, nhiều object đi qua cùng kết nối. Cả hai đều chạy trên TCP.",
           "kho": false,
-          "nguon": "Chương 5, HTTP (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 4; slide-en Chapter 2"
         },
         {
           "id": "c5-24",
@@ -2816,7 +3271,7 @@
           ],
           "giai_thich": "Một RTT để thiết lập kết nối TCP, một RTT cho request và bắt đầu nhận response, cộng thời gian truyền file: khoảng 2·RTT + thời gian truyền cho mỗi object.",
           "kho": true,
-          "nguon": "Chương 5, HTTP (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 4; slide-en Chapter 2"
         },
         {
           "id": "c5-25",
@@ -2829,7 +3284,7 @@
           ],
           "giai_thich": "Có 4 object, mỗi object tốn 2·RTT = 100 ms, tải lần lượt nên tổng 4 × 100 = 400 ms. 200 ms là chỉ tính 1·RTT mỗi object. 300 ms là quên file HTML. 100 ms là chỉ tính một object.",
           "kho": true,
-          "nguon": "Chương 5, HTTP (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 4; slide-en Chapter 2"
         },
         {
           "id": "c5-26",
@@ -2842,7 +3297,7 @@
           ],
           "giai_thich": "Request (ASCII): dòng yêu cầu (method, URL, version), header, dòng trống, body. Dòng trạng thái là phần đầu của response, không phải request.",
           "kho": false,
-          "nguon": "Chương 5, HTTP (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 5; slide-en Chapter 2"
         },
         {
           "id": "c5-27",
@@ -2855,7 +3310,7 @@
           ],
           "giai_thich": "Slide-en liệt kê bốn method: GET, POST, HEAD, PUT. SEND, FETCH không phải method HTTP. MAIL FROM là lệnh của SMTP.",
           "kho": false,
-          "nguon": "Chương 5, HTTP (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 5; slide-en Chapter 2"
         },
         {
           "id": "c5-28",
@@ -2868,7 +3323,7 @@
           ],
           "giai_thich": "301 Moved Permanently. Các phương án còn lại là cách diễn đạt gần với 304 Not Modified (dùng trong conditional GET), 404 Not Found và 400 Bad Request.",
           "kho": false,
-          "nguon": "Chương 5, HTTP (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 5; slide-en Chapter 2"
         },
         {
           "id": "c5-29",
@@ -2881,7 +3336,7 @@
           ],
           "giai_thich": "Slide-en: 505 HTTP Version Not Supported. Internal Server Error, Service Unavailable và Server Version Not Allowed không phải nghĩa của mã 505 theo slide.",
           "kho": true,
-          "nguon": "Chương 5, HTTP (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 5; slide-en Chapter 2"
         },
         {
           "id": "c5-30",
@@ -2894,7 +3349,7 @@
           ],
           "giai_thich": "HTTP là giao thức \"không trạng thái\" (stateless): mỗi request độc lập. Cookie giúp server nhớ trạng thái người dùng giữa các request. Mã hóa là việc của TLS; tin cậy là việc của TCP.",
           "kho": false,
-          "nguon": "Chương 5, cookie (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 6; slide-en Chapter 2"
         },
         {
           "id": "c5-31",
@@ -2907,7 +3362,7 @@
           ],
           "giai_thich": "Server gửi Set-cookie trong response; trình duyệt lưu file cookie và gửi lại dòng Cookie trong các request sau; server tra cơ sở dữ liệu của mình. Đáp án có \"Cookie trong response, Set-cookie trong request\" đã đảo chiều hai dòng này. Đáp án đặt file cookie ở proxy và cơ sở dữ liệu ở trình duyệt là sai vị trí. Đáp án có bảng định tuyến không liên quan đến cookie.",
           "kho": true,
-          "nguon": "Chương 5, cookie (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 6; slide-en Chapter 2"
         },
         {
           "id": "c5-32",
@@ -2920,7 +3375,7 @@
           ],
           "giai_thich": "Web cache trả object từ chỗ gần client, giảm thời gian đáp ứng và giảm lưu lượng trên đường truy cập ra ISP. Chia object thành frame xen kẽ là HTTP/2.",
           "kho": false,
-          "nguon": "Chương 5, web cache (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 6; slide-en Chapter 2"
         },
         {
           "id": "c5-33",
@@ -2933,7 +3388,7 @@
           ],
           "giai_thich": "Conditional GET: request kèm If-modified-since; nếu object chưa đổi, server trả 304 Not Modified và không gửi lại object, tiết kiệm băng thông. 301 là chuyển hẳn địa chỉ.",
           "kho": true,
-          "nguon": "Chương 5, conditional GET (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 6; slide-en Chapter 2"
         },
         {
           "id": "c5-34",
@@ -2946,7 +3401,7 @@
           ],
           "giai_thich": "HTTP/2 giảm head-of-line blocking bằng cách chia object thành frame và gửi xen kẽ. HTTP/3 chạy trên QUIC/UDP, thêm bảo mật và kiểm soát tắc nghẽn. Đáp án nói \"HTTP/2 chạy trên QUIC, HTTP/3 chia frame xen kẽ\" đã đảo hai phiên bản. Cookie và conditional GET đã có từ trước, không phải cải tiến của HTTP/2, HTTP/3.",
           "kho": true,
-          "nguon": "Chương 5, HTTP (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 7; slide-en Chapter 2"
         },
         {
           "id": "c5-35",
@@ -2959,7 +3414,7 @@
           ],
           "giai_thich": "Ba thành phần: user agent, mail server (hộp thư đến và hàng đợi gửi đi), giao thức SMTP giữa các mail server. MX là loại bản ghi DNS, không phải giao thức.",
           "kho": false,
-          "nguon": "Chương 5, e-mail (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 8; slide-en Chapter 2"
         },
         {
           "id": "c5-36",
@@ -2972,7 +3427,7 @@
           ],
           "giai_thich": "SMTP dùng TCP port 25, truyền trực tiếp từ server gửi đến server nhận. Port 53 là DNS, port 80 là web.",
           "kho": false,
-          "nguon": "Chương 5, e-mail (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 8; slide-en Chapter 2"
         },
         {
           "id": "c5-37",
@@ -2985,7 +3440,7 @@
           ],
           "giai_thich": "Slide-en: SMTP có 3 pha là bắt tay (handshake), truyền thông điệp, đóng. Xác thực và mã hóa không nằm trong 3 pha được nêu.",
           "kho": false,
-          "nguon": "Chương 5, e-mail (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 8; slide-en Chapter 2"
         },
         {
           "id": "c5-38",
@@ -2998,7 +3453,7 @@
           ],
           "giai_thich": "Nội dung thư kết thúc bằng một dòng chỉ chứa dấu chấm. QUIT là lệnh đóng phiên, gửi sau khi kết thúc thư. Dòng trống chỉ là ranh giới header và body. Không có lệnh END.",
           "kho": true,
-          "nguon": "Chương 5, e-mail (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 8; slide-en Chapter 2"
         },
         {
           "id": "c5-39",
@@ -3011,7 +3466,7 @@
           ],
           "giai_thich": "HTTP: client kéo dữ liệu về (pull). SMTP: client đẩy thư đi (push). SMTP yêu cầu thông điệp 7-bit ASCII và dùng kết nối persistent.",
           "kho": true,
-          "nguon": "Chương 5, e-mail (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 8; slide-en Chapter 2"
         },
         {
           "id": "c5-40",
@@ -3024,7 +3479,7 @@
           ],
           "giai_thich": "Nhận và đọc thư dùng giao thức truy cập như IMAP (giữ thư và thư mục trên server). SMTP chỉ dùng để gửi và chuyển thư giữa các server.",
           "kho": false,
-          "nguon": "Chương 5, e-mail (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 8; slide-en Chapter 2"
         },
         {
           "id": "c5-41",
@@ -3037,7 +3492,7 @@
           ],
           "giai_thich": "Socket là cánh cửa giữa ứng dụng và giao thức transport (TCP, UDP), một end-point của liên kết giữa hai ứng dụng, giao diện lập trình mạng ở tầng Transport. Windows có Winsock API.",
           "kho": false,
-          "nguon": "Chương 5, mục 4 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 1; slide-vi 05"
         },
         {
           "id": "c5-42",
@@ -3050,7 +3505,7 @@
           ],
           "giai_thich": "5 việc: (1) client-server hay P2P; (2) TCP hay UDP; (3) port ở server và client; (4) giao thức tầng ứng dụng; (5) lập trình. MAC, cáp, mask, gateway là chuyện cấu hình mạng.",
           "kho": false,
-          "nguon": "Chương 5, mục 4 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 11; slide-vi 05"
         },
         {
           "id": "c5-43",
@@ -3063,7 +3518,7 @@
           ],
           "giai_thich": "Server: tạo socket, bind gắn với port, listen lắng nghe, accept chờ và chấp nhận kết nối, trao đổi dữ liệu, close. Phải bind trước listen, listen trước accept. connect() là hàm của client.",
           "kho": false,
-          "nguon": "Chương 5, mục 4 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 11; slide-vi 05"
         },
         {
           "id": "c5-44",
@@ -3076,7 +3531,7 @@
           ],
           "giai_thich": "accept() tạo socket MỚI cho từng kết nối (connectionSocket trong ví dụ Python), còn socket lắng nghe (\"cửa chào\") vẫn mở để chờ client khác. Nhờ vậy server phục vụ được nhiều client.",
           "kho": false,
-          "nguon": "Chương 5, mục 4 và lỗi thường gặp (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 11; slide-vi 05"
         },
         {
           "id": "c5-45",
@@ -3089,7 +3544,7 @@
           ],
           "giai_thich": "Client: socket() → connect() tới server → send/receive → close(). accept, listen, bind là các hàm phía server.",
           "kho": false,
-          "nguon": "Chương 5, mục 4 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 11; slide-vi 05"
         },
         {
           "id": "c5-46",
@@ -3102,7 +3557,7 @@
           ],
           "giai_thich": "SOCK_STREAM là socket dòng byte (TCP); SOCK_DGRAM là socket datagram (UDP). AF_INET chỉ họ địa chỉ IPv4 cho cả hai. Đáp án gán SOCK_DGRAM cho TCP và SOCK_STREAM cho UDP đã đảo hai loại. Không có AF_TCP hay AF_UDP; SOCK_RAW không phải tham số dùng cho UDP trong ví dụ của slide.",
           "kho": true,
-          "nguon": "Chương 5, ví dụ Python (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 11; slide-en Chapter 2"
         },
         {
           "id": "c5-47",
@@ -3115,7 +3570,7 @@
           ],
           "giai_thich": "UDP: socket(AF_INET, SOCK_DGRAM), bind(('', 12000)), rồi lặp recvfrom(2048) và sendto(...) về địa chỉ client. Không có listen/accept/connect vì UDP không kết nối. recv(1024) là hàm client TCP dùng trong ví dụ.",
           "kho": false,
-          "nguon": "Chương 5, UDP không connection (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 11; slide-en Chapter 2"
         },
         {
           "id": "c5-48",
@@ -3128,7 +3583,7 @@
           ],
           "giai_thich": "UDP không handshake: người gửi tự gắn IP và port đích vào mỗi gói; người nhận lấy IP và port nguồn từ gói nhận được (recvfrom trả về địa chỉ đó) để sendto trả lời.",
           "kho": false,
-          "nguon": "Chương 5, UDP không connection (bổ sung slide-en Chapter 2)"
+          "nguon": "TT Chương 5, mục 11; slide-en Chapter 2"
         },
         {
           "id": "c5-49",
@@ -3141,20 +3596,163 @@
           ],
           "giai_thich": "Ứng dụng mạng chạy trên các end-system (máy đầu cuối) và liên lạc với nhau qua mạng. Router và switch chỉ xử lý tới tầng network và tầng link, không chạy ứng dụng của người dùng.",
           "kho": false,
-          "nguon": "Chương 5, mục 1 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 1; slide-vi 05"
         },
         {
-          "id": "c5-50",
-          "hoi": "Trên Windows, thư viện lập trình socket được slide nhắc tới là gì?",
+          "id": "c5-51",
+          "hoi": "Dịch vụ nào cả TCP lẫn UDP đều KHÔNG cung cấp?",
           "dap_an": [
-            "Winsock API",
-            "Win32 Pipe",
-            "NetBIOS API",
-            "WinHTTP API"
+            "Bảo đảm thời gian và thông lượng tối thiểu",
+            "Kiểm soát luồng để không ngập bên nhận",
+            "Truyền tin cậy giữa hai tiến trình",
+            "Đưa dữ liệu tới đúng tiến trình nhận"
           ],
-          "giai_thich": "Slide ghi Windows có thư viện Winsock API cho lập trình socket. Các tên còn lại không được nhắc trong slide.",
+          "giai_thich": "TCP có truyền tin cậy, kiểm soát luồng và kiểm soát tắc nghẽn. Cả hai đều đưa dữ liệu tới đúng tiến trình nhờ port. Không giao thức nào hứa về thời gian, thông lượng tối thiểu hay bảo mật.",
           "kho": false,
-          "nguon": "Chương 5, mục 4 (slide-vi 05)"
+          "nguon": "TT Chương 5, mục 3; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-52",
+          "hoi": "Ứng dụng nào chịu được mất một ít dữ liệu nhưng rất nhạy với độ trễ (hàng chục mili giây)?",
+          "dap_an": [
+            "Gọi thoại qua Internet",
+            "Tải file cài đặt",
+            "Gửi thư điện tử",
+            "Duyệt trang web"
+          ],
+          "giai_thich": "Thoại và họp video chịu được mất mát nhỏ nhưng cần trễ thấp và một mức thông lượng tối thiểu. File, email và web không được mất dữ liệu, thông lượng co giãn và không nhạy thời gian.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 3; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-53",
+          "hoi": "Trang web có 1 file HTML và 10 ảnh nhỏ, RTT = 100 ms, bỏ qua thời gian truyền. Dùng persistent HTTP có pipelining trên một kết nối, tổng thời gian tải khoảng bao nhiêu?",
+          "dap_an": [
+            "300 ms",
+            "1200 ms",
+            "2200 ms",
+            "200 ms"
+          ],
+          "giai_thich": "1 RTT mở kết nối, 1 RTT lấy HTML, rồi 10 yêu cầu ảnh gửi liền nhau tốn thêm khoảng 1 RTT: 3 × 100 = 300 ms. 2200 ms là non-persistent lần lượt (11 × 2 RTT), 1200 ms là persistent nhưng xin từng ảnh một.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 4; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-54",
+          "hoi": "Trình duyệt nhận mã 301 thì nên làm gì?",
+          "dap_an": [
+            "Lấy địa chỉ mới ở dòng Location rồi gửi yêu cầu tới đó",
+            "Dùng bản đang có trong cache vì object chưa thay đổi",
+            "Báo cho người dùng biết object không có trên server",
+            "Gửi lại yêu cầu bằng một phiên bản HTTP thấp hơn"
+          ],
+          "giai_thich": "301 Moved Permanently: object đã chuyển chỗ, địa chỉ mới ghi ở Location. Dùng bản cache ứng với 304, không tìm thấy là 404, sai phiên bản HTTP là 505.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 5; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-55",
+          "hoi": "Access link 1,54 Mbps, các trình duyệt yêu cầu tổng cộng 1,5 Mbps dữ liệu. Đặt web cache với tỉ lệ trúng (hit rate) 0,4. Mức sử dụng access link còn khoảng bao nhiêu?",
+          "dap_an": [
+            "58%",
+            "39%",
+            "97%",
+            "40%"
+          ],
+          "giai_thich": "Chỉ 60% yêu cầu phải đi ra ngoài: 0,6 × 1,5 = 0,9 Mbps, chia 1,54 được khoảng 0,58. 39% là lấy nhầm phần trúng cache (0,4 × 1,5 / 1,54). 97% là mức khi chưa có cache.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 6; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-56",
+          "hoi": "File F, server upload us = 10u, mỗi peer upload u, F/u = 1 giờ, tốc độ download đủ lớn, N = 30 peer. Thời gian phân phối tối thiểu theo client-server và P2P lần lượt là bao nhiêu?",
+          "dap_an": [
+            "3 giờ và 0,75 giờ",
+            "3 giờ và 1 giờ",
+            "30 giờ và 0,75 giờ",
+            "0,75 giờ và 3 giờ"
+          ],
+          "giai_thich": "Client-server: NF/us = 30/10 = 3 giờ. P2P: NF/(us + Nu) = 30/(10 + 30) = 0,75 giờ, lớn hơn F/us = 0,1 giờ nên là giá trị quyết định.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 9; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-57",
+          "hoi": "Trong DASH, ai quyết định xin chunk video ở mức chất lượng nào?",
+          "dap_an": [
+            "Client, dựa vào băng thông nó đo được",
+            "Server, dựa vào số người đang xem",
+            "Router, dựa vào độ dài của hàng đợi",
+            "DNS server, dựa vào vị trí người xem"
+          ],
+          "giai_thich": "DASH đặt phần \"thông minh\" ở client: client đọc manifest file, đo băng thông, rồi chọn khi nào xin, xin mức nào và xin từ đâu. Server chỉ chứa sẵn các chunk ở nhiều mức.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 10; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-58",
+          "hoi": "Client-side buffering và playout delay giúp giải quyết vấn đề gì khi xem video?",
+          "dap_an": [
+            "Độ trễ giữa các gói lúc nhanh lúc chậm (jitter)",
+            "Kích thước file video quá lớn so với ổ đĩa",
+            "Video bị sao chép trái phép trên đường truyền",
+            "Server không biết người xem đang ở nơi nào"
+          ],
+          "giai_thich": "Video phải phát với tốc độ đều nhưng mạng có độ trễ thay đổi. Client để dành sẵn một đoạn trong bộ đệm rồi mới phát, nhờ đó vẫn phát đều khi gói tới lúc nhanh lúc chậm.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 10; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-59",
+          "hoi": "CDN kiểu \"enter deep\" khác kiểu \"bring home\" ở điểm nào?",
+          "dap_an": [
+            "Enter deep đặt rất nhiều server trong access network; bring home đặt ít cụm lớn ở gần",
+            "Enter deep đặt ít cụm server lớn ở gần; bring home đặt rất nhiều server trong access network",
+            "Enter deep lưu video ngay trên máy người xem; bring home lưu ở một data center duy nhất",
+            "Enter deep dùng giao thức UDP để gửi video; bring home dùng giao thức TCP để gửi video"
+          ],
+          "giai_thich": "Enter deep (Akamai) đưa server vào sâu trong nhiều access network, sát người dùng. Bring home (Limelight) đặt ít cụm lớn hơn tại các POP gần access network.",
+          "kho": true,
+          "nguon": "TT Chương 5, mục 10; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-60",
+          "hoi": "DNS giúp chuyển người xem từ trang gốc sang CDN bằng loại bản ghi nào?",
+          "dap_an": [
+            "CNAME",
+            "MX",
+            "PTR",
+            "SOA"
+          ],
+          "giai_thich": "DNS của trang gốc trả CNAME trỏ sang tên miền của CDN. Sau đó DNS của CDN chọn một server phù hợp và trả địa chỉ IP của server đó.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 10; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-61",
+          "hoi": "Trong HTTP/1.1, head-of-line (HOL) blocking là hiện tượng gì?",
+          "dap_an": [
+            "Object nhỏ phải chờ vì xếp hàng sau một object lớn",
+            "Server từ chối mọi yêu cầu khi có quá nhiều client",
+            "Client phải mở lại kết nối TCP cho mỗi object mới",
+            "Cache trả về bản cũ vì chưa hỏi lại server gốc"
+          ],
+          "giai_thich": "HTTP/1.1 trả các object theo đúng thứ tự xin trên một kết nối, nên object nhỏ kẹt sau object lớn. HTTP/2 giảm việc này bằng cách chia object thành frame rồi gửi xen kẽ.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 7; slide-en Chapter 2"
+        },
+        {
+          "id": "c5-62",
+          "hoi": "Một TCP server đang phục vụ 3 client cùng lúc thì có bao nhiêu socket?",
+          "dap_an": [
+            "4: một socket chờ và ba socket kết nối",
+            "1: mọi client dùng chung một socket",
+            "3: mỗi client dùng riêng một socket",
+            "6: mỗi client cần hai socket ở server"
+          ],
+          "giai_thich": "Socket ban đầu chỉ để chờ khách mới. Mỗi lần accept() trả về một socket mới cho một client, nên có 1 + 3 = 4 socket. Một socket cho mọi client là cách làm của UDP.",
+          "kho": false,
+          "nguon": "TT Chương 5, mục 11; slide-vi 05; slide-en Chapter 2"
         }
       ]
     },

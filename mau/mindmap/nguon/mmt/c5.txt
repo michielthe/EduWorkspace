@@ -1,0 +1,40 @@
+= Chương 5: Tầng ứng dụng
+# A\\Nền tảng
+## 1. Tiến trình, socket, port
+- Địa chỉ tiến trình = **IP + port**. Client **mở lời**, server **chờ**. Port: HTTP 80, SMTP 25, DNS 53, FTP 21
+## 2. Kiến trúc
+- **Client--server**: luôn bật, IP cố định. **P2P**: tự mở rộng, khó quản lý
+## 3. TCP và UDP
+- TCP: tin cậy, kiểm soát luồng, nghẽn. **Cả hai không có**: thời gian, throughput, bảo mật. **TLS**: mã hóa, toàn vẹn, xác thực
+# B\\Web
+## 4. HTTP: kết nối
+- TCP 80, **stateless**. Persistent: giữ kết nối, thêm khoảng 1 RTT
+* Non-persistent: mỗi object 2 RTT + thời gian truyền
++ HTML + 10 ảnh, RTT 100 ms: 2200 ms so với 300 ms
+## 5. Thông điệp
+- GET, POST (body), HEAD (chỉ header), PUT (thay file). 200, 301, **304**, 400, 404, 505
+## 6. Cookie, cache
+- Cookie 4 phần: Set-cookie, Cookie, file ở máy, database. **Conditional GET**: If-modified-since, trả 304
++ Hit 0,4: link từ 97% xuống 58%
+## 7. HTTP/2, HTTP/3
+- **/2**: chia frame, xen kẽ, server push. **/3**: trên **UDP**, kiểm soát từng object, có bảo mật
+# C\\Email, P2P,\\video
+## 8. Email
+- **SMTP** đẩy, TCP 25, ASCII 7 bit. **IMAP** lấy thư, thư ở server
+## 9. P2P, BitTorrent
+* $D_{cs}\ge\max\{NF/u_s,\ F/d_{min}\}$\\ $D_{P2P}\ge\max\{F/u_s,\ F/d_{min},\ NF/(u_s+\sum u_i)\}$
+- **Tracker** giữ danh sách. Xin: **rarest first**. Gửi: **tit-for-tat**, 4 peer, 10 giây; 30 giây thử peer mới
+## 10. Video, CDN
+- **DASH**: chunk nhiều mức, manifest, **client** chọn mức. Buffer chống jitter
+- **CDN**: enter deep (nhiều, sát người dùng), bring home (ít, lớn, gần). Chuyển hướng bằng **CNAME**
+# D\\Lập trình
+## 11. Socket
+- TCP server: `socket bind listen accept`; client: `socket connect`. **accept** tạo socket mới
+- UDP: `sendto`, `recvfrom`; địa chỉ đích gắn vào **từng gói**
+# E\\Dễ nhầm
+## 304 và 404
+- Bản cache còn mới; không có object
+## SMTP, IMAP
+- Đẩy đi; lấy về
+## Cache, CDN
+- Phía **người dùng** đặt; phía **nội dung** thuê

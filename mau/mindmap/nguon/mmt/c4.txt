@@ -1,0 +1,30 @@
+= Chương 4: Mô hình OSI và TCP/IP
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[x=0.8cm,y=0.5cm,every node/.style={font=\scriptsize}]\foreach \y/\n/\s in {3/message/4,2/segment/3,1/datagram/2,0/frame/1}{\node[anchor=east]at(0.8,\y+0.4){\n};\draw[gy,fill=white](4,\y)rectangle node{M}++(1.6,0.8);\ifnum\s<4\draw[gy,fill=b1!25](3,\y)rectangle node{Ht}++(1,0.8);\fi\ifnum\s<3\draw[gy,fill=b2!30](2,\y)rectangle node{Hn}++(1,0.8);\fi\ifnum\s<2\draw[gy,fill=ybg](1,\y)rectangle node{Hl}++(1,0.8);\draw[gy,fill=ybg](5.6,\y)rectangle node{FCS}++(1,0.8);\fi}\end{tikzpicture}}
+# A\\Ý tưởng
+## 1. Vì sao chia tầng
+- Tầng N **phục vụ** tầng N+1, **dùng** dịch vụ tầng N$-$1. Hai tầng cùng cấp nói chuyện bằng **giao thức**
+- Giảm phức tạp, dễ quản lý. **Modularization**: đổi bên trong một tầng không ảnh hưởng tầng khác
++ Hàng không: vé, hành lý, cổng, đường băng, bay
+# B\\Hai mô hình
+## 2. OSI 7 tầng
+- **ISO**, công bố **1984**, khung **tham chiếu**
+- **7** Application: dịch vụ cho ứng dụng\\ **6** Presentation: mã hóa, nén\\ **5** Session: đồng bộ, checkpoint, khôi phục
+- **4** Transport: tiến trình tới tiến trình, **segment**\\ **3** Network: host tới host, định tuyến, **packet**\\ **2** Data link: hai nút kề nhau, **frame**\\ **1** Physical: **bit** trên đường truyền
+## 3. TCP/IP
+- **Cerf và Kahn 1974**, chạy thật. 4 tầng (slide Việt) hoặc 5 tầng (slide Anh). Không có Presentation, Session
+- Application: HTTP, SMTP, DNS, DHCP, FTP\\ Transport: TCP, UDP\\ Network: IP, ICMP, OSPF, BGP\\ Link: Ethernet, WiFi, PPP
+# C\\Gói tin đi
+## 4. Đóng gói, phân rã
+- \giua\hbA
+- Ht chứa **port**, Hn chứa **IP**, Hl chứa **MAC**. Bên nhận bóc đúng header của tầng mình
++ Message 1000 byte, TCP 20 + IP 20: datagram 1040 byte
+## 5. Thiết bị
+- Hub: tầng 1. **Switch: tầng 2. Router: tầng 3.** Host: đủ mọi tầng
+- Qua router: đóng **frame mới**, MAC đổi theo từng chặng
+# D\\Dễ nhầm
+## DNS, DHCP
+- Là tầng **ứng dụng**, không phải tầng mạng
+## Transport, Network, Data link
+- Hai **tiến trình**; hai **host**; hai **nút kề nhau**
+## Trailer
+- Chỉ **frame** có FCS ở cuối

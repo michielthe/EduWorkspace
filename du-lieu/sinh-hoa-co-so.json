@@ -1,7 +1,7 @@
 {
   "mon": "Sinh hóa cơ sở",
   "ma_mon": "sinh-hoa-co-so",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -209,10 +209,10 @@
           "dap_an": [
             "CH3COOH và CH3COO-",
             "H2SO4 và Na+",
-            "NH3 và NH2-",
+            "H3O+ và OH-",
             "HCl và Cl2"
           ],
-          "giai_thich": "Cặp liên hợp hơn kém nhau đúng một proton: acetic acid mất H+ thành acetate.",
+          "giai_thich": "Cặp liên hợp hơn kém nhau đúng một proton: acetic acid mất H+ thành acetate. H3O+ và OH- hơn kém nhau hai proton nên không phải cặp liên hợp.",
           "kho": false,
           "nguon": "TT Chương 1, mục 1.3"
         },

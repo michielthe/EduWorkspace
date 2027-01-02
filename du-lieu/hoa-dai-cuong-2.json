@@ -1,7 +1,7 @@
 {
   "mon": "Hóa đại cương 2",
   "ma_mon": "hoa-dai-cuong-2",
-  "phien_ban": 4,
+  "phien_ban": 5,
   "chuong": [
     {
       "id": "c1",
@@ -2079,9 +2079,9 @@
             "$-212{,}3\\ \\mathrm{kJ}$",
             "$-106{,}1\\ \\mathrm{kJ}$",
             "$212{,}3\\ \\mathrm{kJ}$",
-            "$-2{,}123 \\cdot 10^{5}\\ \\mathrm{J}$"
+            "$-424{,}5\\ \\mathrm{kJ}$"
           ],
-          "giai_thich": "$\\Delta G^\\circ = -nFE^\\circ = -2 \\times 96485 \\times 1{,}10 \\approx -2{,}123 \\cdot 10^{5}\\ \\mathrm{J} = -212{,}3\\ \\mathrm{kJ}$. Quên $n$ cho $-106$; $\\Delta G^\\circ < 0$ khi $E^\\circ > 0$ (phản ứng tự diễn ra).",
+          "giai_thich": "$\\Delta G^\\circ = -nFE^\\circ = -2 \\times 96485 \\times 1{,}10 \\approx -2{,}123 \\cdot 10^{5}\\ \\mathrm{J} = -212{,}3\\ \\mathrm{kJ}$. Quên $n$ cho $-106{,}1$; dùng $n = 4$ cho $-424{,}5$; $\\Delta G^\\circ < 0$ khi $E^\\circ > 0$ (phản ứng tự diễn ra).",
           "kho": false,
           "nguon": "TT Chương 6, mục A.3; slide Chương 6, trang 21"
         },

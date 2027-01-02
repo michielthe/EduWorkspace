@@ -121,13 +121,8 @@ main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px
 .item:hover:not(:disabled) .item-go{transform:translateX(3px)}
 .item-go.soon{color:var(--muted);font-weight:400}
 
-.toggle{display:flex;align-items:center;gap:14px;padding:14px 16px;cursor:pointer}
-.toggle input{position:absolute;opacity:0;pointer-events:none}
 .switch{flex:none;width:46px;height:26px;border-radius:13px;background:var(--line);position:relative;transition:background .25s}
 .switch::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--surface);box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .25s var(--ease)}
-.toggle input:checked + .switch{background:var(--accent)}
-.toggle input:checked + .switch::after{transform:translateX(20px)}
-.toggle input:focus-visible + .switch{outline:3px solid var(--accent);outline-offset:2px}
 .crumbs{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
 .resume-box{padding:22px;display:flex;flex-direction:column;gap:14px}
 
@@ -490,8 +485,6 @@ input[type="number"]:focus{outline:3px solid var(--accent-soft);border-color:var
 .tw-row .item{padding:18px 20px}
 .tw-row .item-name{font-size:1.05rem}
 .badge.xong{background:var(--c,var(--accent));color:var(--on-accent)}
-.tw-mix{display:inline-flex;align-items:center;gap:10px;font-size:.92rem;color:var(--muted);cursor:pointer;min-height:44px}
-.tw-mix input{width:18px;height:18px;accent-color:var(--accent)}
 .tw-tabs{display:flex;gap:24px;border-bottom:1px solid var(--line)}
 .tw-tabs button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:10px 2px;cursor:pointer;color:var(--muted);font-weight:500}
 .tw-tabs button.on{color:var(--ink);border-bottom-color:var(--accent)}
@@ -660,7 +653,6 @@ input[type="number"]:focus{outline:3px solid var(--accent-soft);border-color:var
   .meter{max-width:none}
   .modal .list{grid-template-columns:minmax(0,1fr)}
 
-  .toggle{padding:18px 20px}
 
   /* ----- Làm bài: câu hỏi bên trái, bảng câu hỏi đánh số bên phải ----- */
   .p-quiz{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,21vw,392px);column-gap:28px;row-gap:0;align-items:start}
@@ -807,7 +799,6 @@ input[type="number"]:focus{outline:3px solid var(--accent-soft);border-color:var
   .page.wide>.crumbs{margin-bottom:-14px}
 
   /* ----- Danh sách chương ----- */
-  .toggle{flex-direction:row-reverse;justify-content:space-between}
   .item{padding:10px 12px;gap:12px}
   .item-row .doc-chip{width:52px;padding:0}
   .doc-chip span{display:none}
@@ -943,8 +934,6 @@ span.mh .badge i,span.mh .badge img{width:100%;height:100%}
 .dau>.meter{width:min(100%,420px);max-width:none;height:6px;margin:0;background:color-mix(in srgb,var(--c) 22%,var(--surface))}
 .dau>.meter i{background:var(--c)}
 .dau-nut{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;margin-top:6px}
-.dau .toggle{padding:0;gap:10px;min-height:44px;font-size:.95rem}
-.dau .switch{background:color-mix(in srgb,var(--c) 30%,var(--surface))}
 
 /* ----- Chương: vòng tiến độ và tên ----- */
 .chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:6px 28px;margin-inline:-12px}
@@ -1247,7 +1236,6 @@ main:has(>.p-quiz){overflow-x:clip}
   .dau h1{min-height:52px;font-size:1.55rem}
   .dau>.po-sub,.dau-nut,.dau>.meter,.dau>p{margin-right:-110px;width:auto}
   .dau-nut{justify-content:space-between;gap:10px;margin-top:4px}
-  .dau .toggle{flex-direction:row-reverse;font-size:.9rem}
 
   /* Chương: mỗi chương một hàng, Tóm tắt nằm cạnh */
   .ocs{gap:10px}
@@ -2102,4 +2090,25 @@ main:has(>.p-hom-nay){min-height:100dvh;background:radial-gradient(620px 420px a
 @media (min-width:760px) and (max-height:760px){
   .hn-hop .hn-lt{grid-auto-rows:36px;min-height:0}
   .hn-chg{height:270px}
+}
+
+/* ---------- Nút Xáo trộn và dòng số lần đã làm ---------- */
+.xao{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:8px 14px 8px 16px;border-radius:14px;font-weight:500;cursor:pointer;
+  background:color-mix(in srgb,var(--c) 16%,var(--surface));color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--c);transition:background .25s,color .25s}
+.xao:hover{background:color-mix(in srgb,var(--c) 26%,var(--surface))}
+.xao input{position:absolute;opacity:0;pointer-events:none}
+.xao svg{width:22px;height:22px;fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s}
+.xao .switch{width:42px;height:24px;margin-left:2px;background:color-mix(in srgb,var(--c) 55%,var(--surface))}
+.xao .switch::after{width:18px;height:18px;background:#fff}
+.xao:has(:checked){background:color-mix(in srgb,var(--c) var(--dam-pt),#0b1424);color:#fff}
+.xao:has(:checked) svg{stroke:currentColor}
+.xao:has(:checked) .switch{background:#fff}
+.xao:has(:checked) .switch::after{transform:translateX(18px);background:color-mix(in srgb,var(--c) var(--dam-pt),#0b1424)}
+.xao:has(:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
+.tw-main>.xao{align-self:flex-start;margin-top:14px}
+.oc-sub:has(span+span){display:flex;flex-wrap:wrap;column-gap:10px}
+.oc-sub span+span{white-space:nowrap}
+@media (max-width:759px){
+  .dau-nut>*{flex:1 1 auto;white-space:nowrap}
+  .dau-nut>#on-nay{order:1;flex-basis:100%}   /* Thi thử và Xáo trộn chung một hàng */
 }

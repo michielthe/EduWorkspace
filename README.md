@@ -23,7 +23,11 @@ web-hoc-tap/
 │  ├─ logo.svg             logo MichielEdu (biểu tượng tab trình duyệt)
 │  ├─ mon/<ma-mon>.svg     biểu tượng của từng môn
 │  └─ gioi-thieu/          ảnh trang tóm tắt dùng ở trang Giới thiệu
-├─ docs/Quy tac mindmap.md  cách làm trang mindmap đầu bản tóm tắt
+├─ docs/
+│  ├─ Quy tac mindmap.md   cách làm trang mindmap đầu bản tóm tắt
+│  ├─ BAN-DO.md            bản đồ code: trang, phần, dữ liệu lưu trên máy (đọc trước khi sửa code)
+│  ├─ graph.html           graph các hàm, mở bằng trình duyệt
+│  └─ lam-moi-graph.py     dựng lại hai file trên sau khi sửa code
 ├─ mau/mindmap/            khuôn, công cụ và nội dung nguồn của mindmap
 ├─ images/                 ảnh cá nhân dùng ở trang chủ (anh-dai-dien.jpg)
 ├─ thu-vien/katex/         thư viện vẽ công thức toán (không cần mạng)

@@ -1,0 +1,39 @@
+= Chương 1: Tổng quan về mạng máy tính
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[x=1cm,y=0.45cm,>={Stealth[length=1.6mm]},every node/.style={font=\scriptsize}]\draw[b2,thick,->](0,0)--(1.5,0)node[midway,above]{proc};\draw[b2,thick,->](1.5,0)--(3,0)node[midway,above]{queue};\draw[b2,thick,->](3,0)--(4.5,0)node[midway,above]{trans};\draw[b2,thick,->](4.5,0)--(6,0)node[midway,above]{prop};\node at(0.75,-0.55){xem header};\node at(2.25,-0.55){chờ};\node at(3.75,-0.55){L/R};\node at(5.25,-0.55){d/s};\end{tikzpicture}}
+# A\\Thành phần
+## 1. Mạng, Internet, giao thức
+- Host (end system), link, packet switch (router, switch). Internet = **mạng của các mạng**
+- **Giao thức**: định dạng, thứ tự thông điệp và hành động kèm theo. Chuẩn: **RFC** của **IETF**
+## 2. Phân loại
+- LAN, MAN, WAN. Unicast 1-1, multicast 1-nhóm, broadcast 1-tất cả
+## 3. Rìa mạng
+- **HFC** (cable): các nhà **dùng chung**, CMTS. **DSL**: **đường riêng**, DSLAM
+- Có dẫn: cáp xoắn, đồng trục, cáp quang (không nhiễu điện từ). Không dẫn: sóng; vệ tinh trễ 270 ms
+# B\\Lõi mạng
+## 4. Chuyển mạch
+- **Forwarding**: cục bộ, cổng vào sang cổng ra. **Routing**: toàn cục, chọn cả đường
+- **Gói**: chia sẻ, hợp dữ liệu bursty, có thể nghẽn. **Mạch**: dành riêng, đảm bảo, lãng phí khi im lặng (FDM, TDM)
+- Store-and-forward: nhận **đủ cả gói** rồi mới gửi tiếp, mỗi link tốn L/R
++ 1 Gbps, mỗi người 100 Mbps, hoạt động 10%: mạch 10 người, gói 35 người
+## 5. Các ISP
+- Access, regional, **tier-1**; **IXP** và peering link; mạng riêng của Google
+# C\\Hiệu năng
+## 6. Độ trễ, mất gói, thông lượng
+- \giua\hbA
+* $d_{nodal}=d_{proc}+d_{queue}+d_{trans}+d_{prop}$
+- $La/R$ tiến tới 1 thì trễ hàng đợi tăng vọt; buffer đầy thì **mất gói**
+- Thông lượng đầu cuối = link **chậm nhất** (bottleneck). `tracert`: gói dò TTL = 1, 2, 3...
++ Đoàn 10 xe: 2 phút qua trạm + 60 phút chạy = 62 phút
+# D\\Còn lại
+## 7. Đồ hình
+- Bus, star (hỏng **nút giữa** là hỏng hết), ring, mesh (tin cậy, đắt)
+## 8. An ninh
+- **Sniffing** nghe lén, **spoofing** giả IP nguồn, **DoS** làm quá tải (botnet)
+- Firewall lọc gói, mặc định chặn. Proxy đứng giữa, thay mặt máy trong mạng
+## 9. Lịch sử
+- 1961 lý thuyết hàng đợi, 1969 ARPAnet, 1983 TCP/IP, đầu 1990 Web
+# E\\Dễ nhầm
+## Truyền, lan truyền
+- L/R theo **cỡ gói**; d/s theo **khoảng cách**
+## Byte, bit
+- L đổi ra **bit** trước khi chia R

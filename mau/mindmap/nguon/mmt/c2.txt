@@ -1,0 +1,38 @@
+= Chương 2: Địa chỉ IP và chia subnet
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[x=0.9cm,y=0.5cm,every node/.style={font=\scriptsize}]\draw[gy,fill=b1!25](0,0)rectangle node{NetID: toàn 1 trong mask}(4,1);\draw[gy,fill=ybg](4,0)rectangle node{HostID: toàn 0}(7.4,1);\node at(4,1.35){/x};\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[x=1.05cm,y=0.5cm,every node/.style={font=\scriptsize}]\foreach \a/\b/\t/\c in {0/2/{.0/26}/b2!30,2/4/{.64/26}/b2!30,4/5/{.128/27}/ybg,5/6/{.160/27}/ybg,6/7/{.192/27}/ybg,7/8/{thừa}/white}{\draw[gy,fill=\c](\a,0)rectangle node{\t}(\b,1);}\end{tikzpicture}}
+# A\\Địa chỉ
+## 1. Vật lý, logic
+- **MAC** 6 byte, tầng 2, gắn trên card (3 byte đầu OUI). **IP** 4 byte, tầng 3, gắn với **interface**
+## 2. IPv4, mask
+- \giua\hbA
+- Octet của mask: 128, 192, 224, 240, 248, 252, 254, 255
+## 3. Net, broadcast, số host
+* Net = IP **AND** mask;\quad Broadcast: HostID toàn 1\\ Số host $=2^m-2$, với $m=32-x$
+* Bước nhảy = 256 $-$ octet của mask
++ 172.100.112.4/19: bước 32, net 172.100.96.0, broadcast 172.100.127.255, 8190 host
+## 4. Phân lớp, public, private
+- Octet đầu: A 1--126 (/8), B 128--191 (/16), C 192--223 (/24), D 224--239 multicast, E dự trữ
+- **Private**: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16. **Loopback**: 127.x.x.x
+# B\\Chia subnet
+## 5. Subnet, CIDR
+- **Subnet**: các interface tới nhau **không qua router**. Dây nối hai router cũng là một subnet
+- **CIDR** a.b.c.d/x: phần mạng dài tùy ý, không theo lớp
+## 6. Cách chia
+* Mượn $n$ bit HostID: $2^n$ subnet, mask dài thêm $n$
++ 172.29.0.0/16 chia 10 subnet: mượn 4 bit, /20, bước nhảy 16
+## 7. VLSM
+- Xếp từ **lớn đến nhỏ**, mỗi subnet một mask: /22 1022 máy, /23 510, /24 254, /25 126, /26 62, /27 30
+- \giua\hbB
+# C\\Cấp phát
+## 8. Lấy địa chỉ, gom đường
+- Host: đặt tay hoặc **DHCP**. Mạng: xin **ISP**. ISP: xin **ICANN** qua 5 registry
+- **Route aggregation**: quảng bá một dòng cho nhiều mạng; có dòng cụ thể hơn thì chọn **longest prefix match**
+- Thiếu địa chỉ: **NAT**, **IPv6** (128 bit)
+# D\\Dễ nhầm
+## Trừ 2 hay không
+- Số host **có** trừ 2; số subnet **không** trừ
+## Mask dài
+- /26 dài hơn /24 nên mạng **nhỏ hơn**
+## 172.32.x.x
+- Là **public**; private chỉ tới 172.31

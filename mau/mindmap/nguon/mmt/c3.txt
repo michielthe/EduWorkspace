@@ -1,0 +1,37 @@
+= Chương 3: DHCP và DNS
+%% \newsavebox\hbA\sbox\hbA{\begin{tikzpicture}[x=0.78cm,y=0.42cm,>={Stealth[length=1.6mm]},every node/.style={font=\scriptsize}]\draw[gy](0,0.3)--(0,-4.3)(4.2,0.3)--(4.2,-4.3);\node at(0,0.7){client :68};\node at(4.2,0.7){server :67};\foreach \y/\t in {0/Discover,-2/Request}{\draw[->,b1,thick](0,\y)--node[above,sloped,inner sep=1pt]{\t}(4.2,\y-0.6);}\foreach \y/\t in {-1/Offer,-3/Ack}{\draw[->,b2,thick](4.2,\y)--node[above,sloped,inner sep=1pt]{\t}(0,\y-0.6);}\end{tikzpicture}}
+%% \newsavebox\hbB\sbox\hbB{\begin{tikzpicture}[x=0.88cm,y=0.5cm,every node/.style={font=\scriptsize}]\node(r)at(2.6,0){root};\node(a)at(1,-1.3){.com};\node(b)at(2.6,-1.3){.edu};\node(c)at(4.2,-1.3){.vn};\node(d)at(1,-2.6){amazon.com};\node(e)at(2.6,-2.6){umass.edu};\node(f)at(4.2,-2.6){edu.vn};\draw[gy](r)--(a)--(d)(r)--(b)--(e)(r)--(c)--(f);\end{tikzpicture}}
+# A\\DHCP
+## 1. DHCP là gì
+- Tự cấp IP, mask, **default gateway**, **DNS server**. Tầng ứng dụng, chạy trên **UDP** 67/68
+## 2. Bốn bước DORA
+- \haicot[7cm]{Discover: từ 0.0.0.0 tới 255.255.255.255\\ Cả bốn gói dùng chung **transaction ID**\\ Chỉ dùng IP sau khi có **Ack**}{\giua\hbA}
+## 3. Gia hạn, lệnh
+- Lease: **50%** renew (unicast), **87,5%** rebind (broadcast). `ipconfig /all`, `/renew`, `/release`
+## 4. Thông điệp
+- **xid** mã giao dịch, **ciaddr** IP client đang có, **yiaddr** IP được cấp, **chaddr** MAC, **giaddr** relay
+# B\\DNS: cấu trúc
+## 5. DNS là gì
+- CSDL **phân tán, phân cấp**, tầng ứng dụng. **UDP 53** truy vấn, **TCP** zone transfer
+- Đổi tên sang IP, bí danh, mail server, phân tải. Không tập trung vì **không mở rộng được**
+## 6. Các loại server
+- \haicot[7.3cm]{**Root** (13 logic), **TLD** (.com, .vn), **authoritative** (của tổ chức)\\ **Local DNS**: hỏi hộ, không thuộc phân cấp\\ FQDN kết thúc bằng dấu chấm}{\giua\hbB}
+# C\\DNS: hoạt động
+## 7. Phân giải, cache
+- **Iterated**: server chỉ đường, người hỏi tự đi tiếp. **Recursive**: server hỏi giúp tới cùng
+- Cache giữ đến hết **TTL**, có thể cũ; nhờ cache TLD nên ít hỏi root
+## 8. Bản ghi, thông điệp
+* RR = (name, value, type, ttl)
+- **A** tên sang IP, **CNAME** bí danh, **NS** tên name server, **MX** mail, **PTR** IP sang tên, **SOA** zone
+- Query và reply **cùng định dạng**, identification 16 bit
+## 9. Triển khai
+- **Forwarder**: nhờ server khác hỏi (standard: mọi tên; conditional: một số miền). **Delegation**: giao quyền quản lý subdomain
+## 10. An ninh
+- DDoS vào root, TLD; DNS poisoning (bơm trả lời giả vào cache); chống bằng **DNSSEC**
+# D\\Dễ nhầm
+## Offer, Ack
+- Offer là **đề nghị**; Ack mới là **xác nhận**
+## ciaddr, yiaddr
+- Client **đang có**; server **cấp cho**
+## CNAME, NS
+- Tên thật của máy; tên name server của miền

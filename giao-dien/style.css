@@ -1908,7 +1908,7 @@ main:has(>.p-hom-nay){min-height:100dvh;background:radial-gradient(620px 420px a
 
 /* Hộp lịch thi: bên trái chọn môn, bên phải gõ hoặc bấm ngày */
 .hn-hop .modal{width:min(880px,100%);max-height:calc(100dvh - 24px);border-radius:24px}
-.hn-hop .modal-body{display:flex;flex-direction:column;min-height:0;color:var(--ink)}
+.hn-hop .modal-body{display:flex;flex-direction:column;min-height:0;margin:-5px;padding:5px;overflow-y:auto;scrollbar-width:thin;color:var(--ink)}   /* màn hình thấp: cuộn phần giữa, nút Lưu luôn ở dưới */
 .hn-go{width:100%;min-height:46px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;font-size:max(16px,1rem)}
 .hn-go::placeholder{color:var(--muted);opacity:1}
 #hn-go-bao{margin:8px 0 0}

@@ -30,7 +30,8 @@
   /* ---------- Tiện ích ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function store(k, v) { try { if (v === null) localStorage.removeItem(PREFIX + k); else localStorage.setItem(PREFIX + k, JSON.stringify(v)); } catch (e) {} DongBo.doi(k); }
+  /* im: chỉ ghi trên máy này, không tính là lần sửa mới khi so với máy khác */
+  function store(k, v, im) { try { if (v === null) localStorage.removeItem(PREFIX + k); else localStorage.setItem(PREFIX + k, JSON.stringify(v)); } catch (e) {} if (!im) DongBo.doi(k); }
   function load(k) { try { var s = localStorage.getItem(PREFIX + k); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
   function wire(i) { return WIRES[i % 4]; }
   var MAU = WIRES.concat("var(--w-ho)", "var(--w-la)");   /* màu của môn */
@@ -385,7 +386,10 @@
         store("on-nho:" + ma, a); store("so-on-tap:sai", sai);
       }
       ids = ids.filter(function (id) { return byId[id]; }).slice(0, LUOT_ON);
-      if (!ids.length) { veSoOn(); return notebook(false); }
+      if (!ids.length) {
+        veSoOn(); toast("Các câu cần ôn này đã được bỏ khỏi bộ đề.");
+        return location.hash === "#so-on-tap" ? notebook(false) : chapters(ma);
+      }
       batDauOn(m, d, ids);
     });
   }
@@ -945,12 +949,16 @@
   }
 
   /* ================= KỲ HỌC =================
-     "hoc:ky" = { id: { ten, tu: ngày bắt đầu, mon: [ma_mon], và khi đã qua thì thêm den, kq, ngay (xem tongKet) } }. id là lúc tạo, id lớn nhất là kỳ này.
+     "hoc:ky" = { id: { ten, tu: ngày bắt đầu, mon: [ma_mon], và khi đã qua thì thêm den, kq, ngay (xem tongKet) } }. id là lúc tạo, kỳ chưa có kq là kỳ này.
+     Hai máy tự chọn môn rồi mới đăng nhập chung thì có hai kỳ chưa có kq: coi là một kỳ, gồm môn của cả hai.
      Chưa chọn lần nào thì kỳ này gồm các môn đã điền ngày thi. */
   function kyHoc() {
-    var a = load("hoc:ky") || {}, id = Object.keys(a).sort().pop(), k = a[id], thi = load("hoc:thi") || {};
+    var a = load("hoc:ky") || {}, ids = Object.keys(a).sort(), dang = ids.filter(function (id) { return !a[id].kq; }), thi = load("hoc:thi") || {};
+    if (!dang.length) dang = ids.slice(-1);
     function monHoc(ma) { var m = findSubject(ma); return m && m.file_cau_hoi && khuOf(m) !== "toeic"; }
-    if (k) return { id: id, ten: k.ten || "", tu: k.tu, mon: k.mon.filter(monHoc) };
+    if (dang.length) return dang.map(function (id) { return a[id]; }).reduce(function (r, k) {
+      return { id: r.id, ten: k.ten || r.ten, tu: Math.min(r.tu, k.tu), mon: r.mon.concat(k.mon.filter(function (ma) { return monHoc(ma) && r.mon.indexOf(ma) < 0; })) };
+    }, { id: dang[0], ten: "", tu: Infinity, mon: [] });
     return { id: "", ten: "", tu: Math.min.apply(null, [homNay()].concat(Object.keys(load("hoc:ngay") || {}), (load("lich-su") || []).map(function (r) { return ngaySo(new Date(r.t)); }))),
       mon: registry.mon.map(function (m) { return m.ma_mon; }).filter(function (ma) { return thi[ma] && monHoc(ma); }) };
   }
@@ -997,6 +1005,7 @@
       Promise.all(moi ? ky.mon.map(function (ma) { return getSubject(findSubject(ma)); }) : []).then(function (d) {
         var a = load("hoc:ky") || {};
         ["hoc:ky", "hoc:thi", "hoc:bo"].forEach(function (k) { cu[k] = load(k); });
+        Object.keys(a).forEach(function (i) { if (i !== ky.id && !a[i].kq) delete a[i]; });      /* đã gộp vào ky, xem kyHoc */
         if (moi) {
           a[ky.id || String(id - 1)] = Object.assign({ ten: ky.ten, tu: ky.tu, mon: ky.mon, den: homNay() }, tongKet(ky, d));
           a[id] = { ten: ten, tu: homNay(), mon: ds };
@@ -1109,12 +1118,23 @@
            items: [{ q, chId, order, pick }], cur, streak, ms (thời gian làm), exam: { chs, n, minutes, left }, key } */
   function progKey(d, ch) { return "tien-do:" + d.ma_mon + ":" + ch.id; }
   function examKey(d) { return "thi-thu:" + d.ma_mon; }
+  /* Bài dở trừ phần thời gian. Chỉ thời gian chạy thì không tính là sửa, để máy để yên không đè bài vừa làm ở máy khác. */
+  function dauBai(o) { return JSON.stringify(o && [o.ids, o.orders, o.picks, o.texts, o.cur, o.de, o.phan, o.i, o.g]); }
+  /* truoc = dauBai lần lưu trước; trả về dauBai lần này */
+  function luuBai(k, o, truoc) {
+    var d = dauBai(o);
+    if (d !== truoc) store(k, o); else if (dauBai(load(k)) === d) store(k, o, true);
+    return d;
+  }
   function save() {
     var s = quiz.s; if (!s || s.finished || s.onTap) return;   /* lượt Ôn hôm nay không lưu dở: mở lại là lấy các câu còn đến hạn */
+    s.dau = luuBai(s.key, goiBai(s), s.dau);
+  }
+  function goiBai(s) {
     var o = { ids: s.items.map(function (it) { return it.q.id; }), orders: s.items.map(function (it) { return it.order; }),
       picks: s.items.map(function (it) { return it.pick; }), texts: s.items.map(function (it) { return it.text || null; }), cur: s.cur, retry: s.retry, streak: s.streak, ms: s.ms || 0 };
     if (s.kind === "thi") { o.kind = "thi"; o.mode = s.mode; o.title = s.title; o.exam = s.exam; }
-    store(s.key, o);
+    return o;
   }
   /* Thứ tự đáp án đã lưu còn hợp với câu hiện tại không (câu bị sửa số đáp án hoặc thu_tu thì bỏ câu đó khỏi bài dở). */
   function orderOk(q, o) { return !!o && o.length === (isFill(q) ? 2 : q.dap_an.length) && (!q.thu_tu || o.join() === q.thu_tu.join()); }
@@ -1157,9 +1177,11 @@
   }
   function sessionFrom(d, p, kind, ch) {
     var byId = questionIndex(d);
-    return { d: d, kind: kind, ch: ch, title: kind === "thi" ? p.title : ch.ten + (p.retry ? " (làm lại câu sai)" : ""), mode: p.mode || "luyen", retry: !!p.retry,
+    var s = { d: d, kind: kind, ch: ch, title: kind === "thi" ? p.title : ch.ten + (p.retry ? " (làm lại câu sai)" : ""), mode: p.mode || "luyen", retry: !!p.retry,
       cur: p.cur, streak: p.streak || 0, ms: p.ms || 0, exam: p.exam, key: kind === "thi" ? examKey(d) : progKey(d, ch),
       items: p.ids.map(function (id, i) { return { q: byId[id].q, chId: byId[id].chId, order: p.orders[i], pick: p.picks[i], text: p.texts ? p.texts[i] : null }; }) };
+    s.dau = dauBai(goiBai(s));
+    return s;
   }
 
   function resumeView(d, ch, p) {
@@ -1356,7 +1378,8 @@
     taiRoi(getSubject(m), function (d) {
       var cau = deCau(d), nhom = deNhom(cau), picks = P.picks[phan] || (P.picks[phan] = {}), orders = P.orders[phan] || (P.orders[phan] = cau.map(orderOf));
       var tu = PHAN[phan].tu, dead = false, last = Date.now(), cho = null, au = nghe ? new Audio() : null;
-      function luu() { store("toeic:de-lam", P); }
+      var dau = dauBai(load("toeic:de-lam"));
+      function luu() { dau = luuBai("toeic:de-lam", P, dau); }
       function daChon() { return Object.keys(picks).length; }
       render('<div class="quiz-top"><button class="link-btn" id="de-thoat">Tạm dừng</button><button class="link-btn" id="de-nop">' + (nghe && P.i < P.phan.length - 1 ? "Sang phần Đọc" : "Nộp bài") + "</button></div>"
         + '<div class="quiz-head"><div class="stack"><h2>' + deTen(P.de, [phan]) + '</h2><div class="counter" id="de-dem"></div></div>' + (nghe ? "" : '<span class="timer" id="de-gio" role="timer"><b>' + clock(P.left) + "</b></span>") + "</div>"
@@ -3042,6 +3065,7 @@
     veSoOn();
     var s = quiz.s, dangLam = lastView === "quiz";
     if (ks[0] === "*") { quiz = { view: "mon" }; return route(); }
+    if (lastView === "toeic:de-lam" && ks.indexOf("toeic:de-lam") >= 0) { deView(quiz.de); return toast("Đề này vừa được làm trên máy khác."); }
     if (quiz.view === "quiz" && s && !s.finished && ks.indexOf(s.key) >= 0) {
       var p = s.kind === "thi" ? examProgress(s.d) : validProgress(s.d, s.ch);
       if (p) quiz.s = sessionFrom(s.d, p, s.kind, s.ch); else quiz = { view: "chuong", mon: s.d.ma_mon, khu: khuOfCode(s.d.ma_mon) };

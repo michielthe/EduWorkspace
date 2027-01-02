@@ -35,7 +35,21 @@ var DongBo = (function () {
     });
     return co ? ra : null;
   }
+  /* Cùng một lượt làm bài, mỗi máy làm thêm vài câu: máy sửa sau thắng, nhưng giữ câu chỉ máy kia vừa làm. */
+  function gopBai(goc, may, xa, mayMoi) {
+    function cungLuot(a, b) { return a && b && a.ids && bang(a.ids, b.ids) && bang(a.orders, b.orders); }
+    var moi = mayMoi ? may : xa, cu = mayMoi ? xa : may;
+    if (bang(may, goc) || bang(xa, goc) || !cungLuot(moi, cu)) return gopTang(goc, may, xa, 0, mayMoi);
+    var g = cungLuot(goc, moi) ? goc.picks : [], ra = Object.assign({}, moi, { picks: moi.picks.slice() });
+    if (moi.texts) ra.texts = moi.texts.slice();
+    cu.picks.forEach(function (x, i) {
+      if (x == null || moi.picks[i] != null || x === g[i]) return;
+      ra.picks[i] = x; if (ra.texts && cu.texts) ra.texts[i] = cu.texts[i];
+    });
+    return ra;
+  }
   function gop(k, goc, may, xa, mayMoi) {
+    if (/^(tien-do|thi-thu):/.test(k)) return gopBai(goc, may, xa, mayMoi);
     if (k !== "lich-su") return gopTang(goc, may, xa, tang(k), mayMoi);
     var thay = {};
     var ds = (may || []).concat(xa || []).filter(function (r) { var id = r.t + "|" + r.ma; if (thay[id]) return false; thay[id] = 1; return true; });

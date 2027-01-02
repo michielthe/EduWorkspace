@@ -14,6 +14,11 @@ eq(gop("on-nho:m", { a: [1, 5] }, { a: [3, 9] }, { a: [0, 5] }, false), { a: [0,
 /* bài đang làm là một khối */
 eq(gop("tien-do:m:c1", { cur: 1 }, { cur: 5 }, { cur: 3 }, true), { cur: 5 });
 eq(gop("tien-do:m:c1", { cur: 1 }, { cur: 1 }, null, true), null);
+/* cùng lượt, hai máy làm thêm câu khác nhau: giữ cả hai; câu máy sửa sau đã xóa thì không sống lại */
+var B = function (p, cur) { return { ids: ["a", "b", "c", "d"], orders: [[0], [0], [0], [0]], picks: p, cur: cur }; }, N = null;
+eq(gop("tien-do:m:c1", B([1, N, N, N], 1), B([1, 2, N, N], 1), B([1, N, 3, N], 2), true), B([1, 2, 3, N], 1));
+eq(gop("tien-do:m:c1", B([1, N, N, N], 1), B([1, 2, N, N], 1), B([1, 0, 3, N], 2), false), B([1, 0, 3, N], 2));
+eq(gop("thi-thu:m", B([1, 2, N, N], 1), B([1, 2, N, N], 2), B([N, N, N, N], 0), false), B([N, N, N, N], 0));
 /* lịch sử: gộp, không trùng, mới lên trước */
 eq(gop("lich-su", null, [{ t: 3, ma: "a" }, { t: 1, ma: "a" }], [{ t: 2, ma: "b" }, { t: 1, ma: "a" }], true).map(function (r) { return r.t; }), [3, 2, 1]);
 /* số câu mỗi ngày: mỗi máy giữ phần của mình, cộng được với nhau */

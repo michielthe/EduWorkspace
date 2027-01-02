@@ -442,9 +442,13 @@
     });
     return o;
   }
+  /* Nhãn số lần làm trọn và lần cuối ("3 lần", "5 ngày trước"); x = soLan(ma)[tên chương], chưa làm trọn lần nào thì để trống */
+  function nhanLan(x) {
+    return x ? '<span class="lan"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' + x.lan + " lần</b> " + cachDay(x.t) + "</span>" : "";
+  }
   function cachDay(t) {
     var n = homNay() - ngaySo(new Date(t));
-    return n < 1 ? "hôm nay" : n === 1 ? "hôm qua" : n < 30 ? n + " ngày trước" : n < 365 ? Math.floor(n / 30) + " tháng trước" : "hơn 1 năm trước";
+    return n < 1 ? "mới hôm nay" : n === 1 ? "mới hôm qua" : n < 30 ? n + " ngày trước" : n < 365 ? Math.floor(n / 30) + " tháng trước" : "hơn 1 năm trước";
   }
 
   /* ---------- Điều hướng ---------- */
@@ -1095,7 +1099,7 @@
         + nutXao() + "</div></header>";
       if (toi) {
         var dang = tState(d, toi).prog;
-        h += '<section class="tiep" style="--c:' + monMau(m) + '">' + hinhMon(m) + '<b class="oc-so' + (chapLabel(toi, chapPos(d, toi)).length > 2 ? " dai" : "") + '" aria-hidden="true">' + esc(chapLabel(toi, chapPos(d, toi))) + "</b><div><h2>" + esc(chapShort(toi)) + "</h2><p>" + (dang ? "Đang ở câu " + (dang.cur + 1) + "/" + dang.ids.length : toi.cau.length + " câu")
+        h += '<section class="tiep" style="--c:' + monMau(m) + '">' + hinhMon(m) + '<b class="oc-so' + (chapLabel(toi, chapPos(d, toi)).length > 2 ? " dai" : "") + '" aria-hidden="true">' + esc(chapLabel(toi, chapPos(d, toi))) + "</b><div><h2>" + esc(chapShort(toi)) + "</h2><p>" + (dang ? "Đang ở câu " + (dang.cur + 1) + "/" + dang.ids.length : toi.cau.length + " câu") + nhanLan(lan[toi.ten])
           + '</p><div class="tiep-nut"><button class="btn" id="hoc-tiep">' + PLAY + (dang ? "Làm tiếp" : "Bắt đầu") + "</button>" + docsOfChapter(m, toi.id).slice(0, 1).map(function (t) { return nutTaiLieu(t, "btn phu", "Đọc tóm tắt"); }).join("") + "</div></div></section>";
       }
       groups.forEach(function (g) {
@@ -1105,7 +1109,7 @@
           var le = s.prog || s.last ? 0 : ch.cau.filter(function (q) { return lich[q.id]; }).length;   /* làm trong lượt Ôn hôm nay */
           h += oChuong({ so: chapLabel(ch, chapPos(d, ch)), ten: chapShort(ch), attr: 'data-ch="' + esc(ch.id) + '" title="' + esc(ch.ten + (n ? ", " + n + " câu" : "")) + '"', tat: !n, trang: s.prog || le ? "do" : s.last ? "xong" : "",
             pt: s.prog ? done * 100 / s.prog.ids.length : s.last ? s.last.dung * 100 / s.last.tong : le * 100 / (n || 1),
-            sub: !n ? "Chưa có câu hỏi" : s.prog ? "Câu " + (s.prog.cur + 1) + "/" + s.prog.ids.length : s.last ? "<span>Đúng " + s.last.dung + "/" + s.last.tong + "</span>" + (lan[ch.ten] ? "<span>" + lan[ch.ten].lan + " lần, " + cachDay(lan[ch.ten].t) + "</span>" : "") : le ? "Đã làm " + le + "/" + n : n + " câu",
+            sub: !n ? "Chưa có câu hỏi" : "<span>" + (s.prog ? "Câu " + (s.prog.cur + 1) + "/" + s.prog.ids.length : s.last ? "Đúng " + s.last.dung + "/" + s.last.tong : le ? "Đã làm " + le + "/" + n : n + " câu") + "</span>" + nhanLan(lan[ch.ten]),
             nut: docsOfChapter(m, ch.id).map(function (t) { return nutTaiLieu(t, "oc-ben to"); }).join("") });
         });
         h += "</div></section>";
@@ -1188,7 +1192,7 @@
     var done = p.picks.filter(function (x) { return x !== null; }).length;
     var h = '<div class="crumbs"><button class="link-btn" id="ve-chuong">' + LUI + esc(d.mon) + "</button><span>/</span><span>" + esc(chapShort(ch)) + "</span></div>"
       + '<section class="dau" style="--c:' + monMau(findSubject(d.ma_mon)) + '">' + hinhMon(findSubject(d.ma_mon)) + "<h1>" + esc(chapShort(ch)) + "</h1>"
-      + "<p>" + (p.retry ? "Đang làm lại câu sai, tới câu " : "Đang ở câu ") + (p.cur + 1) + "/" + p.ids.length + "</p>"
+      + "<p>" + (p.retry ? "Đang làm lại câu sai, tới câu " : "Đang ở câu ") + (p.cur + 1) + "/" + p.ids.length + nhanLan(soLan(d.ma_mon)[ch.ten]) + "</p>"
       + '<span class="meter prog"><i style="width:' + (done * 100 / p.ids.length) + '%"></i></span>'
       + '<div class="dau-nut"><button class="btn primary" id="lam-tiep">' + PLAY + "Làm tiếp</button>"
       + '<button class="btn" id="lam-lai">Làm lại từ đầu</button></div></section>';
@@ -1544,10 +1548,11 @@
         return { on: i === cur, html: "<span>" + (/^Part/.test(t.ma) ? esc(t.ma) + ". " : "") + esc(t.ten) + "</span><small>" + (done ? done + "/" : "") + x.items.length + "</small>" };
       }))
       + '<section class="tw-main"><h2>' + esc(info.ten) + '</h2><div class="ocs">';
+    var lan = soLan(ma);
     p.items.forEach(function (ch) {
       var s = tState(d, ch), n = ch.cau.length, meta, go;
       if (s.bt) { meta = s.btDone ? "Đã luyện " + s.btDone + "/" + s.bt : s.bt + " bài luyện"; go = ch.bai_tap[0].kieu === "viet" ? "Luyện viết" : "Luyện nói"; }
-      else { meta = s.prog ? '<span class="resume">Câu ' + (s.prog.cur + 1) + "/" + s.prog.ids.length + "</span>" : s.last ? "Đúng " + s.last.dung + "/" + s.last.tong : n + " câu"; go = s.prog ? "Làm tiếp" : "Làm bài"; }
+      else { meta = s.prog ? '<span class="resume">Câu ' + (s.prog.cur + 1) + "/" + s.prog.ids.length + "</span>" : s.last ? "Đúng " + s.last.dung + "/" + s.last.tong : n + " câu"; meta = "<span>" + meta + "</span>" + nhanLan(lan[ch.ten]); go = s.prog ? "Làm tiếp" : "Làm bài"; }
       h += oChuong({ so: chapLabel(ch, chapPos(d, ch)), ten: chapShort(ch), attr: 'data-bai="' + esc(ch.id) + '"', trang: s.state, sub: meta,
         pt: s.last ? s.last.dung * 100 / s.last.tong : s.bt ? s.btDone * 100 / s.bt : s.prog ? s.prog.cur * 100 / s.prog.ids.length : 0,
         nut: n || s.bt ? '<button class="oc-ben" data-go="' + esc(ch.id) + '">' + PLAY + "<span>" + go + "</span></button>" : "" });
@@ -2095,7 +2100,7 @@
     var h = '<div class="quiz-top"><button class="btn q-ve" id="ve-chuong">' + LUI + '<span>Các ' + unitOf(s.d.ma_mon) + '<span class="an-dt"> ' + esc(s.d.mon) + "</span></span></button>"
       + '<button class="link-btn" id="nop-bai">Nộp bài</button></div>'
       + '<div class="quiz-side"><div class="quiz-head"><div class="stack"><h2>' + esc(s.title) + "</h2>"
-      + '<div class="counter" id="counter">' + counterText() + "</div></div>" + (ex ? timerHTML() : streakHTML()) + "</div>"
+      + '<div class="counter" id="counter">' + counterText() + "</div>" + (s.kind === "chuong" && !s.retry ? nhanLan(soLan(s.d.ma_mon)[s.ch.ten]) : "") + "</div>" + (ex ? timerHTML() : streakHTML()) + "</div>"
       + '<div class="q-map" id="q-map"><div class="route" id="route"><div class="route-inner">';
     s.items.forEach(function (x, i) {
       h += '<button class="' + hopClass(x, i) + '" data-i="' + i + '"' + (x.q.kho ? ' title="Câu khó"' : "") + ' aria-label="Câu ' + (i + 1) + (x.q.kho ? ", câu khó" : "") + '"></button>';
